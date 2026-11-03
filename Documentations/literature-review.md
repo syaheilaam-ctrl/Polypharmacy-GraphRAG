@@ -152,7 +152,4 @@
 
 ---
 
-## Open Items before final submission
-- [ ] Verify exact citation details for Paper 4 (Soman et al.) and Paper 5 (Ryu et al.).
-- [ ] Confirm GitHub repo URL (current shared link returns 404).
-- [ ] Confirm with Syaheila that `Documentations/` is the agreed location.
+
