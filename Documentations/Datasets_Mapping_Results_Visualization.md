@@ -7,7 +7,7 @@
 - Relationship rows: **3**
 - Unique drug entities: **4**
 - Returned label candidate records: **39** (counts include both APIs; shared SetIDs can occur across APIs).
-- Source folder: `C:\Users\syahe\OneDrive\Northeastern University - MSCS\CS6120 - NLP\Final Project\working\repo\Polypharmacy-GraphRAG\Datasets_Mapping\mapping_output`
+- Source folder: `\\Datasets_Mapping\mapping_output`
 - This run contains three rows, matching the supplied sample size; it does not represent the full planned ~35-row dataset.
 
 ## How the files connect
