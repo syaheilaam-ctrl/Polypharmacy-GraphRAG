@@ -140,5 +140,3 @@ For retrieval timestamps, request URLs, cache usage and complete response eviden
 | label_candidates.csv | Candidate IDs, name evidence and bounded label excerpts |
 | mapping_full.json | Full extracted results, API statuses and provenance |
 | cache/ | Original responses with retrieval timestamps |
-
-Render this file in a Markdown viewer that supports Mermaid to display the diagrams. Tables remain readable without Mermaid support.
