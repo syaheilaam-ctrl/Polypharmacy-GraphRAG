@@ -24,8 +24,8 @@ dist/
 primeKGDataset/
 *.csv
 
-# Generated results
-output/
+# Generated results: shared in git (small, unlike kg.csv)
+!output/*.csv
 
 # Logs
 *.log
