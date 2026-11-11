@@ -1,0 +1,27 @@
+{
+  "patient_id": "P002",
+  "name": "Robert Haines",
+  "age": 74,
+  "sex": "M",
+  "weight_kg": 88,
+  "conditions": [
+    {"name": "Hypertensive disorder", "primekg_id": "5044", "primekg_source": "MONDO", "since": "2011"},
+    {"name": "Atrial fibrillation", "primekg_id": null, "primekg_source": null, "since": "2022"},
+    {"name": "Chronic kidney disease, stage 3", "primekg_id": null, "primekg_source": null, "since": "2024"}
+  ],
+  "medications": [
+    {"drug_name": "Fosinopril", "drugbank_id": "DB00492", "dose": "40 mg", "route": "oral", "frequency": "once daily", "start_date": "2011-05-20", "indication": "Hypertension"},
+    {"drug_name": "Apixaban", "drugbank_id": "DB06605", "dose": "5 mg", "route": "oral", "frequency": "twice daily", "start_date": "2022-02-14", "indication": "Stroke prevention in atrial fibrillation"}
+  ],
+  "symptoms": [
+    {"name": "Persistent dry cough", "onset": "2026-08-15", "severity": "mild"},
+    {"name": "Nosebleeds", "onset": "2026-10-05", "severity": "mild", "note": "About once a week"}
+  ],
+  "labs": [
+    {"test": "Systolic BP (seated)", "value": 132, "unit": "mmHg", "date": "2026-11-05"},
+    {"test": "Serum creatinine", "value": 1.6, "unit": "mg/dL", "date": "2026-11-05"},
+    {"test": "eGFR", "value": 44, "unit": "mL/min/1.73m2", "date": "2026-11-05"},
+    {"test": "Potassium", "value": 5.3, "unit": "mmol/L", "date": "2026-11-05"}
+  ],
+  "notes": "Cough may be a side effect of the ACE inhibitor; no medication change made yet."
+}
