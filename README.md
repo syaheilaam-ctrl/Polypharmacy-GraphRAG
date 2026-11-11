@@ -26,7 +26,75 @@ Our proposed workflow:
 
 We will use fictional patient cases for development and evaluation. This is a research prototype, not a clinical decision-making tool.
 
-## 3. Datasets and Technologies
+## 3. Project Status and Architecture
+
+*Status as of Nov 11.* Green = completed, yellow = partly done, grey = not started.
+
+```mermaid
+flowchart TD
+    subgraph SRC["Data sources"]
+        PKG[("PrimeKG<br/>drug / disease relations")]
+        DM[("DailyMed<br/>drug labels")]
+        OF[("openFDA<br/>drug labels")]
+    end
+
+    subgraph MAP["Dataset mapping"]
+        M1["Map PrimeKG drugs to<br/>DailyMed + openFDA label candidates<br/>(Datasets_Mapping, DatasetMapping_Sayan)"]
+        M2["Map symptoms and conditions<br/>to PrimeKG IDs"]
+    end
+
+    subgraph PAT["Patient input"]
+        P1["3 fictional patients (JSON)<br/>Patients/data"]
+        P2["Patient viewer<br/>Patients/show_patients.py"]
+    end
+
+    subgraph RET["Retrieval"]
+        G1["Knowledge graph<br/>(NetworkX or Neo4j)"]
+        T1["Label text chunks<br/>+ embeddings + vector index"]
+    end
+
+    subgraph LLM["Analysis and evaluation"]
+        L1["LLM risk report<br/>with cited evidence"]
+        E1["Evaluate: graph-only vs<br/>text-only vs combined"]
+    end
+
+    PKG --> M1
+    DM --> M1
+    OF --> M1
+    P1 --> P2
+    M1 -->|"DrugBank IDs, label SetIDs,<br/>3 sample relations"| P2
+    P1 --> M2
+    M2 --> G1
+    PKG --> G1
+    M1 --> T1
+    G1 --> L1
+    T1 --> L1
+    P2 -.->|"patient context"| L1
+    L1 --> E1
+
+    classDef done fill:#c8e6c9,stroke:#2e7d32,color:#000
+    classDef partial fill:#fff3b0,stroke:#b28704,color:#000
+    classDef todo fill:#e0e0e0,stroke:#757575,color:#000
+    class PKG,DM,OF,P1,P2 done
+    class M1 partial
+    class M2,G1,T1,L1,E1 todo
+```
+
+### What is done and what is next
+
+| # | Component | Status | What exists / what is missing |
+|---|---|---|---|
+| 1 | Fictional patient input | Done | 3 patients in `Patients/data/`. `Patients/show_patients.py` reads and displays them. |
+| 2 | Drug to label mapping | Partly done | Run on a **3-row sample** (4 drugs: Apixaban, Fosinopril, Rotigotine, Lepirudin). Output is in `Datasets_Mapping/mapping_output/`. Label candidates still need manual review, and Lepirudin returned no label. A separate openFDA client is in `DatasetMapping_Sayan/`. **Next:** run on more PrimeKG rows and add more drugs. |
+| 3 | Patient to PrimeKG link | Prototype | The viewer matches patient drug and condition IDs against the 3 sample relations (for example, Rotigotine contraindicated with hypertension). It is a simple ID match, not a graph. |
+| 4 | Symptom and condition mapping | Not started | Conditions such as Parkinson disease have no PrimeKG ID yet. Symptoms are not mapped. |
+| 5 | Knowledge graph | Not started | `DatasetMapping_Sayan/primekg_loader.py` reads PrimeKG rows, but no graph is built or queried. **Due Week 2.** |
+| 6 | Text retrieval | Not started | Label excerpts are collected, but there are no embeddings or vector index yet. **Due Week 3.** |
+| 7 | LLM risk report | Not started | **Due Week 4.** |
+| 8 | Evaluation | Not started | Needs expected-risk answers for each patient, then precision, recall and F1 for the three approaches. **Due Week 5.** |
+
+
+## 4. Datasets and Technologies
 
 ### Data Sources
 - **[PrimeKG](https://github.com/mims-harvard/PrimeKG):** Biomedical relationships between drugs, diseases, symptoms, and other entities.
@@ -43,7 +111,7 @@ We will use fictional patient cases for development and evaluation. This is a re
 
 The tools may change as we explore the datasets and confirm what works best for the project.
 
-## 4. Project Timeline
+## 5. Project Timeline
 
 | Week | Dates | Main Goal |
 |---|---|---|
@@ -54,7 +122,7 @@ The tools may change as we explore the datasets and confirm what works best for 
 | 5 | Nov 27 – Dec 3 | Evaluate results and compare the three approaches |
 | 6 | Dec 4 – 8 | Finalize the research paper, code, documentation, and submission |
 
-## 5. GitHub Collaboration
+## 6. GitHub Collaboration
 
 To keep our work organized and avoid conflicts, we'll follow a simple Git workflow.
 
@@ -64,16 +132,18 @@ To keep our work organized and avoid conflicts, we'll follow a simple Git workfl
 4. Open a Pull Request (PR) when changes are ready.
 5. Have another team member review the PR before merging into `main`.
 
-## 6. Project Deliverables
+## 7. Project Deliverables
 
-By the final submission, we aim to have:
+By the final submission, we aim to have the items below. Status as of Nov 11.
 
-- A working Python research prototype
-- A small biomedical knowledge graph
-- Searchable drug-label passages
-- Graph-only, text-only, and combined GraphRAG approaches
-- Evaluation using fictional patient cases
-- Comparison of precision, recall, F1-score, and evidence support
-- A write up research paper 
-- A technical one-pager
-- Documentation explaining how to run the project
+| # | Deliverable | Status |
+|---|---|---|
+| 1 | A small biomedical knowledge graph | Not started |
+| 2 | Searchable drug-label passages | Not started |
+| 3 | Graph-only, text-only, and combined GraphRAG approaches | Not started |
+| 4 | A working Python research prototype | In progress |
+| 5 | Evaluation using fictional patient cases | In progress |
+| 6 | Comparison of precision, recall, F1-score, and evidence support | Not started |
+| 7 | A write up research paper | In progress |
+| 8 | A technical one-pager | Not started |
+| 9 | Documentation explaining how to run the project | In progress |
