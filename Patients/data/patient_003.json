@@ -1,0 +1,26 @@
+{
+  "patient_id": "P003",
+  "name": "Dorothy Nguyen",
+  "age": 69,
+  "sex": "F",
+  "weight_kg": 71,
+  "conditions": [
+    {"name": "Heparin-induced thrombocytopenia", "primekg_id": null, "primekg_source": null, "since": "2026-11-08"},
+    {"name": "Hypertensive disorder", "primekg_id": "5044", "primekg_source": "MONDO", "since": "2015"}
+  ],
+  "medications": [
+    {"drug_name": "Lepirudin", "drugbank_id": "DB00001", "dose": "0.1 mg/kg", "route": "intravenous", "frequency": "continuous infusion", "start_date": "2026-11-08", "indication": "Anticoagulation in heparin-induced thrombocytopenia"},
+    {"drug_name": "Apixaban", "drugbank_id": "DB06605", "dose": "5 mg", "route": "oral", "frequency": "twice daily", "start_date": "2026-11-10", "indication": "Planned transition to oral anticoagulant"},
+    {"drug_name": "Fosinopril", "drugbank_id": "DB00492", "dose": "10 mg", "route": "oral", "frequency": "once daily", "start_date": "2015-07-01", "indication": "Hypertension"}
+  ],
+  "symptoms": [
+    {"name": "Bruising at injection sites", "onset": "2026-11-09", "severity": "moderate"},
+    {"name": "Blood in urine", "onset": "2026-11-10", "severity": "mild"}
+  ],
+  "labs": [
+    {"test": "Platelet count", "value": 62, "unit": "x10^9/L", "date": "2026-11-08"},
+    {"test": "aPTT", "value": 78, "unit": "seconds", "date": "2026-11-10"},
+    {"test": "Serum creatinine", "value": 1.0, "unit": "mg/dL", "date": "2026-11-10"}
+  ],
+  "notes": "Inpatient. Overlap of two anticoagulants during transition; PrimeKG lists a Lepirudin-Apixaban drug-drug edge."
+}

@@ -1,0 +1,29 @@
+{
+  "patient_id": "P001",
+  "name": "Margaret Ellis",
+  "age": 81,
+  "sex": "F",
+  "weight_kg": 62,
+  "conditions": [
+    {"name": "Hypertensive disorder", "primekg_id": "5044", "primekg_source": "MONDO", "since": "2009"},
+    {"name": "Atrial fibrillation", "primekg_id": null, "primekg_source": null, "since": "2018"},
+    {"name": "Parkinson disease", "primekg_id": null, "primekg_source": null, "since": "2021"}
+  ],
+  "medications": [
+    {"drug_name": "Apixaban", "drugbank_id": "DB06605", "dose": "5 mg", "route": "oral", "frequency": "twice daily", "start_date": "2018-06-01", "indication": "Stroke prevention in atrial fibrillation"},
+    {"drug_name": "Fosinopril", "drugbank_id": "DB00492", "dose": "20 mg", "route": "oral", "frequency": "once daily", "start_date": "2009-03-15", "indication": "Hypertension"},
+    {"drug_name": "Rotigotine", "drugbank_id": "DB05271", "dose": "4 mg/24 h", "route": "transdermal patch", "frequency": "once daily", "start_date": "2021-09-10", "indication": "Parkinson disease"}
+  ],
+  "symptoms": [
+    {"name": "Dizziness on standing", "onset": "2026-10-20", "severity": "moderate"},
+    {"name": "Falls", "onset": "2026-10-28", "severity": "moderate", "note": "Two falls in the last two weeks"},
+    {"name": "Skin redness at patch site", "onset": "2026-11-01", "severity": "mild"}
+  ],
+  "labs": [
+    {"test": "Systolic BP (seated)", "value": 148, "unit": "mmHg", "date": "2026-11-03"},
+    {"test": "Systolic BP (standing)", "value": 112, "unit": "mmHg", "date": "2026-11-03"},
+    {"test": "Serum creatinine", "value": 1.1, "unit": "mg/dL", "date": "2026-11-03"},
+    {"test": "Hemoglobin", "value": 11.8, "unit": "g/dL", "date": "2026-11-03"}
+  ],
+  "notes": "Lives alone. Reports dizziness since rotigotine dose increase in October."
+}
