@@ -1,5 +1,7 @@
 # PrimeKG drug-label mapping results
 
+> Historical snapshot from `Datasets_Mapping`. For the active pipeline and fresh results, see [DataMapping](../DataMapping/README.md) and [the current run summary](../DataMapping/output/Mapping_Results_Visualization.md).
+
 > This report summarizes the saved mapping output. Candidate labels require review; no exact product formulation has been selected.
 
 ## Run overview

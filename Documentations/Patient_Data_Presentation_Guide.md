@@ -1,5 +1,7 @@
 # Fictional Patients and Patient Viewer: Guide
 
+> **November 16 update:** The viewer now reads `DataMapping/output/` and its normalized patient copies. See [the unified mapping guide](../DataMapping/README.md) for current commands and schemas. All current conditions and medications, plus six of seven symptom occurrences, map to real PrimeKG nodes; dizziness on standing remains unresolved. The examples below describe the original three-edge mapping prototype and its historical output paths.
+
 A guide for explaining the fictional patient files. All patients are fictional. This is a research prototype, not medical advice.
 
 ## What was built

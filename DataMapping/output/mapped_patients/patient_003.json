@@ -1,0 +1,246 @@
+{
+  "patient_id": "P003",
+  "name": "Dorothy Nguyen",
+  "age": 69,
+  "sex": "F",
+  "weight_kg": 71,
+  "conditions": [
+    {
+      "name": "Heparin-induced thrombocytopenia",
+      "primekg_id": "18048",
+      "primekg_source": "MONDO",
+      "since": "2026-11-08",
+      "primekg_type": "disease",
+      "primekg_mapping": {
+        "query": "Heparin-induced thrombocytopenia",
+        "status": "mapped",
+        "method": "synonym",
+        "candidates": [
+          {
+            "node_index": "32563",
+            "node_id": "18048",
+            "node_type": "disease",
+            "node_name": "heparin-induced thrombocytopenia (disease)",
+            "node_source": "MONDO"
+          }
+        ],
+        "primekg_id": "18048",
+        "primekg_source": "MONDO",
+        "primekg_type": "disease",
+        "alias": {
+          "target": "heparin-induced thrombocytopenia (disease)",
+          "kind": "synonym"
+        },
+        "primekg_name": "heparin-induced thrombocytopenia (disease)",
+        "primekg_index": "32563"
+      }
+    },
+    {
+      "name": "Hypertensive disorder",
+      "primekg_id": "5044",
+      "primekg_source": "MONDO",
+      "since": "2015",
+      "primekg_type": "disease",
+      "primekg_mapping": {
+        "query": "Hypertensive disorder",
+        "status": "mapped",
+        "method": "validated_input_id",
+        "candidates": [
+          {
+            "node_index": "33577",
+            "node_id": "5044",
+            "node_type": "disease",
+            "node_name": "hypertensive disorder",
+            "node_source": "MONDO"
+          }
+        ],
+        "primekg_id": "5044",
+        "primekg_source": "MONDO",
+        "primekg_type": "disease",
+        "primekg_name": "hypertensive disorder",
+        "primekg_index": "33577"
+      }
+    }
+  ],
+  "medications": [
+    {
+      "drug_name": "Lepirudin",
+      "drugbank_id": "DB00001",
+      "dose": "0.1 mg/kg",
+      "route": "intravenous",
+      "frequency": "continuous infusion",
+      "start_date": "2026-11-08",
+      "indication": "Anticoagulation in heparin-induced thrombocytopenia",
+      "primekg_id": "DB00001",
+      "primekg_source": "DrugBank",
+      "primekg_type": "drug",
+      "primekg_mapping": {
+        "query": "Lepirudin",
+        "status": "mapped",
+        "method": "validated_input_id",
+        "candidates": [
+          {
+            "node_index": "16086",
+            "node_id": "DB00001",
+            "node_type": "drug",
+            "node_name": "Lepirudin",
+            "node_source": "DrugBank"
+          }
+        ],
+        "primekg_id": "DB00001",
+        "primekg_source": "DrugBank",
+        "primekg_type": "drug",
+        "primekg_name": "Lepirudin",
+        "primekg_index": "16086"
+      }
+    },
+    {
+      "drug_name": "Apixaban",
+      "drugbank_id": "DB06605",
+      "dose": "5 mg",
+      "route": "oral",
+      "frequency": "twice daily",
+      "start_date": "2026-11-10",
+      "indication": "Planned transition to oral anticoagulant",
+      "primekg_id": "DB06605",
+      "primekg_source": "DrugBank",
+      "primekg_type": "drug",
+      "primekg_mapping": {
+        "query": "Apixaban",
+        "status": "mapped",
+        "method": "validated_input_id",
+        "candidates": [
+          {
+            "node_index": "15019",
+            "node_id": "DB06605",
+            "node_type": "drug",
+            "node_name": "Apixaban",
+            "node_source": "DrugBank"
+          }
+        ],
+        "primekg_id": "DB06605",
+        "primekg_source": "DrugBank",
+        "primekg_type": "drug",
+        "primekg_name": "Apixaban",
+        "primekg_index": "15019"
+      }
+    },
+    {
+      "drug_name": "Fosinopril",
+      "drugbank_id": "DB00492",
+      "dose": "10 mg",
+      "route": "oral",
+      "frequency": "once daily",
+      "start_date": "2015-07-01",
+      "indication": "Hypertension",
+      "primekg_id": "DB00492",
+      "primekg_source": "DrugBank",
+      "primekg_type": "drug",
+      "primekg_mapping": {
+        "query": "Fosinopril",
+        "status": "mapped",
+        "method": "validated_input_id",
+        "candidates": [
+          {
+            "node_index": "16687",
+            "node_id": "DB00492",
+            "node_type": "drug",
+            "node_name": "Fosinopril",
+            "node_source": "DrugBank"
+          }
+        ],
+        "primekg_id": "DB00492",
+        "primekg_source": "DrugBank",
+        "primekg_type": "drug",
+        "primekg_name": "Fosinopril",
+        "primekg_index": "16687"
+      }
+    }
+  ],
+  "symptoms": [
+    {
+      "name": "Bruising at injection sites",
+      "onset": "2026-11-09",
+      "severity": "moderate",
+      "primekg_id": "31364",
+      "primekg_source": "HPO",
+      "primekg_type": "effect/phenotype",
+      "primekg_mapping": {
+        "query": "Bruising at injection sites",
+        "status": "mapped",
+        "method": "synonym",
+        "candidates": [
+          {
+            "node_index": "91082",
+            "node_id": "31364",
+            "node_type": "effect/phenotype",
+            "node_name": "Ecchymosis",
+            "node_source": "HPO"
+          }
+        ],
+        "primekg_id": "31364",
+        "primekg_source": "HPO",
+        "primekg_type": "effect/phenotype",
+        "alias": {
+          "target": "Ecchymosis",
+          "kind": "synonym",
+          "note": "Map the bruising finding only; injection-site context stays in the original symptom. Do not infer bruising susceptibility."
+        },
+        "primekg_name": "Ecchymosis",
+        "primekg_index": "91082"
+      }
+    },
+    {
+      "name": "Blood in urine",
+      "onset": "2026-11-10",
+      "severity": "mild",
+      "primekg_id": "790",
+      "primekg_source": "HPO",
+      "primekg_type": "effect/phenotype",
+      "primekg_mapping": {
+        "query": "Blood in urine",
+        "status": "mapped",
+        "method": "synonym",
+        "candidates": [
+          {
+            "node_index": "23284",
+            "node_id": "790",
+            "node_type": "effect/phenotype",
+            "node_name": "Hematuria",
+            "node_source": "HPO"
+          }
+        ],
+        "primekg_id": "790",
+        "primekg_source": "HPO",
+        "primekg_type": "effect/phenotype",
+        "alias": {
+          "target": "Hematuria",
+          "kind": "synonym"
+        },
+        "primekg_name": "Hematuria",
+        "primekg_index": "23284"
+      }
+    }
+  ],
+  "labs": [
+    {
+      "test": "Platelet count",
+      "value": 62,
+      "unit": "x10^9/L",
+      "date": "2026-11-08"
+    },
+    {
+      "test": "aPTT",
+      "value": 78,
+      "unit": "seconds",
+      "date": "2026-11-10"
+    },
+    {
+      "test": "Serum creatinine",
+      "value": 1.0,
+      "unit": "mg/dL",
+      "date": "2026-11-10"
+    }
+  ],
+  "notes": "Inpatient. Overlap of two anticoagulants during transition; PrimeKG lists a Lepirudin-Apixaban drug-drug edge."
+}

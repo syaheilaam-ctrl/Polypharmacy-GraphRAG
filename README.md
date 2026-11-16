@@ -28,7 +28,7 @@ We will use fictional patient cases for development and evaluation. This is a re
 
 ## 3. Project Status and Architecture
 
-*Status as of Nov 11.* Green = completed, yellow = partly done, grey = not started.
+*Status as of Nov 16.* Green = implemented, yellow = data review / expansion still needed, grey = not started.
 
 ```mermaid
 flowchart TD
@@ -39,8 +39,8 @@ flowchart TD
     end
 
     subgraph MAP["Dataset mapping"]
-        M1["Map PrimeKG drugs to<br/>DailyMed + openFDA label candidates<br/>(Datasets_Mapping, DatasetMapping_Sayan)"]
-        M2["Map symptoms and conditions<br/>to PrimeKG IDs"]
+        M1["Map PrimeKG drugs to<br/>DailyMed + openFDA label candidates<br/>(DataMapping)"]
+        M2["Map symptoms and conditions<br/>to PrimeKG IDs<br/>(DataMapping/entities.py)"]
     end
 
     subgraph PAT["Patient input"]
@@ -75,9 +75,9 @@ flowchart TD
     classDef done fill:#c8e6c9,stroke:#2e7d32,color:#000
     classDef partial fill:#fff3b0,stroke:#b28704,color:#000
     classDef todo fill:#e0e0e0,stroke:#757575,color:#000
-    class PKG,DM,OF,P1,P2 done
+    class PKG,DM,OF,P1,P2,M2 done
     class M1 partial
-    class M2,G1,T1,L1,E1 todo
+    class G1,T1,L1,E1 todo
 ```
 
 ### What is done and what is next
@@ -85,16 +85,35 @@ flowchart TD
 | # | Component | Status | What exists / what is missing |
 |---|---|---|---|
 | 1 | Fictional patient input | Done | 3 patients in `Patients/data/`. `Patients/show_patients.py` reads and displays them. |
-| 2 | Drug to label mapping | Partly done | Run on a **3-row sample** (4 drugs: Apixaban, Fosinopril, Rotigotine, Lepirudin). Output is in `Datasets_Mapping/mapping_output/`. Label candidates still need manual review, and Lepirudin returned no label. A separate openFDA client is in `DatasetMapping_Sayan/`. **Next:** run on more PrimeKG rows and add more drugs. |
-| 3 | Patient to PrimeKG link | Prototype | The viewer matches patient drug and condition IDs against the 3 sample relations (for example, Rotigotine contraindicated with hypertension). It is a simple ID match, not a graph. |
-| 4 | Symptom and condition mapping | Not started | Conditions such as Parkinson disease have no PrimeKG ID yet. Symptoms are not mapped. |
-| 5 | Knowledge graph | Not started | `DatasetMapping_Sayan/primekg_loader.py` reads PrimeKG rows, but no graph is built or queried. **Due Week 2.** |
+| 2 | Drug to label mapping | Implemented; review pending | Unified `DataMapping/` combines Sayan's chunked loader and openFDA matching with DailyMed, caching, provenance, and shared output tables. The saved run still uses **3 sample edges / 4 drugs**. Candidate products require review; expand the drug set next. |
+| 3 | Patient to PrimeKG link | Prototype | `Patients/show_patients.py` reads `DataMapping/output/`, uses normalized patient copies, and matches both edge directions by namespace, type, and ID. This is an ID join, not graph traversal. |
+| 4 | Symptom and condition mapping | Implemented | Uses the published PrimeKG node catalog, explicit synonyms, validated input IDs, and reviewable overrides. **22/23 current patient entities map**, including every condition and medication. Dizziness on standing remains explicitly unresolved because the catalog has no Dizziness node. |
+| 5 | Knowledge graph | Not started | `DataMapping/primekg_loader.py` reads PrimeKG rows; graph construction and path retrieval are next. **Due Week 2.** |
 | 6 | Text retrieval | Not started | Label excerpts are collected, but there are no embeddings or vector index yet. **Due Week 3.** |
 | 7 | LLM risk report | Not started | **Due Week 4.** |
 | 8 | Evaluation | Not started | Needs expected-risk answers for each patient, then precision, recall and F1 for the three approaches. **Due Week 5.** |
 
 
 ## 4. Datasets and Technologies
+
+### Run the unified mapping pipeline
+
+Python 3.10+; run from the repository root:
+
+```powershell
+python -m pip install -r DataMapping/requirements.txt
+python -m DataMapping.download_nodes
+python -m DataMapping.main --input DataMapping/sample_primekg.csv --select first --all-rows --nodes DataMapping/data/nodes.csv
+python Patients/show_patients.py
+```
+
+The checked-in outputs can be viewed immediately without network calls. For a fully offline rebuild using the saved label snapshot and node catalog:
+
+```powershell
+python -m DataMapping.main --input DataMapping/sample_primekg.csv --select first --all-rows --nodes DataMapping/output/nodes.csv --saved-labels DataMapping/output/mapping_full.json --offline
+```
+
+See [DataMapping/README.md](DataMapping/README.md) for full-dataset selection, API configuration, output schemas, entity-review decisions, and tests. `DatasetMapping_Sayan/` and `Datasets_Mapping/` remain historical references; the new pipeline does not import their code or require their outputs.
 
 ### Data Sources
 - **[PrimeKG](https://github.com/mims-harvard/PrimeKG):** Biomedical relationships between drugs, diseases, symptoms, and other entities.
@@ -134,7 +153,7 @@ To keep our work organized and avoid conflicts, we'll follow a simple Git workfl
 
 ## 7. Project Deliverables
 
-By the final submission, we aim to have the items below. Status as of Nov 11.
+By the final submission, we aim to have the items below. Status as of Nov 16.
 
 | # | Deliverable | Status |
 |---|---|---|

@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "generated_utc": "2026-11-16T17:15:29.509665+00:00",
+  "status": "complete",
+  "counts": {
+    "drugs": 4,
+    "relationships": 3,
+    "label_candidates": 42,
+    "label_sections": 355,
+    "patients": 3,
+    "patient_entities": 23,
+    "mapped_entities": 22,
+    "entities_needing_review": 1,
+    "api_failures": 0,
+    "network_requests": 0
+  },
+  "inputs": {
+    "relationships": {
+      "path": "C:\\Users\\syahe\\OneDrive\\Northeastern University - MSCS\\CS6120 - NLP\\Final Project\\working\\repo\\Polypharmacy-GraphRAG\\DataMapping\\sample_primekg.csv",
+      "sha256": "f7d3f432b90d246c558bc7e43597178a1946b0dc4f8e20bf03f8875150ad2951",
+      "bytes": 439
+    },
+    "node_catalog": {
+      "path": "C:\\Users\\syahe\\OneDrive\\Northeastern University - MSCS\\CS6120 - NLP\\Final Project\\working\\repo\\Polypharmacy-GraphRAG\\DataMapping\\data\\nodes.csv",
+      "sha256": "301644c421b436fb6d5f548954a5d77749d87ff8ecbf27d42f41c07a075a2ad3",
+      "bytes": 7869553
+    },
+    "patients": [
+      {
+        "path": "C:\\Users\\syahe\\OneDrive\\Northeastern University - MSCS\\CS6120 - NLP\\Final Project\\working\\repo\\Polypharmacy-GraphRAG\\Patients\\data\\patient_001.json",
+        "sha256": "138f62acf6d47db1c3003a3ee55aa6af97c90c85393fc30a909e2dd90ccf435c",
+        "bytes": 1816
+      },
+      {
+        "path": "C:\\Users\\syahe\\OneDrive\\Northeastern University - MSCS\\CS6120 - NLP\\Final Project\\working\\repo\\Polypharmacy-GraphRAG\\Patients\\data\\patient_002.json",
+        "sha256": "024af9ec5591909bad369702226b426e9615e1d63cae239b039a89ae2d9ec445",
+        "bytes": 1518
+      },
+      {
+        "path": "C:\\Users\\syahe\\OneDrive\\Northeastern University - MSCS\\CS6120 - NLP\\Final Project\\working\\repo\\Polypharmacy-GraphRAG\\Patients\\data\\patient_003.json",
+        "sha256": "477937ea2ad5af55111b68802611d0c8513990c6087d14e1e926157348d0bf62",
+        "bytes": 1589
+      }
+    ],
+    "aliases": {
+      "path": "C:\\Users\\syahe\\OneDrive\\Northeastern University - MSCS\\CS6120 - NLP\\Final Project\\working\\repo\\Polypharmacy-GraphRAG\\DataMapping\\aliases.json",
+      "sha256": "d80567a6987a9b9e1a70435db7b6fe248a1653ca611f00d74715a242648a66d3",
+      "bytes": 1548
+    }
+  },
+  "settings": {
+    "input": "DataMapping\\sample_primekg.csv",
+    "output": "C:\\Users\\syahe\\OneDrive\\Northeastern University - MSCS\\CS6120 - NLP\\Final Project\\working\\repo\\Polypharmacy-GraphRAG\\DataMapping\\output",
+    "report_only": false,
+    "rows": null,
+    "all_rows": true,
+    "start": 0,
+    "end": null,
+    "select": "first",
+    "relations": null,
+    "nodes": "DataMapping\\data\\nodes.csv",
+    "patients": "C:\\Users\\syahe\\OneDrive\\Northeastern University - MSCS\\CS6120 - NLP\\Final Project\\working\\repo\\Polypharmacy-GraphRAG\\Patients\\data",
+    "aliases": "C:\\Users\\syahe\\OneDrive\\Northeastern University - MSCS\\CS6120 - NLP\\Final Project\\working\\repo\\Polypharmacy-GraphRAG\\DataMapping\\aliases.json",
+    "overrides": null,
+    "max_candidates": 10,
+    "excerpt_chars": 1500,
+    "delay": 1.0,
+    "cache_hours": 168,
+    "cache_dir": null,
+    "refresh": false,
+    "offline": true,
+    "saved_labels": null,
+    "skip_labels": false,
+    "verbose": false
+  },
+  "mapped_patient_files": [
+    "patient_001.json",
+    "patient_002.json",
+    "patient_003.json"
+  ],
+  "notes": [
+    "Label candidates require product review; ranked labels are suggestions.",
+    "Unmapped, ambiguous and broader matches are not accepted entity IDs.",
+    "Node mapping scans the node catalog independently of edge-row selection."
+  ]
+}

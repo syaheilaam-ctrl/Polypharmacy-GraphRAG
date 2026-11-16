@@ -1,0 +1,254 @@
+{
+  "patient_id": "P002",
+  "name": "Robert Haines",
+  "age": 74,
+  "sex": "M",
+  "weight_kg": 88,
+  "conditions": [
+    {
+      "name": "Hypertensive disorder",
+      "primekg_id": "5044",
+      "primekg_source": "MONDO",
+      "since": "2011",
+      "primekg_type": "disease",
+      "primekg_mapping": {
+        "query": "Hypertensive disorder",
+        "status": "mapped",
+        "method": "validated_input_id",
+        "candidates": [
+          {
+            "node_index": "33577",
+            "node_id": "5044",
+            "node_type": "disease",
+            "node_name": "hypertensive disorder",
+            "node_source": "MONDO"
+          }
+        ],
+        "primekg_id": "5044",
+        "primekg_source": "MONDO",
+        "primekg_type": "disease",
+        "primekg_name": "hypertensive disorder",
+        "primekg_index": "33577"
+      }
+    },
+    {
+      "name": "Atrial fibrillation",
+      "primekg_id": "4981",
+      "primekg_source": "MONDO",
+      "since": "2022",
+      "primekg_type": "disease",
+      "primekg_mapping": {
+        "query": "Atrial fibrillation",
+        "status": "mapped",
+        "method": "synonym",
+        "candidates": [
+          {
+            "node_index": "33618",
+            "node_id": "4981",
+            "node_type": "disease",
+            "node_name": "atrial fibrillation (disease)",
+            "node_source": "MONDO"
+          }
+        ],
+        "primekg_id": "4981",
+        "primekg_source": "MONDO",
+        "primekg_type": "disease",
+        "alias": {
+          "target": "atrial fibrillation (disease)",
+          "kind": "synonym"
+        },
+        "primekg_name": "atrial fibrillation (disease)",
+        "primekg_index": "33618"
+      }
+    },
+    {
+      "name": "Chronic kidney disease, stage 3",
+      "primekg_id": "12625",
+      "primekg_source": "HPO",
+      "since": "2024",
+      "primekg_type": "effect/phenotype",
+      "primekg_mapping": {
+        "query": "Chronic kidney disease, stage 3",
+        "status": "mapped",
+        "method": "synonym",
+        "candidates": [
+          {
+            "node_index": "89447",
+            "node_id": "12625",
+            "node_type": "effect/phenotype",
+            "node_name": "Stage 3 chronic kidney disease",
+            "node_source": "HPO"
+          }
+        ],
+        "primekg_id": "12625",
+        "primekg_source": "HPO",
+        "primekg_type": "effect/phenotype",
+        "alias": {
+          "target": "Stage 3 chronic kidney disease",
+          "kind": "synonym",
+          "target_type": "effect/phenotype",
+          "note": "PrimeKG represents this specific stage as an HPO phenotype; retain that type."
+        },
+        "primekg_name": "Stage 3 chronic kidney disease",
+        "primekg_index": "89447"
+      }
+    }
+  ],
+  "medications": [
+    {
+      "drug_name": "Fosinopril",
+      "drugbank_id": "DB00492",
+      "dose": "40 mg",
+      "route": "oral",
+      "frequency": "once daily",
+      "start_date": "2011-05-20",
+      "indication": "Hypertension",
+      "primekg_id": "DB00492",
+      "primekg_source": "DrugBank",
+      "primekg_type": "drug",
+      "primekg_mapping": {
+        "query": "Fosinopril",
+        "status": "mapped",
+        "method": "validated_input_id",
+        "candidates": [
+          {
+            "node_index": "16687",
+            "node_id": "DB00492",
+            "node_type": "drug",
+            "node_name": "Fosinopril",
+            "node_source": "DrugBank"
+          }
+        ],
+        "primekg_id": "DB00492",
+        "primekg_source": "DrugBank",
+        "primekg_type": "drug",
+        "primekg_name": "Fosinopril",
+        "primekg_index": "16687"
+      }
+    },
+    {
+      "drug_name": "Apixaban",
+      "drugbank_id": "DB06605",
+      "dose": "5 mg",
+      "route": "oral",
+      "frequency": "twice daily",
+      "start_date": "2022-02-14",
+      "indication": "Stroke prevention in atrial fibrillation",
+      "primekg_id": "DB06605",
+      "primekg_source": "DrugBank",
+      "primekg_type": "drug",
+      "primekg_mapping": {
+        "query": "Apixaban",
+        "status": "mapped",
+        "method": "validated_input_id",
+        "candidates": [
+          {
+            "node_index": "15019",
+            "node_id": "DB06605",
+            "node_type": "drug",
+            "node_name": "Apixaban",
+            "node_source": "DrugBank"
+          }
+        ],
+        "primekg_id": "DB06605",
+        "primekg_source": "DrugBank",
+        "primekg_type": "drug",
+        "primekg_name": "Apixaban",
+        "primekg_index": "15019"
+      }
+    }
+  ],
+  "symptoms": [
+    {
+      "name": "Persistent dry cough",
+      "onset": "2026-08-15",
+      "severity": "mild",
+      "primekg_id": "31246",
+      "primekg_source": "HPO",
+      "primekg_type": "effect/phenotype",
+      "primekg_mapping": {
+        "query": "Persistent dry cough",
+        "status": "mapped",
+        "method": "synonym",
+        "candidates": [
+          {
+            "node_index": "90997",
+            "node_id": "31246",
+            "node_type": "effect/phenotype",
+            "node_name": "Nonproductive cough",
+            "node_source": "HPO"
+          }
+        ],
+        "primekg_id": "31246",
+        "primekg_source": "HPO",
+        "primekg_type": "effect/phenotype",
+        "alias": {
+          "target": "Nonproductive cough",
+          "kind": "synonym",
+          "note": "Retain persistence in original patient context."
+        },
+        "primekg_name": "Nonproductive cough",
+        "primekg_index": "90997"
+      }
+    },
+    {
+      "name": "Nosebleeds",
+      "onset": "2026-10-05",
+      "severity": "mild",
+      "note": "About once a week",
+      "primekg_id": "421",
+      "primekg_source": "HPO",
+      "primekg_type": "effect/phenotype",
+      "primekg_mapping": {
+        "query": "Nosebleeds",
+        "status": "mapped",
+        "method": "synonym",
+        "candidates": [
+          {
+            "node_index": "23764",
+            "node_id": "421",
+            "node_type": "effect/phenotype",
+            "node_name": "Epistaxis",
+            "node_source": "HPO"
+          }
+        ],
+        "primekg_id": "421",
+        "primekg_source": "HPO",
+        "primekg_type": "effect/phenotype",
+        "alias": {
+          "target": "Epistaxis",
+          "kind": "synonym"
+        },
+        "primekg_name": "Epistaxis",
+        "primekg_index": "23764"
+      }
+    }
+  ],
+  "labs": [
+    {
+      "test": "Systolic BP (seated)",
+      "value": 132,
+      "unit": "mmHg",
+      "date": "2026-11-05"
+    },
+    {
+      "test": "Serum creatinine",
+      "value": 1.6,
+      "unit": "mg/dL",
+      "date": "2026-11-05"
+    },
+    {
+      "test": "eGFR",
+      "value": 44,
+      "unit": "mL/min/1.73m2",
+      "date": "2026-11-05"
+    },
+    {
+      "test": "Potassium",
+      "value": 5.3,
+      "unit": "mmol/L",
+      "date": "2026-11-05"
+    }
+  ],
+  "notes": "Cough may be a side effect of the ACE inhibitor; no medication change made yet."
+}

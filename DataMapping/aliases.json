@@ -1,0 +1,17 @@
+{
+  "conditions": {
+    "Parkinson disease": {"target": "Parkinson disease", "kind": "synonym"},
+    "Atrial fibrillation": {"target": "atrial fibrillation (disease)", "kind": "synonym"},
+    "Heparin-induced thrombocytopenia": {"target": "heparin-induced thrombocytopenia (disease)", "kind": "synonym"},
+    "Chronic kidney disease, stage 3": {"target": "Stage 3 chronic kidney disease", "kind": "synonym", "target_type": "effect/phenotype", "note": "PrimeKG represents this specific stage as an HPO phenotype; retain that type."}
+  },
+  "symptoms": {
+    "Nosebleeds": {"target": "Epistaxis", "kind": "synonym"},
+    "Blood in urine": {"target": "Hematuria", "kind": "synonym"},
+    "Persistent dry cough": {"target": "Nonproductive cough", "kind": "synonym", "note": "Retain persistence in original patient context."},
+    "Dizziness on standing": {"target": "Dizziness", "kind": "broader", "note": "No Dizziness node exists in the published catalog. Do not substitute vertigo or infer orthostatic hypotension."},
+    "Falls": {"target": "Frequent falls", "kind": "broader", "note": "Frequency and phenotype equivalence need review."},
+    "Bruising at injection sites": {"target": "Ecchymosis", "kind": "synonym", "note": "Map the bruising finding only; injection-site context stays in the original symptom. Do not infer bruising susceptibility."},
+    "Skin redness at patch site": {"target": "Erythema", "kind": "synonym", "note": "Map the redness finding only; patch-site context stays in the original symptom. Do not infer a cause."}
+  }
+}
