@@ -1,0 +1,7 @@
+# Wait a few minutes before connecting using these details. Instance status can be viewed at https://console.neo4j.io
+NEO4J_URI=neo4j+s://89ecc396.databases.neo4j.io
+NEO4J_USERNAME=useYourFreeNeo4jAccount
+NEO4J_PASSWORD=useYourFreeNeo4jAccount
+NEO4J_DATABASE=useYourFreeNeo4jAccount
+AURA_INSTANCEID=useYourFreeNeo4jAccount
+AURA_INSTANCENAME=Free instance
