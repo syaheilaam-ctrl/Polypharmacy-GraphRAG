@@ -28,7 +28,7 @@ We will use fictional patient cases for development and evaluation. This is a re
 
 ## 3. Project Status and Architecture
 
-*Status as of Nov 16.* Green = implemented, yellow = data review / expansion still needed, grey = not started.
+*Status as of Nov 24.* Green = implemented, yellow = data review / expansion still needed, grey = not started.
 
 ```mermaid
 flowchart TD
@@ -75,9 +75,9 @@ flowchart TD
     classDef done fill:#c8e6c9,stroke:#2e7d32,color:#000
     classDef partial fill:#fff3b0,stroke:#b28704,color:#000
     classDef todo fill:#e0e0e0,stroke:#757575,color:#000
-    class PKG,DM,OF,P1,P2,M2 done
+    class PKG,DM,OF,P1,P2,M2,T1 done
     class M1 partial
-    class G1,T1,L1,E1 todo
+    class G1,L1,E1 todo
 ```
 
 ### What is done and what is next
@@ -89,7 +89,7 @@ flowchart TD
 | 3 | Patient to PrimeKG link | Prototype | `Patients/show_patients.py` reads `DataMapping/output/`, uses normalized patient copies, and matches both edge directions by namespace, type, and ID. This is an ID join, not graph traversal. |
 | 4 | Symptom and condition mapping | Implemented | Uses the published PrimeKG node catalog, explicit synonyms, validated input IDs, and reviewable overrides. **22/23 current patient entities map**, including every condition and medication. Dizziness on standing remains explicitly unresolved because the catalog has no Dizziness node. |
 | 5 | Knowledge graph | Not started | `DataMapping/primekg_loader.py` reads PrimeKG rows; graph construction and path retrieval are next. **Due Week 2.** |
-| 6 | Text retrieval | Not started | Label excerpts are collected, but there are no embeddings or vector index yet. **Due Week 3.** |
+| 6 | Text retrieval | Implemented; demo corpus | `TextRetrieval/` cleans and chunks saved label sections, embeds them with local MiniLM, builds a FAISS cosine-search index, and retrieves cited evidence for queries or patient files. Approved-label selection is supported; current development uses explicitly marked unreviewed demo evidence. |
 | 7 | LLM risk report | Not started | **Due Week 4.** |
 | 8 | Evaluation | Not started | Needs expected-risk answers for each patient, then precision, recall and F1 for the three approaches. **Due Week 5.** |
 
@@ -114,6 +114,18 @@ python -m DataMapping.main --input DataMapping/sample_primekg.csv --select first
 ```
 
 See [DataMapping/README.md](DataMapping/README.md) for full-dataset selection, API configuration, output schemas, entity-review decisions, and tests. `DatasetMapping_Sayan/` and `Datasets_Mapping/` remain historical references; the new pipeline does not import their code or require their outputs.
+
+### Run text-only retrieval
+
+```powershell
+python -m pip install -r TextRetrieval/requirements.txt
+python -m TextRetrieval.download_model
+python -m TextRetrieval.main build --demo
+python -m TextRetrieval.main search --query "Persistent dry cough" --drug-id DB00492 --output TextRetrieval/output/cough_search.json
+python -m TextRetrieval.main patient --input Patients/data --output TextRetrieval/output/all_patients.json
+```
+
+The model download is needed once. Embedding and search then run locally using saved label text, independently of the knowledge graph. Final experiments should build with a reviewed label-selection CSV instead of `--demo`. See [TextRetrieval/README.md](TextRetrieval/README.md) for review format, index settings, source metadata, and verification commands. Retrieved passages are evidence candidates; LLM risk reporting remains a later component.
 
 ### Data Sources
 - **[PrimeKG](https://github.com/mims-harvard/PrimeKG):** Biomedical relationships between drugs, diseases, symptoms, and other entities.
@@ -153,12 +165,12 @@ To keep our work organized and avoid conflicts, we'll follow a simple Git workfl
 
 ## 7. Project Deliverables
 
-By the final submission, we aim to have the items below. Status as of Nov 16.
+By the final submission, we aim to have the items below. Status as of Nov 24.
 
 | # | Deliverable | Status |
 |---|---|---|
 | 1 | A small biomedical knowledge graph | Not started |
-| 2 | Searchable drug-label passages | Not started |
+| 2 | Searchable drug-label passages | Implemented; product review and corpus expansion pending |
 | 3 | Graph-only, text-only, and combined GraphRAG approaches | Not started |
 | 4 | A working Python research prototype | In progress |
 | 5 | Evaluation using fictional patient cases | In progress |
