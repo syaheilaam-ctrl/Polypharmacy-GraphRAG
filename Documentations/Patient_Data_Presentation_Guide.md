@@ -1,6 +1,6 @@
 # Fictional Patients and Patient Viewer: Guide
 
-> **November 16 update:** The viewer now reads `DataMapping/output/` and its normalized patient copies. See [the unified mapping guide](../DataMapping/README.md) for current commands and schemas. All current conditions and medications, plus six of seven symptom occurrences, map to real PrimeKG nodes; dizziness on standing remains unresolved. The examples below describe the original three-edge mapping prototype and its historical output paths.
+> The viewer reads `DataMapping/output/` and its normalized patient copies. See [the unified mapping guide](../DataMapping/README.md) for current commands and schemas. All current conditions and medications, plus six of seven symptom occurrences, map to real PrimeKG nodes; dizziness on standing remains unresolved. The examples use the current three-edge sample.
 
 A guide for explaining the fictional patient files. All patients are fictional. This is a research prototype, not medical advice.
 
@@ -10,14 +10,14 @@ A guide for explaining the fictional patient files. All patients are fictional. 
 |---|---|
 | 3 fictional patient files (JSON) | `Patients/data/patient_001.json`, `patient_002.json`, `patient_003.json` |
 | Viewer program (Python, standard library only) | `Patients/show_patients.py` |
-| Drug and relationship data it reads | `Datasets_Mapping/mapping_output/drugs.csv`, `relationships_mapped.csv` |
+| Drug and relationship data it reads | `DataMapping/output/drugs.csv`, `relationships_mapped.csv` |
 
 Run it:
 
 ```
-py show_patients.py                        # all patients
-py show_patients.py data/patient_002.json  # one patient
-py show_patients.py --no-mapping           # skip the mapping lookup
+py Patients/show_patients.py                                # all patients
+py Patients/show_patients.py Patients/data/patient_002.json  # one patient
+py Patients/show_patients.py --no-mapping                    # skip mapping
 ```
 
 
@@ -78,29 +78,23 @@ py show_patients.py --no-mapping           # skip the mapping lookup
 
 It comes from the PrimeKG data and is copied through unchanged.
 
-1. The input row already carries the label. In `Datasets_Mapping/sample_primekg.csv`:
+1. The input row already carries the label. In `DataMapping/sample_primekg.csv`:
    `relation=contraindication | x: DB05271 Rotigotine (drug) | y: 5044 hypertensive disorder (disease)`
-2. `primekg_mapper.py` keeps the original columns and adds label lookups. That is why `relationships_mapped.csv` has `relation` and `display_relation` columns. It never judges the relation.
-3. `show_patients.py` only matches IDs and prints the stored text:
-
-```python
-ids = {m.get("drugbank_id") for m in patient["medications"]}
-cond_ids = {c.get("primekg_id") for c in patient["conditions"] if c.get("primekg_id")}
-for r in rels:
-    x, y = r["x_id"], r["y_id"]
-    if x in ids and (y in ids or (r["y_type"] == "disease" and y in cond_ids)):
-        hits.append([r["display_relation"], r["x_name"], r["y_name"]])
-```
+2. `DataMapping/main.py` keeps the original columns and adds label lookups. That is why `relationships_mapped.csv` has `relation` and `display_relation` columns. It never judges the relation.
+3. `show_patients.py` matches source namespace, entity type and ID in either edge
+direction, then prints the stored relationship. Normalized patient copies are
+used only when their manifest input hash matches the original patient file.
 
 For Margaret, `DB05271` is in her medicines and `5044` is the ID of her hypertension condition, so the row matches. The patient files need correct IDs: they are the link between patient and graph.
 
 Limits:
 - Only edges in `relationships_mapped.csv` can match. It has **3 rows**, a tiny sample of PrimeKG.
-- A condition with no PrimeKG ID (such as Parkinson disease in these files) cannot match any condition edge.
+- An unresolved condition cannot match a condition edge. A mapped condition also
+  needs a corresponding edge in the selected sample; its ID alone creates no edge.
 
 ## PrimeKG relation types
 
-The project lists the 30 relation types in `DatasetMapping_Sayan/primekg_loader.py` (`KNOWN_RELATIONS`). The meanings below are general descriptions of PrimeKG, not definitions from the project. Check them against the PrimeKG paper before presenting.
+The project lists the 30 relation types in `DataMapping/sources/primekg.py` (`KNOWN_RELATIONS`). The meanings below are general descriptions of PrimeKG, not definitions from the project. Check them against the PrimeKG paper before presenting.
 
 ### Drug-related (most important for this project)
 

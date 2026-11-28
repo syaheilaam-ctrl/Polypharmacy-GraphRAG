@@ -2,3 +2,6 @@
 output/cache/
 data/
 __pycache__/
+neo4jkey/*
+!neo4jkey/.gitkeep
+!neo4jkey/README.md

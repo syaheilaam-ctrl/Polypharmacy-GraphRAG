@@ -62,7 +62,7 @@
             }
           ]
         },
-        "description": "GET only; Body: none. Set drug_name or paste an actual returned SetID into setid. See README_mapping.md."
+        "description": "GET only; Body: none. Set drug_name or paste an actual returned SetID into setid. See README.md."
       }
     },
     {
@@ -96,7 +96,7 @@
           ],
           "query": []
         },
-        "description": "GET only; Body: none. Set drug_name or paste an actual returned SetID into setid. See README_mapping.md."
+        "description": "GET only; Body: none. Set drug_name or paste an actual returned SetID into setid. See README.md."
       }
     },
     {
@@ -139,7 +139,7 @@
             }
           ]
         },
-        "description": "GET only; Body: none. Set drug_name or paste an actual returned SetID into setid. See README_mapping.md."
+        "description": "GET only; Body: none. Set drug_name or paste an actual returned SetID into setid. See README.md."
       }
     },
     {
@@ -178,7 +178,7 @@
             }
           ]
         },
-        "description": "GET only; Body: none. Set drug_name or paste an actual returned SetID into setid. See README_mapping.md."
+        "description": "GET only; Body: none. Set drug_name or paste an actual returned SetID into setid. See README.md."
       }
     }
   ]

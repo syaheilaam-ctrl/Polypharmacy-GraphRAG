@@ -28,7 +28,7 @@ We will use fictional patient cases for development and evaluation. This is a re
 
 ## 3. Project Status and Architecture
 
-*Status as of Nov 24.* Green = implemented, yellow = data review / expansion still needed, grey = not started.
+*Status as of Nov 27.* Green = implemented, yellow = partial or data review / expansion still needed, grey = not started.
 
 ```mermaid
 flowchart TD
@@ -40,7 +40,7 @@ flowchart TD
 
     subgraph MAP["Dataset mapping"]
         M1["Map PrimeKG drugs to<br/>DailyMed + openFDA label candidates<br/>(DataMapping)"]
-        M2["Map symptoms and conditions<br/>to PrimeKG IDs<br/>(DataMapping/entities.py)"]
+        M2["Map symptoms and conditions<br/>to PrimeKG IDs<br/>(DataMapping/mapping/entities.py)"]
     end
 
     subgraph PAT["Patient input"]
@@ -49,7 +49,7 @@ flowchart TD
     end
 
     subgraph RET["Retrieval"]
-        G1["Knowledge graph<br/>(NetworkX or Neo4j)"]
+        G1["Neo4j graph import<br/>Path retrieval pending"]
         T1["Label text chunks<br/>+ embeddings + vector index"]
     end
 
@@ -76,8 +76,8 @@ flowchart TD
     classDef partial fill:#fff3b0,stroke:#b28704,color:#000
     classDef todo fill:#e0e0e0,stroke:#757575,color:#000
     class PKG,DM,OF,P1,P2,M2,T1 done
-    class M1 partial
-    class G1,L1,E1 todo
+    class M1,G1 partial
+    class L1,E1 todo
 ```
 
 ### What is done and what is next
@@ -88,7 +88,7 @@ flowchart TD
 | 2 | Drug to label mapping | Implemented; review pending | Unified `DataMapping/` combines Sayan's chunked loader and openFDA matching with DailyMed, caching, provenance, and shared output tables. The saved run still uses **3 sample edges / 4 drugs**. Candidate products require review; expand the drug set next. |
 | 3 | Patient to PrimeKG link | Prototype | `Patients/show_patients.py` reads `DataMapping/output/`, uses normalized patient copies, and matches both edge directions by namespace, type, and ID. This is an ID join, not graph traversal. |
 | 4 | Symptom and condition mapping | Implemented | Uses the published PrimeKG node catalog, explicit synonyms, validated input IDs, and reviewable overrides. **22/23 current patient entities map**, including every condition and medication. Dizziness on standing remains explicitly unresolved because the catalog has no Dizziness node. |
-| 5 | Knowledge graph | Not started | `DataMapping/primekg_loader.py` reads PrimeKG rows; graph construction and path retrieval are next. **Due Week 2.** |
+| 5 | Knowledge graph | Import implemented; retrieval pending | `DataMapping/graph/` converts current outputs and imports typed entities, PrimeKG edges, candidate labels and sections into Neo4j. Offline validation covers the current sample; patient path retrieval remains to be implemented. |
 | 6 | Text retrieval | Implemented; demo corpus | `TextRetrieval/` cleans and chunks saved label sections, embeds them with local MiniLM, builds a FAISS cosine-search index, and retrieves cited evidence for queries or patient files. Approved-label selection is supported; current development uses explicitly marked unreviewed demo evidence. |
 | 7 | LLM risk report | Not started | **Due Week 4.** |
 | 8 | Evaluation | Not started | Needs expected-risk answers for each patient, then precision, recall and F1 for the three approaches. **Due Week 5.** |
@@ -113,7 +113,18 @@ The checked-in outputs can be viewed immediately without network calls. For a fu
 python -m DataMapping.main --input DataMapping/sample_primekg.csv --select first --all-rows --nodes DataMapping/output/nodes.csv --saved-labels DataMapping/output/mapping_full.json --offline
 ```
 
-See [DataMapping/README.md](DataMapping/README.md) for full-dataset selection, API configuration, output schemas, entity-review decisions, and tests. `DatasetMapping_Sayan/` and `Datasets_Mapping/` remain historical references; the new pipeline does not import their code or require their outputs.
+See [DataMapping/README.md](DataMapping/README.md) for full-dataset selection, API configuration, output schemas, entity-review decisions, and tests. `DataMapping/` is the single mapping implementation; superseded versions are available in Git history.
+
+### Import the knowledge graph
+
+```powershell
+python -m DataMapping.neo4j_loader --dry-run
+# After validating the inputs, import into the configured running instance:
+python -m DataMapping.neo4j_loader
+```
+
+The loader reads local credentials from `DataMapping/neo4jkey/`, `.env`, or
+environment variables. See the mapping guide for connection settings and schema.
 
 ### Run text-only retrieval
 
@@ -134,13 +145,28 @@ The model download is needed once. Embedding and search then run locally using s
 
 ### Planned Technologies
 - Python and pandas for data processing
-- NetworkX or Neo4j for knowledge graphs
+- Neo4j for knowledge graph storage; path retrieval is pending
 - Sentence Transformers for text embeddings
 - FAISS or another vector database for text retrieval
 - OpenAI, Claude, or another available LLM for report generation
 - scikit-learn for evaluation metrics
 
 The tools may change as we explore the datasets and confirm what works best for the project.
+
+### Repository guide
+
+| Location | Purpose |
+|---|---|
+| [DataMapping](DataMapping/README.md) | Source loading, entity mapping, label collection, exports, and Neo4j import. |
+| [TextRetrieval](TextRetrieval/README.md) | Label chunking, embeddings, vector index, and patient evidence search. |
+| `Patients/` | Original fictional patient JSON and the terminal viewer. |
+| [design.md](design.md) | End-to-end methodology, current results, and remaining research work. |
+| `Documentations/` | Proposal source/PDF, research drafts, team plan, TA notes, and patient presentation guide. |
+
+Superseded mapping code and duplicate guides were removed after consolidation.
+The proposal's editable Word source is retained in `Documentations/` alongside
+its PDF. Earlier mapping outputs and raw responses are preserved locally under
+ignored `DataMapping/data/legacy_snapshots/`; older source versions remain in Git.
 
 ## 5. Project Timeline
 
@@ -165,11 +191,11 @@ To keep our work organized and avoid conflicts, we'll follow a simple Git workfl
 
 ## 7. Project Deliverables
 
-By the final submission, we aim to have the items below. Status as of Nov 24.
+By the final submission, we aim to have the items below. Status as of Nov 27.
 
 | # | Deliverable | Status |
 |---|---|---|
-| 1 | A small biomedical knowledge graph | Not started |
+| 1 | A small biomedical knowledge graph | Neo4j loader implemented and validated offline; path retrieval pending |
 | 2 | Searchable drug-label passages | Implemented; product review and corpus expansion pending |
 | 3 | Graph-only, text-only, and combined GraphRAG approaches | Not started |
 | 4 | A working Python research prototype | In progress |
