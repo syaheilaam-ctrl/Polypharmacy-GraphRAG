@@ -1,0 +1,190 @@
+{
+  "checked_utc": "2026-11-24T17:58:29.701172+00:00",
+  "purpose": "Development wiring and evidence-discovery checks; not clinical accuracy.",
+  "mode": "demo_unreviewed",
+  "model": {
+    "model_id": "sentence-transformers/all-MiniLM-L6-v2",
+    "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "downloaded_utc": "2026-11-24T17:44:53.640527+00:00"
+  },
+  "build_signature": "74ff891d9c08d31402220a53494047c086c6cc9d66e1ea96d8ab18f586b4258e",
+  "counts": {
+    "input_sections": 355,
+    "excluded_sections": 0,
+    "empty_sections": 0,
+    "selected_sections": 355,
+    "unique_sections": 184,
+    "chunks": 1126,
+    "embedding_dimensions": 384
+  },
+  "checks": [
+    {
+      "query": "Persistent dry cough",
+      "drug_id": "DB00492",
+      "contains": "cough",
+      "passed": true,
+      "matching_rank": 1,
+      "score": 0.42722904682159424,
+      "chunk_id": "29c268dddee75542ed2c24e4be771f8cac201b362b21c13a3066e6521003c45b",
+      "section": "precautions",
+      "excerpt": "e used cautiously, if at all, with fosinopril sodium tablets (see PRECAUTIONS: Drug Interactions ). Cough Presumably due to the inhibition of the degradation of endogenous bradykinin, persistent nonproductive cough has been reported with all ACE inhibitors, always resolving after discontinuation of therapy. ACE inhibitor-induced cough should be con",
+      "sources": [
+        {
+          "setid": "aee04f17-8ee9-42f5-861f-b6ba17220ca4",
+          "api": "openfda",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=aee04f17-8ee9-42f5-861f-b6ba17220ca4"
+        }
+      ]
+    },
+    {
+      "query": "Bleeding risk",
+      "drug_id": "DB06605",
+      "contains": "bleed",
+      "passed": true,
+      "matching_rank": 1,
+      "score": 0.567413866519928,
+      "chunk_id": "9944437b57e22d122902613817bbb122d5dbe355c2ef5c4110a13b72c44130d2",
+      "section": "drug_interactions",
+      "excerpt": "of aspirin and clopidogrel, was terminated early due to a higher rate of bleeding with ELIQUIS compared to placebo. The rate of ISTH major bleeding was 2.8% per year with ELIQUIS versus 0.6% per year with placebo in patients receiving single antiplatelet therapy and was 5.9% per year with ELIQUIS versus 2.5% per year with placebo in those receiving",
+      "sources": [
+        {
+          "setid": "41a133ef-e461-48ad-8221-b735bdd0ec25",
+          "api": "dailymed",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=41a133ef-e461-48ad-8221-b735bdd0ec25"
+        },
+        {
+          "setid": "1523ab32-2c2c-6501-e063-6394a90aa0b3",
+          "api": "dailymed",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1523ab32-2c2c-6501-e063-6394a90aa0b3"
+        },
+        {
+          "setid": "33a9046a-41cc-46c1-becc-2ff4d7d71538",
+          "api": "dailymed",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=33a9046a-41cc-46c1-becc-2ff4d7d71538"
+        },
+        {
+          "setid": "33752f5d-2ca7-45c0-8292-b54742219b97",
+          "api": "dailymed",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=33752f5d-2ca7-45c0-8292-b54742219b97"
+        },
+        {
+          "setid": "2f47aa0e-0235-4220-85dd-dfcb8ad0d009",
+          "api": "dailymed",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2f47aa0e-0235-4220-85dd-dfcb8ad0d009"
+        },
+        {
+          "setid": "1523ab32-2c2c-6501-e063-6394a90aa0b3",
+          "api": "openfda",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1523ab32-2c2c-6501-e063-6394a90aa0b3"
+        },
+        {
+          "setid": "41a133ef-e461-48ad-8221-b735bdd0ec25",
+          "api": "openfda",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=41a133ef-e461-48ad-8221-b735bdd0ec25"
+        },
+        {
+          "setid": "2f47aa0e-0235-4220-85dd-dfcb8ad0d009",
+          "api": "openfda",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2f47aa0e-0235-4220-85dd-dfcb8ad0d009"
+        },
+        {
+          "setid": "33752f5d-2ca7-45c0-8292-b54742219b97",
+          "api": "openfda",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=33752f5d-2ca7-45c0-8292-b54742219b97"
+        },
+        {
+          "setid": "33a9046a-41cc-46c1-becc-2ff4d7d71538",
+          "api": "openfda",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=33a9046a-41cc-46c1-becc-2ff4d7d71538"
+        }
+      ]
+    },
+    {
+      "query": "Skin redness and application site reactions from a patch",
+      "drug_id": "DB05271",
+      "contains": "application site",
+      "passed": true,
+      "matching_rank": 1,
+      "score": 0.5726039409637451,
+      "chunk_id": "bd4155d8c3e41441cabb9d598e4a0c4212b8f503050621f8954cdb1e707d80a9",
+      "section": "warnings_and_cautions",
+      "excerpt": "al study designed to investigate the cumulative skin irritation of NEUPRO, daily rotation of NEUPRO application sites has been shown to reduce the incidence of ASRs in comparison to repetitive application to the same site. In a clinical study investigating the skin sensitizing potential of NEUPRO in 221 healthy subjects, no case of contact sensitiz",
+      "sources": [
+        {
+          "setid": "939e28c5-f3a9-42c0-9a2d-8d471d82a6e0",
+          "api": "openfda",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=939e28c5-f3a9-42c0-9a2d-8d471d82a6e0"
+        }
+      ]
+    }
+  ],
+  "patients": [
+    {
+      "patient_id": "P001",
+      "queries": 33,
+      "medication_coverage": [
+        {
+          "drug_name": "Apixaban",
+          "drug_source": "DrugBank",
+          "drug_id": "DB06605",
+          "status": "indexed"
+        },
+        {
+          "drug_name": "Fosinopril",
+          "drug_source": "DrugBank",
+          "drug_id": "DB00492",
+          "status": "indexed"
+        },
+        {
+          "drug_name": "Rotigotine",
+          "drug_source": "DrugBank",
+          "drug_id": "DB05271",
+          "status": "indexed"
+        }
+      ]
+    },
+    {
+      "patient_id": "P002",
+      "queries": 20,
+      "medication_coverage": [
+        {
+          "drug_name": "Fosinopril",
+          "drug_source": "DrugBank",
+          "drug_id": "DB00492",
+          "status": "indexed"
+        },
+        {
+          "drug_name": "Apixaban",
+          "drug_source": "DrugBank",
+          "drug_id": "DB06605",
+          "status": "indexed"
+        }
+      ]
+    },
+    {
+      "patient_id": "P003",
+      "queries": 16,
+      "medication_coverage": [
+        {
+          "drug_name": "Lepirudin",
+          "drug_source": "DrugBank",
+          "drug_id": "DB00001",
+          "status": "no_indexed_label_evidence"
+        },
+        {
+          "drug_name": "Apixaban",
+          "drug_source": "DrugBank",
+          "drug_id": "DB06605",
+          "status": "indexed"
+        },
+        {
+          "drug_name": "Fosinopril",
+          "drug_source": "DrugBank",
+          "drug_id": "DB00492",
+          "status": "indexed"
+        }
+      ]
+    }
+  ],
+  "passed": true
+}
