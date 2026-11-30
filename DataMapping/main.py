@@ -17,11 +17,11 @@ if __package__ in (None, ''):
 
 from dotenv import load_dotenv
 
-from .entities import EntityMapper, NODE_FIELDS, load_aliases, load_overrides
-from .http_client import CachedClient
-from .labels import lookup
-from .outputs import entity_key, export_labels, write_csv, write_json, write_report
-from .primekg_loader import SELECT_MODES, load_rows
+from .mapping.entities import EntityMapper, NODE_FIELDS, load_aliases, load_overrides
+from .mapping.outputs import entity_key, export_labels, write_csv, write_json, write_report
+from .sources.http import CachedClient
+from .sources.labels import lookup
+from .sources.primekg import SELECT_MODES, load_rows
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent

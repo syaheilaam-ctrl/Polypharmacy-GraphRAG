@@ -8,12 +8,12 @@ import unittest
 from unittest.mock import Mock, patch
 import xml.etree.ElementTree as ET
 
-from DataMapping.entities import EntityMapper, NODE_FIELDS
-from DataMapping.http_client import CachedClient, APIError
-from DataMapping.labels import dailymed, openfda, parse_spl, lookup
+from DataMapping.mapping.entities import EntityMapper, NODE_FIELDS
+from DataMapping.sources.http import CachedClient, APIError
+from DataMapping.sources.labels import dailymed, openfda, parse_spl, lookup
 from DataMapping.main import main, parse_args
-from DataMapping.outputs import write_csv
-from DataMapping.primekg_loader import load_rows
+from DataMapping.mapping.outputs import write_csv
+from DataMapping.sources.primekg import load_rows
 from Patients.show_patients import load_mapping, mapped_patient, patient_relationships
 
 FIELDS = ['relation', 'display_relation'] + [f'{s}_{k}' for s in ('x', 'y')

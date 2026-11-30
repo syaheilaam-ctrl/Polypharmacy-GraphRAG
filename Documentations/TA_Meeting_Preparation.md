@@ -55,7 +55,7 @@ Official sources:
 
 ### Estimated calls for 20 drugs
 
-For `Datasets_Mapping/primekg_mapper.py`, using its default cap of ten candidates per API:
+For the current `DataMapping/main.py`, using its default cap of ten candidates per API:
 
 | Source | Estimated calls |
 |---|---|

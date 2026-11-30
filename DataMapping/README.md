@@ -1,8 +1,48 @@
 # Unified dataset mapping
 
-`DataMapping` is the active mapping pipeline. It uses Sayan's chunked PrimeKG loader, openFDA search/ranking helpers, metadata fields, and flattened FDA schema, plus DailyMed SPL retrieval, persistent caching, provenance, and patient entity normalization. It has no runtime dependency on `DatasetMapping_Sayan` or `Datasets_Mapping`; those folders are historical references.
+`DataMapping` is the active mapping pipeline. It consolidates Sayan's chunked
+PrimeKG loader, openFDA search/ranking helpers, metadata fields, and flattened FDA
+schema with DailyMed SPL retrieval, persistent caching, provenance, and patient
+entity normalization. The two superseded mapping implementations have been
+removed; their source history remains in Git. Their historical outputs and raw
+responses are retained locally in ignored `data/legacy_snapshots/` and are not
+used by the active pipeline.
 
-This stage prepares evidence for retrieval. It does not construct a graph, perform vector search, validate a clinical interaction, or generate risk reports.
+This stage prepares evidence for retrieval. The mapping command writes datasets;
+the separate Neo4j command imports them as a graph. It does not perform vector
+search, validate a clinical interaction, or generate risk reports.
+
+## Folder guide
+
+Start with `main.py` to run mapping, or `neo4j_loader.py` to import its results.
+The other Python files are supporting modules, grouped by responsibility:
+
+```text
+DataMapping/
+├── main.py                 # Mapping command and pipeline orchestration
+├── neo4j_loader.py         # Neo4j command (delegates to graph/loader.py)
+├── download_nodes.py       # Optional node-catalog download command
+├── mapping/
+│   ├── entities.py         # Match patient entities to real PrimeKG IDs
+│   └── outputs.py          # Export CSV, JSON, label sections, and reports
+├── sources/
+│   ├── primekg.py          # Read and select PrimeKG relationships
+│   ├── http.py             # Shared HTTP requests, caching, and retries
+│   ├── labels.py           # DailyMed/openFDA candidates and SPL parsing
+│   └── openfda.py          # Shared openFDA search, ranking, and schema helpers
+├── graph/
+│   ├── build.py            # Convert outputs to graph rows without a connection
+│   └── loader.py           # Neo4j connection, schema, and batched writes
+├── tests/                  # Offline mapping and graph tests
+├── data/                   # Downloaded source data (ignored by Git)
+├── output/                 # Generated datasets; unchanged output contract
+└── neo4jkey/               # Local connection credentials (ignored by Git)
+```
+
+Settings and review files (`.env`, `aliases.json`, and entity overrides) stay at
+the folder root. Existing command names, default paths, and output filenames are
+unchanged. Internally, mapping runs through **sources → entity matching →
+exports**; the separate graph command runs **saved exports → graph rows → Neo4j**.
 
 ## Quick start
 
@@ -127,6 +167,65 @@ python -m DataMapping.main --report-only
 ```
 
 CSV fields can contain commas, newlines, or spreadsheet formulas from sources. Import IDs as text and disable formula execution when reviewing CSVs in spreadsheet software. Missing label sections do not imply absence of risk. Logs and outputs are research artifacts for fictional cases, not clinical recommendations.
+
+## Neo4j knowledge graph
+
+The graph loader adapts Sayan's original implementation to this
+folder's output contract. Mapping remains a separate step; it does not upload
+anything automatically. Install `DataMapping/requirements.txt` in your environment
+to include the Neo4j driver.
+
+```powershell
+# Validate current files and print counts without credentials or network access.
+python -m DataMapping.neo4j_loader --dry-run
+
+# Import the validated outputs into the configured Neo4j database.
+python -m DataMapping.neo4j_loader
+```
+
+Connection settings are `NEO4J_URI`, `NEO4J_USERNAME`, `NEO4J_PASSWORD`, and optional
+`NEO4J_DATABASE`. The newest `.txt` in `DataMapping/neo4jkey/` is selected, or use
+`--keys path/to/keys.txt`. Nonempty values in `DataMapping/.env` override the keys
+file; environment variables override both. Local credential files are ignored
+by Git. See `.env.example` and `neo4jkey/README.md`.
+
+| Input | Imported content |
+|---|---|
+| `relationships_mapped.csv` | Each selected PrimeKG edge, in its original direction, with its relation and `kg_row`; both drug and non-drug endpoints. |
+| `mapping_full.json` | All DailyMed and openFDA candidate labels, full sections, product metadata, API statuses, and search/request provenance. Drugs without labels remain in the graph. |
+| `nodes.csv` + optional `patient_entities.csv` | Canonical metadata and accepted patient entities only; suggestions and the rest of the catalog are excluded. |
+
+Entity identity uses **source + type + ID**. Typed nodes such as `Drug`, `Disease`,
+`GeneProtein`, and `EffectPhenotype` also carry `Entity`. PrimeKG relationship
+names become uppercase Neo4j types, for example `drug_protein` → `DRUG_PROTEIN`.
+No additional clinical relationships are inferred from patient entity matches.
+
+Labels use `Drug -[:HAS_LABEL]-> DrugLabel -[:HAS_SECTION]-> LabelSection`.
+Label snapshots distinguish API, SetID, and content/version; section text is not
+the truncated CSV excerpt. Metadata links connect labels to `Manufacturer`,
+`Route`, `Substance`, `PharmClass`, and `MechanismOfAction` nodes when available.
+Candidate labels and their drug links carry `review_required=true`: importing
+them does not approve their formulation or establish independent confirmation
+across APIs. This uses `HAS_LABEL` rather than the old FDA-only `HAS_FDA_LABEL`.
+
+All imported nodes carry `PGRMapping`, a stable key, and a dataset namespace
+(default `polypharmacy`). Batched writes and uniqueness constraints support
+repeat imports. For included drugs, obsolete managed label links are removed;
+historical label snapshots and edges absent from later inputs remain. A failed
+run can leave completed batches; rerun after resolving the failure.
+
+Options: `--input-dir` selects another unified output folder, `--batch-size`
+controls batches (default 500, smaller for full-text label writes), and
+`--dataset` selects a separate namespace. **`--wipe` deletes only this loader's
+tagged nodes in that namespace before importing**; it is an explicit reset,
+not the default. The old loader's untagged graph is not migrated or deleted.
+
+The current sample dry run produces **15 entities, 3 PrimeKG relationships,
+42 label snapshots (21 per API), and 355 label sections**. Accepted patient
+entities without selected edges are present as isolated nodes. Three edges are
+insufficient for meaningful graph traversal experiments; larger edge selection
+and product review remain necessary. This step loads the graph; graph retrieval
+and evaluation are separate work.
 
 ## Validation and retrieval handoff
 
