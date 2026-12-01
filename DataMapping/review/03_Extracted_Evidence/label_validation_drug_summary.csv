@@ -1,0 +1,21 @@
+﻿drugbank_id,drug_name,patient_record_count,patient_doses,patient_routes,dailymed_status,dailymed_total_reported,dailymed_returned,dailymed_truncated,openfda_status,openfda_total_reported,openfda_returned,openfda_truncated,unique_setids_across_sources,draft_status
+DB06605,Apixaban,3,5 mg,oral,candidates_review_required,12,10,True,candidates_review_required,11,10,True,11,REVIEW REQUIRED — no automatic approvals
+DB00492,Fosinopril,3,10 mg | 20 mg | 40 mg,oral,candidates_review_required,25,10,True,candidates_review_required,13,10,True,14,REVIEW REQUIRED — no automatic approvals
+DB05271,Rotigotine,1,4 mg/24 h,transdermal patch,candidates_review_required,1,1,False,candidates_review_required,1,1,False,1,REVIEW REQUIRED — no automatic approvals
+DB00001,Lepirudin,1,0.1 mg/kg,intravenous,no_results,0,0,False,no_results,0,0,False,0,REVIEW REQUIRED — no automatic approvals
+DB00682,Warfarin,0,,,candidates_review_required,114,10,True,candidates_review_required,78,10,True,18,REVIEW REQUIRED — no automatic approvals
+DB06228,Rivaroxaban,0,,,candidates_review_required,29,10,True,candidates_review_required,27,10,True,17,REVIEW REQUIRED — no automatic approvals
+DB06695,Dabigatran etexilate,0,,,candidates_review_required,25,10,True,candidates_review_required,23,10,True,16,REVIEW REQUIRED — no automatic approvals
+DB09075,Edoxaban,0,,,candidates_review_required,1,1,False,candidates_review_required,1,1,False,1,REVIEW REQUIRED — no automatic approvals
+DB00758,Clopidogrel,0,,,candidates_review_required,110,10,True,candidates_review_required,60,10,True,17,REVIEW REQUIRED — no automatic approvals
+DB08816,Ticagrelor,0,,,candidates_review_required,37,10,True,candidates_review_required,37,10,True,16,REVIEW REQUIRED — no automatic approvals
+DB00945,Acetylsalicylic acid,0,,,candidates_review_required,23,10,True,no_results,0,0,False,10,REVIEW REQUIRED — no automatic approvals
+DB00722,Lisinopril,0,,,candidates_review_required,377,10,True,candidates_review_required,229,10,True,19,REVIEW REQUIRED — no automatic approvals
+DB00178,Ramipril,0,,,candidates_review_required,55,10,True,candidates_review_required,39,10,True,18,REVIEW REQUIRED — no automatic approvals
+DB00421,Spironolactone,0,,,candidates_review_required,199,10,True,candidates_review_required,147,10,True,20,REVIEW REQUIRED — no automatic approvals
+DB00695,Furosemide,0,,,candidates_review_required,234,10,True,candidates_review_required,157,10,True,20,REVIEW REQUIRED — no automatic approvals
+DB00390,Digoxin,0,,,candidates_review_required,65,10,True,candidates_review_required,44,10,True,19,REVIEW REQUIRED — no automatic approvals
+DB01118,Amiodarone,0,,,candidates_review_required,62,10,True,candidates_review_required,51,10,True,17,REVIEW REQUIRED — no automatic approvals
+DB00264,Metoprolol,0,,,candidates_review_required,482,10,True,candidates_review_required,361,10,True,19,REVIEW REQUIRED — no automatic approvals
+DB00343,Diltiazem,0,,,candidates_review_required,163,10,True,candidates_review_required,120,10,True,19,REVIEW REQUIRED — no automatic approvals
+DB01076,Atorvastatin,0,,,candidates_review_required,409,10,True,candidates_review_required,277,10,True,20,REVIEW REQUIRED — no automatic approvals

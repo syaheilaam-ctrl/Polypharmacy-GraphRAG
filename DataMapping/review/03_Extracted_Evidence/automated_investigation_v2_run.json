@@ -1,0 +1,98 @@
+{
+  "generated_at_utc": "2026-11-23T02:58:14.805703+00:00",
+  "input": "DataMapping\\review\\03_Extracted_Evidence\\spl_product_level_evidence_v1.csv",
+  "source_rows": 6135,
+  "product_nodes": 1731,
+  "drugs_with_extracted_nodes": 19,
+  "shortlisted_drugs_expected": 20,
+  "alias_rules": {
+    "Apixaban": [
+      "APIXABAN"
+    ],
+    "Fosinopril": [
+      "FOSINOPRIL",
+      "FOSINOPRIL SODIUM"
+    ],
+    "Rotigotine": [
+      "ROTIGOTINE"
+    ],
+    "Lepirudin": [
+      "LEPIRUDIN"
+    ],
+    "Warfarin": [
+      "WARFARIN",
+      "WARFARIN SODIUM"
+    ],
+    "Rivaroxaban": [
+      "RIVAROXABAN"
+    ],
+    "Dabigatran etexilate": [
+      "DABIGATRAN ETEXILATE",
+      "DABIGATRAN ETEXILATE MESYLATE"
+    ],
+    "Edoxaban": [
+      "EDOXABAN",
+      "EDOXABAN TOSYLATE"
+    ],
+    "Clopidogrel": [
+      "CLOPIDOGREL",
+      "CLOPIDOGREL BISULFATE"
+    ],
+    "Ticagrelor": [
+      "TICAGRELOR"
+    ],
+    "Acetylsalicylic acid": [
+      "ACETYLSALICYLIC ACID",
+      "ASPIRIN"
+    ],
+    "Lisinopril": [
+      "LISINOPRIL"
+    ],
+    "Ramipril": [
+      "RAMIPRIL"
+    ],
+    "Spironolactone": [
+      "SPIRONOLACTONE"
+    ],
+    "Furosemide": [
+      "FUROSEMIDE"
+    ],
+    "Digoxin": [
+      "DIGOXIN"
+    ],
+    "Amiodarone": [
+      "AMIODARONE",
+      "AMIODARONE HCL",
+      "AMIODARONE HYDROCHLORIDE"
+    ],
+    "Metoprolol": [
+      "METOPROLOL",
+      "METOPROLOL SUCCINATE",
+      "METOPROLOL TARTRATE"
+    ],
+    "Diltiazem": [
+      "DILTIAZEM",
+      "DILTIAZEM HCL",
+      "DILTIAZEM HYDROCHLORIDE"
+    ],
+    "Atorvastatin": [
+      "ATORVASTATIN",
+      "ATORVASTATIN CALCIUM",
+      "ATORVASTATIN CALCIUM PROPYLENE GLYCOL SOLVATE",
+      "ATORVASTATIN CALCIUM TRIHYDRATE"
+    ]
+  },
+  "limitations": [
+    "No automatic KEEP/approval decision is made.",
+    "Synonym and salt matching uses the explicit ALIASES table; reviewers should validate aliases.",
+    "Salt matching does not imply strength equivalence or clinical interchangeability.",
+    "Patient medication comparison is configured only for Apixaban, Fosinopril, Rotigotine and Lepirudin.",
+    "Route/form scope must be PRODUCT to count as product-level evidence; DOCUMENT_FALLBACK remains flagged.",
+    "No ACTIVE-classified ingredient remains uncertain even if the SPL title contains the drug name.",
+    "This is evidence triage, not a clinical safety assessment."
+  ],
+  "outputs": [
+    "DataMapping\\review\\03_Extracted_Evidence\\automated_product_investigation_v2.csv",
+    "DataMapping\\review\\03_Extracted_Evidence\\automated_drug_summary_v2.csv"
+  ]
+}

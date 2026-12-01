@@ -1,0 +1,19 @@
+{
+  "generated_utc": "2026-11-22T22:26:38.350630+00:00",
+  "input_snapshot": "D:\\NLP_FINAL_PROJ\\Polypharmacy-GraphRAG\\DataMapping\\review\\shortlist_label_api_raw_20261123_034220.json",
+  "drugs": 20,
+  "api_candidate_rows": 334,
+  "unique_drug_setid_pairs": 292,
+  "patient_medication_drug_names_compared": [
+    "Apixaban",
+    "Fosinopril",
+    "Lepirudin",
+    "Rotigotine"
+  ],
+  "policy": "No automatic keep decisions. DailyMed and openFDA can index the same SPL; matching SetIDs are deduplicated.",
+  "outputs": [
+    "D:\\NLP_FINAL_PROJ\\Polypharmacy-GraphRAG\\DataMapping\\review\\label_validation_candidates.csv",
+    "D:\\NLP_FINAL_PROJ\\Polypharmacy-GraphRAG\\DataMapping\\review\\label_validation_unique_setids.csv",
+    "D:\\NLP_FINAL_PROJ\\Polypharmacy-GraphRAG\\DataMapping\\review\\label_validation_drug_summary.csv"
+  ]
+}
