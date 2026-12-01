@@ -219,3 +219,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Project data: full PrimeKG edge file (~1 GB). Keep it local; never commit it.
+kg.csv
+
+# Neo4j Aura credentials (Aura names the download Neo4j-<id>-Created-<date>.txt)
+Neo4j-*.txt
+**/neo4jkey/*.txt
