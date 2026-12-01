@@ -1,0 +1,1312 @@
+{
+  "patients": [
+    {
+      "patient_id": "P001",
+      "arm": "graph_only",
+      "backend": "neo4j",
+      "dataset": "polypharmacy",
+      "graph": {
+        "status": "complete",
+        "kg_file": "kg.csv",
+        "kg_sha256": "0a5a010fcd88dcec572a573d98c26c1c244a11567092b6161d3ded611cfb5c69",
+        "edges": 384,
+        "nodes": 295,
+        "loaded_utc": "2026-12-01T08:54:17.325360+00:00"
+      },
+      "coverage": {
+        "medications": [
+          {
+            "name": "Apixaban",
+            "mapping_status": "mapped",
+            "primekg": {
+              "source": "DrugBank",
+              "id": "DB06605",
+              "name": "Apixaban"
+            },
+            "in_graph": true,
+            "graph_targets_by_relation": {
+              "DRUG_DRUG": 1,
+              "DRUG_PROTEIN": 10,
+              "HAS_LABEL": 20
+            }
+          },
+          {
+            "name": "Fosinopril",
+            "mapping_status": "mapped",
+            "primekg": {
+              "source": "DrugBank",
+              "id": "DB00492",
+              "name": "Fosinopril"
+            },
+            "in_graph": true,
+            "graph_targets_by_relation": {
+              "CONTRAINDICATION": 39,
+              "DRUG_DRUG": 1,
+              "DRUG_EFFECT": 116,
+              "DRUG_PROTEIN": 3,
+              "HAS_LABEL": 20,
+              "INDICATION": 2,
+              "OFF_LABEL_USE": 3
+            }
+          },
+          {
+            "name": "Rotigotine",
+            "mapping_status": "mapped",
+            "primekg": {
+              "source": "DrugBank",
+              "id": "DB05271",
+              "name": "Rotigotine"
+            },
+            "in_graph": true,
+            "graph_targets_by_relation": {
+              "CONTRAINDICATION": 6,
+              "DRUG_DRUG": 1,
+              "DRUG_EFFECT": 45,
+              "DRUG_PROTEIN": 9,
+              "HAS_LABEL": 2,
+              "INDICATION": 9
+            }
+          }
+        ],
+        "symptoms": [
+          {
+            "name": "Dizziness on standing",
+            "mapping_status": "not_in_catalog",
+            "in_graph": null
+          },
+          {
+            "name": "Falls",
+            "mapping_status": "mapped",
+            "primekg": {
+              "source": "HPO",
+              "id": "2527",
+              "name": "Falls"
+            },
+            "in_graph": true
+          },
+          {
+            "name": "Skin redness at patch site",
+            "mapping_status": "mapped",
+            "primekg": {
+              "source": "HPO",
+              "id": "10783",
+              "name": "Erythema"
+            },
+            "in_graph": true
+          }
+        ],
+        "conditions": [
+          {
+            "name": "Hypertensive disorder",
+            "mapping_status": "mapped",
+            "primekg": {
+              "source": "MONDO",
+              "id": "5044",
+              "name": "hypertensive disorder"
+            },
+            "in_graph": true
+          },
+          {
+            "name": "Atrial fibrillation",
+            "mapping_status": "mapped",
+            "primekg": {
+              "source": "MONDO",
+              "id": "4981",
+              "name": "atrial fibrillation (disease)"
+            },
+            "in_graph": true
+          },
+          {
+            "name": "Parkinson disease",
+            "mapping_status": "mapped",
+            "primekg": {
+              "source": "MONDO_grouped",
+              "id": "11764_11658_13625_8199_14604_11613_14233_11562_8200_14796_17279_5180_6966_828_10796_10360_11737_13167",
+              "name": "Parkinson disease"
+            },
+            "in_graph": true
+          }
+        ]
+      },
+      "template_counts": {
+        "drug_interaction": 1,
+        "drug_condition": 5,
+        "side_effect": 3,
+        "prescribing_cascade": 1,
+        "condition_explains": 1,
+        "shared_protein": 1
+      },
+      "evidence": [
+        {
+          "id": "G1",
+          "template": "drug_interaction",
+          "match": "exact",
+          "statement": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Rotigotine and Fosinopril.",
+          "drugs": [
+            {
+              "name": "Rotigotine",
+              "source": "DrugBank",
+              "id": "DB05271"
+            },
+            {
+              "name": "Fosinopril",
+              "source": "DrugBank",
+              "id": "DB00492"
+            }
+          ],
+          "patient_terms": [
+            {
+              "category": "medication",
+              "name": "Rotigotine"
+            },
+            {
+              "category": "medication",
+              "name": "Fosinopril"
+            }
+          ],
+          "graph_nodes": [],
+          "path": [
+            [
+              "Rotigotine",
+              "synergistic interaction",
+              "Fosinopril"
+            ]
+          ],
+          "provenance": [
+            {
+              "kg_file": "kg.csv",
+              "kg_row": 1654052
+            },
+            {
+              "kg_file": "kg.csv",
+              "kg_row": 2140847
+            }
+          ]
+        },
+        {
+          "id": "G2",
+          "template": "drug_condition",
+          "match": "exact",
+          "statement": "PrimeKG lists Fosinopril as indicated for hypertensive disorder, which matches the patient's condition \"Hypertensive disorder\".",
+          "drugs": [
+            {
+              "name": "Fosinopril",
+              "source": "DrugBank",
+              "id": "DB00492"
+            }
+          ],
+          "patient_terms": [
+            {
+              "category": "condition",
+              "name": "Hypertensive disorder"
+            }
+          ],
+          "graph_nodes": [
+            {
+              "name": "hypertensive disorder",
+              "source": "MONDO",
+              "id": "5044"
+            }
+          ],
+          "path": [
+            [
+              "Fosinopril",
+              "indicated for",
+              "hypertensive disorder"
+            ]
+          ],
+          "provenance": [
+            {
+              "kg_file": "kg.csv",
+              "kg_row": 346730
+            },
+            {
+              "kg_file": "sample_primekg.csv",
+              "kg_row": 1
+            }
+          ],
+          "relation": "indication"
+        },
+        {
+          "id": "G3",
+          "template": "drug_condition",
+          "match": "exact",
+          "statement": "PrimeKG lists Fosinopril as used off-label for atrial fibrillation (disease), which matches the patient's condition \"Atrial fibrillation\".",
+          "drugs": [
+            {
+              "name": "Fosinopril",
+              "source": "DrugBank",
+              "id": "DB00492"
+            }
+          ],
+          "patient_terms": [
+            {
+              "category": "condition",
+              "name": "Atrial fibrillation"
+            }
+          ],
+          "graph_nodes": [
+            {
+              "name": "atrial fibrillation (disease)",
+              "source": "MONDO",
+              "id": "4981"
+            }
+          ],
+          "path": [
+            [
+              "Fosinopril",
+              "used off-label for",
+              "atrial fibrillation (disease)"
+            ]
+          ],
+          "provenance": [
+            {
+              "kg_file": "kg.csv",
+              "kg_row": 360086
+            }
+          ],
+          "relation": "off_label_use"
+        },
+        {
+          "id": "G4",
+          "template": "drug_condition",
+          "match": "exact",
+          "statement": "PrimeKG lists Rotigotine as contraindicated in hypertensive disorder, which matches the patient's condition \"Hypertensive disorder\".",
+          "drugs": [
+            {
+              "name": "Rotigotine",
+              "source": "DrugBank",
+              "id": "DB05271"
+            }
+          ],
+          "patient_terms": [
+            {
+              "category": "condition",
+              "name": "Hypertensive disorder"
+            }
+          ],
+          "graph_nodes": [
+            {
+              "name": "hypertensive disorder",
+              "source": "MONDO",
+              "id": "5044"
+            }
+          ],
+          "path": [
+            [
+              "Rotigotine",
+              "contraindicated in",
+              "hypertensive disorder"
+            ]
+          ],
+          "provenance": [
+            {
+              "kg_file": "kg.csv",
+              "kg_row": 346728
+            },
+            {
+              "kg_file": "sample_primekg.csv",
+              "kg_row": 0
+            }
+          ],
+          "relation": "contraindication"
+        },
+        {
+          "id": "G5",
+          "template": "drug_condition",
+          "match": "exact",
+          "statement": "PrimeKG lists Rotigotine as indicated for Parkinson disease, which matches the patient's condition \"Parkinson disease\".",
+          "drugs": [
+            {
+              "name": "Rotigotine",
+              "source": "DrugBank",
+              "id": "DB05271"
+            }
+          ],
+          "patient_terms": [
+            {
+              "category": "condition",
+              "name": "Parkinson disease"
+            }
+          ],
+          "graph_nodes": [
+            {
+              "name": "Parkinson disease",
+              "source": "MONDO_grouped",
+              "id": "11764_11658_13625_8199_14604_11613_14233_11562_8200_14796_17279_5180_6966_828_10796_10360_11737_13167"
+            }
+          ],
+          "path": [
+            [
+              "Rotigotine",
+              "indicated for",
+              "Parkinson disease"
+            ]
+          ],
+          "provenance": [
+            {
+              "kg_file": "kg.csv",
+              "kg_row": 347555
+            }
+          ],
+          "relation": "indication"
+        },
+        {
+          "id": "G6",
+          "template": "drug_condition",
+          "match": "hierarchy_1hop",
+          "statement": "PrimeKG lists Rotigotine as contraindicated in orthostatic hypotension; orthostatic hypotension is one hierarchy step from Parkinson disease, which the patient's condition \"Parkinson disease\" maps to.",
+          "drugs": [
+            {
+              "name": "Rotigotine",
+              "source": "DrugBank",
+              "id": "DB05271"
+            }
+          ],
+          "patient_terms": [
+            {
+              "category": "condition",
+              "name": "Parkinson disease"
+            }
+          ],
+          "graph_nodes": [
+            {
+              "name": "orthostatic hypotension",
+              "source": "MONDO_grouped",
+              "id": "20751_5469_15914_21272"
+            },
+            {
+              "name": "Parkinson disease",
+              "source": "MONDO_grouped",
+              "id": "11764_11658_13625_8199_14604_11613_14233_11562_8200_14796_17279_5180_6966_828_10796_10360_11737_13167"
+            }
+          ],
+          "path": [
+            [
+              "Rotigotine",
+              "contraindicated in",
+              "orthostatic hypotension"
+            ],
+            [
+              "orthostatic hypotension",
+              "parent-child",
+              "Parkinson disease"
+            ]
+          ],
+          "provenance": [
+            {
+              "kg_file": "kg.csv",
+              "kg_row": 347741
+            },
+            {
+              "kg_file": "kg.csv",
+              "kg_row": 6053035
+            }
+          ],
+          "relation": "contraindication"
+        },
+        {
+          "id": "G7",
+          "template": "side_effect",
+          "match": "exact",
+          "statement": "PrimeKG lists Erythema as a side effect of Fosinopril, which matches the patient's symptom \"Skin redness at patch site\".",
+          "drugs": [
+            {
+              "name": "Fosinopril",
+              "source": "DrugBank",
+              "id": "DB00492"
+            }
+          ],
+          "patient_terms": [
+            {
+              "category": "symptom",
+              "name": "Skin redness at patch site"
+            }
+          ],
+          "graph_nodes": [
+            {
+              "name": "Erythema",
+              "source": "HPO",
+              "id": "10783"
+            }
+          ],
+          "path": [
+            [
+              "Fosinopril",
+              "side effect",
+              "Erythema"
+            ]
+          ],
+          "provenance": [
+            {
+              "kg_file": "kg.csv",
+              "kg_row": 3366370
+            }
+          ]
+        },
+        {
+          "id": "G8",
+          "template": "side_effect",
+          "match": "exact",
+          "statement": "PrimeKG lists Erythema as a side effect of Rotigotine, which matches the patient's symptom \"Skin redness at patch site\".",
+          "drugs": [
+            {
+              "name": "Rotigotine",
+              "source": "DrugBank",
+              "id": "DB05271"
+            }
+          ],
+          "patient_terms": [
+            {
+              "category": "symptom",
+              "name": "Skin redness at patch site"
+            }
+          ],
+          "graph_nodes": [
+            {
+              "name": "Erythema",
+              "source": "HPO",
+              "id": "10783"
+            }
+          ],
+          "path": [
+            [
+              "Rotigotine",
+              "side effect",
+              "Erythema"
+            ]
+          ],
+          "provenance": [
+            {
+              "kg_file": "kg.csv",
+              "kg_row": 3396724
+            }
+          ]
+        },
+        {
+          "id": "G9",
+          "template": "side_effect",
+          "match": "exact",
+          "statement": "PrimeKG lists Falls as a side effect of Rotigotine, which matches the patient's symptom \"Falls\".",
+          "drugs": [
+            {
+              "name": "Rotigotine",
+              "source": "DrugBank",
+              "id": "DB05271"
+            }
+          ],
+          "patient_terms": [
+            {
+              "category": "symptom",
+              "name": "Falls"
+            }
+          ],
+          "graph_nodes": [
+            {
+              "name": "Falls",
+              "source": "HPO",
+              "id": "2527"
+            }
+          ],
+          "path": [
+            [
+              "Rotigotine",
+              "side effect",
+              "Falls"
+            ]
+          ],
+          "provenance": [
+            {
+              "kg_file": "kg.csv",
+              "kg_row": 3396729
+            }
+          ]
+        },
+        {
+          "id": "G10",
+          "template": "prescribing_cascade",
+          "match": "pattern",
+          "statement": "Prescribing-cascade pattern: PrimeKG lists Agitation, Dysphagia, Hallucinations, Nausea, Tremor as side effects of Fosinopril; Parkinson disease has them as a feature, and Rotigotine is indicated for Parkinson disease. Started: Fosinopril 2009-03-15, Rotigotine 2021-09-10.",
+          "drugs": [
+            {
+              "name": "Fosinopril",
+              "source": "DrugBank",
+              "id": "DB00492"
+            },
+            {
+              "name": "Rotigotine",
+              "source": "DrugBank",
+              "id": "DB05271"
+            }
+          ],
+          "patient_terms": [
+            {
+              "category": "medication",
+              "name": "Fosinopril"
+            },
+            {
+              "category": "medication",
+              "name": "Rotigotine"
+            }
+          ],
+          "graph_nodes": [
+            {
+              "name": "Parkinson disease",
+              "source": "MONDO_grouped",
+              "id": "11764_11658_13625_8199_14604_11613_14233_11562_8200_14796_17279_5180_6966_828_10796_10360_11737_13167"
+            },
+            {
+              "id": "713",
+              "name": "Agitation",
+              "source": "HPO"
+            },
+            {
+              "id": "2015",
+              "name": "Dysphagia",
+              "source": "HPO"
+            },
+            {
+              "id": "738",
+              "name": "Hallucinations",
+              "source": "HPO"
+            },
+            {
+              "id": "2018",
+              "name": "Nausea",
+              "source": "HPO"
+            },
+            {
+              "id": "1337",
+              "name": "Tremor",
+              "source": "HPO"
+            }
+          ],
+          "path": [
+            [
+              "Fosinopril",
+              "side effect",
+              "Agitation, Dysphagia, Hallucinations, Nausea, Tremor"
+            ],
+            [
+              "Parkinson disease",
+              "has feature",
+              "Agitation, Dysphagia, Hallucinations, Nausea, Tremor"
+            ],
+            [
+              "Rotigotine",
+              "indicated for",
+              "Parkinson disease"
+            ]
+          ],
+          "provenance": [
+            {
+              "kg_file": "kg.csv",
+              "kg_row": 347555
+            },
+            {
+              "kg_file": "kg.csv",
+              "kg_row": 3108007
+            },
+            {
+              "kg_file": "kg.csv",
+              "kg_row": 3112924
+            },
+            {
+              "kg_file": "kg.csv",
+              "kg_row": 3112930
+            },
+            {
+              "kg_file": "kg.csv",
+              "kg_row": 3177883
+            },
+            {
+              "kg_file": "kg.csv",
+              "kg_row": 3177892
+            },
+            {
+              "kg_file": "kg.csv",
+              "kg_row": 3366354
+            },
+            {
+              "kg_file": "kg.csv",
+              "kg_row": 3366388
+            },
+            {
+              "kg_file": "kg.csv",
+              "kg_row": 3366409
+            },
+            {
+              "kg_file": "kg.csv",
+              "kg_row": 3366439
+            },
+            {
+              "kg_file": "kg.csv",
+              "kg_row": 3366447
+            }
+          ],
+          "start_dates": {
+            "Fosinopril": "2009-03-15",
+            "Rotigotine": "2021-09-10"
+          },
+          "second_started_after_first": true
+        },
+        {
+          "id": "G11",
+          "template": "condition_explains",
+          "match": "hierarchy_1hop",
+          "statement": "PrimeKG lists Gait disturbance as a feature of Parkinson disease (the patient's condition \"Parkinson disease\"); Gait disturbance is one hierarchy step from Falls, which the patient's symptom \"Falls\" maps to.",
+          "drugs": [],
+          "patient_terms": [
+            {
+              "category": "condition",
+              "name": "Parkinson disease"
+            },
+            {
+              "category": "symptom",
+              "name": "Falls"
+            }
+          ],
+          "graph_nodes": [
+            {
+              "name": "Parkinson disease",
+              "source": "MONDO_grouped",
+              "id": "11764_11658_13625_8199_14604_11613_14233_11562_8200_14796_17279_5180_6966_828_10796_10360_11737_13167"
+            },
+            {
+              "name": "Gait disturbance",
+              "source": "HPO",
+              "id": "1288"
+            },
+            {
+              "name": "Falls",
+              "source": "HPO",
+              "id": "2527"
+            }
+          ],
+          "path": [
+            [
+              "Parkinson disease",
+              "has feature",
+              "Gait disturbance"
+            ],
+            [
+              "Gait disturbance",
+              "parent-child",
+              "Falls"
+            ]
+          ],
+          "provenance": [
+            {
+              "kg_file": "kg.csv",
+              "kg_row": 3141407
+            },
+            {
+              "kg_file": "kg.csv",
+              "kg_row": 5781406
+            }
+          ]
+        },
+        {
+          "id": "G12",
+          "template": "shared_protein",
+          "match": "exact",
+          "statement": "PrimeKG lists CYP3A4 for both Apixaban (enzyme) and Rotigotine (enzyme).",
+          "drugs": [
+            {
+              "name": "Apixaban",
+              "source": "DrugBank",
+              "id": "DB06605"
+            },
+            {
+              "name": "Rotigotine",
+              "source": "DrugBank",
+              "id": "DB05271"
+            }
+          ],
+          "patient_terms": [
+            {
+              "category": "medication",
+              "name": "Apixaban"
+            },
+            {
+              "category": "medication",
+              "name": "Rotigotine"
+            }
+          ],
+          "graph_nodes": [
+            {
+              "name": "CYP3A4",
+              "source": "NCBI",
+              "id": "1576"
+            }
+          ],
+          "path": [
+            [
+              "Apixaban",
+              "enzyme",
+              "CYP3A4"
+            ],
+            [
+              "Rotigotine",
+              "enzyme",
+              "CYP3A4"
+            ]
+          ],
+          "provenance": [
+            {
+              "kg_file": "kg.csv",
+              "kg_row": 324306
+            },
+            {
+              "kg_file": "kg.csv",
+              "kg_row": 324366
+            }
+          ]
+        }
+      ],
+      "note": "Graph relationships are evidence candidates from PrimeKG, not risk verdicts. Hierarchy hops are weaker than exact matches."
+    },
+    {
+      "patient_id": "P002",
+      "arm": "graph_only",
+      "backend": "neo4j",
+      "dataset": "polypharmacy",
+      "graph": {
+        "status": "complete",
+        "kg_file": "kg.csv",
+        "kg_sha256": "0a5a010fcd88dcec572a573d98c26c1c244a11567092b6161d3ded611cfb5c69",
+        "edges": 384,
+        "nodes": 295,
+        "loaded_utc": "2026-12-01T08:54:17.325360+00:00"
+      },
+      "coverage": {
+        "medications": [
+          {
+            "name": "Fosinopril",
+            "mapping_status": "mapped",
+            "primekg": {
+              "source": "DrugBank",
+              "id": "DB00492",
+              "name": "Fosinopril"
+            },
+            "in_graph": true,
+            "graph_targets_by_relation": {
+              "CONTRAINDICATION": 39,
+              "DRUG_DRUG": 1,
+              "DRUG_EFFECT": 116,
+              "DRUG_PROTEIN": 3,
+              "HAS_LABEL": 20,
+              "INDICATION": 2,
+              "OFF_LABEL_USE": 3
+            }
+          },
+          {
+            "name": "Apixaban",
+            "mapping_status": "mapped",
+            "primekg": {
+              "source": "DrugBank",
+              "id": "DB06605",
+              "name": "Apixaban"
+            },
+            "in_graph": true,
+            "graph_targets_by_relation": {
+              "DRUG_DRUG": 1,
+              "DRUG_PROTEIN": 10,
+              "HAS_LABEL": 20
+            }
+          }
+        ],
+        "symptoms": [
+          {
+            "name": "Persistent dry cough",
+            "mapping_status": "mapped",
+            "primekg": {
+              "source": "HPO",
+              "id": "31246",
+              "name": "Nonproductive cough"
+            },
+            "in_graph": true
+          },
+          {
+            "name": "Nosebleeds",
+            "mapping_status": "mapped",
+            "primekg": {
+              "source": "HPO",
+              "id": "421",
+              "name": "Epistaxis"
+            },
+            "in_graph": true
+          }
+        ],
+        "conditions": [
+          {
+            "name": "Hypertensive disorder",
+            "mapping_status": "mapped",
+            "primekg": {
+              "source": "MONDO",
+              "id": "5044",
+              "name": "hypertensive disorder"
+            },
+            "in_graph": true
+          },
+          {
+            "name": "Atrial fibrillation",
+            "mapping_status": "mapped",
+            "primekg": {
+              "source": "MONDO",
+              "id": "4981",
+              "name": "atrial fibrillation (disease)"
+            },
+            "in_graph": true
+          },
+          {
+            "name": "Chronic kidney disease, stage 3",
+            "mapping_status": "mapped",
+            "primekg": {
+              "source": "HPO",
+              "id": "12625",
+              "name": "Stage 3 chronic kidney disease"
+            },
+            "in_graph": true
+          }
+        ]
+      },
+      "template_counts": {
+        "drug_condition": 2,
+        "side_effect": 2
+      },
+      "evidence": [
+        {
+          "id": "G1",
+          "template": "drug_condition",
+          "match": "exact",
+          "statement": "PrimeKG lists Fosinopril as indicated for hypertensive disorder, which matches the patient's condition \"Hypertensive disorder\".",
+          "drugs": [
+            {
+              "name": "Fosinopril",
+              "source": "DrugBank",
+              "id": "DB00492"
+            }
+          ],
+          "patient_terms": [
+            {
+              "category": "condition",
+              "name": "Hypertensive disorder"
+            }
+          ],
+          "graph_nodes": [
+            {
+              "name": "hypertensive disorder",
+              "source": "MONDO",
+              "id": "5044"
+            }
+          ],
+          "path": [
+            [
+              "Fosinopril",
+              "indicated for",
+              "hypertensive disorder"
+            ]
+          ],
+          "provenance": [
+            {
+              "kg_file": "kg.csv",
+              "kg_row": 346730
+            },
+            {
+              "kg_file": "sample_primekg.csv",
+              "kg_row": 1
+            }
+          ],
+          "relation": "indication"
+        },
+        {
+          "id": "G2",
+          "template": "drug_condition",
+          "match": "exact",
+          "statement": "PrimeKG lists Fosinopril as used off-label for atrial fibrillation (disease), which matches the patient's condition \"Atrial fibrillation\".",
+          "drugs": [
+            {
+              "name": "Fosinopril",
+              "source": "DrugBank",
+              "id": "DB00492"
+            }
+          ],
+          "patient_terms": [
+            {
+              "category": "condition",
+              "name": "Atrial fibrillation"
+            }
+          ],
+          "graph_nodes": [
+            {
+              "name": "atrial fibrillation (disease)",
+              "source": "MONDO",
+              "id": "4981"
+            }
+          ],
+          "path": [
+            [
+              "Fosinopril",
+              "used off-label for",
+              "atrial fibrillation (disease)"
+            ]
+          ],
+          "provenance": [
+            {
+              "kg_file": "kg.csv",
+              "kg_row": 360086
+            }
+          ],
+          "relation": "off_label_use"
+        },
+        {
+          "id": "G3",
+          "template": "side_effect",
+          "match": "exact",
+          "statement": "PrimeKG lists Epistaxis as a side effect of Fosinopril, which matches the patient's symptom \"Nosebleeds\".",
+          "drugs": [
+            {
+              "name": "Fosinopril",
+              "source": "DrugBank",
+              "id": "DB00492"
+            }
+          ],
+          "patient_terms": [
+            {
+              "category": "symptom",
+              "name": "Nosebleeds"
+            }
+          ],
+          "graph_nodes": [
+            {
+              "name": "Epistaxis",
+              "source": "HPO",
+              "id": "421"
+            }
+          ],
+          "path": [
+            [
+              "Fosinopril",
+              "side effect",
+              "Epistaxis"
+            ]
+          ],
+          "provenance": [
+            {
+              "kg_file": "kg.csv",
+              "kg_row": 3366366
+            }
+          ]
+        },
+        {
+          "id": "G4",
+          "template": "side_effect",
+          "match": "hierarchy_1hop",
+          "statement": "PrimeKG lists Cough as a side effect of Fosinopril; Cough is one hierarchy step from Nonproductive cough, which the patient's symptom \"Persistent dry cough\" maps to.",
+          "drugs": [
+            {
+              "name": "Fosinopril",
+              "source": "DrugBank",
+              "id": "DB00492"
+            }
+          ],
+          "patient_terms": [
+            {
+              "category": "symptom",
+              "name": "Persistent dry cough"
+            }
+          ],
+          "graph_nodes": [
+            {
+              "name": "Cough",
+              "source": "HPO",
+              "id": "12735"
+            },
+            {
+              "name": "Nonproductive cough",
+              "source": "HPO",
+              "id": "31246"
+            }
+          ],
+          "path": [
+            [
+              "Fosinopril",
+              "side effect",
+              "Cough"
+            ],
+            [
+              "Cough",
+              "parent-child",
+              "Nonproductive cough"
+            ]
+          ],
+          "provenance": [
+            {
+              "kg_file": "kg.csv",
+              "kg_row": 3366352
+            },
+            {
+              "kg_file": "kg.csv",
+              "kg_row": 5792779
+            }
+          ]
+        }
+      ],
+      "note": "Graph relationships are evidence candidates from PrimeKG, not risk verdicts. Hierarchy hops are weaker than exact matches."
+    },
+    {
+      "patient_id": "P003",
+      "arm": "graph_only",
+      "backend": "neo4j",
+      "dataset": "polypharmacy",
+      "graph": {
+        "status": "complete",
+        "kg_file": "kg.csv",
+        "kg_sha256": "0a5a010fcd88dcec572a573d98c26c1c244a11567092b6161d3ded611cfb5c69",
+        "edges": 384,
+        "nodes": 295,
+        "loaded_utc": "2026-12-01T08:54:17.325360+00:00"
+      },
+      "coverage": {
+        "medications": [
+          {
+            "name": "Lepirudin",
+            "mapping_status": "mapped",
+            "primekg": {
+              "source": "DrugBank",
+              "id": "DB00001",
+              "name": "Lepirudin"
+            },
+            "in_graph": true,
+            "graph_targets_by_relation": {
+              "CONTRAINDICATION": 15,
+              "DRUG_DRUG": 1,
+              "DRUG_EFFECT": 47,
+              "DRUG_PROTEIN": 1
+            }
+          },
+          {
+            "name": "Apixaban",
+            "mapping_status": "mapped",
+            "primekg": {
+              "source": "DrugBank",
+              "id": "DB06605",
+              "name": "Apixaban"
+            },
+            "in_graph": true,
+            "graph_targets_by_relation": {
+              "DRUG_DRUG": 1,
+              "DRUG_PROTEIN": 10,
+              "HAS_LABEL": 20
+            }
+          },
+          {
+            "name": "Fosinopril",
+            "mapping_status": "mapped",
+            "primekg": {
+              "source": "DrugBank",
+              "id": "DB00492",
+              "name": "Fosinopril"
+            },
+            "in_graph": true,
+            "graph_targets_by_relation": {
+              "CONTRAINDICATION": 39,
+              "DRUG_DRUG": 1,
+              "DRUG_EFFECT": 116,
+              "DRUG_PROTEIN": 3,
+              "HAS_LABEL": 20,
+              "INDICATION": 2,
+              "OFF_LABEL_USE": 3
+            }
+          }
+        ],
+        "symptoms": [
+          {
+            "name": "Bruising at injection sites",
+            "mapping_status": "mapped",
+            "primekg": {
+              "source": "HPO",
+              "id": "31364",
+              "name": "Ecchymosis"
+            },
+            "in_graph": true
+          },
+          {
+            "name": "Blood in urine",
+            "mapping_status": "mapped",
+            "primekg": {
+              "source": "HPO",
+              "id": "790",
+              "name": "Hematuria"
+            },
+            "in_graph": true
+          }
+        ],
+        "conditions": [
+          {
+            "name": "Heparin-induced thrombocytopenia",
+            "mapping_status": "mapped",
+            "primekg": {
+              "source": "MONDO",
+              "id": "18048",
+              "name": "heparin-induced thrombocytopenia (disease)"
+            },
+            "in_graph": true
+          },
+          {
+            "name": "Hypertensive disorder",
+            "mapping_status": "mapped",
+            "primekg": {
+              "source": "MONDO",
+              "id": "5044",
+              "name": "hypertensive disorder"
+            },
+            "in_graph": true
+          }
+        ]
+      },
+      "template_counts": {
+        "drug_interaction": 1,
+        "drug_condition": 1,
+        "side_effect": 1
+      },
+      "evidence": [
+        {
+          "id": "G1",
+          "template": "drug_interaction",
+          "match": "exact",
+          "statement": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Apixaban and Lepirudin.",
+          "drugs": [
+            {
+              "name": "Apixaban",
+              "source": "DrugBank",
+              "id": "DB06605"
+            },
+            {
+              "name": "Lepirudin",
+              "source": "DrugBank",
+              "id": "DB00001"
+            }
+          ],
+          "patient_terms": [
+            {
+              "category": "medication",
+              "name": "Apixaban"
+            },
+            {
+              "category": "medication",
+              "name": "Lepirudin"
+            }
+          ],
+          "graph_nodes": [],
+          "path": [
+            [
+              "Apixaban",
+              "synergistic interaction",
+              "Lepirudin"
+            ]
+          ],
+          "provenance": [
+            {
+              "kg_file": "kg.csv",
+              "kg_row": 389359
+            },
+            {
+              "kg_file": "kg.csv",
+              "kg_row": 1881978
+            },
+            {
+              "kg_file": "sample_primekg.csv",
+              "kg_row": 2
+            }
+          ]
+        },
+        {
+          "id": "G2",
+          "template": "drug_condition",
+          "match": "exact",
+          "statement": "PrimeKG lists Fosinopril as indicated for hypertensive disorder, which matches the patient's condition \"Hypertensive disorder\".",
+          "drugs": [
+            {
+              "name": "Fosinopril",
+              "source": "DrugBank",
+              "id": "DB00492"
+            }
+          ],
+          "patient_terms": [
+            {
+              "category": "condition",
+              "name": "Hypertensive disorder"
+            }
+          ],
+          "graph_nodes": [
+            {
+              "name": "hypertensive disorder",
+              "source": "MONDO",
+              "id": "5044"
+            }
+          ],
+          "path": [
+            [
+              "Fosinopril",
+              "indicated for",
+              "hypertensive disorder"
+            ]
+          ],
+          "provenance": [
+            {
+              "kg_file": "kg.csv",
+              "kg_row": 346730
+            },
+            {
+              "kg_file": "sample_primekg.csv",
+              "kg_row": 1
+            }
+          ],
+          "relation": "indication"
+        },
+        {
+          "id": "G3",
+          "template": "side_effect",
+          "match": "exact",
+          "statement": "PrimeKG lists Hematuria as a side effect of Lepirudin, which matches the patient's symptom \"Blood in urine\".",
+          "drugs": [
+            {
+              "name": "Lepirudin",
+              "source": "DrugBank",
+              "id": "DB00001"
+            }
+          ],
+          "patient_terms": [
+            {
+              "category": "symptom",
+              "name": "Blood in urine"
+            }
+          ],
+          "graph_nodes": [
+            {
+              "name": "Hematuria",
+              "source": "HPO",
+              "id": "790"
+            }
+          ],
+          "path": [
+            [
+              "Lepirudin",
+              "side effect",
+              "Hematuria"
+            ]
+          ],
+          "provenance": [
+            {
+              "kg_file": "kg.csv",
+              "kg_row": 3411773
+            }
+          ]
+        }
+      ],
+      "note": "Graph relationships are evidence candidates from PrimeKG, not risk verdicts. Hierarchy hops are weaker than exact matches."
+    }
+  ]
+}
