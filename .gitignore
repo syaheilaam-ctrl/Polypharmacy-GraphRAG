@@ -226,3 +226,5 @@ kg.csv
 # Neo4j Aura credentials (Aura names the download Neo4j-<id>-Created-<date>.txt)
 Neo4j-*.txt
 **/neo4jkey/*.txt
+graphRAG/
+GraphRetrieval/output/

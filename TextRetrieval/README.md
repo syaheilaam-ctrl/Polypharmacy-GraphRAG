@@ -20,7 +20,7 @@ python -m TextRetrieval.main patient --input Patients/data/patient_002.json --ou
 
 The one-time model download uses Hugging Face. Build and search load only the local model directory, with remote-code execution disabled and CPU inference. No paid API, API key, or model training is required. Model files and generated indexes/results are ignored by Git; recreate them with these commands on another machine.
 
-CPU inference uses four PyTorch threads by default to reduce overhead on short queries. Set `TEXT_RETRIEVAL_THREADS` to a positive integer to change this. Initial model/library loading can take longer than later searches within the same process; batch patient input loads the model only once.
+CPU inference uses four PyTorch threads by default to reduce overhead on short queries; on macOS the default is one thread, because faiss and PyTorch each bundle their own OpenMP library and more than one PyTorch thread crashes there with a segmentation fault. Set `TEXT_RETRIEVAL_THREADS` to a positive integer to change this. Initial model/library loading can take longer than later searches within the same process; batch patient input loads the model only once.
 
 Default model: `sentence-transformers/all-MiniLM-L6-v2`, pinned to commit `1110a243fdf4706b3f48f1d95db1a4f5529b4d41`. The download writes its exact source revision. To experiment with another model, use a separate download `--output` folder and pass it as `--model-dir` to build and search. The indexed and query models must match. This is a general-purpose semantic-search baseline, not a model validated specifically for medical-risk detection.
 

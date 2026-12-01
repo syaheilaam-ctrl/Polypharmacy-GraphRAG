@@ -7,6 +7,7 @@ import json
 import logging
 import os
 from pathlib import Path
+import sys
 import tempfile
 from datetime import datetime, timezone
 
@@ -46,7 +47,11 @@ def model_fingerprint(folder):
 
 def load_encoder(folder):
     import torch
-    threads = int(os.environ.get('TEXT_RETRIEVAL_THREADS', '4'))
+    # faiss and torch each bundle their own OpenMP library. On macOS, torch running
+    # several threads in a process that has loaded faiss crashes with a segmentation
+    # fault, so default to one thread there (the results are identical).
+    default_threads = '1' if sys.platform == 'darwin' else '4'
+    threads = int(os.environ.get('TEXT_RETRIEVAL_THREADS', default_threads))
     if threads < 1:
         raise ValueError('TEXT_RETRIEVAL_THREADS must be positive')
     # Small CPU queries are slower when every available core creates worker overhead.
