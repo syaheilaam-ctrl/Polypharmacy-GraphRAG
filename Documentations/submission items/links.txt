@@ -1,0 +1,14 @@
+External data
+PrimeKG dataset (download kg.csv for patient graph expansion):
+https://doi.org/10.7910/DVN/IXA7BM
+Official source and download instructions:
+https://github.com/mims-harvard/PrimeKG
+Pinned original node catalog (python -m DataMapping.main download-nodes):
+https://dataverse.harvard.edu/api/access/datafile/6180617?format=original
+
+Downloaded embedding model (not further trained by this project)
+https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/tree/1110a243fdf4706b3f48f1d95db1a4f5529b4d41
+Download using python -m TextRetrieval.engine download-model.
+
+Saved drug-label sections and fictional patient cases are included in the repository.
+Full graph data and model weights are downloaded locally; indexes can be rebuilt.

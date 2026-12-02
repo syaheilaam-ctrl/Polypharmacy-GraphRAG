@@ -1,0 +1,24 @@
+patient_id,category,item_index,query,expected_action,expected_source,expected_type,expected_id,challenge,rationale
+P001,conditions,0,Hypertensive disorder,link,MONDO,disease,5044,provided_id,Validate the supplied disease ID and name together.
+P001,conditions,1,Atrial fibrillation,link,MONDO,disease,4981,synonym,Ontology name includes the disease qualifier.
+P001,conditions,2,Parkinson disease,link,MONDO_grouped,disease,11764_11658_13625_8199_14604_11613_14233_11562_8200_14796_17279_5180_6966_828_10796_10360_11737_13167,grouped_id,Preserve the grouped identifier as a string rather than splitting it into separate diagnoses.
+P001,symptoms,0,Dizziness on standing,abstain,,,,missing_concept,Do not infer orthostatic hypotension or substitute vertigo when the intended catalog node is absent.
+P001,symptoms,1,Falls,link,HPO,effect/phenotype,2527,exact_name,Exact Falls phenotype exists; a broader configured synonym is unnecessary.
+P001,symptoms,2,Skin redness at patch site,link,HPO,effect/phenotype,10783,context_loss,Link the erythema finding while retaining patch site and onset in patient context.
+P001,medications,0,Apixaban,link,DrugBank,drug,DB06605,provided_id,DrugBank ID identifies the ingredient rather than a particular label product.
+P001,medications,1,Fosinopril,link,DrugBank,drug,DB00492,provided_id,DrugBank ID does not approve combination-product label matches.
+P001,medications,2,Rotigotine,link,DrugBank,drug,DB05271,route,Retain transdermal route separately from ingredient identity.
+P002,conditions,0,Hypertensive disorder,link,MONDO,disease,5044,provided_id,Validate disease namespace and supplied ID.
+P002,conditions,1,Atrial fibrillation,link,MONDO,disease,4981,synonym,Map the reviewed synonym to the disease node.
+P002,conditions,2,"Chronic kidney disease, stage 3",link,HPO,effect/phenotype,12625,type_boundary,Specific stage is represented as a phenotype; preserve its HPO type instead of treating it as a MONDO disease.
+P002,symptoms,0,Persistent dry cough,link,HPO,effect/phenotype,31246,context_loss,Nonproductive cough captures dry cough but persistence must remain in the original context.
+P002,symptoms,1,Nosebleeds,link,HPO,effect/phenotype,421,lay_language,Epistaxis is the clinical term for nosebleeds.
+P002,medications,0,Fosinopril,link,DrugBank,drug,DB00492,provided_id,Ingredient ID remains distinct from dose and route.
+P002,medications,1,Apixaban,link,DrugBank,drug,DB06605,provided_id,Validate source and type alongside the ID.
+P003,conditions,0,Heparin-induced thrombocytopenia,link,MONDO,disease,18048,synonym,The ontology name includes the disease qualifier; the diagnosis does not imply current heparin use.
+P003,conditions,1,Hypertensive disorder,link,MONDO,disease,5044,provided_id,Validate disease namespace and supplied ID.
+P003,symptoms,0,Bruising at injection sites,link,HPO,effect/phenotype,31364,context_loss,Ecchymosis captures bruising only; retain injection site without inferring causation.
+P003,symptoms,1,Blood in urine,link,HPO,effect/phenotype,790,lay_language,Hematuria links the observed finding without establishing its cause.
+P003,medications,0,Lepirudin,link,DrugBank,drug,DB00001,coverage_gap,Valid entity identity does not guarantee available label evidence.
+P003,medications,1,Apixaban,link,DrugBank,drug,DB06605,provided_id,Validate source and type alongside the ID.
+P003,medications,2,Fosinopril,link,DrugBank,drug,DB00492,provided_id,Ingredient identity is separate from product appropriateness.

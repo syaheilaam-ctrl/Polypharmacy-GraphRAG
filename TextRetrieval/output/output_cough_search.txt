@@ -1,0 +1,346 @@
+{
+  "query": "Persistent dry cough",
+  "mode": "demo_unreviewed",
+  "index_signature": "74ff891d9c08d31402220a53494047c086c6cc9d66e1ea96d8ab18f586b4258e",
+  "eligible_chunks": 493,
+  "results": [
+    {
+      "rank": 1,
+      "score": 0.42722904682159424,
+      "drug_id": "DB00492",
+      "drug_source": "DrugBank",
+      "drug_name": "Fosinopril",
+      "section": "precautions",
+      "chunk_id": "29c268dddee75542ed2c24e4be771f8cac201b362b21c13a3066e6521003c45b",
+      "text": "resolved despite continued therapy. In clinical trials, 0.1% of patients (2 patients) were discontinued from therapy due to an elevated serum potassium. Risk factors for the development of hyperkalemia include renal insufficiency, diabetes mellitus, and the concomitant use of potassium-sparing diuretics, potassium supplements, and/or potassium-containing salt substitutes, which should be used cautiously, if at all, with fosinopril sodium tablets (see PRECAUTIONS: Drug Interactions ). Cough Presumably due to the inhibition of the degradation of endogenous bradykinin, persistent nonproductive cough has been reported with all ACE inhibitors, always resolving after discontinuation of therapy. ACE inhibitor-induced cough should be considered in the differential diagnosis of cough.",
+      "embedding_text": "Drug: Fosinopril. Section: precautions. resolved despite continued therapy. In clinical trials, 0.1% of patients (2 patients) were discontinued from therapy due to an elevated serum potassium. Risk factors for the development of hyperkalemia include renal insufficiency, diabetes mellitus, and the concomitant use of potassium-sparing diuretics, potassium supplements, and/or potassium-containing salt substitutes, which should be used cautiously, if at all, with fosinopril sodium tablets (see PRECAUTIONS: Drug Interactions ). Cough Presumably due to the inhibition of the degradation of endogenous bradykinin, persistent nonproductive cough has been reported with all ACE inhibitors, always resolving after discontinuation of therapy. ACE inhibitor-induced cough should be considered in the differential diagnosis of cough.",
+      "token_count": 174,
+      "provenance": [
+        {
+          "section_text_sha256": "004953dc3ac18be3456b3b11d28a633747af5e5ef9e45b653c2859a8fd231950",
+          "start_char": 2139,
+          "end_char": 2925,
+          "origins": [
+            {
+              "section_id": "drug_059e5058d72f1925:openfda:9:precautions",
+              "api": "openfda",
+              "setid": "aee04f17-8ee9-42f5-861f-b6ba17220ca4",
+              "record_id": "8767ee1b-3d50-4a6f-bb59-6c15ccfde78d",
+              "version": "9",
+              "effective_time": "20261012",
+              "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=aee04f17-8ee9-42f5-861f-b6ba17220ca4",
+              "requests": [
+                {
+                  "url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22Fosinopril%22+OR+openfda.brand_name%3A%22Fosinopril%22+OR+openfda.substance_name%3A%22Fosinopril%22&limit=10",
+                  "retrieved_utc": "2026-11-16T17:11:12.088707+00:00",
+                  "http_status": 200,
+                  "cache_hit": true,
+                  "evidence_file": "C:\\Users\\syahe\\OneDrive\\Northeastern University - MSCS\\CS6120 - NLP\\Final Project\\working\\repo\\Polypharmacy-GraphRAG\\DataMapping\\output\\cache\\ef85f28bce8537ac5f8df5166873e4db3d64621605ea69d1292d2b7acee9b422.json"
+                }
+              ],
+              "text_sha256": "004953dc3ac18be3456b3b11d28a633747af5e5ef9e45b653c2859a8fd231950",
+              "review": null,
+              "review_required": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "score": 0.4240555763244629,
+      "drug_id": "DB00492",
+      "drug_source": "DrugBank",
+      "drug_name": "Fosinopril",
+      "section": "precautions",
+      "chunk_id": "1003835013e37e48446862de58921f19e94bd1ba85ac8c88b671f41bfed088ca",
+      "text": "resolved despite continued therapy. In clinical trials, 0.1% of patients (two patients) were discontinued from therapy due to an elevated serum potassium. Risk factors for the development of hyperkalemia include renal insufficiency, diabetes mellitus, and the concomitant use of potassium-sparing diuretics, potassium supplements, and/or potassium-containing salt substitutes, which should be used cautiously, if at all, with fosinopril sodium (see PRECAUTIONS: Drug Interactions ). Cough: Presumably due to the inhibition of the degradation of endogenous bradykinin, persistent nonproductive cough has been reported with all ACE inhibitors, always resolving after discontinuation of therapy. ACE inhibitor-induced cough should be considered in the differential diagnosis of cough.",
+      "embedding_text": "Drug: Fosinopril. Section: precautions. resolved despite continued therapy. In clinical trials, 0.1% of patients (two patients) were discontinued from therapy due to an elevated serum potassium. Risk factors for the development of hyperkalemia include renal insufficiency, diabetes mellitus, and the concomitant use of potassium-sparing diuretics, potassium supplements, and/or potassium-containing salt substitutes, which should be used cautiously, if at all, with fosinopril sodium (see PRECAUTIONS: Drug Interactions ). Cough: Presumably due to the inhibition of the degradation of endogenous bradykinin, persistent nonproductive cough has been reported with all ACE inhibitors, always resolving after discontinuation of therapy. ACE inhibitor-induced cough should be considered in the differential diagnosis of cough.",
+      "token_count": 174,
+      "provenance": [
+        {
+          "section_text_sha256": "c96f69eb81d92e6e30d9ae26f7f35002be5d4af61ad020be2c25e778f6839fe5",
+          "start_char": 2135,
+          "end_char": 2916,
+          "origins": [
+            {
+              "section_id": "drug_059e5058d72f1925:openfda:6:precautions",
+              "api": "openfda",
+              "setid": "6562a532-b502-4515-88df-591d71293b56",
+              "record_id": "1aab7491-76a7-4bd5-953e-f8aeac9293b9",
+              "version": "9",
+              "effective_time": "20231019",
+              "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6562a532-b502-4515-88df-591d71293b56",
+              "requests": [
+                {
+                  "url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22Fosinopril%22+OR+openfda.brand_name%3A%22Fosinopril%22+OR+openfda.substance_name%3A%22Fosinopril%22&limit=10",
+                  "retrieved_utc": "2026-11-16T17:11:12.088707+00:00",
+                  "http_status": 200,
+                  "cache_hit": true,
+                  "evidence_file": "C:\\Users\\syahe\\OneDrive\\Northeastern University - MSCS\\CS6120 - NLP\\Final Project\\working\\repo\\Polypharmacy-GraphRAG\\DataMapping\\output\\cache\\ef85f28bce8537ac5f8df5166873e4db3d64621605ea69d1292d2b7acee9b422.json"
+                }
+              ],
+              "text_sha256": "c96f69eb81d92e6e30d9ae26f7f35002be5d4af61ad020be2c25e778f6839fe5",
+              "review": null,
+              "review_required": true
+            },
+            {
+              "section_id": "drug_059e5058d72f1925:openfda:7:precautions",
+              "api": "openfda",
+              "setid": "736fe52f-69fb-48b2-b1c5-f06531878538",
+              "record_id": "6d672087-9b6a-4afe-8c3e-0616943a82cf",
+              "version": "6",
+              "effective_time": "20230120",
+              "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=736fe52f-69fb-48b2-b1c5-f06531878538",
+              "requests": [
+                {
+                  "url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22Fosinopril%22+OR+openfda.brand_name%3A%22Fosinopril%22+OR+openfda.substance_name%3A%22Fosinopril%22&limit=10",
+                  "retrieved_utc": "2026-11-16T17:11:12.088707+00:00",
+                  "http_status": 200,
+                  "cache_hit": true,
+                  "evidence_file": "C:\\Users\\syahe\\OneDrive\\Northeastern University - MSCS\\CS6120 - NLP\\Final Project\\working\\repo\\Polypharmacy-GraphRAG\\DataMapping\\output\\cache\\ef85f28bce8537ac5f8df5166873e4db3d64621605ea69d1292d2b7acee9b422.json"
+                }
+              ],
+              "text_sha256": "c96f69eb81d92e6e30d9ae26f7f35002be5d4af61ad020be2c25e778f6839fe5",
+              "review": null,
+              "review_required": true
+            },
+            {
+              "section_id": "drug_059e5058d72f1925:openfda:8:precautions",
+              "api": "openfda",
+              "setid": "880e5bf4-ced8-4765-a5c2-2361fd06ed9c",
+              "record_id": "8f99a421-7303-41b5-bde9-f9beb408fcf8",
+              "version": "19",
+              "effective_time": "20230217",
+              "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=880e5bf4-ced8-4765-a5c2-2361fd06ed9c",
+              "requests": [
+                {
+                  "url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22Fosinopril%22+OR+openfda.brand_name%3A%22Fosinopril%22+OR+openfda.substance_name%3A%22Fosinopril%22&limit=10",
+                  "retrieved_utc": "2026-11-16T17:11:12.088707+00:00",
+                  "http_status": 200,
+                  "cache_hit": true,
+                  "evidence_file": "C:\\Users\\syahe\\OneDrive\\Northeastern University - MSCS\\CS6120 - NLP\\Final Project\\working\\repo\\Polypharmacy-GraphRAG\\DataMapping\\output\\cache\\ef85f28bce8537ac5f8df5166873e4db3d64621605ea69d1292d2b7acee9b422.json"
+                }
+              ],
+              "text_sha256": "c96f69eb81d92e6e30d9ae26f7f35002be5d4af61ad020be2c25e778f6839fe5",
+              "review": null,
+              "review_required": true
+            }
+          ]
+        },
+        {
+          "section_text_sha256": "64d92c832205b1b446ddc853668ed22b450007705a7e5abd6170696b82120948",
+          "start_char": 2135,
+          "end_char": 2916,
+          "origins": [
+            {
+              "section_id": "drug_059e5058d72f1925:openfda:10:precautions",
+              "api": "openfda",
+              "setid": "e2ff3171-a17a-456a-9272-ca1682b01d19",
+              "record_id": "ed121c1b-359c-471e-913c-4afdf9102c34",
+              "version": "8",
+              "effective_time": "20230323",
+              "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e2ff3171-a17a-456a-9272-ca1682b01d19",
+              "requests": [
+                {
+                  "url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22Fosinopril%22+OR+openfda.brand_name%3A%22Fosinopril%22+OR+openfda.substance_name%3A%22Fosinopril%22&limit=10",
+                  "retrieved_utc": "2026-11-16T17:11:12.088707+00:00",
+                  "http_status": 200,
+                  "cache_hit": true,
+                  "evidence_file": "C:\\Users\\syahe\\OneDrive\\Northeastern University - MSCS\\CS6120 - NLP\\Final Project\\working\\repo\\Polypharmacy-GraphRAG\\DataMapping\\output\\cache\\ef85f28bce8537ac5f8df5166873e4db3d64621605ea69d1292d2b7acee9b422.json"
+                }
+              ],
+              "text_sha256": "64d92c832205b1b446ddc853668ed22b450007705a7e5abd6170696b82120948",
+              "review": null,
+              "review_required": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "score": 0.40189647674560547,
+      "drug_id": "DB00492",
+      "drug_source": "DrugBank",
+      "drug_name": "Fosinopril",
+      "section": "precautions",
+      "chunk_id": "4426890582d5bccb196e5035cf0be4480eda9ab135bf34fd734baa8125c9fbe0",
+      "text": "iazide diuretics tend to reduce glucose tolerance and to raise serum levels of cholesterol, triglycerides and uric acid. These effects are usually minor, but frank gout may be precipitated or overt diabetes in susceptible patients. Cough: Presumably due to the inhibition of the degradation of endogenous bradykinin, persistent nonreproductive cough has been reported with all ACE inhibitors, always resolving after discontinuation of therapy. ACE inhibitor-induced cough should be considered in the differential diagnosis of cough. Surgery/Anesthesia: In patients undergoing surgery or during anesthesia with agents that produce hypotension, fosinopril will block the angiotensin II formation that could otherwise occur secondary to compensatory renin release.",
+      "embedding_text": "Drug: Fosinopril. Section: precautions. iazide diuretics tend to reduce glucose tolerance and to raise serum levels of cholesterol, triglycerides and uric acid. These effects are usually minor, but frank gout may be precipitated or overt diabetes in susceptible patients. Cough: Presumably due to the inhibition of the degradation of endogenous bradykinin, persistent nonreproductive cough has been reported with all ACE inhibitors, always resolving after discontinuation of therapy. ACE inhibitor-induced cough should be considered in the differential diagnosis of cough. Surgery/Anesthesia: In patients undergoing surgery or during anesthesia with agents that produce hypotension, fosinopril will block the angiotensin II formation that could otherwise occur secondary to compensatory renin release.",
+      "token_count": 176,
+      "provenance": [
+        {
+          "section_text_sha256": "9fad05aaddd797973c7c176392e63a39d939bd8539a2663eef507308629da07f",
+          "start_char": 2578,
+          "end_char": 3339,
+          "origins": [
+            {
+              "section_id": "drug_059e5058d72f1925:openfda:5:precautions",
+              "api": "openfda",
+              "setid": "4e1ed7da-029e-48d6-a5e4-fc7ac11192fb",
+              "record_id": "25e66ad5-947a-4262-a996-a9695601d301",
+              "version": "2",
+              "effective_time": "20201103",
+              "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4e1ed7da-029e-48d6-a5e4-fc7ac11192fb",
+              "requests": [
+                {
+                  "url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22Fosinopril%22+OR+openfda.brand_name%3A%22Fosinopril%22+OR+openfda.substance_name%3A%22Fosinopril%22&limit=10",
+                  "retrieved_utc": "2026-11-16T17:11:12.088707+00:00",
+                  "http_status": 200,
+                  "cache_hit": true,
+                  "evidence_file": "C:\\Users\\syahe\\OneDrive\\Northeastern University - MSCS\\CS6120 - NLP\\Final Project\\working\\repo\\Polypharmacy-GraphRAG\\DataMapping\\output\\cache\\ef85f28bce8537ac5f8df5166873e4db3d64621605ea69d1292d2b7acee9b422.json"
+                }
+              ],
+              "text_sha256": "9fad05aaddd797973c7c176392e63a39d939bd8539a2663eef507308629da07f",
+              "review": null,
+              "review_required": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "score": 0.3971317708492279,
+      "drug_id": "DB00492",
+      "drug_source": "DrugBank",
+      "drug_name": "Fosinopril",
+      "section": "precautions",
+      "chunk_id": "75d87902ad7ccd731c8f77eb1f209327bec66ed72f4dade681ae25fa6952c943",
+      "text": "zide diuretics tend to reduce glucose tolerance and to raise serum levels of cholesterol, triglycerides, and uric acid. These effects are usually minor, but frank gout or overt diabetes may be precipitated in susceptible patients. Cough Presumably due to the inhibition of the degradation of endogenous bradykinin, persistent nonproductive cough has been reported with all ACE inhibitors, always resolving after discontinuation of therapy. ACE inhibitor-induced cough should be considered in the differential diagnosis of cough. Surgery/Anesthesia In patients undergoing surgery or during anesthesia with agents that produce hypotension, fosinopril will block the angiotensin II formation that could otherwise occur secondary to compensatory renin release.",
+      "embedding_text": "Drug: Fosinopril. Section: precautions. zide diuretics tend to reduce glucose tolerance and to raise serum levels of cholesterol, triglycerides, and uric acid. These effects are usually minor, but frank gout or overt diabetes may be precipitated in susceptible patients. Cough Presumably due to the inhibition of the degradation of endogenous bradykinin, persistent nonproductive cough has been reported with all ACE inhibitors, always resolving after discontinuation of therapy. ACE inhibitor-induced cough should be considered in the differential diagnosis of cough. Surgery/Anesthesia In patients undergoing surgery or during anesthesia with agents that produce hypotension, fosinopril will block the angiotensin II formation that could otherwise occur secondary to compensatory renin release.",
+      "token_count": 173,
+      "provenance": [
+        {
+          "section_text_sha256": "2f7a696d70dad22bf5bcc734ac2ddb98712eb55e3ed6abc853b40427c9187afb",
+          "start_char": 2558,
+          "end_char": 3314,
+          "origins": [
+            {
+              "section_id": "drug_059e5058d72f1925:dailymed:5:precautions",
+              "api": "dailymed",
+              "setid": "35019655-9a30-4305-a262-936ad0e73071",
+              "record_id": "34bf0456-37d0-4d7d-a585-1555b7bc9373",
+              "version": "12",
+              "effective_time": "20240428",
+              "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=35019655-9a30-4305-a262-936ad0e73071",
+              "requests": [
+                {
+                  "url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/35019655-9a30-4305-a262-936ad0e73071.xml",
+                  "retrieved_utc": "2026-11-16T17:11:17.759879+00:00",
+                  "http_status": 200,
+                  "cache_hit": true,
+                  "evidence_file": "C:\\Users\\syahe\\OneDrive\\Northeastern University - MSCS\\CS6120 - NLP\\Final Project\\working\\repo\\Polypharmacy-GraphRAG\\DataMapping\\output\\cache\\8993b1dc0ac2b0ae9f50313d5a11e8a6bdc6df9119097ce607fe17c45e4ccc48.json"
+                }
+              ],
+              "text_sha256": "2f7a696d70dad22bf5bcc734ac2ddb98712eb55e3ed6abc853b40427c9187afb",
+              "review": null,
+              "review_required": true
+            }
+          ]
+        },
+        {
+          "section_text_sha256": "8c516c4e82f91cdb8065b0548f55801ae3e08dcf6ca14cea56dbfc8ba60a0d15",
+          "start_char": 2578,
+          "end_char": 3334,
+          "origins": [
+            {
+              "section_id": "drug_059e5058d72f1925:openfda:2:precautions",
+              "api": "openfda",
+              "setid": "35019655-9a30-4305-a262-936ad0e73071",
+              "record_id": "34bf0456-37d0-4d7d-a585-1555b7bc9373",
+              "version": "12",
+              "effective_time": "20240428",
+              "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=35019655-9a30-4305-a262-936ad0e73071",
+              "requests": [
+                {
+                  "url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22Fosinopril%22+OR+openfda.brand_name%3A%22Fosinopril%22+OR+openfda.substance_name%3A%22Fosinopril%22&limit=10",
+                  "retrieved_utc": "2026-11-16T17:11:12.088707+00:00",
+                  "http_status": 200,
+                  "cache_hit": true,
+                  "evidence_file": "C:\\Users\\syahe\\OneDrive\\Northeastern University - MSCS\\CS6120 - NLP\\Final Project\\working\\repo\\Polypharmacy-GraphRAG\\DataMapping\\output\\cache\\ef85f28bce8537ac5f8df5166873e4db3d64621605ea69d1292d2b7acee9b422.json"
+                }
+              ],
+              "text_sha256": "8c516c4e82f91cdb8065b0548f55801ae3e08dcf6ca14cea56dbfc8ba60a0d15",
+              "review": null,
+              "review_required": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "score": 0.391438752412796,
+      "drug_id": "DB00492",
+      "drug_source": "DrugBank",
+      "drug_name": "Fosinopril",
+      "section": "adverse_reactions",
+      "chunk_id": "719027286dee6a4ed2d4c562e05f47cafc77cf8238a5dc28dcd711d7bb94a8ae",
+      "text": "nsion, claudication. Dermatologic: Urticaria, photosensitivity. Endocrine/Metabolic: Gout. Gastrointestinal: Pancreatitis, hepatitis, dysphagia, abdominal distention, flatulence, appetite/weight change, dry mouth. Hematologic: Lymphadenopathy. Musculoskeletal: Arthralgia. Neurologic/Psychiatric: Memory disturbance, tremor, confusion, mood change, sleep disturbance. Respiratory: Bronchospasm, laryngitis/hoarseness, epistaxis, and (in two patients) a symptom-complex of cough, bronchospasm, and eosinophilia.",
+      "embedding_text": "Drug: Fosinopril. Section: adverse reactions. nsion, claudication. Dermatologic: Urticaria, photosensitivity. Endocrine/Metabolic: Gout. Gastrointestinal: Pancreatitis, hepatitis, dysphagia, abdominal distention, flatulence, appetite/weight change, dry mouth. Hematologic: Lymphadenopathy. Musculoskeletal: Arthralgia. Neurologic/Psychiatric: Memory disturbance, tremor, confusion, mood change, sleep disturbance. Respiratory: Bronchospasm, laryngitis/hoarseness, epistaxis, and (in two patients) a symptom-complex of cough, bronchospasm, and eosinophilia.",
+      "token_count": 170,
+      "provenance": [
+        {
+          "section_text_sha256": "2484c87dd5ed37b5fe389a702922cbedaf02e04542b3b0300259992124e09d39",
+          "start_char": 3202,
+          "end_char": 3712,
+          "origins": [
+            {
+              "section_id": "drug_059e5058d72f1925:openfda:2:adverse_reactions",
+              "api": "openfda",
+              "setid": "35019655-9a30-4305-a262-936ad0e73071",
+              "record_id": "34bf0456-37d0-4d7d-a585-1555b7bc9373",
+              "version": "12",
+              "effective_time": "20240428",
+              "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=35019655-9a30-4305-a262-936ad0e73071",
+              "requests": [
+                {
+                  "url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22Fosinopril%22+OR+openfda.brand_name%3A%22Fosinopril%22+OR+openfda.substance_name%3A%22Fosinopril%22&limit=10",
+                  "retrieved_utc": "2026-11-16T17:11:12.088707+00:00",
+                  "http_status": 200,
+                  "cache_hit": true,
+                  "evidence_file": "C:\\Users\\syahe\\OneDrive\\Northeastern University - MSCS\\CS6120 - NLP\\Final Project\\working\\repo\\Polypharmacy-GraphRAG\\DataMapping\\output\\cache\\ef85f28bce8537ac5f8df5166873e4db3d64621605ea69d1292d2b7acee9b422.json"
+                }
+              ],
+              "text_sha256": "2484c87dd5ed37b5fe389a702922cbedaf02e04542b3b0300259992124e09d39",
+              "review": null,
+              "review_required": true
+            }
+          ]
+        },
+        {
+          "section_text_sha256": "281134e55ce5ef48a6344c0cd69e828fd3b998228949bc7de0074841b0d9babc",
+          "start_char": 3145,
+          "end_char": 3655,
+          "origins": [
+            {
+              "section_id": "drug_059e5058d72f1925:openfda:5:adverse_reactions",
+              "api": "openfda",
+              "setid": "4e1ed7da-029e-48d6-a5e4-fc7ac11192fb",
+              "record_id": "25e66ad5-947a-4262-a996-a9695601d301",
+              "version": "2",
+              "effective_time": "20201103",
+              "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4e1ed7da-029e-48d6-a5e4-fc7ac11192fb",
+              "requests": [
+                {
+                  "url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22Fosinopril%22+OR+openfda.brand_name%3A%22Fosinopril%22+OR+openfda.substance_name%3A%22Fosinopril%22&limit=10",
+                  "retrieved_utc": "2026-11-16T17:11:12.088707+00:00",
+                  "http_status": 200,
+                  "cache_hit": true,
+                  "evidence_file": "C:\\Users\\syahe\\OneDrive\\Northeastern University - MSCS\\CS6120 - NLP\\Final Project\\working\\repo\\Polypharmacy-GraphRAG\\DataMapping\\output\\cache\\ef85f28bce8537ac5f8df5166873e4db3d64621605ea69d1292d2b7acee9b422.json"
+                }
+              ],
+              "text_sha256": "281134e55ce5ef48a6344c0cd69e828fd3b998228949bc7de0074841b0d9babc",
+              "review": null,
+              "review_required": true
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "note": "Similarity measures text relevance, not risk or clinical certainty.",
+  "status": "ok"
+}

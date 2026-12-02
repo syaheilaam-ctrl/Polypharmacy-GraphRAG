@@ -1,0 +1,22 @@
+Development reference, created December 2, 2026.
+
+entity_reference.csv contains author-created expected decisions for the existing
+three fictional cases after inspection of mapping outputs and PrimeKG nodes.csv.
+It is not independently adjudicated, blinded, or held out. Synonyms overlap the
+configured mapping aliases, so agreement cannot establish generalization.
+Repeated drug and disease occurrences are not independent test examples.
+
+The reference scores exact (source, type, ID) links and correct abstention.
+It intentionally accepts partial phenotype normalization only when the original
+patient context is retained; it does not score context preservation as complete.
+Inspect the context_loss examples separately before writing the one-pager.
+
+To obtain meaningful clinical evaluation, complete the evidence review template
+from Analysis/output/ and save the completed CSV here under a new name. Use yes/no
+for relevant and supports_patient_risk, and include reviewer and reason. The latter
+means this excerpt supports considering a patient-specific risk, not that the risk
+is diagnosed. Partial review is explicitly reported and is not whole-corpus accuracy.
+No gold risk inventory exists, so clinical risk recall and F1 remain unavailable.
+
+PrimeKG reference: https://doi.org/10.1038/s41597-023-01960-3
+Catalog source: https://dataverse.harvard.edu/api/access/datafile/6180617?format=original

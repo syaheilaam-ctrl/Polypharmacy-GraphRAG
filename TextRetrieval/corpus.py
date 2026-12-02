@@ -1,3 +1,6 @@
+# Group: Syaheila Abd Majid, Sayan Pramanik, Muchen Qi, Kamya Kanara.
+# Pipeline role: Selects, deduplicates, and chunks label sections before embedding.
+# Output: Returns review decisions, cleaned sections, and traceable text chunks in memory.
 """Review selection, conservative deduplication, and tokenizer-aware chunking."""
 import csv
 import hashlib

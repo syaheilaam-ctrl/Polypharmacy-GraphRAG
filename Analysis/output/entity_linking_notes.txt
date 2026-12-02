@@ -1,0 +1,29 @@
+LINKING TEXT TO MEDICAL IDS: PROJECT NOTES
+PrimeKG joins biomedical resources as typed nodes and relationships. Node IDs belong to source ontologies; node_index is a graph-local index.
+Our keys retain source, type, and ID. DrugBank drug nodes, MONDO disease nodes, HPO phenotypes, and MONDO_grouped nodes cannot be treated as one numeric ID space.
+Entity linking chooses a catalog concept for a mention; it does not diagnose a patient or approve a drug-label product.
+Observed mapping coverage: 22/23 occurrences; this is not accuracy.
+
+Examples from the actual mapping:
+P001 | Hypertensive disorder -> MONDO:5044 (disease) | mapped/validated_input_id | 
+P001 | Atrial fibrillation -> MONDO:4981 (disease) | mapped/synonym | {"target": "atrial fibrillation (disease)", "kind": "synonym"}
+P001 | Parkinson disease -> MONDO_grouped:11764_11658_13625_8199_14604_11613_14233_11562_8200_14796_17279_5180_6966_828_10796_10360_11737_13167 (disease) | mapped/exact_name | 
+P001 | Dizziness on standing -> : () | not_in_catalog/alias | {"target": "Dizziness", "kind": "broader", "note": "No Dizziness node exists in the published catalog. Do not substitute vertigo or infer orthostatic hypotension."}
+P001 | Falls -> HPO:2527 (effect/phenotype) | mapped/exact_name | 
+P001 | Skin redness at patch site -> HPO:10783 (effect/phenotype) | mapped/synonym | {"target": "Erythema", "kind": "synonym", "note": "Map the redness finding only; patch-site context stays in the original symptom. Do not infer a cause."}
+P002 | Hypertensive disorder -> MONDO:5044 (disease) | mapped/validated_input_id | 
+P002 | Atrial fibrillation -> MONDO:4981 (disease) | mapped/synonym | {"target": "atrial fibrillation (disease)", "kind": "synonym"}
+P002 | Chronic kidney disease, stage 3 -> HPO:12625 (effect/phenotype) | mapped/synonym | {"target": "Stage 3 chronic kidney disease", "kind": "synonym", "target_type": "effect/phenotype", "note": "PrimeKG represents this specific stage as an HPO phenotype; retain that type."}
+P002 | Persistent dry cough -> HPO:31246 (effect/phenotype) | mapped/synonym | {"target": "Nonproductive cough", "kind": "synonym", "note": "Retain persistence in original patient context."}
+P002 | Nosebleeds -> HPO:421 (effect/phenotype) | mapped/synonym | {"target": "Epistaxis", "kind": "synonym"}
+P003 | Heparin-induced thrombocytopenia -> MONDO:18048 (disease) | mapped/synonym | {"target": "heparin-induced thrombocytopenia (disease)", "kind": "synonym"}
+P003 | Hypertensive disorder -> MONDO:5044 (disease) | mapped/validated_input_id | 
+P003 | Bruising at injection sites -> HPO:31364 (effect/phenotype) | mapped/synonym | {"target": "Ecchymosis", "kind": "synonym", "note": "Map the bruising finding only; injection-site context stays in the original symptom. Do not infer bruising susceptibility."}
+P003 | Blood in urine -> HPO:790 (effect/phenotype) | mapped/synonym | {"target": "Hematuria", "kind": "synonym"}
+
+Discussion: lay/clinical synonyms; stage-specific disease versus phenotype typing; grouped disease IDs; missing concepts; ingredient versus formulation; loss of site, persistence, dose, route, and timing during normalization.
+Original structured context is preserved in analysis.json; answer-bearing free-text notes are excluded. Broader concepts and fuzzy suggestions require review rather than automatic acceptance.
+Dizziness on standing is left unresolved; inferring orthostatic hypotension would convert a symptom into a diagnosis. Lepirudin illustrates valid entity identity without indexed label coverage.
+Evaluation compares exact surface names with saved ID/alias/type-aware mapping using an author-created development reference. Repeated mentions and alias overlap prevent generalization claims.
+Primary source: https://doi.org/10.1038/s41597-023-01960-3
+Official implementation: https://github.com/mims-harvard/PrimeKG

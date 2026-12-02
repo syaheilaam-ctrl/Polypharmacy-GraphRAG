@@ -1,0 +1,22 @@
+Project entry point: ../../Polypharmacy_GraphRAG.ipynb
+Run guide: ../../README.md
+System design: ../design.md
+
+output_analysis_evaluation.txt is the descriptive output_SENSIBLEDESCRIPTOR.txt
+submission item: a snapshot of evaluation results and extractive patient reports.
+Machine-readable artifacts remain in Analysis/output/ and Evaluation/output/.
+Refresh after rerunning Analysis with:
+python -m Evaluation.main --submission-snapshot
+
+Analysis uses a deterministic extractive baseline, without live LLM/API calls.
+Entity scores use author-created development annotations inspected alongside
+outputs, not an independent test set. Label candidates remain unreviewed.
+No clinical accuracy or superiority claim is established. Human evidence
+reviews and a held-out clinical-risk inventory remain to be completed.
+
+The one-pager topic is linking text to medical IDs. Discussion notes, actual
+mapping examples, and an exact-name ablation are provided; the final authored
+one-pager is not included by this implementation.
+
+contributions.txt and llms_usage.txt are the group's existing statements,
+moved without rewriting. Review their accuracy before final submission.

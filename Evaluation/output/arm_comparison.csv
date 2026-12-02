@@ -1,0 +1,10 @@
+patient_id,arm,claims,graph_facts,label_passages,tokens,budget_tokens,package_coverage,citation_validity,verbatim_evidence_rate,with_provenance,unreviewed_label_passages,reviewed_claims,reviewed_relevance,reviewed_risk_support
+P001,text_only,25,0,25,2959,3000,1.0,1.0,1.0,25,25,0,,
+P001,graph_only,12,12,0,452,3000,1.0,1.0,1.0,12,0,0,,
+P001,combined,31,12,19,2926,3000,1.0,1.0,1.0,31,19,0,,
+P002,text_only,23,0,23,2918,3000,1.0,1.0,1.0,23,23,0,,
+P002,graph_only,4,4,0,148,3000,1.0,1.0,1.0,4,0,0,,
+P002,combined,25,4,21,2929,3000,1.0,1.0,1.0,25,21,0,,
+P003,text_only,24,0,24,2924,3000,1.0,1.0,1.0,24,24,0,,
+P003,graph_only,3,3,0,89,3000,1.0,1.0,1.0,3,0,0,,
+P003,combined,26,3,23,2848,3000,1.0,1.0,1.0,26,23,0,,

@@ -1,0 +1,7 @@
+No private or unshareable patient dataset is used by this project. All three
+patient cases are fictional. Public PrimeKG and model download links are in
+links.txt. Large graph/model files are omitted from Git for size and can be
+downloaded separately; omission does not designate them as private data.
+
+Local Neo4j credentials and .env files are secrets, are not submission data,
+and must not be shared. No credentials are included in this folder.

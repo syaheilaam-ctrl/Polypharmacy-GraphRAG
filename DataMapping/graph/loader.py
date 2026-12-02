@@ -1,6 +1,9 @@
-"""Sayan's batched Neo4j loader adapted to the unified DataMapping output.
+# Group: Syaheila Abd Majid, Sayan Pramanik, Muchen Qi, Kamya Kanara.
+# Pipeline role: Validates and imports graph batches between mapping and graph retrieval.
+# Output: Prints counts and writes Neo4j nodes, relationships, constraints, and indexes in live mode.
+"""Our batched Neo4j import from the shared mapping outputs.
 
-Run: python -m DataMapping.neo4j_loader --dry-run
+Run: python -m DataMapping.graph.loader --dry-run
 Live import is a separate explicit command, never part of mapping or a dry run.
 """
 from __future__ import annotations

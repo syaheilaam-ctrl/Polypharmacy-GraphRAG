@@ -1,3 +1,6 @@
+# Group: Syaheila Abd Majid, Sayan Pramanik, Muchen Qi, Kamya Kanara.
+# Pipeline role: Converts saved mapping exports to graph rows before Neo4j import.
+# Output: Returns node/edge batches and counts in memory; makes no database writes.
 """Convert unified mapping outputs to Neo4j batches without database access."""
 from __future__ import annotations
 
@@ -8,7 +11,7 @@ import re
 from collections import defaultdict
 from pathlib import Path
 
-from ..sources.openfda import TEXT_FIELDS
+from ..main import TEXT_FIELDS
 
 
 def key_for(*values):
@@ -16,7 +19,7 @@ def key_for(*values):
 
 
 def node_label(node_type):
-    """Keep Sayan's readable labels, but validate interpolated Cypher identifiers."""
+    """Validate the type names we put into Cypher queries."""
     label = ''.join(word.capitalize() for word in re.split(r'[^A-Za-z0-9]+', node_type) if word)
     if not re.fullmatch(r'[A-Za-z][A-Za-z0-9]*', label):
         raise ValueError('Invalid PrimeKG node type')

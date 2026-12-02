@@ -1,0 +1,10 @@
+We used LLMs throughout the project, mainly to help us learn how RAG and GraphRAG work, 
+generate Python codes (including codes consolidation and simplification) and fix errors. 
+Since most of us were new to this, LLMs helped us understand the technical parts better. 
+We reviewed the generated code and tested it with sample inputs to make sure the results 
+were as expected. For example, we cross-checked the drug names, IDs, and relationships 
+from our data mapping results against the original PrimeKG dataset. We also compared the 
+retrieved drug information with DailyMed and openFDA to check that the warnings and 
+interactions were correct. For the GraphRAG results, we compared the risks identified by 
+the LLM with the actual drug warnings and interactions from our data sources to see if the 
+findings made sense and were supported by the data.

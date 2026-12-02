@@ -1,0 +1,19 @@
+DEVELOPMENT EVALUATION
+Author-created development reference after inspecting mapping and catalog; not independent gold or held-out evaluation.
+Verbatim citation checks measure extraction integrity, not relevance, clinical support, or superiority. Human review is optional and separately reported.
+Entity occurrences: 23; TP=22, FP=0, FN=0
+Link precision=1.0; recall=1.0; F1=1.0
+Exact-name-only baseline: precision=1.0; recall=0.5909090909090909; F1=0.7428571428571429
+Surface names only versus the saved pipeline with supplied ID validation, aliases, and explicit type overrides. Same development cases; not a held-out experiment.
+These scores describe agreement with development annotations, not generalization.
+Clinical risk precision/recall/F1: unavailable (no independently reviewed risk reference).
+
+P001 text_only: 25 extracts, 0 graph facts, 25 label passages, 2959/3000 tokens; citation validity=1.0; reviewed=0
+P001 graph_only: 12 extracts, 12 graph facts, 0 label passages, 452/3000 tokens; citation validity=1.0; reviewed=0
+P001 combined: 31 extracts, 12 graph facts, 19 label passages, 2926/3000 tokens; citation validity=1.0; reviewed=0
+P002 text_only: 23 extracts, 0 graph facts, 23 label passages, 2918/3000 tokens; citation validity=1.0; reviewed=0
+P002 graph_only: 4 extracts, 4 graph facts, 0 label passages, 148/3000 tokens; citation validity=1.0; reviewed=0
+P002 combined: 25 extracts, 4 graph facts, 21 label passages, 2929/3000 tokens; citation validity=1.0; reviewed=0
+P003 text_only: 24 extracts, 0 graph facts, 24 label passages, 2924/3000 tokens; citation validity=1.0; reviewed=0
+P003 graph_only: 3 extracts, 3 graph facts, 0 label passages, 89/3000 tokens; citation validity=1.0; reviewed=0
+P003 combined: 26 extracts, 3 graph facts, 23 label passages, 2848/3000 tokens; citation validity=1.0; reviewed=0

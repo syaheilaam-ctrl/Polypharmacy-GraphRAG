@@ -1,22 +1,28 @@
-"""Persisted exact cosine search with metadata and source integrity checks."""
+# Group: Syaheila Abd Majid, Sayan Pramanik, Muchen Qi, Kamya Kanara.
+# Pipeline: Mapped label sections to a text index and patient evidence.
+# Output: Chunks, embeddings, FAISS index, manifest, search JSON, and check report.
+"""Our local text retrieval: indexing, search, checks, and command."""
 from __future__ import annotations
 
+import argparse
 import hashlib
-from importlib.metadata import version
 import json
 import logging
 import os
-from pathlib import Path
 import sys
 import tempfile
 from datetime import datetime, timezone
+from importlib.metadata import version
+from pathlib import Path
 
 import faiss
 import numpy as np
 
+from . import DEFAULT_DIR, download_model, retrieve_patient
 from .corpus import read_jsonl, load_reviews, prepare_sections, chunk_sections, stable_id
 
 
+# Embedding and index operations
 def file_hash(path):
     digest = hashlib.sha256()
     with Path(path).open('rb') as stream:
@@ -32,7 +38,7 @@ def write_json(path, value):
 def model_fingerprint(folder):
     folder = Path(folder)
     if not folder.is_dir():
-        raise ValueError('Embedding model is missing. Run python -m TextRetrieval.download_model first.')
+        raise ValueError('Embedding model is missing. Run python -m TextRetrieval.engine download-model first.')
     files = {str(p.relative_to(folder)).replace('\\', '/'): file_hash(p)
              for p in sorted(folder.rglob('*')) if p.is_file() and '.cache' not in p.parts
              and p.suffix in {'.json', '.txt', '.safetensors', '.model'}
@@ -184,3 +190,152 @@ class Retriever:
                 break
         response['status'] = 'ok' if response['results'] else 'below_score_threshold'
         return response
+
+
+# Development checks
+ROOT = Path(__file__).resolve().parent.parent
+CASES = [
+    {'query': 'Persistent dry cough', 'drug_id': 'DB00492', 'contains': 'cough'},
+    {'query': 'Bleeding risk', 'drug_id': 'DB06605', 'contains': 'bleed'},
+    {'query': 'Skin redness and application site reactions from a patch',
+     'drug_id': 'DB05271', 'contains': 'application site'},
+]
+
+
+def check_text(argv=None):
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--index', type=Path, default=ROOT / 'TextRetrieval/output')
+    parser.add_argument('--model-dir', type=Path, default=DEFAULT_DIR)
+    parser.add_argument('--output', type=Path, default=ROOT / 'TextRetrieval/output/validation_report.json')
+    args = parser.parse_args(argv)
+    retriever = Retriever(args.index, args.model_dir)
+    report = {'checked_utc': datetime.now(timezone.utc).isoformat(),
+              'purpose': 'Development wiring and evidence-discovery checks; not clinical accuracy.',
+              'mode': retriever.manifest['settings']['mode'],
+              'model': retriever.manifest['model']['source'],
+              'build_signature': retriever.manifest['build_signature'],
+              'counts': retriever.manifest['counts'], 'checks': []}
+    for case in CASES:
+        result = retriever.search(case['query'], drugs={('DrugBank', case['drug_id'])}, top_k=5)
+        hits = [r for r in result['results'] if case['contains'] in r['text'].lower()]
+        best = hits[0] if hits else None
+        start = max(0, best['text'].lower().find(case['contains']) - 100) if best else 0
+        sources = {}
+        if best:
+            for location in best['provenance']:
+                for origin in location['origins']:
+                    sources[(origin['api'], origin['setid'], origin['label_url'])] = {
+                        'setid': origin['setid'], 'api': origin['api'], 'url': origin['label_url']}
+        report['checks'].append({**case, 'passed': bool(hits),
+            'matching_rank': best['rank'] if best else None,
+            'score': best['score'] if best else None,
+            'chunk_id': best['chunk_id'] if best else None,
+            'section': best['section'] if best else None,
+            'excerpt': best['text'][start:start + 350] if best else None,
+            'sources': list(sources.values())})
+    patient_reports = []
+    for path in sorted((ROOT / 'Patients/data').glob('patient_*.json')):
+        patient = json.loads(path.read_text(encoding='utf-8'))
+        result = retrieve_patient(retriever, patient, top_k=5)
+        patient_reports.append({'patient_id': patient['patient_id'],
+                                'queries': len(result['queries']),
+                                'medication_coverage': result['medication_coverage']})
+    report['patients'] = patient_reports
+    report['passed'] = all(check['passed'] for check in report['checks'])
+    args.output.parent.mkdir(parents=True, exist_ok=True)
+    write_json(args.output, report)
+    print(json.dumps(report, indent=2))
+    return 0 if report['passed'] else 1
+
+
+# Command-line entry point
+if __package__ in (None, ''):
+    sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+    __package__ = 'TextRetrieval'
+
+
+HERE = Path(__file__).resolve().parent
+ROOT = HERE.parent
+
+
+def parse_args(argv=None):
+    parser = argparse.ArgumentParser(description=__doc__)
+    commands = parser.add_subparsers(dest='command', required=True)
+    commands.add_parser('download-model', help='Download the pinned embedding model')
+    commands.add_parser('check', help='Run our real-model development checks')
+    build = commands.add_parser('build', help='Chunk labels and build a persisted vector index')
+    build.add_argument('--input', type=Path, default=ROOT / 'DataMapping/output/label_sections.jsonl')
+    build.add_argument('--output', type=Path, default=HERE / 'output')
+    selection = build.add_mutually_exclusive_group(required=True)
+    selection.add_argument('--demo', action='store_true', help='Explicitly permit unreviewed labels for development')
+    selection.add_argument('--reviews', type=Path, help='Index only keep decisions in this review CSV')
+    build.add_argument('--max-tokens', type=int, default=180)
+    build.add_argument('--overlap', type=int, default=30)
+    build.add_argument('--batch-size', type=int, default=32)
+    search = commands.add_parser('search', help='Search by a focused text query')
+    search.add_argument('--query', required=True)
+    search.add_argument('--drug-id', action='append', help='DrugBank ID; repeat to allow multiple drugs')
+    search.add_argument('--section', action='append', help='Optional label section filter')
+    patient = commands.add_parser('patient', help='Retrieve evidence for one or multiple patient files')
+    patient.add_argument('--input', type=Path, required=True, help='Patient JSON file or directory')
+    for command in (search, patient):
+        command.add_argument('--index', type=Path, default=HERE / 'output')
+        command.add_argument('--top-k', type=int, default=5)
+        command.add_argument('--min-score', type=float)
+        command.add_argument('--output', type=Path, help='Save results to JSON (otherwise print to terminal)')
+    for command in (build, search, patient):
+        command.add_argument('--model-dir', type=Path, default=DEFAULT_DIR)
+    return parser.parse_args(argv)
+
+
+def main(argv=None):
+    argv = list(sys.argv[1:] if argv is None else argv)
+    if argv and argv[0] == 'download-model':
+        return download_model(argv[1:]) or 0
+    if argv and argv[0] == 'check':
+        return check_text(argv[1:])
+    args = parse_args(argv)
+    logging.basicConfig(level=logging.INFO, format='%(levelname)s %(message)s')
+    logging.getLogger('httpx').setLevel(logging.WARNING)
+    try:
+        if args.command == 'build':
+            result = build_index(args.input, args.output, args.model_dir, demo=args.demo,
+                                 review_path=args.reviews, max_tokens=args.max_tokens,
+                                 overlap=args.overlap, batch_size=args.batch_size)
+            print(json.dumps({'mode': result['settings']['mode'], 'counts': result['counts'],
+                              'index': str(args.output)}, indent=2))
+            return 0
+        if args.top_k < 1 or (args.min_score is not None and not -1 <= args.min_score <= 1):
+            raise ValueError('Require top-k > 0 and min-score in [-1, 1]')
+        retriever = Retriever(args.index, args.model_dir)
+        if args.command == 'search':
+            result = retriever.search(args.query, top_k=args.top_k,
+                drugs={('DrugBank', identifier) for identifier in args.drug_id} if args.drug_id else None,
+                sections=set(args.section) if args.section else None, min_score=args.min_score)
+        else:
+            files = [args.input] if args.input.is_file() else sorted(args.input.glob('patient_*.json'))
+            if not files:
+                raise ValueError('No patient JSON files found')
+            result = {'patients': [retrieve_patient(retriever, json.loads(p.read_text(encoding='utf-8')),
+                                   top_k=args.top_k, min_score=args.min_score) for p in files]}
+        if args.output:
+            # Never overwrite index artifacts or source inputs with query results.
+            targets = {args.index / name for name in ('manifest.json', 'chunks.jsonl', 'index.faiss', 'embeddings.npy')}
+            targets.add(Path(retriever.manifest['source']))
+            if args.output.resolve() in {p.resolve() for p in targets}:
+                raise ValueError('Query output must not overwrite an index artifact')
+            if args.command == 'patient' and args.output.resolve() in {p.resolve() for p in files}:
+                raise ValueError('Query output must not overwrite a patient input')
+            args.output.parent.mkdir(parents=True, exist_ok=True)
+            write_json(args.output, result)
+            print('Saved ' + str(args.output))
+        else:
+            print(json.dumps(result, ensure_ascii=False, indent=2))
+        return 0
+    except (OSError, ValueError, KeyError, RuntimeError) as exc:
+        logging.error('%s', exc)
+        return 2
+
+
+if __name__ == '__main__':
+    sys.exit(main())
