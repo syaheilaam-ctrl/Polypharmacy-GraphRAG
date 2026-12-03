@@ -1,0 +1,40 @@
+SYNTHETIC PATIENT RECORD
+Fictional patient created for research testing. Not a real person.
+
+Patient ID: DP002
+Name: Harold Bennett
+Age: 77
+Sex: M
+Weight (kg): 84
+Record date: 2026-11-12
+
+CONDITIONS
+- Hypertensive disorder | since 2004
+- Type 2 diabetes mellitus | since 2012
+- Heart failure | since 2019
+- Chronic kidney disease, stage 3 | since 2021
+- Gout | since 2026-10
+
+MEDICATIONS
+- Lisinopril | 20 mg | oral | once daily | started 2015-02-01 | for hypertension and heart failure | DrugBank DB00722
+- Spironolactone | 25 mg | oral | once daily | started 2019-08-14 | for heart failure | DrugBank DB00421
+- Potassium chloride | 20 mEq | oral | once daily | started 2018-03-01 | for low potassium while on a former thiazide diuretic | DrugBank DB00761
+- Metformin | 1000 mg | oral | twice daily | started 2012-06-01 | for type 2 diabetes mellitus | DrugBank DB00331
+- Naproxen | 500 mg | oral | twice daily | started 2026-10-25 | for gout flare | DrugBank DB00788
+- Atorvastatin | 40 mg | oral | once daily | started 2016-01-15 | for high cholesterol | DrugBank DB01076
+
+SYMPTOMS
+- Muscle weakness | onset 2026-11-08 | moderate | legs feel heavy
+- Palpitations | onset 2026-11-09 | mild | intermittent, at rest
+- Nausea | onset 2026-11-06 | mild
+
+LABS
+- Potassium | 6.3 | mmol/L | 2026-11-10
+- Serum creatinine | 2.2 | mg/dL | 2026-11-10
+- Serum creatinine (baseline) | 1.5 | mg/dL | 2026-08-02
+- eGFR | 28 | mL/min/1.73m2 | 2026-11-10
+- Bicarbonate | 19 | mmol/L | 2026-11-10
+
+NOTES
+The thiazide diuretic was stopped in 2019 when spironolactone was started; the potassium supplement was never reviewed.
+Naproxen was first bought over the counter for the gout flare and was then continued.
