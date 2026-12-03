@@ -1,3 +1,6 @@
+# Group: Syaheila Abd Majid, Sayan Pramanik, Muchen Qi, Kamya Kanara.
+# Pipeline role: Expands PrimeKG around mapped patients in Neo4j; the graph-only retrieval arm.
+# Output: GraphRetrieval/output/graph_all_patients.json (cited graph facts with kg.csv provenance).
 """Patient-scoped PrimeKG evidence from Neo4j: the graph-only retrieval arm.
 
 The graph from DataMapping.neo4j_loader holds only the 3 sample PrimeKG edges,

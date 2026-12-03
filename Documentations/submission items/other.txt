@@ -4,13 +4,24 @@ System design: ../design.md
 
 output_analysis_evaluation.txt is the descriptive output_SENSIBLEDESCRIPTOR.txt
 submission item: a snapshot of evaluation results and extractive patient reports.
-Machine-readable artifacts remain in Analysis/output/ and Evaluation/output/.
-Refresh after rerunning Analysis with:
+Machine-readable artifacts remain in Analysis/output/, Synthesis/output/, and
+Evaluation/output/. Refresh after rerunning Analysis with:
 python -m Evaluation.main --submission-snapshot
+
+The LLM risk audit is the project's research goal (the structured risk report
+comparing graph-only, text-only, and combined arms). Readable output is in
+Synthesis/output/risk_reports.txt; the three-arm comparison is in
+Synthesis/output/arm_risk_comparison.csv and synthesis_metrics.json. Those
+reports were generated with the Anthropic API (claude-opus-4-8) and are saved so
+the notebook can display them offline; regenerate them with
+"python -m Synthesis.main generate" and an ANTHROPIC_API_KEY. LLM output is
+non-deterministic, so a fresh run may word findings differently.
 
 Analysis uses a deterministic extractive baseline, without live LLM/API calls.
 Entity scores use author-created development annotations inspected alongside
-outputs, not an independent test set. Label candidates remain unreviewed.
+outputs, not an independent test set. Label candidates remain unreviewed. Every
+LLM risk finding must cite retrieved evidence or abstain, so the comparison
+measures evidence-supported risk coverage per arm, not clinical accuracy.
 No clinical accuracy or superiority claim is established. Human evidence
 reviews and a held-out clinical-risk inventory remain to be completed.
 

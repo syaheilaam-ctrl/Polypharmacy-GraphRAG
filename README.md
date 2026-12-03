@@ -1,10 +1,15 @@
 # Polypharmacy-GraphRAG
 
-We study whether combining drug-label text and knowledge-graph relationships provides better evidence for medication-risk analysis than either source alone. We use three fictional older-adult patient cases.
+**Research Goal:** Compare three approaches — graph-only, drug-label text-only, and combined GraphRAG (with an LLM) — to find out whether combining drug relationships with written medical evidence **improves medication-risk detection and reduces unsupported alerts**. The two primary research questions from the proposal are:
+
+- **RQ1:** Does the combined approach detect more correct medication risks than graph-only or text-only retrieval?
+- **RQ2:** Does the combined approach produce fewer unsupported alerts and better evidence citations?
+
+The planned deliverable was an *LLM-generated structured audit* listing possible risks with supporting citations and an *insufficient-evidence* option. We evaluate this on three fictional older-adult patient cases.
 
 **Group:** Syaheila Abd Majid, Sayan Pramanik, Muchen Qi, Kamya Kanara.
 
-**Pipeline:** patient input → medical entity linking → text and graph retrieval → combined evidence → extractive analysis → development evaluation.
+**Pipeline:** patient input → medical entity linking → text and graph retrieval → combined evidence → extractive analysis → LLM risk synthesis → development evaluation.
 
 ## Start here
 
@@ -14,7 +19,7 @@ We study whether combining drug-label text and knowledge-graph relationships pro
 
 The first cell installs project dependencies and downloads the pretrained **all-MiniLM-L6-v2** embedding model when needed. Initial setup requires internet access and may take several minutes; progress is displayed. Saved notebook outputs can also be read without running it.
 
-The notebook reruns offline mapping and local text retrieval, displays **saved** graph/combined results, then runs Analysis and Evaluation. It does not connect to Neo4j or rebuild the full graph. No LLM API key is required.
+The notebook reruns offline mapping and local text retrieval, displays **saved** graph/combined results, then runs Analysis, Evaluation, and the LLM risk synthesis. It does not connect to Neo4j or rebuild the full graph. No LLM API key is required: the saved risk reports are displayed, and regenerating them with the live model is optional.
 
 ## What is implemented
 
@@ -26,8 +31,11 @@ The notebook reruns offline mapping and local text retrieval, displays **saved**
 | Graph retrieval | Retrieves patient-related PrimeKG relationships through Neo4j and assembles text-only, graph-only, and combined packages. | `DataMapping/graph/`, `GraphRetrieval/` |
 | Analysis | Produces nine cited extractive reports: three patients × three evidence arms. Preserves structured patient context and mapping gaps. | `Analysis/main.py`, `Analysis/output/` |
 | Evaluation | Compares entity links with a development reference, runs an exact-name baseline, and checks evidence packages/citations. | `Evaluation/main.py`, `input/`, `output/` |
+| LLM risk synthesis | Generates a structured, citation-grounded medication-risk audit per patient × arm (with an *insufficient-evidence* option) and compares how many evidence-supported risks each arm surfaces. | `Synthesis/main.py`, `Synthesis/output/` |
 
-**Current scope:** reports copy retrieved evidence with citations. LLM-generated risk explanations are the next implementation stage. Independent clinical reference answers and human evidence reviews are still needed before reporting clinical accuracy or claiming that the combined approach is better. Current label candidates are unreviewed.
+**How this maps to the goal.** The three retrieval arms (graph-only, text-only, combined) feed the **LLM risk synthesis**, which is the proposal's structured audit: for each patient and arm the LLM lists possible risks, each citing retrieved evidence (`G#` graph facts / `T#` label passages) or abstaining with *insufficient evidence*. The Synthesis stage then compares the arms on the two research questions: how many evidence-supported risks each arm surfaces (**RQ1**) and how many unsupported alerts it produces (**RQ2**). The Analysis stage before it is a simpler extractive baseline that copies retrieved evidence with citations.
+
+**What is not yet established.** These are development-scope results on three fictional cases, scored against an author-created reference, not an independent clinical evaluation. Clinical risk precision/recall/F1, human evidence review, and reviewed label candidates remain future work; no clinical-accuracy or superiority claim is made beyond evidence-supported risk coverage.
 
 ## Read the results
 
@@ -41,22 +49,26 @@ The notebook reruns offline mapping and local text retrieval, displays **saved**
 | Cited extractive reports | [Patient reports](Analysis/output/patient_reports.txt) |
 | Entity-linking examples for the one-pager | [Topic notes](Analysis/output/entity_linking_notes.txt) |
 | Evaluation summary and per-arm counts | [Evaluation results](Evaluation/output/evaluation.txt), [arm comparison](Evaluation/output/arm_comparison.csv) |
+| LLM risk audit (readable) and three-arm risk comparison | [Risk reports](Synthesis/output/risk_reports.txt), [arm risk comparison](Synthesis/output/arm_risk_comparison.csv) |
 
 Saved results contain **22/23 mapped entity occurrences**, **1,126 text chunks**, and an expanded graph with **295 nodes / 384 edges**. Dizziness on standing remains unresolved; Lepirudin has no indexed label evidence. Each package has a **3,000-token maximum**, although actual lengths differ. In combined results, patient-local `G` handles identify graph facts and `T` handles identify label passages.
 
 The exact-name baseline finds **13/22 expected links**, compared with **22/22** for the saved mapping pipeline, which also correctly abstains once. The reference was created after inspecting development outputs and overlaps configured aliases. These figures measure development agreement, not independent accuracy. Valid, verbatim citations measure extraction integrity, not clinical support.
 
-## Run Analysis and Evaluation separately
+In the LLM risk audit, **RQ1** (more risks detected): the **combined** arm grounds **17** distinct evidence-supported risks across the three patients, versus **11** for text-only and **9** for graph-only, which combined covers the union of both. **RQ2** (fewer unsupported alerts): every grounded finding cites retrieved evidence, so there are **0 unsupported alerts** across all arms, plus **1** appropriate *insufficient-evidence* abstention (the Lepirudin–Apixaban overlap, which only the graph covers). This supports the proposal's hypothesis on these development cases; it is not an independent clinical evaluation.
+
+## Run Analysis, Synthesis, and Evaluation separately
 
 From the repository root, these stages use only Python's standard library and the saved project files:
 
 ```powershell
 python -m Analysis.main
+python -m Synthesis.main
 python -m Evaluation.main
 python -m unittest Evaluation.checks
 ```
 
-Analysis writes to `Analysis/output/`; Evaluation writes to `Evaluation/output/`. Rerun Analysis before Evaluation when its inputs change. To refresh the submission text snapshot, run:
+Analysis writes to `Analysis/output/`; Synthesis reads the saved evidence packages and writes the risk audit and three-arm comparison to `Synthesis/output/`; Evaluation writes to `Evaluation/output/`. Rerun Analysis before Evaluation when its inputs change. To regenerate the risk reports with the live model instead of the saved copy, install `Synthesis/requirements.txt`, set `ANTHROPIC_API_KEY`, and run `python -m Synthesis.main generate`. To refresh the submission text snapshot, run:
 
 ```powershell
 python -m Evaluation.main --submission-snapshot

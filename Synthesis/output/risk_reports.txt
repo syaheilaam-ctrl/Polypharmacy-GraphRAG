@@ -1,0 +1,144 @@
+LLM MEDICATION-RISK AUDIT (three-arm comparison)
+Model: claude-opus-4-8 | Research prototype on fictional cases. Findings are potential, evidence-linked risks to review, not diagnoses, severity rankings, or verified causation. No independent clinical reference exists, so clinical precision/recall/F1 is not reported.
+
+PER-ARM TOTALS (grounded risks / unsupported alerts / abstentions / cross-source):
+  text_only: 11 / 0 / 1 / 0
+  graph_only: 9 / 0 / 0 / 0
+  combined: 17 / 0 / 0 / 5
+
+PER-PATIENT RISK COVERAGE (distinct risks surfaced):
+  P001: graph=5, text=3, combined=6 (combined adds 1 vs graph-only, 3 vs text-only)
+  P002: graph=2, text=4, combined=6 (combined adds 4 vs graph-only, 2 vs text-only)
+  P003: graph=2, text=4, combined=5 (combined adds 3 vs graph-only, 1 vs text-only)
+
+P001 / text_only
+  [R1] Orthostatic hypotension and fall risk (potential; cites T5, T13, T22)
+      Fosinopril labeling lists orthostatic hypotension, and rotigotine (NEUPRO) labeling describes increased blood pressure changes between supine and standing positions; both align with the patient's dizziness on standing and falls.
+      Follow-up: Check orthostatic vitals.
+  [R2] Application-site skin reaction (potential; cites T2, T11)
+      Rotigotine (NEUPRO) labeling lists application-site reactions as a common adverse reaction, matching the patient's skin redness at the patch site.
+      Follow-up: Inspect patch site.
+  [R3] Anticoagulant bleeding risk (potential; cites T4, T7, T8, T12, T19)
+      Apixaban labeling lists bleeding as a clinically significant adverse reaction and active pathological bleeding as a contraindication; relevant for a patient with hemoglobin 11.8 g/dL.
+      Follow-up: Monitor for signs of bleeding.
+
+P001 / graph_only
+  [R1] Orthostatic hypotension and fall risk (potential; cites G6, G9, G11)
+      PrimeKG lists Rotigotine as contraindicated in orthostatic hypotension and Falls as a side effect of Rotigotine, and links gait disturbance to the patient's reported Falls. This aligns with the patient's dizziness on standing and two recent falls.
+      Follow-up: Review standing blood pressure and fall precautions with the care team.
+  [R2] Rotigotine-Fosinopril interaction (additive blood-pressure lowering) (potential; cites G1)
+      PrimeKG lists a drug-drug interaction between Rotigotine and Fosinopril, both of which can lower blood pressure, which may compound the patient's orthostatic symptoms.
+      Follow-up: Confirm the interaction and monitor blood pressure.
+  [R3] Skin reaction at the rotigotine patch site (potential; cites G7, G8)
+      PrimeKG lists Erythema as a side effect of both Rotigotine and Fosinopril, matching the patient's skin redness at the patch site.
+      Follow-up: Inspect patch site; consider site rotation per label.
+  [R4] Possible prescribing-cascade pattern (potential; cites G10)
+      PrimeKG lists Agitation, Dysphagia, Hallucinations, Nausea and Tremor as side effects of Fosinopril that are also features of Parkinson disease, for which Rotigotine is indicated; Fosinopril was started in 2009 and Rotigotine in 2021, consistent with a cascade pattern to review.
+      Follow-up: Review the medication timeline for a treated-side-effect pattern.
+  [R5] Rotigotine contraindication with hypertensive disorder (potential; cites G4)
+      PrimeKG lists Rotigotine as contraindicated in hypertensive disorder, which the patient carries.
+      Follow-up: Reconcile the contraindication against the clinical indication.
+
+P001 / combined
+  [R1] Orthostatic hypotension and fall risk (potential; cites G6, G9, G11, T109, T5)
+      Graph relationships (Rotigotine contraindicated in orthostatic hypotension; Falls a side effect of Rotigotine; gait disturbance linked to Falls) are reinforced by rotigotine (NEUPRO) labeling on symptomatic hypotension and fosinopril labeling on orthostatic hypotension. This cross-source signal matches the patient's dizziness on standing (BP 148 seated to 112 standing) and two falls.
+      Follow-up: Prioritize orthostatic-vitals review and fall precautions.
+  [R2] Rotigotine-Fosinopril interaction (additive blood-pressure lowering) (potential; cites G1, T109)
+      The PrimeKG Rotigotine-Fosinopril interaction is reinforced by rotigotine labeling describing decreases in blood pressure, consistent with additive hypotension.
+      Follow-up: Confirm interaction; monitor blood pressure.
+  [R3] Skin reaction at the rotigotine patch site (potential; cites G7, G8, T52, T116, T36)
+      Graph (Erythema a side effect of Rotigotine and Fosinopril) is reinforced by rotigotine labeling on localized erythema and application-site reactions at the patch area, matching the patient's skin redness.
+      Follow-up: Inspect patch site; consider site rotation.
+  [R4] Anticoagulant bleeding risk (potential; cites T4, T7, T8)
+      Apixaban labeling lists bleeding as a clinically significant adverse reaction and contraindicates active pathological bleeding. No graph bleeding edge was retrieved for this patient, so this risk rests on label evidence.
+      Follow-up: Monitor for bleeding.
+  [R5] Possible prescribing-cascade pattern (potential; cites G10)
+      Graph-derived cascade pattern: Fosinopril side effects overlap Parkinson disease features for which Rotigotine is indicated. No single label passage states this chain, so it rests on graph evidence.
+      Follow-up: Review the medication timeline.
+  [R6] Rotigotine contraindication with hypertensive disorder (potential; cites G4)
+      PrimeKG lists Rotigotine as contraindicated in hypertensive disorder, which the patient carries.
+      Follow-up: Reconcile contraindication against indication.
+
+P002 / text_only
+  [R1] Anticoagulant bleeding risk (potential; cites T1, T2, T3, T13)
+      Apixaban labeling lists bleeding as a clinically significant adverse reaction and contraindicates active pathological bleeding; relevant to the patient's nosebleeds.
+      Follow-up: Monitor for bleeding.
+  [R2] Renal-function dose consideration for apixaban (potential; cites T5, T6, T9, T14)
+      Apixaban labeling ties dose reduction to serum creatinine >= 1.5 mg/dL and discusses reduced renal function; the patient's creatinine is 1.6 mg/dL with eGFR 44, warranting a dosing review.
+      Follow-up: Verify the renal dosing criteria are met.
+  [R3] Hyperkalemia with ACE inhibitor (potential; cites T17)
+      Fosinopril labeling lists hyperkalemia among laboratory abnormalities; the patient's potassium is 5.3 mmol/L, at the upper limit.
+      Follow-up: Recheck potassium.
+  [R4] ACE-inhibitor angioedema warning (potential; cites T7, T8, T10, T11, T12)
+      Fosinopril labeling warns that angioedema involving the airway may be fatal and that the drug should be discontinued if it occurs. This is a general safety flag for any ACE-inhibitor patient.
+      Follow-up: Counsel on angioedema warning signs.
+
+P002 / graph_only
+  [R1] ACE-inhibitor cough (potential; cites G4)
+      PrimeKG lists Cough as a side effect of Fosinopril, one hierarchy step from the patient's persistent dry cough. This is a classic ACE-inhibitor effect worth reviewing before adding another drug for the cough.
+      Follow-up: Consider whether the cough is drug-induced before further treatment.
+  [R2] Nosebleeds (epistaxis) (potential; cites G3)
+      PrimeKG lists Epistaxis as a side effect of Fosinopril, matching the patient's nosebleeds. (The patient also takes an anticoagulant; see label-based bleeding findings.)
+      Follow-up: Review nosebleed frequency alongside anticoagulation.
+
+P002 / combined
+  [R1] ACE-inhibitor cough (potential; cites G4)
+      PrimeKG lists Cough as a side effect of Fosinopril, matching the patient's persistent dry cough. No label cough passage was retrieved in this package, so this finding rests on graph evidence - a signal the text-only arm missed.
+      Follow-up: Consider whether the cough is drug-induced before further treatment.
+  [R2] Nosebleeds (epistaxis) (potential; cites G3)
+      PrimeKG lists Epistaxis as a side effect of Fosinopril, matching the patient's nosebleeds; the concurrent anticoagulant raises bleeding salience.
+      Follow-up: Review nosebleeds alongside anticoagulation.
+  [R3] Anticoagulant bleeding risk (potential; cites T1, T2, T3, T13)
+      Apixaban labeling lists bleeding as a clinically significant adverse reaction and contraindicates active pathological bleeding.
+      Follow-up: Monitor for bleeding.
+  [R4] Renal-function dose consideration for apixaban (potential; cites T5, T6, T9, T14)
+      Apixaban labeling ties dose reduction to serum creatinine >= 1.5 mg/dL; the patient's creatinine is 1.6 mg/dL with eGFR 44.
+      Follow-up: Verify renal dosing criteria.
+  [R5] Hyperkalemia with ACE inhibitor (potential; cites T17)
+      Fosinopril labeling lists hyperkalemia; the patient's potassium is 5.3 mmol/L.
+      Follow-up: Recheck potassium.
+  [R6] ACE-inhibitor angioedema warning (potential; cites T7, T8)
+      Fosinopril labeling warns that airway angioedema may be fatal and that the drug should be discontinued if it occurs.
+      Follow-up: Counsel on angioedema warning signs.
+
+P003 / text_only
+  [R1] Anticoagulant bleeding risk (potential; cites T1, T2, T7, T9, T10)
+      Apixaban labeling lists bleeding and contraindicates active pathological bleeding; relevant to the patient's bruising at injection sites and low platelet count (62 x10^9/L).
+      Follow-up: Monitor for bleeding; review platelet trend.
+  [R2] Hematuria (blood in urine) (potential; cites T24)
+      Apixaban labeling reports hematuria among bleeding-related adverse reactions, matching the patient's blood in urine.
+      Follow-up: Quantify hematuria.
+  [R3] Thrombotic risk if anticoagulation is interrupted (potential; cites T19)
+      Apixaban labeling warns that discontinuing the drug without adequate alternative anticoagulation increases thrombotic events - pertinent during this transition.
+      Follow-up: Ensure continuous anticoagulation cover during transition.
+  [R4] Renal-function dose consideration for apixaban (potential; cites T14, T23)
+      Apixaban labeling ties dose reduction to renal/creatinine criteria; verify against the patient's renal function.
+      Follow-up: Verify renal dosing criteria.
+  [R5] Overlapping anticoagulants (Apixaban + Lepirudin) (insufficient_evidence; cites (none))
+      The patient overlaps apixaban with lepirudin, but no lepirudin label is indexed in this corpus, so label text alone cannot assess an Apixaban-Lepirudin interaction. Abstaining rather than asserting an unsupported interaction.
+      Follow-up: See graph/combined arms, which carry the PrimeKG interaction edge.
+
+P003 / graph_only
+  [R1] Overlapping anticoagulants (Apixaban + Lepirudin) (potential; cites G1)
+      PrimeKG lists a drug-drug interaction between Apixaban and Lepirudin. The patient is overlapping two anticoagulants during a heparin-induced-thrombocytopenia transition, raising bleeding risk.
+      Follow-up: Review the overlap window and bleeding risk.
+  [R2] Hematuria (blood in urine) (potential; cites G3)
+      PrimeKG lists Hematuria as a side effect of Lepirudin, matching the patient's blood in urine.
+      Follow-up: Quantify hematuria; review anticoagulation intensity (aPTT 78 s).
+
+P003 / combined
+  [R1] Overlapping anticoagulants (Apixaban + Lepirudin) (potential; cites G1, T1)
+      PrimeKG supplies the Apixaban-Lepirudin interaction edge that the label corpus lacks (no lepirudin label), while apixaban labeling quantifies the bleeding consequence. Together they flag the overlapping-anticoagulant bleeding risk the text-only arm had to abstain on.
+      Follow-up: Review the anticoagulant overlap window and bleeding risk.
+  [R2] Hematuria (blood in urine) (potential; cites G3, T2)
+      Graph (Hematuria a side effect of Lepirudin) and apixaban bleeding labeling both support the patient's blood in urine from either anticoagulant.
+      Follow-up: Quantify hematuria; review anticoagulation intensity.
+  [R3] Anticoagulant bleeding risk (potential; cites T7, T9)
+      Apixaban labeling lists bleeding and contraindicates active pathological bleeding; relevant to bruising and platelets 62 x10^9/L.
+      Follow-up: Monitor for bleeding; review platelet trend.
+  [R4] Thrombotic risk if anticoagulation is interrupted (potential; cites T19)
+      Apixaban labeling warns that discontinuation without adequate alternative anticoagulation increases thrombotic events - pertinent during this transition.
+      Follow-up: Ensure continuous anticoagulation cover.
+  [R5] Renal-function dose consideration for apixaban (potential; cites T14, T23)
+      Apixaban labeling ties dose reduction to renal/creatinine criteria; verify against the patient's renal function.
+      Follow-up: Verify renal dosing criteria.

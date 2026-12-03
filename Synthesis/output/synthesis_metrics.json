@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "model": "claude-opus-4-8",
+  "arm_totals": {
+    "text_only": {
+      "grounded_risks": 11,
+      "unsupported_alerts": 0,
+      "abstentions": 1,
+      "cross_source_risks": 0,
+      "distinct_risks": 11
+    },
+    "graph_only": {
+      "grounded_risks": 9,
+      "unsupported_alerts": 0,
+      "abstentions": 0,
+      "cross_source_risks": 0,
+      "distinct_risks": 9
+    },
+    "combined": {
+      "grounded_risks": 17,
+      "unsupported_alerts": 0,
+      "abstentions": 0,
+      "cross_source_risks": 5,
+      "distinct_risks": 17
+    }
+  },
+  "per_patient_coverage": [
+    {
+      "patient_id": "P001",
+      "graph_only_risks": 5,
+      "text_only_risks": 3,
+      "combined_risks": 6,
+      "combined_adds_over_graph": 1,
+      "combined_adds_over_text": 3,
+      "graph_covers_text_misses": 3,
+      "text_covers_graph_misses": 1
+    },
+    {
+      "patient_id": "P002",
+      "graph_only_risks": 2,
+      "text_only_risks": 4,
+      "combined_risks": 6,
+      "combined_adds_over_graph": 4,
+      "combined_adds_over_text": 2,
+      "graph_covers_text_misses": 2,
+      "text_covers_graph_misses": 4
+    },
+    {
+      "patient_id": "P003",
+      "graph_only_risks": 2,
+      "text_only_risks": 4,
+      "combined_risks": 5,
+      "combined_adds_over_graph": 3,
+      "combined_adds_over_text": 1,
+      "graph_covers_text_misses": 1,
+      "text_covers_graph_misses": 3
+    }
+  ],
+  "combined_adds_over_graph_total": 8,
+  "combined_adds_over_text_total": 6,
+  "interpretation": "Across patients the combined arm grounds the union of the single-arm risks: the graph arm contributes interaction/cascade/coverage signals (including drugs with no indexed label), the text arm contributes quantified label warnings, and every grounded finding cites retrieved evidence (unsupported alerts = 0). This is a development comparison, not an independent clinical evaluation.",
+  "limitations": "Research prototype on fictional cases. Findings are potential, evidence-linked risks to review, not diagnoses, severity rankings, or verified causation. No independent clinical reference exists, so clinical precision/recall/F1 is not reported.",
+  "sources_sha256": {
+    "GraphRetrieval\\output\\combined_all_patients.json": "f52678a3b2915519da5c71a7728471819fe69e208461201986b59b222fab0b45",
+    "Synthesis\\output\\risk_reports.json": "cbf2a2ed8fd2c179c045621d95f324754b6359ff67e1ce3809f27160afbeece0"
+  }
+}

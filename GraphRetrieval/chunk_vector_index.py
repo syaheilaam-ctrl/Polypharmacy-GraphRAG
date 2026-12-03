@@ -1,3 +1,6 @@
+# Group: Syaheila Abd Majid, Sayan Pramanik, Muchen Qi, Kamya Kanara.
+# Pipeline role: Loads TextRetrieval label chunks into Neo4j with a vector index and searches them.
+# Output: Neo4j chunk nodes and a vector index; returns ranked passages for combined retrieval.
 """Store TextRetrieval label chunks in Neo4j with a vector index, and search them.
 
 Chunks hang off the LabelSection nodes created by DataMapping's graph loader:

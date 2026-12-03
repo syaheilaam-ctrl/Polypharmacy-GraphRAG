@@ -1,3 +1,6 @@
+# Group: Syaheila Abd Majid, Sayan Pramanik, Muchen Qi, Kamya Kanara.
+# Pipeline role: Builds text-only, graph-only, and combined evidence packages (the GraphRAG arm).
+# Output: GraphRetrieval/output/combined_all_patients.json under a shared token budget.
 """Combined graph + label-text retrieval (the GraphRAG arm), with equal-budget
 evidence packages for all three experiment arms.
 

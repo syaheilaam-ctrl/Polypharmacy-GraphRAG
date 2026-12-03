@@ -1,0 +1,4 @@
+# Only needed to REGENERATE reports with the live LLM (python -m Synthesis.main generate).
+# The default summarize path and the notebook use the saved risk_reports.json and the
+# Python standard library only, so no install is required to read the results.
+anthropic>=0.40
