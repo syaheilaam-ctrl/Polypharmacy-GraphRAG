@@ -94,7 +94,7 @@ Open `Polypharmacy_GraphRAG.ipynb` in VS Code or Jupyter, pick the `.venv` kerne
 
 This is the only step that costs money, about 22,000 tokens per report and 12 reports in total. Skip it to reproduce the results from the saved reports.
 
-1. Copy `LLMReport/.env.example` to `LLMReport/.env` and set `OPENAI_API_KEY` (see [Documentations/openai-api-setup.md](Documentations/openai-api-setup.md)). The default model is set in `LLMReport/`; override it with `OPENAI_MODEL` or `--model`.
+1. Copy `LLMReport/.env.example` to `LLMReport/.env` and set `OPENAI_API_KEY`. The default model is set in `LLMReport/`; override it with `OPENAI_MODEL` or `--model`.
 2. Run each patient (`DP001` to `DP004`) with each arm:
 
 ```powershell
