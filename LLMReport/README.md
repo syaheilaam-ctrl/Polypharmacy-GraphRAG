@@ -88,3 +88,4 @@ Use names in the PrimeKG catalog (or add a synonym to `aliases.json`). `prepare`
 ## How the evidence is packed
 
 PrimeKG lists an interaction for most pairs of common drugs, and patients on five or six of them get 40 to 90 graph facts, most of them proteins two drugs share. So graph facts go in risk order (interactions, contraindications, exact side-effect matches and cascades first, then hierarchy steps, then shared proteins, then indications), and in the combined arm they take at most 40% of the budget. Label passages linked to those facts come next, then the remaining patient-query passages. The prompts tell the model that a bare PrimeKG interaction carries no severity, and that a side effect seen in both sources is one source seen twice.
+

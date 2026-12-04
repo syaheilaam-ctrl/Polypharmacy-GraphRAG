@@ -1,7 +1,38 @@
+# Group: Syaheila Abd Majid, Sayan Pramanik, Muchen Qi, Kamya Kanara.
+# Pipeline role: Builds text-only, graph-only, and combined evidence packages (the GraphRAG arm).
+# Output: GraphRetrieval/output/combined_all_patients.json under a shared token budget.
 """Combined graph + label-text retrieval (the GraphRAG arm), with equal-budget
+evidence packages for all three experiment arms.
 
+For each mapped patient this:
+  1. runs the text-only patient queries (TextRetrieval's fixed queries, searched in
+     Neo4j) and the graph-only templates (graph_retrieval.py);
+  2. turns graph facts into narrower label searches ("graph-guided"). A side effect
+     searches that drug's label for the PrimeKG term (for example Cough); an
+     interaction searches each drug's label for the other drug and its drug class; a
+     contraindication searches for the condition; a shared protein for the protein;
+  3. links a passage to a graph fact when the passage comes from the label of a drug
+     in the fact and mentions one of the fact's terms: the PrimeKG term the drug's
+     edge points to (plus the patient's own term when the match is exact), or for
+     interactions the other drug or its class. A hierarchy hop's far end is not a
+     term: it is a different concept. For a cascade, drug A's label must mention the
+     side effects and drug B's label the condition;
+  4. builds three packages under one token budget, so the comparison measures which
+     evidence helps rather than how much:
+       text_only   patient-query passages, fused across queries by reciprocal rank
+       graph_only  graph facts in template order
+       combined    graph facts, then up to two linked passages per fact (so one fact
+                   with a common term cannot crowd out the rest), then the remaining
+                   patient-query passages
 
-Run from the repository root after the chunk load and the graph expand:
+Evidence is stored once by handle (G1, G2, ... graph facts; T1, T2, ... label
+passages) and each package lists handles. A link means the label and the graph
+mention the same thing, not two independent confirmations: PrimeKG side effects come
+from SIDER, which was mined from drug labels. Matching is by whole-word mention,
+which is transparent but misses synonyms. Drug classes come only from exactly
+matched labels, never from combination products.
+
+Run from the repository root after the chunk `load` and the graph `expand`:
 
     python -m GraphRetrieval.combined_retrieval --output GraphRetrieval/output/combined_all_patients.json
 
@@ -19,7 +50,7 @@ import re
 import sys
 
 if __package__ in (None, ''):
-    
+    # Direct execution: make the repository root importable.
     sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
 from GraphRetrieval.chunk_vector_index import DEFAULT_MODEL_DIR, MODES, Neo4jChunkRetriever
@@ -27,32 +58,22 @@ from GraphRetrieval.graph_retrieval import (DEFAULT_MAPPING_DIR, DEFAULT_PATIENT
                                             GraphRetrievalError, _printable, open_session,
                                             read_rows, sample_file_name)
 
-RRF_K = 60
-
+RRF_K = 60  # the usual reciprocal-rank-fusion constant
 DEFAULT_BUDGET = 3000
-
 DEFAULT_LINKS_PER_FACT = 2
-
 MAX_CASCADE_EFFECTS = 5
-
 SIDE_EFFECT_SECTIONS = ('adverse_reactions', 'boxed_warning', 'precautions', 'warnings',
                         'warnings_and_cautions')
-
 CONTRAINDICATION_SECTIONS = ('contraindications', 'precautions', 'warnings', 'warnings_and_cautions')
-
 INTERACTION_SECTIONS = ('boxed_warning', 'drug_interactions', 'precautions', 'warnings',
                         'warnings_and_cautions')
-
 PROTEIN_SECTIONS = ('drug_interactions', 'mechanism_of_action')
-
 SIDE_EFFECT_ENDING = 'Drug label warnings, precautions and adverse reactions.'
-
-
+# Classes from combination products (for example fosinopril with hydrochlorothiazide)
+# would describe the wrong drug, so only these label matches supply classes.
 EXACT_LABEL_MATCHES = ['exact_generic_name', 'exact_normalized_product_name', 'salt_or_variant']
-
 NOTE = ('Packages share one token budget. A graph-passage link means both mention the same '
         'term, not two independent confirmations. Evidence candidates, not risk verdicts.')
-
 logger = logging.getLogger(__name__)
 
 DRUG_CLASSES = '''
@@ -68,10 +89,8 @@ def _key(drug):
 
 
 def _normalize(value, *, term=False):
-    
     """Lowercase; drop possessives (Parkinson's -> parkinson) and hyphens; for a term,
     also drop a trailing qualifier such as PrimeKG's "(disease)"."""
-
     value = value.lower().replace('’', "'")
     if term:
         value = re.sub(r'\s*\([^)]*\)\s*$', '', value)
@@ -80,9 +99,7 @@ def _normalize(value, *, term=False):
 
 
 def mentions(text, terms):
-
     """The terms that occur in text as whole words, ignoring case and possessives."""
-
     normalized = _normalize(text)
     found = set()
     for term in terms:
@@ -93,7 +110,6 @@ def mentions(text, terms):
 
 
 class CombinedRetriever:
-    
     """Text-only, graph-only and combined evidence for one patient at a time.
 
     text_retriever: Neo4jChunkRetriever, or TextRetrieval's FAISS Retriever (same interface).

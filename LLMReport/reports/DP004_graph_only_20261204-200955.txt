@@ -1,0 +1,450 @@
+================================================================================================
+MEDICATION CONFLICT REPORT
+Research prototype output about a fictional patient, for review by a clinician. It is not
+medical advice. Retrieved evidence is a set of candidates, not a verdict, and the model can be
+wrong.
+================================================================================================
+Patient     DP004, 72 years, male
+Generated   2026-12-04T20:09:55+00:00
+Model       gpt-6.2-sol (OpenAI API, via LangChain)
+Evidence    graph_only arm: 93 items, 2775 of 3000 tokens, Neo4j dataset 'dummy'
+
+SUMMARY
+QTc 502 ms with potassium 3.4 mmol/L and new myalgia with CK 2400 U/L are the most urgent
+findings: clarithromycin increases arrhythmia risk with ondansetron and likely precipitated
+muscle injury with simvastatin. New agitation, tremor, and sweating also warrant urgent
+assessment for possible serotonin toxicity from tramadol plus sertraline, potentially amplified
+by clarithromycin.
+
+MEDICATIONS
+- Sertraline 100 mg oral once daily, since 2018-05-01, for depression
+- Simvastatin 40 mg oral once nightly, since 2014-03-01, for hyperlipidemia
+- Lorazepam 1 mg oral at bedtime, since 2022-07-01, for insomnia
+- Tramadol 50 mg oral every 6 hours as needed, since 2026-10-05, for low back pain
+- Ondansetron 8 mg oral every 8 hours as needed, since 2026-10-12, for nausea
+- Clarithromycin 500 mg oral twice daily, since 2026-11-12, for pneumonia, 7-day course
+
+POTENTIAL CONFLICTS (5)
+
+[C1] Clarithromycin and ondansetron: marked QT prolongation
+     HIGH severity, drug drug interaction
+     Drugs: clarithromycin, ondansetron
+     Findings: QTc 502 ms on 2026-11-17 (usual adult male upper limit approximately 450 ms);
+     Potassium 3.4 mmol/L on 2026-11-17 (usual adult range 3.5–5.0 mmol/L); Age 72;
+     clarithromycin 500 mg twice daily started 2026-11-12; ondansetron 8 mg every 8 hours as
+     needed since 2026-10-12, with recent use unconfirmed
+     Pathway: Clarithromycin prolongs ventricular repolarization; recent ondansetron use, if
+     confirmed, adds to that effect. Low potassium further increases the risk of torsades de
+     pointes.
+     Why this severity: QTc above 500 ms with low potassium warrants immediate clinician review
+     of the QT-prolonging drugs, electrolyte correction, and ECG monitoring, even if ondansetron
+     was not taken recently.
+     Evidence (partially supported): G4 identifies the drug pair but does not specify QT
+     prolongation or its severity. Additive QT effects and the increased arrhythmia risk with
+     low potassium come from general pharmacology; the ECG and potassium are documented in the
+     record.
+       G4  PrimeKG: Ondansetron -[synergistic interaction]-> Clarithromycin (kg.csv row 1475392,
+       kg.csv row 1810678)
+
+[C2] Clarithromycin and simvastatin: acute muscle injury
+     HIGH severity, drug drug interaction
+     Drugs: clarithromycin, simvastatin
+     Findings: Simvastatin 40 mg nightly since 2014; clarithromycin 500 mg twice daily added
+     2026-11-12; New thigh and shoulder myalgia on 2026-11-16; CK 2400 U/L on 2026-11-17
+     (assumed adult male range 40–200 U/L; varies by laboratory); Creatinine 1.2 mg/dL (usual
+     adult male range approximately 0.7–1.3 mg/dL); age 72, estimated eGFR approximately 64
+     mL/min/1.73 m² if creatinine is stable; baseline unavailable
+     Pathway: Clarithromycin strongly inhibits CYP3A4, raising simvastatin exposure. Myalgia
+     began four days after clarithromycin was added to years of simvastatin use, with marked CK
+     elevation the next day.
+     Why this severity: Symptomatic CK elevation to approximately 12 times the assumed upper
+     limit is concerning for rhabdomyolysis and warrants immediate review of the contraindicated
+     combination and assessment for acute kidney injury. A single creatinine value does not
+     exclude evolving injury.
+     Evidence (partially supported): G1 identifies the interaction, G37 lists simvastatin-
+     associated myalgia, and G70 shows a shared CYP3A4 association. The direction of inhibition,
+     the contraindication to coadministration, and the link to severe muscle injury come from
+     general pharmacology.
+       G1  PrimeKG: Clarithromycin -[synergistic interaction]-> Simvastatin (kg.csv row 1810597,
+       kg.csv row 1852980)
+       G37  PrimeKG: Simvastatin -[side effect]-> Myalgia (kg.csv row 3395982)
+       G70  PrimeKG: Clarithromycin -[enzyme]-> CYP3A4; Simvastatin -[enzyme]-> CYP3A4 (kg.csv
+       row 323972, kg.csv row 324168)
+
+[C3] Tramadol and sertraline: possible serotonin toxicity
+     HIGH severity, drug drug interaction
+     Drugs: tramadol, sertraline, clarithromycin
+     Findings: Sertraline 100 mg daily since 2018; tramadol 50 mg every 6 hours as needed since
+     2026-10-05, with recent use unconfirmed; Clarithromycin 500 mg twice daily started
+     2026-11-12; New agitation, bilateral hand tremor, and sweating at rest on 2026-11-15
+     Pathway: Tramadol and sertraline both inhibit serotonin reuptake. Clarithromycin may
+     increase parent tramadol exposure through CYP3A4 inhibition if tramadol was taken,
+     potentially contributing to the symptom cluster that appeared three days after
+     clarithromycin started.
+     Why this severity: The new mental-status, motor, and autonomic findings warrant urgent
+     bedside assessment because serotonin toxicity can progress. The record does not establish
+     the diagnosis: clonus, reflexes, temperature, and recent tramadol doses are not documented.
+     Evidence (partially supported): G12 and G90 identify the tramadol–sertraline interaction
+     and shared serotonin transporter; G10 and G81 identify the tramadol–clarithromycin
+     interaction and shared CYP3A4 association. The toxicity mechanism comes from general
+     pharmacology. G27, G32, and G44 also list the three symptoms individually for
+     clarithromycin, so the cluster is not specific for serotonin toxicity.
+       G12  PrimeKG: Tramadol -[synergistic interaction]-> Sertraline (kg.csv row 981569, kg.csv
+       row 1334365)
+       G90  PrimeKG: Tramadol -[target]-> SLC6A4; Sertraline -[target]-> SLC6A4 (kg.csv row
+       333157, kg.csv row 333183)
+       G10  PrimeKG: Tramadol -[synergistic interaction]-> Clarithromycin (kg.csv row 1334435,
+       kg.csv row 1810433)
+       G81  PrimeKG: Tramadol -[enzyme]-> CYP3A4; Clarithromycin -[enzyme]-> CYP3A4 (kg.csv row
+       323807, kg.csv row 324168)
+       G27  PrimeKG: Clarithromycin -[side effect]-> Agitation (kg.csv row 3396166)
+       G32  PrimeKG: Clarithromycin -[side effect]-> Hyperhidrosis (kg.csv row 3396121)
+       G44  PrimeKG: Clarithromycin -[side effect]-> Tremor (kg.csv row 3396143)
+
+[C4] Tramadol and lorazepam: sedation and respiratory depression
+     MODERATE severity, drug drug interaction
+     Drugs: tramadol, lorazepam
+     Findings: Age 72 with active pneumonia since 2026-11-12; Lorazepam 1 mg nightly since 2022
+     and tramadol 50 mg every 6 hours as needed since 2026-10-05; No oversedation or respiratory
+     depression documented; recent tramadol doses and respiratory measurements unavailable
+     Pathway: When taken together, tramadol and lorazepam can additively suppress alertness and
+     ventilation. Older age increases vulnerability to sedation and falls, and pneumonia reduces
+     tolerance of respiratory depression.
+     Why this severity: The combination merits close review during acute pneumonia, but the
+     record does not show current respiratory compromise or confirm overlapping doses.
+     Evidence (partially supported): G11 identifies the interaction. Additive
+     opioid–benzodiazepine sedation and respiratory depression, and the relevance of age and
+     pneumonia, come from general pharmacology.
+       G11  PrimeKG: Tramadol -[synergistic interaction]-> Lorazepam (kg.csv row 1333746, kg.csv
+       row 1697375)
+
+[C5] Possible tramadol-induced nausea treated with ondansetron
+     LOW severity, prescribing cascade
+     Drugs: tramadol, ondansetron
+     Findings: Tramadol started 2026-10-05; Mild, mostly morning nausea began 2026-10-08;
+     Ondansetron 8 mg every 8 hours as needed started for nausea on 2026-10-12
+     Pathway: Nausea began three days after tramadol was started; ondansetron was added four
+     days later for the symptom. This may have added a QT-prolonging drug for a tramadol adverse
+     effect; the resulting cardiac risk is assessed in C1.
+     Why this severity: The nausea itself was mild, and the timing suggests but does not
+     establish a cascade. The separate immediate risk from QT prolongation is captured in C1.
+     Evidence (supported): G43 directly identifies nausea as a tramadol adverse effect. The
+     record supplies the sequence and the reason ondansetron was prescribed; it does not prove
+     that tramadol caused the nausea.
+       G43  PrimeKG: Tramadol -[side effect]-> Nausea (kg.csv row 3388942)
+
+RECOMMENDATIONS
+
+[C1] DISCONTINUE, urgent
+     Stop clarithromycin 500 mg twice daily and hold ondansetron 8 mg as needed today; at age
+     72, QTc 502 ms (usual adult male upper limit about 450 ms) and potassium 3.4 mmol/L (usual
+     adult range 3.5–5.0 mmol/L) warrant monitored assessment even if no ondansetron was taken.
+     Correct electrolytes and reassess pneumonia coverage today so that any needed antibiotic
+     treatment continues without interruption.
+     Alternatives:
+       - No replacement antibiotic if an adequate effective course has already been completed
+       and the pneumonia is clinically stable.: Clarithromycin started November 12; verify doses
+       actually taken and clinical response before extending treatment. Caution: Do not leave
+       pneumonia undertreated if the patient is unstable, has a complication, or has not
+       received adequate effective therapy.
+       - If antibiotic treatment is still needed, consider a non-QT-prolonging regimen, such as
+       amoxicillin 1 g orally every 8 hours for stable, uncomplicated community-acquired
+       pneumonia when typical-pathogen coverage alone is appropriate.: Amoxicillin does not
+       prolong QT or inhibit CYP3A4, has no clinically important interaction with the listed
+       medicines, and generally needs no dose adjustment at the current estimated kidney
+       function if stable. Caution: Confirm allergy history, disease severity, and likely
+       pathogen; amoxicillin alone does not cover atypical pathogens. Reassess dosing if kidney
+       function worsens.
+     Monitoring: Repeat the ECG promptly today and use telemetry while QTc remains markedly
+     prolonged or arrhythmic symptoms are present.; Check magnesium and repeat potassium and
+     creatinine today; recheck electrolytes and QTc after correction and withdrawal of QT-
+     prolonging drugs.; Assess oxygenation and pneumonia stability today before deciding whether
+     further antibiotic coverage is needed.
+     Basis: both (G4)
+
+[C2] DISCONTINUE, urgent
+     Hold simvastatin 40 mg nightly now and stop clarithromycin through C1; new myalgia with CK
+     2400 U/L (assumed adult male range 40–200 U/L) warrants same-day evaluation for
+     rhabdomyolysis and evolving kidney injury. Creatinine 1.2 mg/dL corresponds to an estimated
+     eGFR of about 64 mL/min/1.73 m² if stable, but a single value does not exclude acute kidney
+     injury.
+     Alternatives:
+       - After symptoms and CK resolve and kidney function is stable, consider rosuvastatin 5 mg
+       daily if cardiovascular risk justifies a statin rechallenge.: This low starting dose
+       avoids simvastatin's dependence on CYP3A4 and has no clinically important interaction
+       with the remaining listed medicines after clarithromycin is stopped. Caution: Do not
+       start during active muscle injury. Muscle toxicity can recur; weigh the severity of this
+       episode and the strength of the prevention indication before rechallenge.
+     Monitoring: Repeat CK, creatinine, and electrolytes today; check urinalysis and urine
+     output, and assess volume status and the need for IV fluids.; Trend CK, renal function, and
+     electrolytes within 24 hours or sooner if worsening, then until CK is clearly falling and
+     renal function is stable.
+     Basis: both (G1, G37, G70)
+
+[C3] DISCONTINUE, urgent
+     Stop tramadol 50 mg every 6 hours as needed and assess for serotonin toxicity today; if
+     toxicity remains suspected, temporarily hold sertraline 100 mg daily as well and reassess
+     resumption after symptoms resolve. Stopping clarithromycin under C1 also removes a possible
+     contributor to increased tramadol exposure.
+     Alternatives:
+       - If an analgesic is still needed, consider a short trial of acetaminophen 500–1,000 mg
+       orally every 8 hours as needed, maximum 3,000 mg/day from all sources.: It does not add
+       serotonergic effects, QT prolongation, or respiratory depression to the listed regimen
+       and generally needs no adjustment at the current estimated kidney function if stable.
+       Caution: Benefit for low back pain may be limited; review liver disease, alcohol intake,
+       and use of combination products before selecting a dose.
+     Monitoring: Check temperature, heart rate, blood pressure, mental status, clonus,
+     hyperreflexia, and rigidity now; reassess serially today if symptoms persist or progress.;
+     Confirm recent tramadol doses and whether use was daily; monitor for withdrawal if use was
+     regular and reassess pain and function within days.
+     Basis: both (G12, G90, G10, G81, G27, G32, G44)
+
+[C4] MONITOR, urgent
+     Use the tramadol stop in C3 to resolve the opioid–benzodiazepine overlap, and assess
+     ventilation and alertness today given age 72 and active pneumonia. Do not routinely stop
+     lorazepam 1 mg nightly abruptly after years of use; once the acute illness stabilizes,
+     review whether it is still needed and consider a gradual taper if appropriate.
+     Monitoring: Check respiratory rate, oxygen saturation, and level of alertness today; repeat
+     assessments if doses recently overlapped or respiratory status worsens.; Review falls,
+     daytime sedation, and insomnia control at follow-up.
+     Basis: both (G11)
+
+[C5] REVIEW INDICATION, soon
+     Keep ondansetron 8 mg every 8 hours as needed off the regimen after the acute hold in C1
+     unless an ongoing indication is established. Reassess nausea after tramadol is removed
+     under C3 rather than adding another antiemetic for a possible prescribing cascade.
+     Monitoring: Review nausea, oral intake, and hydration over the next 48–72 hours;
+     investigate other causes if nausea persists or worsens despite tramadol withdrawal.
+     Basis: both (G43)
+
+OVERALL PLAN
+Arrange same-day monitored assessment for QTc 502 ms, possible rhabdomyolysis, and possible
+serotonin toxicity. Stop clarithromycin and hold ondansetron and simvastatin today; correct
+electrolytes, check for evolving kidney injury, and confirm whether pneumonia needs replacement
+coverage. Stop tramadol once to address C3 and C4 and test the suspected cascade in C5; within
+days, reassess nausea and pain, then revisit lipid therapy after muscle recovery and lorazepam
+after acute stabilization. The retrieved graph facts identify associations but do not establish
+mechanism or severity; the management details and alternative choices rely on general clinical
+pharmacology, as no FDA label passages were retrieved and low back pain did not map to the
+graph.
+
+QUESTIONS FOR THE CLINICIAN
+- When were the last doses of tramadol, ondansetron, clarithromycin, simvastatin, and lorazepam?
+How often has tramadol actually been used, and are there any additional QT-prolonging,
+serotonergic, or sedating drugs or substances?
+- Are there palpitations, presyncope or syncope, or prior QTc measurements? What are the repeat
+ECG, potassium, and magnesium results?
+- Are there clonus, hyperreflexia, rigidity, fever, altered alertness, or impaired ventilation
+on today's exam?
+- What is the baseline creatinine, and are there dark urine, reduced urine output, weakness, or
+worsening CK or renal function?
+- How many effective antibiotic doses were taken, and is the pneumonia clinically stable? Do
+allergy history, microbiology, imaging, or severity findings change the coverage still needed?
+- Is lipid therapy for primary or secondary prevention? Are ongoing analgesia, an antiemetic, or
+nightly lorazepam still needed, and what is the plan for resuming sertraline if it is held?
+
+CHECKED AND NOT CONSIDERED CONFLICTS
+- Sertraline for depression, simvastatin for hyperlipidemia, and clarithromycin for suspected
+bacterial pneumonia are treatment indications, not conflicts by themselves. G16 supports the
+bacterial-pneumonia indication through a hierarchy match; the pneumonia etiology is not
+confirmed. Lorazepam's off-label use for insomnia (G14) is not itself a contraindication; its
+safety risk with tramadol is addressed in C4.
+- The hyperlipidemia contraindication for tramadol in G15 was not treated as clinically
+actionable: hyperlipidemia alone is not a recognized tramadol contraindication in general
+clinical pharmacology, and no label text was available to verify the graph entry.
+- The anxiety-disorder contraindication links in G17, G18, G25, and G26 do not establish
+contraindications in this patient's insomnia or depression; they are indirect hierarchy matches.
+- The clarithromycin–lorazepam interaction and shared CYP3A4 entries (G2, G71) do not establish
+clinically important lorazepam accumulation. From general pharmacology, lorazepam is cleared
+primarily by glucuronidation rather than CYP3A4.
+- Clarithromycin can cause nausea (G39), but it was started more than a month after this
+patient's nausea began and does not explain its onset.
+
+EVIDENCE GAPS AND COVERAGE
+- This run retrieved graph facts only. All six medications had indexed label text and graph
+data, but no FDA label passages were retrieved to verify contraindications, warnings, or dosing
+guidance. The graph interaction entries do not specify mechanism or severity.
+- Low back pain did not map to PrimeKG, so indication-specific graph evidence for tramadol could
+not be checked. All 93 retrieved items fit the evidence budget.
+- Recent tramadol and ondansetron doses, baseline QTc and creatinine, repeat CK and creatinine,
+serum magnesium, urine findings, respiratory measurements, and a focused neuromuscular exam were
+unavailable. These gaps limit attribution and assessment of complications.
+Medications:
+- Sertraline: label text indexed; graph: contraindication 10, drug drug 14, drug effect 188,
+drug protein 16, indication 7, off label use 3
+- Simvastatin: label text indexed; graph: contraindication 25, drug drug 16, drug effect 64,
+drug protein 20, indication 12
+- Lorazepam: label text indexed; graph: contraindication 23, drug drug 16, drug effect 64, drug
+protein 18, indication 8, off label use 7
+- Tramadol: label text indexed; graph: contraindication 25, drug drug 18, drug effect 203, drug
+protein 26, indication 3, off label use 3
+- Ondansetron: label text indexed; graph: contraindication 8, drug drug 14, drug effect 54, drug
+protein 12, off label use 1
+- Clarithromycin: label text indexed; graph: contraindication 26, drug drug 12, drug effect 88,
+drug protein 8, indication 9, off label use 7
+Patient terms not mapped to PrimeKG (no graph lookup; label text was still searched by their
+wording): Low back pain (condition)
+Evidence budget: 93 items (2775 tokens) fit; 0 lower-ranked items were left out.
+
+CITATION CHECK
+26 of 26 citations point to evidence the model was given.
+
+EVIDENCE GIVEN TO THE MODEL
+  G1  PrimeKG lists a drug-drug interaction (synergistic interaction) between Clarithromycin and
+  Simvastatin.
+  G2  PrimeKG lists a drug-drug interaction (synergistic interaction) between Lorazepam and
+  Clarithromycin.
+  G3  PrimeKG lists a drug-drug interaction (synergistic interaction) between Lorazepam and
+  Sertraline.
+  G4  PrimeKG lists a drug-drug interaction (synergistic interaction) between Ondansetron and
+  Clarithromycin.
+  G5  PrimeKG lists a drug-drug interaction (synergistic interaction) between Ondansetron and
+  Lorazepam.
+  G6  PrimeKG lists a drug-drug interaction (synergistic interaction) between Ondansetron and
+  Sertraline.
+  G7  PrimeKG lists a drug-drug interaction (synergistic interaction) between Ondansetron and
+  Simvastatin.
+  G8  PrimeKG lists a drug-drug interaction (synergistic interaction) between Ondansetron and
+  Tramadol.
+  G9  PrimeKG lists a drug-drug interaction (synergistic interaction) between Sertraline and
+  Simvastatin.
+  G10  PrimeKG lists a drug-drug interaction (synergistic interaction) between Tramadol and
+  Clarithromycin.
+  G11  PrimeKG lists a drug-drug interaction (synergistic interaction) between Tramadol and
+  Lorazepam.
+  G12  PrimeKG lists a drug-drug interaction (synergistic interaction) between Tramadol and
+  Sertraline.
+  G13  PrimeKG lists a drug-drug interaction (synergistic interaction) between Tramadol and
+  Simvastatin.
+  G15  PrimeKG lists Tramadol as contraindicated in hyperlipidemia, which matches the patient's
+  condition "Hyperlipidemia".
+  G27  PrimeKG lists Agitation as a side effect of Clarithromycin, which matches the patient's
+  symptom "Agitation".
+  G28  PrimeKG lists Agitation as a side effect of Lorazepam, which matches the patient's
+  symptom "Agitation".
+  G29  PrimeKG lists Agitation as a side effect of Ondansetron, which matches the patient's
+  symptom "Agitation".
+  G30  PrimeKG lists Agitation as a side effect of Sertraline, which matches the patient's
+  symptom "Agitation".
+  G31  PrimeKG lists Agitation as a side effect of Tramadol, which matches the patient's symptom
+  "Agitation".
+  G32  PrimeKG lists Hyperhidrosis as a side effect of Clarithromycin, which matches the
+  patient's symptom "Hyperhidrosis".
+  G33  PrimeKG lists Hyperhidrosis as a side effect of Sertraline, which matches the patient's
+  symptom "Hyperhidrosis".
+  G34  PrimeKG lists Hyperhidrosis as a side effect of Tramadol, which matches the patient's
+  symptom "Hyperhidrosis".
+  G35  PrimeKG lists Myalgia as a side effect of Clarithromycin, which matches the patient's
+  symptom "Myalgia".
+  G36  PrimeKG lists Myalgia as a side effect of Sertraline, which matches the patient's symptom
+  "Myalgia".
+  G37  PrimeKG lists Myalgia as a side effect of Simvastatin, which matches the patient's
+  symptom "Myalgia".
+  G38  PrimeKG lists Myalgia as a side effect of Tramadol, which matches the patient's symptom
+  "Myalgia".
+  G39  PrimeKG lists Nausea as a side effect of Clarithromycin, which matches the patient's
+  symptom "Nausea".
+  G40  PrimeKG lists Nausea as a side effect of Lorazepam, which matches the patient's symptom
+  "Nausea".
+  G41  PrimeKG lists Nausea as a side effect of Sertraline, which matches the patient's symptom
+  "Nausea".
+  G42  PrimeKG lists Nausea as a side effect of Simvastatin, which matches the patient's symptom
+  "Nausea".
+  G43  PrimeKG lists Nausea as a side effect of Tramadol, which matches the patient's symptom
+  "Nausea".
+  G44  PrimeKG lists Tremor as a side effect of Clarithromycin, which matches the patient's
+  symptom "Tremor".
+  G45  PrimeKG lists Tremor as a side effect of Lorazepam, which matches the patient's symptom
+  "Tremor".
+  G46  PrimeKG lists Tremor as a side effect of Ondansetron, which matches the patient's symptom
+  "Tremor".
+  G47  PrimeKG lists Tremor as a side effect of Sertraline, which matches the patient's symptom
+  "Tremor".
+  G48  PrimeKG lists Tremor as a side effect of Simvastatin, which matches the patient's symptom
+  "Tremor".
+  G49  PrimeKG lists Tremor as a side effect of Tramadol, which matches the patient's symptom
+  "Tremor".
+  G17  PrimeKG lists Lorazepam as contraindicated in anxiety disorder; anxiety disorder is one
+  hierarchy step from insomnia (disease), which the patient's condition "Insomnia" maps to.
+  G18  PrimeKG lists Lorazepam as contraindicated in anxiety disorder; anxiety disorder is one
+  hierarchy step from major depressive disorder, which the patient's condition "Major depressive
+  disorder" maps to.
+  G25  PrimeKG lists Tramadol as contraindicated in anxiety disorder; anxiety disorder is one
+  hierarchy step from insomnia (disease), which the patient's condition "Insomnia" maps to.
+  G26  PrimeKG lists Tramadol as contraindicated in anxiety disorder; anxiety disorder is one
+  hierarchy step from major depressive disorder, which the patient's condition "Major depressive
+  disorder" maps to.
+  G50  PrimeKG lists Pain as a side effect of Lorazepam; Pain is one hierarchy step from
+  Myalgia, which the patient's symptom "Myalgia" maps to.
+  G51  PrimeKG lists Pain as a side effect of Ondansetron; Pain is one hierarchy step from
+  Myalgia, which the patient's symptom "Myalgia" maps to.
+  G52  PrimeKG lists ABCB1 for both Clarithromycin (transporter) and Simvastatin (transporter).
+  G53  PrimeKG lists ABCB1 for both Sertraline (transporter) and Clarithromycin (transporter).
+  G54  PrimeKG lists ABCB1 for both Sertraline (transporter) and Simvastatin (transporter).
+  G55  PrimeKG lists ABCB11 for both Clarithromycin (transporter) and Simvastatin (transporter).
+  G56  PrimeKG lists CYP2B6 for both Sertraline (enzyme) and Simvastatin (enzyme).
+  G57  PrimeKG lists CYP2B6 for both Tramadol (enzyme) and Sertraline (enzyme).
+  G58  PrimeKG lists CYP2B6 for both Tramadol (enzyme) and Simvastatin (enzyme).
+  G59  PrimeKG lists CYP2C19 for both Sertraline (enzyme) and Simvastatin (enzyme).
+  G60  PrimeKG lists CYP2C9 for both Ondansetron (enzyme) and Sertraline (enzyme).
+  G61  PrimeKG lists CYP2C9 for both Ondansetron (enzyme) and Simvastatin (enzyme).
+  G62  PrimeKG lists CYP2C9 for both Sertraline (enzyme) and Simvastatin (enzyme).
+  G63  PrimeKG lists CYP2D6 for both Ondansetron (enzyme) and Sertraline (enzyme).
+  G64  PrimeKG lists CYP2D6 for both Ondansetron (enzyme) and Simvastatin (enzyme).
+  G65  PrimeKG lists CYP2D6 for both Ondansetron (enzyme) and Tramadol (enzyme).
+  G66  PrimeKG lists CYP2D6 for both Sertraline (enzyme) and Simvastatin (enzyme).
+  G67  PrimeKG lists CYP2D6 for both Tramadol (enzyme) and Sertraline (enzyme).
+  G68  PrimeKG lists CYP2D6 for both Tramadol (enzyme) and Simvastatin (enzyme).
+  G69  PrimeKG lists CYP2E1 for both Ondansetron (enzyme) and Sertraline (enzyme).
+  G70  PrimeKG lists CYP3A4 for both Clarithromycin (enzyme) and Simvastatin (enzyme).
+  G71  PrimeKG lists CYP3A4 for both Lorazepam (enzyme) and Clarithromycin (enzyme).
+  G72  PrimeKG lists CYP3A4 for both Lorazepam (enzyme) and Sertraline (enzyme).
+  G73  PrimeKG lists CYP3A4 for both Lorazepam (enzyme) and Simvastatin (enzyme).
+  G74  PrimeKG lists CYP3A4 for both Ondansetron (enzyme) and Clarithromycin (enzyme).
+  G75  PrimeKG lists CYP3A4 for both Ondansetron (enzyme) and Lorazepam (enzyme).
+  G76  PrimeKG lists CYP3A4 for both Ondansetron (enzyme) and Sertraline (enzyme).
+  G77  PrimeKG lists CYP3A4 for both Ondansetron (enzyme) and Simvastatin (enzyme).
+  G78  PrimeKG lists CYP3A4 for both Ondansetron (enzyme) and Tramadol (enzyme).
+  G79  PrimeKG lists CYP3A4 for both Sertraline (enzyme) and Clarithromycin (enzyme).
+  G80  PrimeKG lists CYP3A4 for both Sertraline (enzyme) and Simvastatin (enzyme).
+  G81  PrimeKG lists CYP3A4 for both Tramadol (enzyme) and Clarithromycin (enzyme).
+  G82  PrimeKG lists CYP3A4 for both Tramadol (enzyme) and Lorazepam (enzyme).
+  G83  PrimeKG lists CYP3A4 for both Tramadol (enzyme) and Sertraline (enzyme).
+  G84  PrimeKG lists CYP3A4 for both Tramadol (enzyme) and Simvastatin (enzyme).
+  G85  PrimeKG lists CYP3A5 for both Clarithromycin (enzyme) and Simvastatin (enzyme).
+  G86  PrimeKG lists CYP3A5 for both Ondansetron (enzyme) and Clarithromycin (enzyme).
+  G87  PrimeKG lists CYP3A5 for both Ondansetron (enzyme) and Simvastatin (enzyme).
+  G88  PrimeKG lists OPRM1 for both Ondansetron (target) and Tramadol (target).
+  G89  PrimeKG lists SLC6A2 for both Tramadol (target) and Sertraline (target).
+  G90  PrimeKG lists SLC6A4 for both Tramadol (target) and Sertraline (target).
+  G91  PrimeKG lists SLCO1B1 for both Clarithromycin (target, transporter) and Simvastatin
+  (transporter).
+  G92  PrimeKG lists SLCO1B3 for both Clarithromycin (target, transporter) and Simvastatin
+  (transporter).
+  G93  PrimeKG lists UGT1A1 for both Tramadol (enzyme) and Simvastatin (enzyme).
+  G14  PrimeKG lists Lorazepam as used off-label for insomnia (disease), which matches the
+  patient's condition "Insomnia".
+  G16  PrimeKG lists Clarithromycin as indicated for bacterial pneumonia; bacterial pneumonia is
+  one hierarchy step from pneumonia, which the patient's condition "Pneumonia" maps to.
+  G19  PrimeKG lists Lorazepam as indicated for anxiety disorder; anxiety disorder is one
+  hierarchy step from insomnia (disease), which the patient's condition "Insomnia" maps to.
+  G20  PrimeKG lists Lorazepam as indicated for anxiety disorder; anxiety disorder is one
+  hierarchy step from major depressive disorder, which the patient's condition "Major depressive
+  disorder" maps to.
+  G21  PrimeKG lists Sertraline as indicated for anxiety disorder; anxiety disorder is one
+  hierarchy step from insomnia (disease), which the patient's condition "Insomnia" maps to.
+  G22  PrimeKG lists Sertraline as indicated for anxiety disorder; anxiety disorder is one
+  hierarchy step from major depressive disorder, which the patient's condition "Major depressive
+  disorder" maps to.
+  G23  PrimeKG lists Sertraline as used off-label for endogenous depression; endogenous
+  depression is one hierarchy step from major depressive disorder, which the patient's condition
+  "Major depressive disorder" maps to.
+  G24  PrimeKG lists Simvastatin as indicated for hypertriglyceridemia (disease);
+  hypertriglyceridemia (disease) is one hierarchy step from hyperlipidemia, which the patient's
+  condition "Hyperlipidemia" maps to.
+
+================================================================================================
+Research prototype output about a fictional patient, for review by a clinician. It is not
+medical advice. Retrieved evidence is a set of candidates, not a verdict, and the model can be
+wrong.
+================================================================================================

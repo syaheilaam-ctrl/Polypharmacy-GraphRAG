@@ -1,0 +1,433 @@
+================================================================================================
+MEDICATION CONFLICT REPORT
+Research prototype output about a fictional patient, for review by a clinician. It is not
+medical advice. Retrieved evidence is a set of candidates, not a verdict, and the model can be
+wrong.
+================================================================================================
+Patient     DP002, 77 years, male
+Generated   2026-12-04T21:15:55+00:00
+Model       gpt-6.2-sol (OpenAI API, via LangChain)
+Evidence    graph_only arm: 62 items, 2046 of 3000 tokens, Neo4j dataset 'dummy'
+
+SUMMARY
+Potassium 6.3 mmol/L with new weakness and palpitations warrants immediate clinical assessment
+for arrhythmia; the combination of lisinopril, spironolactone, and potassium chloride is the
+main medication concern, with recently added naproxen a likely contributor to worsening renal
+function and potassium retention. The renal decline also makes continued metformin 1000 mg twice
+daily unsafe at the reported eGFR of 28 mL/min/1.73 m², although the record does not establish
+lactic acidosis.
+
+MEDICATIONS
+- Lisinopril 20 mg oral once daily, since 2015-02-01, for hypertension and heart failure
+- Spironolactone 25 mg oral once daily, since 2019-08-14, for heart failure
+- Potassium chloride 20 mEq oral once daily, since 2018-03-01, for low potassium while on a
+former thiazide diuretic
+- Metformin 1000 mg oral twice daily, since 2012-06-01, for type 2 diabetes mellitus
+- Naproxen 500 mg oral twice daily, since 2026-10-25, for gout flare
+- Atorvastatin 40 mg oral once daily, since 2016-01-15, for high cholesterol
+
+POTENTIAL CONFLICTS (6)
+
+[C1] Lisinopril, spironolactone, and potassium chloride: symptomatic hyperkalemia
+     HIGH severity, drug drug interaction
+     Drugs: lisinopril, spironolactone, potassium chloride, naproxen
+     Findings: Potassium 6.3 mmol/L on 2026-11-10 (usual adult range 3.5–5.0 mmol/L); Leg
+     weakness since 2026-11-08 and intermittent resting palpitations since 2026-11-09; Stage 3
+     CKD by history; current eGFR 28 mL/min/1.73 m²; Potassium chloride 20 mEq/day continued
+     after the former thiazide was stopped; naproxen started 2026-10-25
+     Pathway: Lisinopril reduces aldosterone signaling and spironolactone blocks its action,
+     reducing renal potassium excretion. Potassium chloride adds a potassium load despite the
+     original thiazide no longer being listed. CKD and likely naproxen-associated renal decline
+     further limit potassium excretion, producing hyperkalemia that can explain weakness and
+     palpitations.
+     Why this severity: Potassium 6.3 mmol/L with palpitations and weakness poses an immediate
+     arrhythmia risk. The 2026-11-10 result warrants urgent ECG, repeat potassium, and
+     medication review without delaying assessment while awaiting confirmation.
+     Evidence (partially supported): The graph lists pairwise interactions among these drugs but
+     does not specify potassium retention or severity. The mechanism and interpretation of the
+     measured potassium and symptoms come from general pharmacology.
+       G10  PrimeKG: Potassium chloride -[synergistic interaction]-> Lisinopril (kg.csv row
+       2160201, kg.csv row 2164088)
+       G11  PrimeKG: Potassium chloride -[synergistic interaction]-> Spironolactone (kg.csv row
+       2163970, kg.csv row 2357698)
+       G13  PrimeKG: Spironolactone -[synergistic interaction]-> Lisinopril (kg.csv row 2160049,
+       kg.csv row 2357680)
+       G7  PrimeKG: Naproxen -[synergistic interaction]-> Lisinopril (kg.csv row 472663, kg.csv
+       row 2160213)
+       G8  PrimeKG: Naproxen -[synergistic interaction]-> Potassium chloride (kg.csv row 472685,
+       kg.csv row 2164112)
+       G9  PrimeKG: Naproxen -[synergistic interaction]-> Spironolactone (kg.csv row 472475,
+       kg.csv row 2357709)
+
+[C2] Naproxen plus lisinopril: suspected acute kidney injury on CKD
+     HIGH severity, drug drug interaction
+     Drugs: naproxen, lisinopril
+     Findings: Age 77, stage 3 CKD by history, and heart failure; Naproxen 500 mg twice daily
+     started 2026-10-25; Creatinine 2.2 mg/dL on 2026-11-10 versus 1.5 mg/dL on 2026-08-02
+     (usual adult male range approximately 0.7–1.3 mg/dL); current eGFR 28 mL/min/1.73 m²
+     Pathway: Naproxen reduces prostaglandin-mediated afferent arteriolar dilation, while
+     lisinopril reduces efferent arteriolar tone. In an older patient with CKD and heart
+     failure, the combination can lower glomerular filtration; creatinine rose by 0.7 mg/dL from
+     the last available baseline after naproxen was added.
+     Why this severity: The renal decline is clinically consequential in the setting of
+     concurrent hyperkalemia and requires prompt reassessment of naproxen and repeat renal
+     testing. The August-to-November sampling gap prevents confirmation of the timing required
+     to diagnose or stage acute kidney injury.
+     Evidence (partially supported): G7 lists the naproxen–lisinopril interaction without a
+     mechanism or renal outcome. The hemodynamic mechanism and attribution to recently started
+     naproxen are based on general pharmacology and the timeline.
+       G7  PrimeKG: Naproxen -[synergistic interaction]-> Lisinopril (kg.csv row 472663, kg.csv
+       row 2160213)
+
+[C3] Metformin 2000 mg/day with eGFR below 30
+     HIGH severity, dose or lab concern
+     Drugs: metformin
+     Findings: Metformin 1000 mg twice daily; eGFR 28 mL/min/1.73 m² and creatinine 2.2 mg/dL on
+     2026-11-10; Bicarbonate 19 mmol/L (usual adult range 22–29 mmol/L); Nausea since 2026-11-06
+     Pathway: Worsening renal function reduces metformin clearance, increasing exposure and the
+     risk of lactic acidosis. Nausea and reduced bicarbonate warrant assessment but do not
+     identify the cause.
+     Why this severity: The reported eGFR is below the usual metformin use cutoff of 30
+     mL/min/1.73 m², and possible acute renal deterioration makes prompt withholding and
+     assessment appropriate. Lactate and pH are unavailable, so metformin-associated lactic
+     acidosis is not established.
+     Evidence (not in retrieved evidence): The renal cutoff, accumulation mechanism, and lactic
+     acidosis risk come from general pharmacology and prescribing guidance. The retrieved graph
+     does not establish the renal threshold or diagnose acidosis.
+
+[C4] Naproxen: fluid retention and blood-pressure risk in heart failure
+     MODERATE severity, drug condition
+     Drugs: naproxen
+     Findings: Heart failure and hypertension; Naproxen 500 mg twice daily since 2026-10-25; No
+     contemporaneous blood pressure, weight trend, or congestion assessment
+     Pathway: Naproxen can promote sodium and water retention and blunt blood-pressure control,
+     increasing the risk of congestion or heart failure decompensation.
+     Why this severity: The underlying heart failure makes this a meaningful risk, but the
+     record does not demonstrate congestion or worsening blood pressure. The separate renal and
+     potassium harms are covered in C1 and C2.
+     Evidence (partially supported): G17 flags hypertension, and G25 flags congestive heart
+     failure through a one-step hierarchy match. General pharmacology supports the fluid-
+     retention and blood-pressure concerns; the graph flags do not establish an absolute
+     contraindication in this patient.
+       G17  PrimeKG: Naproxen -[contraindicated in]-> hypertensive disorder (kg.csv row 347336)
+       G25  PrimeKG: Naproxen -[contraindicated in]-> congestive heart failure; congestive heart
+       failure -[parent-child]-> heart failure (kg.csv row 353660, kg.csv row 3322621)
+
+[C5] Atorvastatin: alternative explanation for muscle weakness
+     UNCERTAIN severity, side effect explains symptom
+     Drugs: atorvastatin
+     Findings: New moderate leg weakness since 2026-11-08; Atorvastatin 40 mg daily since 2016
+     with no recorded dose change; Age 77, CKD, and concurrent potassium 6.3 mmol/L
+     Pathway: Atorvastatin can cause muscle symptoms; age and CKD increase susceptibility. The
+     long stable exposure and concurrent hyperkalemia make atorvastatin a less likely primary
+     cause.
+     Why this severity: Statin myopathy remains a differential diagnosis, especially if weakness
+     persists after potassium correction. No CK result is available to assess muscle injury.
+     Evidence (supported): G34 directly lists muscle weakness as an atorvastatin adverse effect.
+     The assessment of susceptibility and the ranking below hyperkalemia are clinical
+     inferences, not graph findings.
+       G34  PrimeKG: Atorvastatin -[side effect]-> Muscle weakness (kg.csv row 3353900)
+
+[C6] Naproxen: possible gastrointestinal intolerance
+     LOW severity, side effect explains symptom
+     Drugs: naproxen
+     Findings: Mild nausea began 2026-11-06, 12 days after naproxen 500 mg twice daily was
+     started
+     Pathway: Naproxen can cause gastrointestinal intolerance; the timing makes it a plausible
+     contributor to nausea, although renal deterioration and metformin-related effects are
+     alternatives.
+     Why this severity: The isolated mild symptom is worth noting but does not account for the
+     urgent electrolyte and renal findings.
+     Evidence (supported): G39 directly lists nausea as a naproxen adverse effect. The timeline
+     supports plausibility but does not establish causation.
+       G39  PrimeKG: Naproxen -[side effect]-> Nausea (kg.csv row 3350780)
+
+RECOMMENDATIONS
+
+[C1] DISCONTINUE, urgent
+     If not already addressed, arrange emergency assessment now for potassium 6.3 mmol/L (usual
+     adult range 3.5–5.0) with weakness and palpitations; do not wait for a repeat outpatient
+     result. Stop potassium chloride 20 mEq daily because its original thiazide-related
+     indication no longer appears to apply, and temporarily hold lisinopril 20 mg daily and
+     spironolactone 25 mg daily during acute assessment; stopping naproxen under C2 also reduces
+     potassium risk.
+     Monitoring: Obtain an immediate ECG, cardiac monitoring, and a repeat nonhemolyzed
+     potassium, creatinine, and bicarbonate; a normal ECG does not exclude dangerous
+     hyperkalemia. Follow serial potassium during acute treatment.; Once potassium and renal
+     function stabilize, reassess the heart-failure indication and prioritize resuming
+     lisinopril if tolerated rather than leaving it off indefinitely. If spironolactone remains
+     indicated, reconsider it only once eGFR is above 30 mL/min/1.73 m² and potassium is below
+     5.0 mmol/L.; Recheck potassium and creatinine within 3–7 days of restarting or changing the
+     dose of either heart-failure drug.
+     Basis: both (G10, G11, G13, G7, G8, G9)
+
+[C2] DISCONTINUE, urgent
+     Stop naproxen 500 mg twice daily today: at age 77 with heart failure and eGFR 28
+     mL/min/1.73 m², its recent addition is a plausible contributor to the creatinine rise from
+     1.5 to 2.2 mg/dL, although the sampling gap prevents confirmation of acute kidney injury.
+     The same stop addresses the naproxen contribution to C1 and removes the suspected cause in
+     C4 and C6.
+     Alternatives:
+       - No replacement if the gout flare has resolved: Avoids further renal, potassium, and
+       heart-failure risk without adding a drug for a resolved flare. Caution: Confirm that
+       joint pain and inflammation have resolved; reassess if they recur.
+       - Intra-articular glucocorticoid if a single accessible joint remains inflamed: Treats a
+       persistent localized flare without the renal hemodynamic effects of an oral NSAID or the
+       colchicine–atorvastatin muscle-toxicity concern in this patient with renal impairment and
+       weakness. Caution: Exclude joint infection before injection and monitor for transient
+       hyperglycemia.
+     Monitoring: Repeat renal chemistry today with C1 and assess volume status and urine output;
+     follow creatinine serially until it stabilizes or improves.; Reassess the affected joint
+     and need for any further flare treatment within days.
+     Basis: both (G7)
+
+[C3] DISCONTINUE, urgent
+     Withhold metformin 1000 mg twice daily today because the reported eGFR of 28 mL/min/1.73 m²
+     is below the usual cutoff of 30 and renal function may be changing. Nausea and bicarbonate
+     19 mmol/L (usual adult range 22–29) warrant assessment for acidosis but do not establish
+     metformin-associated lactic acidosis.
+     Alternatives:
+       - Linagliptin 5 mg once daily after stabilization, if ongoing glucose-lowering therapy is
+       needed: Requires no renal dose adjustment, has a low hypoglycemia risk when used alone,
+       and has no expected clinically important interaction with the listed regimen. Caution:
+       Not a treatment for acute severe hyperglycemia or acidosis; confirm that its modest
+       glucose-lowering effect is sufficient.
+     Monitoring: During today's assessment, check glucose, repeat bicarbonate and renal
+     chemistry, calculate the anion gap, and obtain venous pH and lactate.; Follow glucose while
+     metformin is withheld. If acidosis is excluded or resolved and eGFR stabilizes at 30–44
+     mL/min/1.73 m², reassess whether to resume at no more than 500 mg twice daily rather than
+     the prior dose; do not resume below 30.
+     Basis: general clinical knowledge
+
+[C4] MONITOR, urgent
+     Use the naproxen stop in C2 to address the fluid-retention and blood-pressure risk; no
+     separate medication change is indicated without evidence of congestion or uncontrolled
+     blood pressure. At age 77 with heart failure and eGFR 28 mL/min/1.73 m², assess for both
+     congestion and volume depletion before adjusting heart-failure therapy.
+     Monitoring: Check blood pressure, weight relative to baseline, edema, and dyspnea during
+     today's assessment; reassess within days after the medication holds.
+     Basis: both (G17, G25)
+
+[C5] MONITOR, urgent
+     Do not routinely stop atorvastatin 40 mg daily solely for the new weakness: the dose has
+     been stable for years, and hyperkalemia is the more pressing explanation. Given age 77,
+     CKD, and concurrent renal deterioration, check for muscle injury now and hold atorvastatin
+     if findings suggest myopathy or rhabdomyolysis.
+     Monitoring: Check creatine kinase during today's assessment and ask about muscle pain and
+     dark urine.; Reassess strength after potassium correction; if weakness persists or
+     progresses, review atorvastatin and other causes promptly.
+     Basis: both (G34)
+
+[C6] MONITOR, soon
+     Use the naproxen stop in C2 to assess whether the nausea resolves; no empiric antiemetic is
+     needed for this mild symptom. Do not attribute nausea to naproxen alone while renal
+     deterioration and possible acidosis are being evaluated under C3.
+     Monitoring: Reassess nausea and oral intake within 24–48 hours; evaluate sooner if
+     vomiting, gastrointestinal bleeding, or inability to maintain intake develops.
+     Basis: both (G39)
+
+OVERALL PLAN
+First, verify whether the November 10 potassium result has already been treated; if not, arrange
+emergency ECG, repeat labs, and monitored management now. Stop potassium chloride and naproxen,
+temporarily hold lisinopril and spironolactone, and withhold metformin while renal function and
+acid–base status are assessed. Stopping naproxen once addresses C2, C4, and C6 and helps resolve
+C1; after stabilization, reassess heart-failure therapy to avoid unnecessarily losing its
+benefits, and review glucose control, weakness, and nausea. No label passages were retrieved, so
+renal thresholds and monitoring intervals reflect general clinical knowledge; the cited graph
+interactions do not establish mechanism or severity.
+
+QUESTIONS FOR THE CLINICIAN
+- Has the November 10 potassium of 6.3 mmol/L already been repeated or treated? Was the specimen
+hemolyzed, and are there ECG findings or ongoing symptoms?
+- Is potassium chloride still being taken, is the former thiazide definitely stopped, and are
+there other potassium sources such as salt substitutes or supplements?
+- What is the heart-failure phenotype and most recent ejection fraction, and what are the
+current blood pressure, weight trend, and volume status? Which therapies should be prioritized
+for reintroduction?
+- Are there intervening creatinine measurements, reduced urine output, poor intake, intercurrent
+illness, or other NSAID or nephrotoxin exposure?
+- Has the gout flare resolved? If not, which joints are involved, and has joint infection been
+excluded before considering injection?
+- What are the current glucose readings and recent HbA1c, and is replacement glucose-lowering
+therapy needed while metformin is withheld?
+- Is atorvastatin used for primary or secondary prevention, and are muscle pain, dark urine, or
+persistent weakness present after potassium correction?
+
+CHECKED AND NOT CONSIDERED CONFLICTS
+- Lisinopril for hypertension, spironolactone for heart failure, metformin for type 2 diabetes,
+and naproxen for gout all have a therapeutic rationale (G15, G33, G16, G18). The conflicts arise
+from the current renal function, potassium, and comorbid risk, not from the indications
+themselves.
+- Lisinopril and spironolactone are not therapeutic duplicates. Their additive potassium effect
+is captured in C1.
+- The gout flags for lisinopril and spironolactone (G14, G20), and the hypertension flag for
+potassium chloride (G19), do not establish separate clinical conflicts. The current objection to
+potassium chloride is hyperkalemia and impaired potassium excretion.
+- Type 2 diabetes does not establish diabetic ketoacidosis; hierarchy-only ketoacidosis hits
+(G23, G27, G32) do not apply on this record. Likewise, the hierarchy hit for metformin and
+congestive heart failure (G24) does not establish a conflict in stable heart failure; current
+renal function drives C3.
+- Graph-listed interactions and shared proteins do not establish that naproxen or spironolactone
+raises atorvastatin exposure (G6, G12, G45, G47, G55, G57). No separate interaction is
+supported.
+- Potassium chloride may have been appropriate for prior thiazide-associated hypokalemia. Its
+continuation is part of C1, not a separate current prescribing cascade; there is no clear
+evidence that the new gout diagnosis or its treatment represents a medication-induced cascade.
+
+EVIDENCE GAPS AND COVERAGE
+- All six medications had graph coverage and all patient terms mapped. No label passages were
+retrieved for this graph-only run, so label-specific contraindications, renal thresholds, and
+monitoring recommendations could not be verified from retrieved evidence. No lower-ranked items
+were omitted for budget.
+- No ECG, repeat potassium, or specimen hemolysis information is available to characterize
+rhythm effects or confirm the current potassium.
+- No intervening creatinine values, urine output, or volume assessment are available to
+establish the timing or cause of renal decline. Blood pressure, weight trend, and congestion
+findings are also missing.
+- No lactate, pH, or anion gap is available to characterize the reduced bicarbonate, and no CK
+is available to assess muscle injury.
+Medications:
+- Lisinopril: label text indexed; graph: contraindication 43, drug drug 13, drug effect 125,
+drug protein 4, indication 6, off label use 10
+- Spironolactone: label text indexed; graph: contraindication 19, drug drug 17, drug effect 26,
+drug protein 46, indication 7, off label use 1
+- Potassium chloride: label text indexed; graph: contraindication 100, drug drug 12, drug effect
+22, drug protein 6, indication 2
+- Metformin: label text indexed; graph: contraindication 78, drug drug 17, drug effect 58, drug
+protein 9, indication 2, off label use 2
+- Naproxen: label text indexed; graph: contraindication 54, drug drug 20, drug effect 170, drug
+protein 18, indication 20
+- Atorvastatin: label text indexed; graph: contraindication 17, drug drug 13, drug effect 112,
+drug protein 26, indication 12
+Patient terms not mapped to PrimeKG (no graph lookup; label text was still searched by their
+wording): none
+Evidence budget: 62 items (2046 tokens) fit; 0 lower-ranked items were left out.
+
+CITATION CHECK
+22 of 22 citations point to evidence the model was given. Conflicts with no valid citation: C3.
+
+EVIDENCE GIVEN TO THE MODEL
+  G1  PrimeKG lists a drug-drug interaction (synergistic interaction) between Metformin and
+  Atorvastatin.
+  G2  PrimeKG lists a drug-drug interaction (synergistic interaction) between Metformin and
+  Lisinopril.
+  G3  PrimeKG lists a drug-drug interaction (synergistic interaction) between Metformin and
+  Naproxen.
+  G4  PrimeKG lists a drug-drug interaction (synergistic interaction) between Metformin and
+  Potassium chloride.
+  G5  PrimeKG lists a drug-drug interaction (synergistic interaction) between Metformin and
+  Spironolactone.
+  G6  PrimeKG lists a drug-drug interaction (synergistic interaction) between Naproxen and
+  Atorvastatin.
+  G7  PrimeKG lists a drug-drug interaction (synergistic interaction) between Naproxen and
+  Lisinopril.
+  G8  PrimeKG lists a drug-drug interaction (synergistic interaction) between Naproxen and
+  Potassium chloride.
+  G9  PrimeKG lists a drug-drug interaction (synergistic interaction) between Naproxen and
+  Spironolactone.
+  G10  PrimeKG lists a drug-drug interaction (synergistic interaction) between Potassium
+  chloride and Lisinopril.
+  G11  PrimeKG lists a drug-drug interaction (synergistic interaction) between Potassium
+  chloride and Spironolactone.
+  G12  PrimeKG lists a drug-drug interaction (synergistic interaction) between Spironolactone
+  and Atorvastatin.
+  G13  PrimeKG lists a drug-drug interaction (synergistic interaction) between Spironolactone
+  and Lisinopril.
+  G14  PrimeKG lists Lisinopril as contraindicated in gout, which matches the patient's
+  condition "Gout".
+  G17  PrimeKG lists Naproxen as contraindicated in hypertensive disorder, which matches the
+  patient's condition "Hypertensive disorder".
+  G19  PrimeKG lists Potassium chloride as contraindicated in hypertensive disorder, which
+  matches the patient's condition "Hypertensive disorder".
+  G20  PrimeKG lists Spironolactone as contraindicated in gout, which matches the patient's
+  condition "Gout".
+  G34  PrimeKG lists Muscle weakness as a side effect of Atorvastatin, which matches the
+  patient's symptom "Muscle weakness".
+  G35  PrimeKG lists Muscle weakness as a side effect of Naproxen, which matches the patient's
+  symptom "Muscle weakness".
+  G36  PrimeKG lists Nausea as a side effect of Atorvastatin, which matches the patient's
+  symptom "Nausea".
+  G37  PrimeKG lists Nausea as a side effect of Lisinopril, which matches the patient's symptom
+  "Nausea".
+  G38  PrimeKG lists Nausea as a side effect of Metformin, which matches the patient's symptom
+  "Nausea".
+  G39  PrimeKG lists Nausea as a side effect of Naproxen, which matches the patient's symptom
+  "Nausea".
+  G40  PrimeKG lists Nausea as a side effect of Spironolactone, which matches the patient's
+  symptom "Nausea".
+  G41  PrimeKG lists Palpitations as a side effect of Atorvastatin, which matches the patient's
+  symptom "Palpitations".
+  G42  PrimeKG lists Palpitations as a side effect of Lisinopril, which matches the patient's
+  symptom "Palpitations".
+  G43  PrimeKG lists Palpitations as a side effect of Metformin, which matches the patient's
+  symptom "Palpitations".
+  G44  PrimeKG lists Palpitations as a side effect of Naproxen, which matches the patient's
+  symptom "Palpitations".
+  G22  PrimeKG lists Lisinopril as contraindicated in diabetes mellitus (disease); diabetes
+  mellitus (disease) is one hierarchy step from type 2 diabetes mellitus, which the patient's
+  condition "Type 2 diabetes mellitus" maps to.
+  G23  PrimeKG lists Lisinopril as contraindicated in diabetic ketoacidosis; diabetic
+  ketoacidosis is one hierarchy step from type 2 diabetes mellitus, which the patient's
+  condition "Type 2 diabetes mellitus" maps to.
+  G24  PrimeKG lists Metformin as contraindicated in congestive heart failure; congestive heart
+  failure is one hierarchy step from heart failure, which the patient's condition "Heart
+  failure" maps to.
+  G25  PrimeKG lists Naproxen as contraindicated in congestive heart failure; congestive heart
+  failure is one hierarchy step from heart failure, which the patient's condition "Heart
+  failure" maps to.
+  G26  PrimeKG lists Naproxen as contraindicated in diabetes mellitus (disease); diabetes
+  mellitus (disease) is one hierarchy step from type 2 diabetes mellitus, which the patient's
+  condition "Type 2 diabetes mellitus" maps to.
+  G27  PrimeKG lists Naproxen as contraindicated in diabetic ketoacidosis; diabetic ketoacidosis
+  is one hierarchy step from type 2 diabetes mellitus, which the patient's condition "Type 2
+  diabetes mellitus" maps to.
+  G28  PrimeKG lists Naproxen as contraindicated in heart disease; heart disease is one
+  hierarchy step from heart failure, which the patient's condition "Heart failure" maps to.
+  G29  PrimeKG lists Potassium chloride as contraindicated in congestive heart failure;
+  congestive heart failure is one hierarchy step from heart failure, which the patient's
+  condition "Heart failure" maps to.
+  G30  PrimeKG lists Potassium chloride as contraindicated in heart disease; heart disease is
+  one hierarchy step from heart failure, which the patient's condition "Heart failure" maps to.
+  G31  PrimeKG lists Spironolactone as contraindicated in diabetes mellitus (disease); diabetes
+  mellitus (disease) is one hierarchy step from type 2 diabetes mellitus, which the patient's
+  condition "Type 2 diabetes mellitus" maps to.
+  G32  PrimeKG lists Spironolactone as contraindicated in diabetic ketoacidosis; diabetic
+  ketoacidosis is one hierarchy step from type 2 diabetes mellitus, which the patient's
+  condition "Type 2 diabetes mellitus" maps to.
+  G45  PrimeKG lists ABCB1 for both Naproxen (transporter) and Atorvastatin (transporter).
+  G46  PrimeKG lists ABCB1 for both Naproxen (transporter) and Spironolactone (transporter).
+  G47  PrimeKG lists ABCB1 for both Spironolactone (transporter) and Atorvastatin (transporter).
+  G48  PrimeKG lists ABCB11 for both Naproxen (transporter) and Atorvastatin (transporter).
+  G49  PrimeKG lists ABCB11 for both Naproxen (transporter) and Spironolactone (transporter).
+  G50  PrimeKG lists ABCB11 for both Spironolactone (transporter) and Atorvastatin
+  (transporter).
+  G51  PrimeKG lists ABCC2 for both Spironolactone (transporter) and Atorvastatin (transporter).
+  G52  PrimeKG lists ALB for both Naproxen (carrier) and Atorvastatin (carrier).
+  G53  PrimeKG lists ALB for both Naproxen (carrier) and Spironolactone (carrier).
+  G54  PrimeKG lists ALB for both Spironolactone (carrier) and Atorvastatin (carrier).
+  G55  PrimeKG lists CYP2C8 for both Naproxen (enzyme) and Atorvastatin (enzyme).
+  G56  PrimeKG lists CYP2C8 for both Naproxen (enzyme) and Spironolactone (enzyme).
+  G57  PrimeKG lists CYP2C8 for both Spironolactone (enzyme) and Atorvastatin (enzyme).
+  G58  PrimeKG lists CYP2C9 for both Naproxen (enzyme) and Atorvastatin (enzyme).
+  G59  PrimeKG lists SLCO1A2 for both Naproxen (transporter) and Atorvastatin (transporter).
+  G60  PrimeKG lists SLCO1A2 for both Naproxen (transporter) and Spironolactone (transporter).
+  G61  PrimeKG lists SLCO1A2 for both Spironolactone (transporter) and Atorvastatin
+  (transporter).
+  G62  PrimeKG lists UGT1A3 for both Naproxen (enzyme) and Atorvastatin (enzyme).
+  G15  PrimeKG lists Lisinopril as indicated for hypertensive disorder, which matches the
+  patient's condition "Hypertensive disorder".
+  G16  PrimeKG lists Metformin as indicated for type 2 diabetes mellitus, which matches the
+  patient's condition "Type 2 diabetes mellitus".
+  G18  PrimeKG lists Naproxen as indicated for gout, which matches the patient's condition
+  "Gout".
+  G21  PrimeKG lists Spironolactone as indicated for hypertensive disorder, which matches the
+  patient's condition "Hypertensive disorder".
+  G33  PrimeKG lists Spironolactone as indicated for congestive heart failure; congestive heart
+  failure is one hierarchy step from heart failure, which the patient's condition "Heart
+  failure" maps to.
+
+================================================================================================
+Research prototype output about a fictional patient, for review by a clinician. It is not
+medical advice. Retrieved evidence is a set of candidates, not a verdict, and the model can be
+wrong.
+================================================================================================

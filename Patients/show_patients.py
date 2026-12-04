@@ -1,13 +1,10 @@
-"""Read fictional patient files and display each patient's information.
+# Group: Syaheila Abd Majid, Sayan Pramanik, Muchen Qi, Kamya Kanara.
+# Pipeline role: Displays fictional cases and saved ID joins for inspecting mapping inputs/results.
+# Output: Prints patient, medication, lab, and mapping tables; writes no result files.
+"""Our fictional patient viewer and saved mapping joins.
 
-Usage:
-    python show_patients.py                  # show every patient in data/
-    python show_patients.py data/patient_002.json
-    python show_patients.py --no-mapping     # skip the PrimeKG/label mapping lookup
-
-Standard library only. The drug-mapping lookup reads
-DataMapping/output/drugs.csv and relationships_mapped.csv when present.
-All patients are fictional; this is a research prototype, not clinical advice.
+We read Patients/data and the shared DataMapping/output tables. The viewer uses
+only the standard library and prints results without changing the input cases.
 """
 from __future__ import annotations
 

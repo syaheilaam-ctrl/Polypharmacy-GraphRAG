@@ -1,13 +1,55 @@
-"""
-Patient-scoped PrimeKG evidence from Neo4j: the graph-only retrieval arm.
+# Group: Syaheila Abd Majid, Sayan Pramanik, Muchen Qi, Kamya Kanara.
+# Pipeline role: Expands PrimeKG around mapped patients in Neo4j; the graph-only retrieval arm.
+# Output: GraphRetrieval/output/graph_all_patients.json (cited graph facts with kg.csv provenance).
+"""Patient-scoped PrimeKG evidence from Neo4j: the graph-only retrieval arm.
 
+The graph from DataMapping.neo4j_loader holds only the 3 sample PrimeKG edges,
+too few to query. `expand` adds the PrimeKG relationships around the patients'
+mapped entities from the full kg.csv. `patient` runs fixed Cypher templates for
+each patient and writes evidence records with citation handles (G1, G2, ...) and
+kg.csv row provenance.
 
-Run from the repository root after python -m DataMapping.neo4j_loader:
+What `expand` imports (rows whose left side is a patient entity; no label API
+lookups):
+  - side effects, indications, contraindications, off-label uses and protein
+    links of every patient drug
+  - interactions between two patient drugs
+  - phenotype and disease hierarchy edges next to patient symptoms and conditions
+  - disease features (disease_phenotype_positive) that link those diseases to the
+    side effects and symptoms above, for the cascade and alternative-explanation
+    templates
+New nodes get the same identity (source + type + ID) and keys as the graph
+loader's, so they join the existing Drug nodes, their labels and their chunks.
 
-    #python -m GraphRetrieval.graph_retrieval expand --dry-run
-    #python -m GraphRetrieval.graph_retrieval expand
-    #python -m GraphRetrieval.graph_retrieval patient --output GraphRetrieval/output/graph_all_patients.json
+Query templates (keyed on source + ID, never on a bare ID or a name):
+  drug_interaction     DRUG_DRUG edge between two of the patient's drugs
+  drug_condition       contraindication, indication or off-label edge from a
+                       patient drug to a patient condition, exact or one
+                       DISEASE_DISEASE hop away
+  side_effect          DRUG_EFFECT edge from a patient drug to a patient symptom
+                       (or phenotype-type condition), exact or one
+                       PHENOTYPE_PHENOTYPE hop away
+  prescribing_cascade  side effects of patient drug A are features of a patient
+                       condition that another patient drug B is used for
+  condition_explains   a patient condition lists a patient symptom as a feature,
+                       an alternative explanation to a side effect
+  shared_protein       two patient drugs act on the same protein
 
+A hierarchy hop is weaker than an exact match: PrimeKG labels those edges
+"parent-child" in both directions, so a hop only means "related". A hop is
+reported only when no exact edge links the same entities. Graph edges are
+evidence candidates, not risk verdicts. PrimeKG side effects come from SIDER,
+which was mined from drug labels, so a side effect in both the graph and a label
+is not two independent confirmations.
+
+Run from the repository root after `python -m DataMapping.neo4j_loader`:
+
+    python -m GraphRetrieval.graph_retrieval expand --dry-run
+    python -m GraphRetrieval.graph_retrieval expand
+    python -m GraphRetrieval.graph_retrieval patient --output GraphRetrieval/output/graph_all_patients.json
+
+Needs DataMapping/requirements.txt (neo4j, python-dotenv) and the full kg.csv
+(--kg, or the PRIMEKG_CSV environment variable).
 """
 from __future__ import annotations
 
@@ -25,39 +67,28 @@ import re
 import sys
 
 if __package__ in (None, ''):
-
+    # Direct execution: make the repository root importable.
     sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
-
 
 from DataMapping.graph.build import key_for, node_label, relationship_type
 
 ROOT = Path(__file__).resolve().parent.parent
 DEFAULT_MAPPING_DIR = ROOT / 'DataMapping' / 'output'
-
 DEFAULT_PATIENTS = DEFAULT_MAPPING_DIR / 'mapped_patients'
-
 DEFAULT_KG = ROOT / 'DatasetMapping_Sayan' / 'primeKGDataset' / 'kg.csv'
-
 KG_COLUMNS = ('relation', 'display_relation', 'x_index', 'x_id', 'x_type', 'x_name', 'x_source',
               'y_index', 'y_id', 'y_type', 'y_name', 'y_source')
-
 DRUG_RELATIONS = frozenset({'drug_effect', 'indication', 'contraindication', 'off-label use',
                             'drug_protein'})
-
 USE_RELATIONS = frozenset({'indication', 'off-label use'})
-
 TEMPLATES = ('drug_interaction', 'drug_condition', 'side_effect', 'prescribing_cascade',
              'condition_explains', 'shared_protein')
-
 USE_WORDS = {'CONTRAINDICATION': 'contraindicated in', 'INDICATION': 'indicated for',
              'OFF_LABEL_USE': 'used off-label for'}
-
 PATIENT_FIELDS = (('medications', 'medication', 'drug_name'), ('symptoms', 'symptom', 'name'),
                   ('conditions', 'condition', 'name'))
-
 NOTE = ('Graph relationships are evidence candidates from PrimeKG, not risk verdicts. '
         'Hierarchy hops are weaker than exact matches.')
-
 logger = logging.getLogger(__name__)
 
 DATASET_NODES = 'MATCH (n:PGRMapping {dataset: $dataset}) RETURN count(n) AS nodes'
@@ -649,7 +680,7 @@ def parse_args(argv=None):
 
 
 def _printable(exc):
-    
+    """Query errors are safe to show with --verbose; connection and auth errors are not."""
     try:
         from neo4j.exceptions import AuthError, ClientError
     except ImportError:
@@ -661,54 +692,37 @@ def main(argv=None):
     args = parse_args(argv)
     logging.basicConfig(level=logging.DEBUG if args.verbose else logging.INFO,
                         format='%(levelname)s %(message)s')
-
-    
+    # Never enable driver debug logs while credentials are in use.
     logging.getLogger('neo4j').setLevel(logging.WARNING)
-
     try:
         if args.command == 'expand':
             if not args.kg.is_file():
                 raise ValueError(f'PrimeKG kg.csv not found at {args.kg}. Pass --kg or set PRIMEKG_CSV.')
-            
             seeds = patient_seeds(args.mapping_dir)
-
             logger.info('Scanning %s twice for edges around %d drugs, %d phenotypes and %d diseases.',
                         args.kg.name, len(seeds['drug']), len(seeds['effect/phenotype']),
                         len(seeds['disease']))
-            
             kept, scanned = select_edges(args.kg, seeds)
-
             nodes, edges = graph_rows(kept)
-
             summary = expansion_summary(nodes, edges, seeds, scanned, args.kg.name, file_sha256(args.kg))
-
             if args.dry_run:
                 print(json.dumps({'dataset': args.dataset, 'dry_run': True, **summary}, indent=2))
                 return 0
-            
             with open_session(args.keys, verbose=args.verbose) as session:
                 result = load_expansion(session, nodes, edges, summary, dataset=args.dataset,
                                         batch_size=args.batch_size)
-            
             print(json.dumps(result, indent=2))
             return 0
-        
         files = [args.input] if args.input.is_file() else sorted(args.input.glob('patient_*.json'))
-
         if not files:
             raise ValueError(f'No patient JSON files in {args.input}')
-        
         if args.output and args.output.resolve() in {path.resolve() for path in files}:
             raise ValueError('Output must not overwrite a patient input')
-        
         with open_session(args.keys, verbose=args.verbose) as session:
-
             retriever = GraphRetriever(session, dataset=args.dataset,
                                        sample_file=sample_file_name(args.mapping_dir))
-            
             result = {'patients': [retriever.retrieve(json.loads(path.read_text(encoding='utf-8')))
                                    for path in files]}
-            
         for output in result['patients']:
             logger.info('%s: %d graph facts %s', output['patient_id'], len(output['evidence']),
                         output['template_counts'])
@@ -716,36 +730,26 @@ def main(argv=None):
             args.output.parent.mkdir(parents=True, exist_ok=True)
             args.output.write_text(json.dumps(result, ensure_ascii=False, indent=2) + '\n',
                                    encoding='utf-8')
-            
             print('Saved ' + str(args.output))
-
         else:
             print(json.dumps(result, ensure_ascii=False, indent=2))
-
         return 0
-    
     except ImportError as exc:
         logger.error('Missing dependency (%s). Install DataMapping/requirements.txt.', exc.name or exc)
         return 2
-    
     except (OSError, ValueError, KeyError, TypeError) as exc:
         logger.error('%s', exc)
         return 2
-    
     except GraphRetrievalError as exc:
         logger.error('%s', exc)
         return 1
-    
     except Exception as exc:
-
-        
+        # Driver messages can include connection details; print the type and status code only.
         code = getattr(exc, 'code', None)
         logger.error('Neo4j request failed (%s%s). Check connectivity, credentials and the '
                      'server version.', type(exc).__name__, f': {code}' if code else '')
-        
         if args.verbose and _printable(exc):
             logger.error('%s', exc)
-        
         return 1
 
 

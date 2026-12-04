@@ -1,0 +1,7692 @@
+{
+  "patient_id": "DP004",
+  "arm": "graph_only",
+  "model": "gpt-6.2-sol",
+  "reasoning_effort": null,
+  "dataset": "dummy",
+  "generated_utc": "2026-12-04T20:09:55+00:00",
+  "budget_tokens": 3000,
+  "graph_share": 0.4,
+  "coverage": "Medications:\n- Sertraline: label text indexed; graph: contraindication 10, drug drug 14, drug effect 188, drug protein 16, indication 7, off label use 3\n- Simvastatin: label text indexed; graph: contraindication 25, drug drug 16, drug effect 64, drug protein 20, indication 12\n- Lorazepam: label text indexed; graph: contraindication 23, drug drug 16, drug effect 64, drug protein 18, indication 8, off label use 7\n- Tramadol: label text indexed; graph: contraindication 25, drug drug 18, drug effect 203, drug protein 26, indication 3, off label use 3\n- Ondansetron: label text indexed; graph: contraindication 8, drug drug 14, drug effect 54, drug protein 12, off label use 1\n- Clarithromycin: label text indexed; graph: contraindication 26, drug drug 12, drug effect 88, drug protein 8, indication 9, off label use 7\nPatient terms not mapped to PrimeKG (no graph lookup; label text was still searched by their wording): Low back pain (condition)\nEvidence budget: 93 items (2775 tokens) fit; 0 lower-ranked items were left out.",
+  "source_file": "C:\\Northeastern\\NLP\\analysis\\Polypharmacy-GraphRAG\\DummyPatientRecord\\patient_DP004.txt",
+  "include_notes": false,
+  "retrieval": {
+    "top_k": 5,
+    "guided_top_k": 3,
+    "links_per_fact": 2,
+    "graph_share": 0.4,
+    "fact_order": "risk facts, hierarchy hops, shared proteins, indications",
+    "mode": "demo_unreviewed",
+    "index_signature": "50cb0fd081779fd1c599717d28f107b839307e88296c589843959339a3e82c10",
+    "graph": {
+      "status": "complete",
+      "kg_file": "kg.csv",
+      "kg_sha256": "0a5a010fcd88dcec572a573d98c26c1c244a11567092b6161d3ded611cfb5c69",
+      "edges": 4112,
+      "nodes": 1217,
+      "loaded_utc": "2026-12-04T19:30:22.711815+00:00"
+    }
+  },
+  "prompt_sha256": {
+    "system": "fc38b87539f314227a86b1d1a2839ea76531e9b8d2f247b164129391e3e9426f",
+    "analysis": "8d5ffbc8ac55c9317fbe3814deb27d2bb135e74ac0563d1694062e6023e4b93e",
+    "recommendation": "4074f22a02dd1db0bbaa4529314a3940ecfe47168693502fca9d1baf33126d80"
+  },
+  "package": {
+    "items": [
+      "G1",
+      "G2",
+      "G3",
+      "G4",
+      "G5",
+      "G6",
+      "G7",
+      "G8",
+      "G9",
+      "G10",
+      "G11",
+      "G12",
+      "G13",
+      "G15",
+      "G27",
+      "G28",
+      "G29",
+      "G30",
+      "G31",
+      "G32",
+      "G33",
+      "G34",
+      "G35",
+      "G36",
+      "G37",
+      "G38",
+      "G39",
+      "G40",
+      "G41",
+      "G42",
+      "G43",
+      "G44",
+      "G45",
+      "G46",
+      "G47",
+      "G48",
+      "G49",
+      "G17",
+      "G18",
+      "G25",
+      "G26",
+      "G50",
+      "G51",
+      "G52",
+      "G53",
+      "G54",
+      "G55",
+      "G56",
+      "G57",
+      "G58",
+      "G59",
+      "G60",
+      "G61",
+      "G62",
+      "G63",
+      "G64",
+      "G65",
+      "G66",
+      "G67",
+      "G68",
+      "G69",
+      "G70",
+      "G71",
+      "G72",
+      "G73",
+      "G74",
+      "G75",
+      "G76",
+      "G77",
+      "G78",
+      "G79",
+      "G80",
+      "G81",
+      "G82",
+      "G83",
+      "G84",
+      "G85",
+      "G86",
+      "G87",
+      "G88",
+      "G89",
+      "G90",
+      "G91",
+      "G92",
+      "G93",
+      "G14",
+      "G16",
+      "G19",
+      "G20",
+      "G21",
+      "G22",
+      "G23",
+      "G24"
+    ],
+    "tokens": 2775,
+    "omitted": 0
+  },
+  "evidence": {
+    "G1": {
+      "id": "G1",
+      "template": "drug_interaction",
+      "match": "exact",
+      "statement": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Clarithromycin and Simvastatin.",
+      "drugs": [
+        {
+          "name": "Clarithromycin",
+          "source": "DrugBank",
+          "id": "DB01211"
+        },
+        {
+          "name": "Simvastatin",
+          "source": "DrugBank",
+          "id": "DB00641"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Clarithromycin"
+        },
+        {
+          "category": "medication",
+          "name": "Simvastatin"
+        }
+      ],
+      "graph_nodes": [],
+      "path": [
+        [
+          "Clarithromycin",
+          "synergistic interaction",
+          "Simvastatin"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 1810597
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 1852980
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Clarithromycin and Simvastatin.",
+      "label_passages": [
+        {
+          "id": "T69",
+          "terms": [
+            "Simvastatin"
+          ]
+        },
+        {
+          "id": "T95",
+          "terms": [
+            "Clarithromycin"
+          ]
+        },
+        {
+          "id": "T96",
+          "terms": [
+            "Simvastatin"
+          ]
+        },
+        {
+          "id": "T132",
+          "terms": [
+            "Simvastatin"
+          ]
+        },
+        {
+          "id": "T163",
+          "terms": [
+            "Simvastatin"
+          ]
+        },
+        {
+          "id": "T261",
+          "terms": [
+            "Simvastatin"
+          ]
+        },
+        {
+          "id": "T265",
+          "terms": [
+            "Simvastatin"
+          ]
+        },
+        {
+          "id": "T282",
+          "terms": [
+            "Clarithromycin"
+          ]
+        },
+        {
+          "id": "T286",
+          "terms": [
+            "Clarithromycin"
+          ]
+        },
+        {
+          "id": "T287",
+          "terms": [
+            "Clarithromycin"
+          ]
+        }
+      ],
+      "tokens": 29
+    },
+    "G2": {
+      "id": "G2",
+      "template": "drug_interaction",
+      "match": "exact",
+      "statement": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Lorazepam and Clarithromycin.",
+      "drugs": [
+        {
+          "name": "Lorazepam",
+          "source": "DrugBank",
+          "id": "DB00186"
+        },
+        {
+          "name": "Clarithromycin",
+          "source": "DrugBank",
+          "id": "DB01211"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Lorazepam"
+        },
+        {
+          "category": "medication",
+          "name": "Clarithromycin"
+        }
+      ],
+      "graph_nodes": [],
+      "path": [
+        [
+          "Lorazepam",
+          "synergistic interaction",
+          "Clarithromycin"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 1697996
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 1810429
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Lorazepam and Clarithromycin.",
+      "label_passages": [
+        {
+          "id": "T247",
+          "terms": [
+            "Lorazepam"
+          ]
+        },
+        {
+          "id": "T250",
+          "terms": [
+            "Lorazepam"
+          ]
+        },
+        {
+          "id": "T269",
+          "terms": [
+            "Lorazepam"
+          ]
+        }
+      ],
+      "tokens": 29
+    },
+    "G3": {
+      "id": "G3",
+      "template": "drug_interaction",
+      "match": "exact",
+      "statement": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Lorazepam and Sertraline.",
+      "drugs": [
+        {
+          "name": "Lorazepam",
+          "source": "DrugBank",
+          "id": "DB00186"
+        },
+        {
+          "name": "Sertraline",
+          "source": "DrugBank",
+          "id": "DB01104"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Lorazepam"
+        },
+        {
+          "category": "medication",
+          "name": "Sertraline"
+        }
+      ],
+      "graph_nodes": [],
+      "path": [
+        [
+          "Lorazepam",
+          "synergistic interaction",
+          "Sertraline"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 981564
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 1697939
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Lorazepam and Sertraline.",
+      "label_passages": [],
+      "tokens": 26
+    },
+    "G4": {
+      "id": "G4",
+      "template": "drug_interaction",
+      "match": "exact",
+      "statement": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Ondansetron and Clarithromycin.",
+      "drugs": [
+        {
+          "name": "Ondansetron",
+          "source": "DrugBank",
+          "id": "DB00904"
+        },
+        {
+          "name": "Clarithromycin",
+          "source": "DrugBank",
+          "id": "DB01211"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Ondansetron"
+        },
+        {
+          "category": "medication",
+          "name": "Clarithromycin"
+        }
+      ],
+      "graph_nodes": [],
+      "path": [
+        [
+          "Ondansetron",
+          "synergistic interaction",
+          "Clarithromycin"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 1475392
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 1810678
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Ondansetron and Clarithromycin.",
+      "label_passages": [],
+      "tokens": 29
+    },
+    "G5": {
+      "id": "G5",
+      "template": "drug_interaction",
+      "match": "exact",
+      "statement": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Ondansetron and Lorazepam.",
+      "drugs": [
+        {
+          "name": "Ondansetron",
+          "source": "DrugBank",
+          "id": "DB00904"
+        },
+        {
+          "name": "Lorazepam",
+          "source": "DrugBank",
+          "id": "DB00186"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Ondansetron"
+        },
+        {
+          "category": "medication",
+          "name": "Lorazepam"
+        }
+      ],
+      "graph_nodes": [],
+      "path": [
+        [
+          "Ondansetron",
+          "synergistic interaction",
+          "Lorazepam"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 1474851
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 1697823
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Ondansetron and Lorazepam.",
+      "label_passages": [],
+      "tokens": 27
+    },
+    "G6": {
+      "id": "G6",
+      "template": "drug_interaction",
+      "match": "exact",
+      "statement": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Ondansetron and Sertraline.",
+      "drugs": [
+        {
+          "name": "Ondansetron",
+          "source": "DrugBank",
+          "id": "DB00904"
+        },
+        {
+          "name": "Sertraline",
+          "source": "DrugBank",
+          "id": "DB01104"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Ondansetron"
+        },
+        {
+          "category": "medication",
+          "name": "Sertraline"
+        }
+      ],
+      "graph_nodes": [],
+      "path": [
+        [
+          "Ondansetron",
+          "synergistic interaction",
+          "Sertraline"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 981915
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 1475333
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Ondansetron and Sertraline.",
+      "label_passages": [],
+      "tokens": 26
+    },
+    "G7": {
+      "id": "G7",
+      "template": "drug_interaction",
+      "match": "exact",
+      "statement": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Ondansetron and Simvastatin.",
+      "drugs": [
+        {
+          "name": "Ondansetron",
+          "source": "DrugBank",
+          "id": "DB00904"
+        },
+        {
+          "name": "Simvastatin",
+          "source": "DrugBank",
+          "id": "DB00641"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Ondansetron"
+        },
+        {
+          "category": "medication",
+          "name": "Simvastatin"
+        }
+      ],
+      "graph_nodes": [],
+      "path": [
+        [
+          "Ondansetron",
+          "synergistic interaction",
+          "Simvastatin"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 1475096
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 1852853
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Ondansetron and Simvastatin.",
+      "label_passages": [],
+      "tokens": 27
+    },
+    "G8": {
+      "id": "G8",
+      "template": "drug_interaction",
+      "match": "exact",
+      "statement": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Ondansetron and Tramadol.",
+      "drugs": [
+        {
+          "name": "Ondansetron",
+          "source": "DrugBank",
+          "id": "DB00904"
+        },
+        {
+          "name": "Tramadol",
+          "source": "DrugBank",
+          "id": "DB00193"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Ondansetron"
+        },
+        {
+          "category": "medication",
+          "name": "Tramadol"
+        }
+      ],
+      "graph_nodes": [],
+      "path": [
+        [
+          "Ondansetron",
+          "synergistic interaction",
+          "Tramadol"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 1334236
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 1474856
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Ondansetron and Tramadol.",
+      "label_passages": [
+        {
+          "id": "T76",
+          "terms": [
+            "Tramadol"
+          ]
+        },
+        {
+          "id": "T100",
+          "terms": [
+            "Tramadol"
+          ]
+        },
+        {
+          "id": "T123",
+          "terms": [
+            "Tramadol"
+          ]
+        },
+        {
+          "id": "T136",
+          "terms": [
+            "Tramadol"
+          ]
+        },
+        {
+          "id": "T150",
+          "terms": [
+            "Tramadol"
+          ]
+        },
+        {
+          "id": "T212",
+          "terms": [
+            "Tramadol"
+          ]
+        }
+      ],
+      "tokens": 26
+    },
+    "G9": {
+      "id": "G9",
+      "template": "drug_interaction",
+      "match": "exact",
+      "statement": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Sertraline and Simvastatin.",
+      "drugs": [
+        {
+          "name": "Sertraline",
+          "source": "DrugBank",
+          "id": "DB01104"
+        },
+        {
+          "name": "Simvastatin",
+          "source": "DrugBank",
+          "id": "DB00641"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Sertraline"
+        },
+        {
+          "category": "medication",
+          "name": "Simvastatin"
+        }
+      ],
+      "graph_nodes": [],
+      "path": [
+        [
+          "Sertraline",
+          "synergistic interaction",
+          "Simvastatin"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 981796
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 1852939
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Sertraline and Simvastatin.",
+      "label_passages": [],
+      "tokens": 26
+    },
+    "G10": {
+      "id": "G10",
+      "template": "drug_interaction",
+      "match": "exact",
+      "statement": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Tramadol and Clarithromycin.",
+      "drugs": [
+        {
+          "name": "Tramadol",
+          "source": "DrugBank",
+          "id": "DB00193"
+        },
+        {
+          "name": "Clarithromycin",
+          "source": "DrugBank",
+          "id": "DB01211"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Tramadol"
+        },
+        {
+          "category": "medication",
+          "name": "Clarithromycin"
+        }
+      ],
+      "graph_nodes": [],
+      "path": [
+        [
+          "Tramadol",
+          "synergistic interaction",
+          "Clarithromycin"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 1334435
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 1810433
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Tramadol and Clarithromycin.",
+      "label_passages": [],
+      "tokens": 28
+    },
+    "G11": {
+      "id": "G11",
+      "template": "drug_interaction",
+      "match": "exact",
+      "statement": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Tramadol and Lorazepam.",
+      "drugs": [
+        {
+          "name": "Tramadol",
+          "source": "DrugBank",
+          "id": "DB00193"
+        },
+        {
+          "name": "Lorazepam",
+          "source": "DrugBank",
+          "id": "DB00186"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Tramadol"
+        },
+        {
+          "category": "medication",
+          "name": "Lorazepam"
+        }
+      ],
+      "graph_nodes": [],
+      "path": [
+        [
+          "Tramadol",
+          "synergistic interaction",
+          "Lorazepam"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 1333746
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 1697375
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Tramadol and Lorazepam.",
+      "label_passages": [],
+      "tokens": 26
+    },
+    "G12": {
+      "id": "G12",
+      "template": "drug_interaction",
+      "match": "exact",
+      "statement": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Tramadol and Sertraline.",
+      "drugs": [
+        {
+          "name": "Tramadol",
+          "source": "DrugBank",
+          "id": "DB00193"
+        },
+        {
+          "name": "Sertraline",
+          "source": "DrugBank",
+          "id": "DB01104"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Tramadol"
+        },
+        {
+          "category": "medication",
+          "name": "Sertraline"
+        }
+      ],
+      "graph_nodes": [],
+      "path": [
+        [
+          "Tramadol",
+          "synergistic interaction",
+          "Sertraline"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 981569
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 1334365
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Tramadol and Sertraline.",
+      "label_passages": [
+        {
+          "id": "T21",
+          "terms": [
+            "Tramadol"
+          ]
+        }
+      ],
+      "tokens": 25
+    },
+    "G13": {
+      "id": "G13",
+      "template": "drug_interaction",
+      "match": "exact",
+      "statement": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Tramadol and Simvastatin.",
+      "drugs": [
+        {
+          "name": "Tramadol",
+          "source": "DrugBank",
+          "id": "DB00193"
+        },
+        {
+          "name": "Simvastatin",
+          "source": "DrugBank",
+          "id": "DB00641"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Tramadol"
+        },
+        {
+          "category": "medication",
+          "name": "Simvastatin"
+        }
+      ],
+      "graph_nodes": [],
+      "path": [
+        [
+          "Tramadol",
+          "synergistic interaction",
+          "Simvastatin"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 1334060
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 1852567
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Tramadol and Simvastatin.",
+      "label_passages": [],
+      "tokens": 26
+    },
+    "G15": {
+      "id": "G15",
+      "template": "drug_condition",
+      "match": "exact",
+      "statement": "PrimeKG lists Tramadol as contraindicated in hyperlipidemia, which matches the patient's condition \"Hyperlipidemia\".",
+      "drugs": [
+        {
+          "name": "Tramadol",
+          "source": "DrugBank",
+          "id": "DB00193"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "condition",
+          "name": "Hyperlipidemia"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "hyperlipidemia",
+          "source": "MONDO_grouped",
+          "id": "21187_11237_11470"
+        }
+      ],
+      "path": [
+        [
+          "Tramadol",
+          "contraindicated in",
+          "hyperlipidemia"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 363700
+        }
+      ],
+      "relation": "contraindication",
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Tramadol as contraindicated in hyperlipidemia, which matches the patient's condition \"Hyperlipidemia\".",
+      "label_passages": [],
+      "tokens": 31
+    },
+    "G27": {
+      "id": "G27",
+      "template": "side_effect",
+      "match": "exact",
+      "statement": "PrimeKG lists Agitation as a side effect of Clarithromycin, which matches the patient's symptom \"Agitation\".",
+      "drugs": [
+        {
+          "name": "Clarithromycin",
+          "source": "DrugBank",
+          "id": "DB01211"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "symptom",
+          "name": "Agitation"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "Agitation",
+          "source": "HPO",
+          "id": "713"
+        }
+      ],
+      "path": [
+        [
+          "Clarithromycin",
+          "side effect",
+          "Agitation"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3396166
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Agitation as a side effect of Clarithromycin, which matches the patient's symptom \"Agitation\".",
+      "label_passages": [],
+      "tokens": 30
+    },
+    "G28": {
+      "id": "G28",
+      "template": "side_effect",
+      "match": "exact",
+      "statement": "PrimeKG lists Agitation as a side effect of Lorazepam, which matches the patient's symptom \"Agitation\".",
+      "drugs": [
+        {
+          "name": "Lorazepam",
+          "source": "DrugBank",
+          "id": "DB00186"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "symptom",
+          "name": "Agitation"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "Agitation",
+          "source": "HPO",
+          "id": "713"
+        }
+      ],
+      "path": [
+        [
+          "Lorazepam",
+          "side effect",
+          "Agitation"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3372429
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Agitation as a side effect of Lorazepam, which matches the patient's symptom \"Agitation\".",
+      "label_passages": [
+        {
+          "id": "T56",
+          "terms": [
+            "Agitation"
+          ]
+        },
+        {
+          "id": "T99",
+          "terms": [
+            "Agitation"
+          ]
+        }
+      ],
+      "tokens": 28
+    },
+    "G29": {
+      "id": "G29",
+      "template": "side_effect",
+      "match": "exact",
+      "statement": "PrimeKG lists Agitation as a side effect of Ondansetron, which matches the patient's symptom \"Agitation\".",
+      "drugs": [
+        {
+          "name": "Ondansetron",
+          "source": "DrugBank",
+          "id": "DB00904"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "symptom",
+          "name": "Agitation"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "Agitation",
+          "source": "HPO",
+          "id": "713"
+        }
+      ],
+      "path": [
+        [
+          "Ondansetron",
+          "side effect",
+          "Agitation"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3378465
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Agitation as a side effect of Ondansetron, which matches the patient's symptom \"Agitation\".",
+      "label_passages": [
+        {
+          "id": "T2",
+          "terms": [
+            "Agitation"
+          ]
+        },
+        {
+          "id": "T14",
+          "terms": [
+            "Agitation"
+          ]
+        },
+        {
+          "id": "T23",
+          "terms": [
+            "Agitation"
+          ]
+        }
+      ],
+      "tokens": 28
+    },
+    "G30": {
+      "id": "G30",
+      "template": "side_effect",
+      "match": "exact",
+      "statement": "PrimeKG lists Agitation as a side effect of Sertraline, which matches the patient's symptom \"Agitation\".",
+      "drugs": [
+        {
+          "name": "Sertraline",
+          "source": "DrugBank",
+          "id": "DB01104"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "symptom",
+          "name": "Agitation"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "Agitation",
+          "source": "HPO",
+          "id": "713"
+        }
+      ],
+      "path": [
+        [
+          "Sertraline",
+          "side effect",
+          "Agitation"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3385231
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Agitation as a side effect of Sertraline, which matches the patient's symptom \"Agitation\".",
+      "label_passages": [
+        {
+          "id": "T36",
+          "terms": [
+            "Agitation"
+          ]
+        },
+        {
+          "id": "T65",
+          "terms": [
+            "Agitation"
+          ]
+        },
+        {
+          "id": "T110",
+          "terms": [
+            "Agitation"
+          ]
+        },
+        {
+          "id": "T122",
+          "terms": [
+            "Agitation"
+          ]
+        },
+        {
+          "id": "T145",
+          "terms": [
+            "Agitation"
+          ]
+        },
+        {
+          "id": "T183",
+          "terms": [
+            "Agitation"
+          ]
+        },
+        {
+          "id": "T211",
+          "terms": [
+            "Agitation"
+          ]
+        }
+      ],
+      "tokens": 27
+    },
+    "G31": {
+      "id": "G31",
+      "template": "side_effect",
+      "match": "exact",
+      "statement": "PrimeKG lists Agitation as a side effect of Tramadol, which matches the patient's symptom \"Agitation\".",
+      "drugs": [
+        {
+          "name": "Tramadol",
+          "source": "DrugBank",
+          "id": "DB00193"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "symptom",
+          "name": "Agitation"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "Agitation",
+          "source": "HPO",
+          "id": "713"
+        }
+      ],
+      "path": [
+        [
+          "Tramadol",
+          "side effect",
+          "Agitation"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3388989
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Agitation as a side effect of Tramadol, which matches the patient's symptom \"Agitation\".",
+      "label_passages": [
+        {
+          "id": "T49",
+          "terms": [
+            "Agitation"
+          ]
+        },
+        {
+          "id": "T109",
+          "terms": [
+            "Agitation"
+          ]
+        }
+      ],
+      "tokens": 27
+    },
+    "G32": {
+      "id": "G32",
+      "template": "side_effect",
+      "match": "exact",
+      "statement": "PrimeKG lists Hyperhidrosis as a side effect of Clarithromycin, which matches the patient's symptom \"Hyperhidrosis\".",
+      "drugs": [
+        {
+          "name": "Clarithromycin",
+          "source": "DrugBank",
+          "id": "DB01211"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "symptom",
+          "name": "Hyperhidrosis"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "Hyperhidrosis",
+          "source": "HPO",
+          "id": "975"
+        }
+      ],
+      "path": [
+        [
+          "Clarithromycin",
+          "side effect",
+          "Hyperhidrosis"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3396121
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Hyperhidrosis as a side effect of Clarithromycin, which matches the patient's symptom \"Hyperhidrosis\".",
+      "label_passages": [
+        {
+          "id": "T50",
+          "terms": [
+            "Hyperhidrosis"
+          ]
+        }
+      ],
+      "tokens": 34
+    },
+    "G33": {
+      "id": "G33",
+      "template": "side_effect",
+      "match": "exact",
+      "statement": "PrimeKG lists Hyperhidrosis as a side effect of Sertraline, which matches the patient's symptom \"Hyperhidrosis\".",
+      "drugs": [
+        {
+          "name": "Sertraline",
+          "source": "DrugBank",
+          "id": "DB01104"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "symptom",
+          "name": "Hyperhidrosis"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "Hyperhidrosis",
+          "source": "HPO",
+          "id": "975"
+        }
+      ],
+      "path": [
+        [
+          "Sertraline",
+          "side effect",
+          "Hyperhidrosis"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3385210
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Hyperhidrosis as a side effect of Sertraline, which matches the patient's symptom \"Hyperhidrosis\".",
+      "label_passages": [
+        {
+          "id": "T81",
+          "terms": [
+            "Hyperhidrosis"
+          ]
+        },
+        {
+          "id": "T110",
+          "terms": [
+            "Hyperhidrosis"
+          ]
+        },
+        {
+          "id": "T117",
+          "terms": [
+            "Hyperhidrosis"
+          ]
+        },
+        {
+          "id": "T178",
+          "terms": [
+            "Hyperhidrosis"
+          ]
+        },
+        {
+          "id": "T183",
+          "terms": [
+            "Hyperhidrosis"
+          ]
+        }
+      ],
+      "tokens": 31
+    },
+    "G34": {
+      "id": "G34",
+      "template": "side_effect",
+      "match": "exact",
+      "statement": "PrimeKG lists Hyperhidrosis as a side effect of Tramadol, which matches the patient's symptom \"Hyperhidrosis\".",
+      "drugs": [
+        {
+          "name": "Tramadol",
+          "source": "DrugBank",
+          "id": "DB00193"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "symptom",
+          "name": "Hyperhidrosis"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "Hyperhidrosis",
+          "source": "HPO",
+          "id": "975"
+        }
+      ],
+      "path": [
+        [
+          "Tramadol",
+          "side effect",
+          "Hyperhidrosis"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3388972
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Hyperhidrosis as a side effect of Tramadol, which matches the patient's symptom \"Hyperhidrosis\".",
+      "label_passages": [],
+      "tokens": 31
+    },
+    "G35": {
+      "id": "G35",
+      "template": "side_effect",
+      "match": "exact",
+      "statement": "PrimeKG lists Myalgia as a side effect of Clarithromycin, which matches the patient's symptom \"Myalgia\".",
+      "drugs": [
+        {
+          "name": "Clarithromycin",
+          "source": "DrugBank",
+          "id": "DB01211"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "symptom",
+          "name": "Myalgia"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "Myalgia",
+          "source": "HPO",
+          "id": "3326"
+        }
+      ],
+      "path": [
+        [
+          "Clarithromycin",
+          "side effect",
+          "Myalgia"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3396160
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Myalgia as a side effect of Clarithromycin, which matches the patient's symptom \"Myalgia\".",
+      "label_passages": [
+        {
+          "id": "T51",
+          "terms": [
+            "Myalgia"
+          ]
+        },
+        {
+          "id": "T193",
+          "terms": [
+            "Myalgia"
+          ]
+        }
+      ],
+      "tokens": 34
+    },
+    "G36": {
+      "id": "G36",
+      "template": "side_effect",
+      "match": "exact",
+      "statement": "PrimeKG lists Myalgia as a side effect of Sertraline, which matches the patient's symptom \"Myalgia\".",
+      "drugs": [
+        {
+          "name": "Sertraline",
+          "source": "DrugBank",
+          "id": "DB01104"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "symptom",
+          "name": "Myalgia"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "Myalgia",
+          "source": "HPO",
+          "id": "3326"
+        }
+      ],
+      "path": [
+        [
+          "Sertraline",
+          "side effect",
+          "Myalgia"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3385252
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Myalgia as a side effect of Sertraline, which matches the patient's symptom \"Myalgia\".",
+      "label_passages": [
+        {
+          "id": "T128",
+          "terms": [
+            "Myalgia"
+          ]
+        }
+      ],
+      "tokens": 31
+    },
+    "G37": {
+      "id": "G37",
+      "template": "side_effect",
+      "match": "exact",
+      "statement": "PrimeKG lists Myalgia as a side effect of Simvastatin, which matches the patient's symptom \"Myalgia\".",
+      "drugs": [
+        {
+          "name": "Simvastatin",
+          "source": "DrugBank",
+          "id": "DB00641"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "symptom",
+          "name": "Myalgia"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "Myalgia",
+          "source": "HPO",
+          "id": "3326"
+        }
+      ],
+      "path": [
+        [
+          "Simvastatin",
+          "side effect",
+          "Myalgia"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3395982
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Myalgia as a side effect of Simvastatin, which matches the patient's symptom \"Myalgia\".",
+      "label_passages": [
+        {
+          "id": "T6",
+          "terms": [
+            "Myalgia"
+          ]
+        },
+        {
+          "id": "T25",
+          "terms": [
+            "Myalgia"
+          ]
+        },
+        {
+          "id": "T43",
+          "terms": [
+            "Myalgia"
+          ]
+        },
+        {
+          "id": "T106",
+          "terms": [
+            "Myalgia"
+          ]
+        },
+        {
+          "id": "T120",
+          "terms": [
+            "Myalgia"
+          ]
+        },
+        {
+          "id": "T127",
+          "terms": [
+            "Myalgia"
+          ]
+        },
+        {
+          "id": "T153",
+          "terms": [
+            "Myalgia"
+          ]
+        },
+        {
+          "id": "T176",
+          "terms": [
+            "Myalgia"
+          ]
+        },
+        {
+          "id": "T216",
+          "terms": [
+            "Myalgia"
+          ]
+        }
+      ],
+      "tokens": 32
+    },
+    "G38": {
+      "id": "G38",
+      "template": "side_effect",
+      "match": "exact",
+      "statement": "PrimeKG lists Myalgia as a side effect of Tramadol, which matches the patient's symptom \"Myalgia\".",
+      "drugs": [
+        {
+          "name": "Tramadol",
+          "source": "DrugBank",
+          "id": "DB00193"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "symptom",
+          "name": "Myalgia"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "Myalgia",
+          "source": "HPO",
+          "id": "3326"
+        }
+      ],
+      "path": [
+        [
+          "Tramadol",
+          "side effect",
+          "Myalgia"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3389014
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Myalgia as a side effect of Tramadol, which matches the patient's symptom \"Myalgia\".",
+      "label_passages": [
+        {
+          "id": "T124",
+          "terms": [
+            "Myalgia"
+          ]
+        }
+      ],
+      "tokens": 31
+    },
+    "G39": {
+      "id": "G39",
+      "template": "side_effect",
+      "match": "exact",
+      "statement": "PrimeKG lists Nausea as a side effect of Clarithromycin, which matches the patient's symptom \"Nausea\".",
+      "drugs": [
+        {
+          "name": "Clarithromycin",
+          "source": "DrugBank",
+          "id": "DB01211"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "symptom",
+          "name": "Nausea"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "Nausea",
+          "source": "HPO",
+          "id": "2018"
+        }
+      ],
+      "path": [
+        [
+          "Clarithromycin",
+          "side effect",
+          "Nausea"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3396126
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Nausea as a side effect of Clarithromycin, which matches the patient's symptom \"Nausea\".",
+      "label_passages": [
+        {
+          "id": "T22",
+          "terms": [
+            "Nausea"
+          ]
+        },
+        {
+          "id": "T60",
+          "terms": [
+            "Nausea"
+          ]
+        },
+        {
+          "id": "T139",
+          "terms": [
+            "Nausea"
+          ]
+        },
+        {
+          "id": "T146",
+          "terms": [
+            "Nausea"
+          ]
+        },
+        {
+          "id": "T194",
+          "terms": [
+            "Nausea"
+          ]
+        },
+        {
+          "id": "T220",
+          "terms": [
+            "Nausea"
+          ]
+        }
+      ],
+      "tokens": 30
+    },
+    "G40": {
+      "id": "G40",
+      "template": "side_effect",
+      "match": "exact",
+      "statement": "PrimeKG lists Nausea as a side effect of Lorazepam, which matches the patient's symptom \"Nausea\".",
+      "drugs": [
+        {
+          "name": "Lorazepam",
+          "source": "DrugBank",
+          "id": "DB00186"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "symptom",
+          "name": "Nausea"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "Nausea",
+          "source": "HPO",
+          "id": "2018"
+        }
+      ],
+      "path": [
+        [
+          "Lorazepam",
+          "side effect",
+          "Nausea"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3372415
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Nausea as a side effect of Lorazepam, which matches the patient's symptom \"Nausea\".",
+      "label_passages": [
+        {
+          "id": "T31",
+          "terms": [
+            "Nausea"
+          ]
+        },
+        {
+          "id": "T67",
+          "terms": [
+            "Nausea"
+          ]
+        },
+        {
+          "id": "T74",
+          "terms": [
+            "Nausea"
+          ]
+        }
+      ],
+      "tokens": 28
+    },
+    "G41": {
+      "id": "G41",
+      "template": "side_effect",
+      "match": "exact",
+      "statement": "PrimeKG lists Nausea as a side effect of Sertraline, which matches the patient's symptom \"Nausea\".",
+      "drugs": [
+        {
+          "name": "Sertraline",
+          "source": "DrugBank",
+          "id": "DB01104"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "symptom",
+          "name": "Nausea"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "Nausea",
+          "source": "HPO",
+          "id": "2018"
+        }
+      ],
+      "path": [
+        [
+          "Sertraline",
+          "side effect",
+          "Nausea"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3385179
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Nausea as a side effect of Sertraline, which matches the patient's symptom \"Nausea\".",
+      "label_passages": [
+        {
+          "id": "T47",
+          "terms": [
+            "Nausea"
+          ]
+        },
+        {
+          "id": "T71",
+          "terms": [
+            "Nausea"
+          ]
+        },
+        {
+          "id": "T122",
+          "terms": [
+            "Nausea"
+          ]
+        },
+        {
+          "id": "T145",
+          "terms": [
+            "Nausea"
+          ]
+        },
+        {
+          "id": "T178",
+          "terms": [
+            "Nausea"
+          ]
+        },
+        {
+          "id": "T211",
+          "terms": [
+            "Nausea"
+          ]
+        }
+      ],
+      "tokens": 27
+    },
+    "G42": {
+      "id": "G42",
+      "template": "side_effect",
+      "match": "exact",
+      "statement": "PrimeKG lists Nausea as a side effect of Simvastatin, which matches the patient's symptom \"Nausea\".",
+      "drugs": [
+        {
+          "name": "Simvastatin",
+          "source": "DrugBank",
+          "id": "DB00641"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "symptom",
+          "name": "Nausea"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "Nausea",
+          "source": "HPO",
+          "id": "2018"
+        }
+      ],
+      "path": [
+        [
+          "Simvastatin",
+          "side effect",
+          "Nausea"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3395958
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Nausea as a side effect of Simvastatin, which matches the patient's symptom \"Nausea\".",
+      "label_passages": [
+        {
+          "id": "T25",
+          "terms": [
+            "Nausea"
+          ]
+        },
+        {
+          "id": "T40",
+          "terms": [
+            "Nausea"
+          ]
+        },
+        {
+          "id": "T86",
+          "terms": [
+            "Nausea"
+          ]
+        },
+        {
+          "id": "T107",
+          "terms": [
+            "Nausea"
+          ]
+        },
+        {
+          "id": "T138",
+          "terms": [
+            "Nausea"
+          ]
+        },
+        {
+          "id": "T203",
+          "terms": [
+            "Nausea"
+          ]
+        },
+        {
+          "id": "T216",
+          "terms": [
+            "Nausea"
+          ]
+        }
+      ],
+      "tokens": 28
+    },
+    "G43": {
+      "id": "G43",
+      "template": "side_effect",
+      "match": "exact",
+      "statement": "PrimeKG lists Nausea as a side effect of Tramadol, which matches the patient's symptom \"Nausea\".",
+      "drugs": [
+        {
+          "name": "Tramadol",
+          "source": "DrugBank",
+          "id": "DB00193"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "symptom",
+          "name": "Nausea"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "Nausea",
+          "source": "HPO",
+          "id": "2018"
+        }
+      ],
+      "path": [
+        [
+          "Tramadol",
+          "side effect",
+          "Nausea"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3388942
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Nausea as a side effect of Tramadol, which matches the patient's symptom \"Nausea\".",
+      "label_passages": [
+        {
+          "id": "T4",
+          "terms": [
+            "Nausea"
+          ]
+        },
+        {
+          "id": "T20",
+          "terms": [
+            "Nausea"
+          ]
+        }
+      ],
+      "tokens": 27
+    },
+    "G44": {
+      "id": "G44",
+      "template": "side_effect",
+      "match": "exact",
+      "statement": "PrimeKG lists Tremor as a side effect of Clarithromycin, which matches the patient's symptom \"Tremor\".",
+      "drugs": [
+        {
+          "name": "Clarithromycin",
+          "source": "DrugBank",
+          "id": "DB01211"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "symptom",
+          "name": "Tremor"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "Tremor",
+          "source": "HPO",
+          "id": "1337"
+        }
+      ],
+      "path": [
+        [
+          "Clarithromycin",
+          "side effect",
+          "Tremor"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3396143
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Tremor as a side effect of Clarithromycin, which matches the patient's symptom \"Tremor\".",
+      "label_passages": [
+        {
+          "id": "T50",
+          "terms": [
+            "Tremor"
+          ]
+        },
+        {
+          "id": "T51",
+          "terms": [
+            "Tremor"
+          ]
+        },
+        {
+          "id": "T193",
+          "terms": [
+            "Tremor"
+          ]
+        }
+      ],
+      "tokens": 30
+    },
+    "G45": {
+      "id": "G45",
+      "template": "side_effect",
+      "match": "exact",
+      "statement": "PrimeKG lists Tremor as a side effect of Lorazepam, which matches the patient's symptom \"Tremor\".",
+      "drugs": [
+        {
+          "name": "Lorazepam",
+          "source": "DrugBank",
+          "id": "DB00186"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "symptom",
+          "name": "Tremor"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "Tremor",
+          "source": "HPO",
+          "id": "1337"
+        }
+      ],
+      "path": [
+        [
+          "Lorazepam",
+          "side effect",
+          "Tremor"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3372424
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Tremor as a side effect of Lorazepam, which matches the patient's symptom \"Tremor\".",
+      "label_passages": [
+        {
+          "id": "T67",
+          "terms": [
+            "Tremor"
+          ]
+        },
+        {
+          "id": "T90",
+          "terms": [
+            "Tremor"
+          ]
+        },
+        {
+          "id": "T115",
+          "terms": [
+            "Tremor"
+          ]
+        },
+        {
+          "id": "T151",
+          "terms": [
+            "Tremor"
+          ]
+        }
+      ],
+      "tokens": 28
+    },
+    "G46": {
+      "id": "G46",
+      "template": "side_effect",
+      "match": "exact",
+      "statement": "PrimeKG lists Tremor as a side effect of Ondansetron, which matches the patient's symptom \"Tremor\".",
+      "drugs": [
+        {
+          "name": "Ondansetron",
+          "source": "DrugBank",
+          "id": "DB00904"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "symptom",
+          "name": "Tremor"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "Tremor",
+          "source": "HPO",
+          "id": "1337"
+        }
+      ],
+      "path": [
+        [
+          "Ondansetron",
+          "side effect",
+          "Tremor"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3378460
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Tremor as a side effect of Ondansetron, which matches the patient's symptom \"Tremor\".",
+      "label_passages": [
+        {
+          "id": "T17",
+          "terms": [
+            "Tremor"
+          ]
+        },
+        {
+          "id": "T111",
+          "terms": [
+            "Tremor"
+          ]
+        }
+      ],
+      "tokens": 28
+    },
+    "G47": {
+      "id": "G47",
+      "template": "side_effect",
+      "match": "exact",
+      "statement": "PrimeKG lists Tremor as a side effect of Sertraline, which matches the patient's symptom \"Tremor\".",
+      "drugs": [
+        {
+          "name": "Sertraline",
+          "source": "DrugBank",
+          "id": "DB01104"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "symptom",
+          "name": "Tremor"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "Tremor",
+          "source": "HPO",
+          "id": "1337"
+        }
+      ],
+      "path": [
+        [
+          "Sertraline",
+          "side effect",
+          "Tremor"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3385216
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Tremor as a side effect of Sertraline, which matches the patient's symptom \"Tremor\".",
+      "label_passages": [
+        {
+          "id": "T88",
+          "terms": [
+            "Tremor"
+          ]
+        },
+        {
+          "id": "T110",
+          "terms": [
+            "Tremor"
+          ]
+        },
+        {
+          "id": "T119",
+          "terms": [
+            "Tremor"
+          ]
+        },
+        {
+          "id": "T145",
+          "terms": [
+            "Tremor"
+          ]
+        },
+        {
+          "id": "T178",
+          "terms": [
+            "Tremor"
+          ]
+        },
+        {
+          "id": "T183",
+          "terms": [
+            "Tremor"
+          ]
+        },
+        {
+          "id": "T211",
+          "terms": [
+            "Tremor"
+          ]
+        }
+      ],
+      "tokens": 27
+    },
+    "G48": {
+      "id": "G48",
+      "template": "side_effect",
+      "match": "exact",
+      "statement": "PrimeKG lists Tremor as a side effect of Simvastatin, which matches the patient's symptom \"Tremor\".",
+      "drugs": [
+        {
+          "name": "Simvastatin",
+          "source": "DrugBank",
+          "id": "DB00641"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "symptom",
+          "name": "Tremor"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "Tremor",
+          "source": "HPO",
+          "id": "1337"
+        }
+      ],
+      "path": [
+        [
+          "Simvastatin",
+          "side effect",
+          "Tremor"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3395971
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Tremor as a side effect of Simvastatin, which matches the patient's symptom \"Tremor\".",
+      "label_passages": [],
+      "tokens": 28
+    },
+    "G49": {
+      "id": "G49",
+      "template": "side_effect",
+      "match": "exact",
+      "statement": "PrimeKG lists Tremor as a side effect of Tramadol, which matches the patient's symptom \"Tremor\".",
+      "drugs": [
+        {
+          "name": "Tramadol",
+          "source": "DrugBank",
+          "id": "DB00193"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "symptom",
+          "name": "Tremor"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "Tremor",
+          "source": "HPO",
+          "id": "1337"
+        }
+      ],
+      "path": [
+        [
+          "Tramadol",
+          "side effect",
+          "Tremor"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3388980
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Tremor as a side effect of Tramadol, which matches the patient's symptom \"Tremor\".",
+      "label_passages": [
+        {
+          "id": "T49",
+          "terms": [
+            "Tremor"
+          ]
+        },
+        {
+          "id": "T109",
+          "terms": [
+            "Tremor"
+          ]
+        }
+      ],
+      "tokens": 27
+    },
+    "G17": {
+      "id": "G17",
+      "template": "drug_condition",
+      "match": "hierarchy_1hop",
+      "statement": "PrimeKG lists Lorazepam as contraindicated in anxiety disorder; anxiety disorder is one hierarchy step from insomnia (disease), which the patient's condition \"Insomnia\" maps to.",
+      "drugs": [
+        {
+          "name": "Lorazepam",
+          "source": "DrugBank",
+          "id": "DB00186"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "condition",
+          "name": "Insomnia"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "anxiety disorder",
+          "source": "MONDO_grouped",
+          "id": "8187_2050_5618_5451_5371_100081_5383_1942_1098_3265_11924_12384"
+        },
+        {
+          "name": "insomnia (disease)",
+          "source": "MONDO",
+          "id": "13600"
+        }
+      ],
+      "path": [
+        [
+          "Lorazepam",
+          "contraindicated in",
+          "anxiety disorder"
+        ],
+        [
+          "anxiety disorder",
+          "parent-child",
+          "insomnia (disease)"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 349509
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 6048867
+        }
+      ],
+      "relation": "contraindication",
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Lorazepam as contraindicated in anxiety disorder; anxiety disorder is one hierarchy step from insomnia (disease), which the patient's condition \"Insomnia\" maps to.",
+      "label_passages": [],
+      "tokens": 44
+    },
+    "G18": {
+      "id": "G18",
+      "template": "drug_condition",
+      "match": "hierarchy_1hop",
+      "statement": "PrimeKG lists Lorazepam as contraindicated in anxiety disorder; anxiety disorder is one hierarchy step from major depressive disorder, which the patient's condition \"Major depressive disorder\" maps to.",
+      "drugs": [
+        {
+          "name": "Lorazepam",
+          "source": "DrugBank",
+          "id": "DB00186"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "condition",
+          "name": "Major depressive disorder"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "anxiety disorder",
+          "source": "MONDO_grouped",
+          "id": "8187_2050_5618_5451_5371_100081_5383_1942_1098_3265_11924_12384"
+        },
+        {
+          "name": "major depressive disorder",
+          "source": "MONDO_grouped",
+          "id": "2009_12050_12100"
+        }
+      ],
+      "path": [
+        [
+          "Lorazepam",
+          "contraindicated in",
+          "anxiety disorder"
+        ],
+        [
+          "anxiety disorder",
+          "parent-child",
+          "major depressive disorder"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 349509
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 6032358
+        }
+      ],
+      "relation": "contraindication",
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Lorazepam as contraindicated in anxiety disorder; anxiety disorder is one hierarchy step from major depressive disorder, which the patient's condition \"Major depressive disorder\" maps to.",
+      "label_passages": [],
+      "tokens": 43
+    },
+    "G25": {
+      "id": "G25",
+      "template": "drug_condition",
+      "match": "hierarchy_1hop",
+      "statement": "PrimeKG lists Tramadol as contraindicated in anxiety disorder; anxiety disorder is one hierarchy step from insomnia (disease), which the patient's condition \"Insomnia\" maps to.",
+      "drugs": [
+        {
+          "name": "Tramadol",
+          "source": "DrugBank",
+          "id": "DB00193"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "condition",
+          "name": "Insomnia"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "anxiety disorder",
+          "source": "MONDO_grouped",
+          "id": "8187_2050_5618_5451_5371_100081_5383_1942_1098_3265_11924_12384"
+        },
+        {
+          "name": "insomnia (disease)",
+          "source": "MONDO",
+          "id": "13600"
+        }
+      ],
+      "path": [
+        [
+          "Tramadol",
+          "contraindicated in",
+          "anxiety disorder"
+        ],
+        [
+          "anxiety disorder",
+          "parent-child",
+          "insomnia (disease)"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 349908
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 6048867
+        }
+      ],
+      "relation": "contraindication",
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Tramadol as contraindicated in anxiety disorder; anxiety disorder is one hierarchy step from insomnia (disease), which the patient's condition \"Insomnia\" maps to.",
+      "label_passages": [],
+      "tokens": 43
+    },
+    "G26": {
+      "id": "G26",
+      "template": "drug_condition",
+      "match": "hierarchy_1hop",
+      "statement": "PrimeKG lists Tramadol as contraindicated in anxiety disorder; anxiety disorder is one hierarchy step from major depressive disorder, which the patient's condition \"Major depressive disorder\" maps to.",
+      "drugs": [
+        {
+          "name": "Tramadol",
+          "source": "DrugBank",
+          "id": "DB00193"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "condition",
+          "name": "Major depressive disorder"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "anxiety disorder",
+          "source": "MONDO_grouped",
+          "id": "8187_2050_5618_5451_5371_100081_5383_1942_1098_3265_11924_12384"
+        },
+        {
+          "name": "major depressive disorder",
+          "source": "MONDO_grouped",
+          "id": "2009_12050_12100"
+        }
+      ],
+      "path": [
+        [
+          "Tramadol",
+          "contraindicated in",
+          "anxiety disorder"
+        ],
+        [
+          "anxiety disorder",
+          "parent-child",
+          "major depressive disorder"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 349908
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 6032358
+        }
+      ],
+      "relation": "contraindication",
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Tramadol as contraindicated in anxiety disorder; anxiety disorder is one hierarchy step from major depressive disorder, which the patient's condition \"Major depressive disorder\" maps to.",
+      "label_passages": [],
+      "tokens": 42
+    },
+    "G50": {
+      "id": "G50",
+      "template": "side_effect",
+      "match": "hierarchy_1hop",
+      "statement": "PrimeKG lists Pain as a side effect of Lorazepam; Pain is one hierarchy step from Myalgia, which the patient's symptom \"Myalgia\" maps to.",
+      "drugs": [
+        {
+          "name": "Lorazepam",
+          "source": "DrugBank",
+          "id": "DB00186"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "symptom",
+          "name": "Myalgia"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "Pain",
+          "source": "HPO",
+          "id": "12531"
+        },
+        {
+          "name": "Myalgia",
+          "source": "HPO",
+          "id": "3326"
+        }
+      ],
+      "path": [
+        [
+          "Lorazepam",
+          "side effect",
+          "Pain"
+        ],
+        [
+          "Pain",
+          "parent-child",
+          "Myalgia"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3372416
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 5782007
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Pain as a side effect of Lorazepam; Pain is one hierarchy step from Myalgia, which the patient's symptom \"Myalgia\" maps to.",
+      "label_passages": [],
+      "tokens": 41
+    },
+    "G51": {
+      "id": "G51",
+      "template": "side_effect",
+      "match": "hierarchy_1hop",
+      "statement": "PrimeKG lists Pain as a side effect of Ondansetron; Pain is one hierarchy step from Myalgia, which the patient's symptom \"Myalgia\" maps to.",
+      "drugs": [
+        {
+          "name": "Ondansetron",
+          "source": "DrugBank",
+          "id": "DB00904"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "symptom",
+          "name": "Myalgia"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "Pain",
+          "source": "HPO",
+          "id": "12531"
+        },
+        {
+          "name": "Myalgia",
+          "source": "HPO",
+          "id": "3326"
+        }
+      ],
+      "path": [
+        [
+          "Ondansetron",
+          "side effect",
+          "Pain"
+        ],
+        [
+          "Pain",
+          "parent-child",
+          "Myalgia"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3378450
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 5782007
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Pain as a side effect of Ondansetron; Pain is one hierarchy step from Myalgia, which the patient's symptom \"Myalgia\" maps to.",
+      "label_passages": [
+        {
+          "id": "T76",
+          "terms": [
+            "Pain"
+          ]
+        },
+        {
+          "id": "T100",
+          "terms": [
+            "Pain"
+          ]
+        },
+        {
+          "id": "T136",
+          "terms": [
+            "Pain"
+          ]
+        },
+        {
+          "id": "T212",
+          "terms": [
+            "Pain"
+          ]
+        }
+      ],
+      "tokens": 41
+    },
+    "G52": {
+      "id": "G52",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists ABCB1 for both Clarithromycin (transporter) and Simvastatin (transporter).",
+      "drugs": [
+        {
+          "name": "Clarithromycin",
+          "source": "DrugBank",
+          "id": "DB01211"
+        },
+        {
+          "name": "Simvastatin",
+          "source": "DrugBank",
+          "id": "DB00641"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Clarithromycin"
+        },
+        {
+          "category": "medication",
+          "name": "Simvastatin"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "ABCB1",
+          "source": "NCBI",
+          "id": "5243"
+        }
+      ],
+      "path": [
+        [
+          "Clarithromycin",
+          "transporter",
+          "ABCB1"
+        ],
+        [
+          "Simvastatin",
+          "transporter",
+          "ABCB1"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 344460
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 344573
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists ABCB1 for both Clarithromycin (transporter) and Simvastatin (transporter).",
+      "label_passages": [
+        {
+          "id": "T69",
+          "terms": [
+            "Simvastatin"
+          ]
+        },
+        {
+          "id": "T95",
+          "terms": [
+            "Clarithromycin"
+          ]
+        },
+        {
+          "id": "T96",
+          "terms": [
+            "Simvastatin"
+          ]
+        },
+        {
+          "id": "T132",
+          "terms": [
+            "Simvastatin"
+          ]
+        },
+        {
+          "id": "T163",
+          "terms": [
+            "Simvastatin"
+          ]
+        },
+        {
+          "id": "T261",
+          "terms": [
+            "Simvastatin"
+          ]
+        },
+        {
+          "id": "T265",
+          "terms": [
+            "Simvastatin"
+          ]
+        },
+        {
+          "id": "T282",
+          "terms": [
+            "Clarithromycin"
+          ]
+        },
+        {
+          "id": "T286",
+          "terms": [
+            "Clarithromycin"
+          ]
+        },
+        {
+          "id": "T287",
+          "terms": [
+            "Clarithromycin"
+          ]
+        }
+      ],
+      "tokens": 29
+    },
+    "G53": {
+      "id": "G53",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists ABCB1 for both Sertraline (transporter) and Clarithromycin (transporter).",
+      "drugs": [
+        {
+          "name": "Sertraline",
+          "source": "DrugBank",
+          "id": "DB01104"
+        },
+        {
+          "name": "Clarithromycin",
+          "source": "DrugBank",
+          "id": "DB01211"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Sertraline"
+        },
+        {
+          "category": "medication",
+          "name": "Clarithromycin"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "ABCB1",
+          "source": "NCBI",
+          "id": "5243"
+        }
+      ],
+      "path": [
+        [
+          "Sertraline",
+          "transporter",
+          "ABCB1"
+        ],
+        [
+          "Clarithromycin",
+          "transporter",
+          "ABCB1"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 344544
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 344573
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists ABCB1 for both Sertraline (transporter) and Clarithromycin (transporter).",
+      "label_passages": [],
+      "tokens": 28
+    },
+    "G54": {
+      "id": "G54",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists ABCB1 for both Sertraline (transporter) and Simvastatin (transporter).",
+      "drugs": [
+        {
+          "name": "Sertraline",
+          "source": "DrugBank",
+          "id": "DB01104"
+        },
+        {
+          "name": "Simvastatin",
+          "source": "DrugBank",
+          "id": "DB00641"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Sertraline"
+        },
+        {
+          "category": "medication",
+          "name": "Simvastatin"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "ABCB1",
+          "source": "NCBI",
+          "id": "5243"
+        }
+      ],
+      "path": [
+        [
+          "Sertraline",
+          "transporter",
+          "ABCB1"
+        ],
+        [
+          "Simvastatin",
+          "transporter",
+          "ABCB1"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 344460
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 344544
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists ABCB1 for both Sertraline (transporter) and Simvastatin (transporter).",
+      "label_passages": [],
+      "tokens": 26
+    },
+    "G55": {
+      "id": "G55",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists ABCB11 for both Clarithromycin (transporter) and Simvastatin (transporter).",
+      "drugs": [
+        {
+          "name": "Clarithromycin",
+          "source": "DrugBank",
+          "id": "DB01211"
+        },
+        {
+          "name": "Simvastatin",
+          "source": "DrugBank",
+          "id": "DB00641"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Clarithromycin"
+        },
+        {
+          "category": "medication",
+          "name": "Simvastatin"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "ABCB11",
+          "source": "NCBI",
+          "id": "8647"
+        }
+      ],
+      "path": [
+        [
+          "Clarithromycin",
+          "transporter",
+          "ABCB11"
+        ],
+        [
+          "Simvastatin",
+          "transporter",
+          "ABCB11"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 343891
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 343927
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists ABCB11 for both Clarithromycin (transporter) and Simvastatin (transporter).",
+      "label_passages": [
+        {
+          "id": "T69",
+          "terms": [
+            "Simvastatin"
+          ]
+        },
+        {
+          "id": "T95",
+          "terms": [
+            "Clarithromycin"
+          ]
+        },
+        {
+          "id": "T96",
+          "terms": [
+            "Simvastatin"
+          ]
+        },
+        {
+          "id": "T132",
+          "terms": [
+            "Simvastatin"
+          ]
+        },
+        {
+          "id": "T163",
+          "terms": [
+            "Simvastatin"
+          ]
+        },
+        {
+          "id": "T261",
+          "terms": [
+            "Simvastatin"
+          ]
+        },
+        {
+          "id": "T265",
+          "terms": [
+            "Simvastatin"
+          ]
+        },
+        {
+          "id": "T282",
+          "terms": [
+            "Clarithromycin"
+          ]
+        },
+        {
+          "id": "T286",
+          "terms": [
+            "Clarithromycin"
+          ]
+        },
+        {
+          "id": "T287",
+          "terms": [
+            "Clarithromycin"
+          ]
+        }
+      ],
+      "tokens": 29
+    },
+    "G56": {
+      "id": "G56",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists CYP2B6 for both Sertraline (enzyme) and Simvastatin (enzyme).",
+      "drugs": [
+        {
+          "name": "Sertraline",
+          "source": "DrugBank",
+          "id": "DB01104"
+        },
+        {
+          "name": "Simvastatin",
+          "source": "DrugBank",
+          "id": "DB00641"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Sertraline"
+        },
+        {
+          "category": "medication",
+          "name": "Simvastatin"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "CYP2B6",
+          "source": "NCBI",
+          "id": "1555"
+        }
+      ],
+      "path": [
+        [
+          "Sertraline",
+          "enzyme",
+          "CYP2B6"
+        ],
+        [
+          "Simvastatin",
+          "enzyme",
+          "CYP2B6"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 326335
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 326373
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists CYP2B6 for both Sertraline (enzyme) and Simvastatin (enzyme).",
+      "label_passages": [],
+      "tokens": 26
+    },
+    "G57": {
+      "id": "G57",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists CYP2B6 for both Tramadol (enzyme) and Sertraline (enzyme).",
+      "drugs": [
+        {
+          "name": "Tramadol",
+          "source": "DrugBank",
+          "id": "DB00193"
+        },
+        {
+          "name": "Sertraline",
+          "source": "DrugBank",
+          "id": "DB01104"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Tramadol"
+        },
+        {
+          "category": "medication",
+          "name": "Sertraline"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "CYP2B6",
+          "source": "NCBI",
+          "id": "1555"
+        }
+      ],
+      "path": [
+        [
+          "Tramadol",
+          "enzyme",
+          "CYP2B6"
+        ],
+        [
+          "Sertraline",
+          "enzyme",
+          "CYP2B6"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 326294
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 326373
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists CYP2B6 for both Tramadol (enzyme) and Sertraline (enzyme).",
+      "label_passages": [
+        {
+          "id": "T21",
+          "terms": [
+            "Tramadol"
+          ]
+        }
+      ],
+      "tokens": 25
+    },
+    "G58": {
+      "id": "G58",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists CYP2B6 for both Tramadol (enzyme) and Simvastatin (enzyme).",
+      "drugs": [
+        {
+          "name": "Tramadol",
+          "source": "DrugBank",
+          "id": "DB00193"
+        },
+        {
+          "name": "Simvastatin",
+          "source": "DrugBank",
+          "id": "DB00641"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Tramadol"
+        },
+        {
+          "category": "medication",
+          "name": "Simvastatin"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "CYP2B6",
+          "source": "NCBI",
+          "id": "1555"
+        }
+      ],
+      "path": [
+        [
+          "Tramadol",
+          "enzyme",
+          "CYP2B6"
+        ],
+        [
+          "Simvastatin",
+          "enzyme",
+          "CYP2B6"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 326294
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 326335
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists CYP2B6 for both Tramadol (enzyme) and Simvastatin (enzyme).",
+      "label_passages": [],
+      "tokens": 26
+    },
+    "G59": {
+      "id": "G59",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists CYP2C19 for both Sertraline (enzyme) and Simvastatin (enzyme).",
+      "drugs": [
+        {
+          "name": "Sertraline",
+          "source": "DrugBank",
+          "id": "DB01104"
+        },
+        {
+          "name": "Simvastatin",
+          "source": "DrugBank",
+          "id": "DB00641"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Sertraline"
+        },
+        {
+          "category": "medication",
+          "name": "Simvastatin"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "CYP2C19",
+          "source": "NCBI",
+          "id": "1557"
+        }
+      ],
+      "path": [
+        [
+          "Sertraline",
+          "enzyme",
+          "CYP2C19"
+        ],
+        [
+          "Simvastatin",
+          "enzyme",
+          "CYP2C19"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 325736
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 325799
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists CYP2C19 for both Sertraline (enzyme) and Simvastatin (enzyme).",
+      "label_passages": [],
+      "tokens": 26
+    },
+    "G60": {
+      "id": "G60",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists CYP2C9 for both Ondansetron (enzyme) and Sertraline (enzyme).",
+      "drugs": [
+        {
+          "name": "Ondansetron",
+          "source": "DrugBank",
+          "id": "DB00904"
+        },
+        {
+          "name": "Sertraline",
+          "source": "DrugBank",
+          "id": "DB01104"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Ondansetron"
+        },
+        {
+          "category": "medication",
+          "name": "Sertraline"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "CYP2C9",
+          "source": "NCBI",
+          "id": "1559"
+        }
+      ],
+      "path": [
+        [
+          "Ondansetron",
+          "enzyme",
+          "CYP2C9"
+        ],
+        [
+          "Sertraline",
+          "enzyme",
+          "CYP2C9"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 324909
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 324950
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists CYP2C9 for both Ondansetron (enzyme) and Sertraline (enzyme).",
+      "label_passages": [],
+      "tokens": 26
+    },
+    "G61": {
+      "id": "G61",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists CYP2C9 for both Ondansetron (enzyme) and Simvastatin (enzyme).",
+      "drugs": [
+        {
+          "name": "Ondansetron",
+          "source": "DrugBank",
+          "id": "DB00904"
+        },
+        {
+          "name": "Simvastatin",
+          "source": "DrugBank",
+          "id": "DB00641"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Ondansetron"
+        },
+        {
+          "category": "medication",
+          "name": "Simvastatin"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "CYP2C9",
+          "source": "NCBI",
+          "id": "1559"
+        }
+      ],
+      "path": [
+        [
+          "Ondansetron",
+          "enzyme",
+          "CYP2C9"
+        ],
+        [
+          "Simvastatin",
+          "enzyme",
+          "CYP2C9"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 324867
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 324909
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists CYP2C9 for both Ondansetron (enzyme) and Simvastatin (enzyme).",
+      "label_passages": [],
+      "tokens": 27
+    },
+    "G62": {
+      "id": "G62",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists CYP2C9 for both Sertraline (enzyme) and Simvastatin (enzyme).",
+      "drugs": [
+        {
+          "name": "Sertraline",
+          "source": "DrugBank",
+          "id": "DB01104"
+        },
+        {
+          "name": "Simvastatin",
+          "source": "DrugBank",
+          "id": "DB00641"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Sertraline"
+        },
+        {
+          "category": "medication",
+          "name": "Simvastatin"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "CYP2C9",
+          "source": "NCBI",
+          "id": "1559"
+        }
+      ],
+      "path": [
+        [
+          "Sertraline",
+          "enzyme",
+          "CYP2C9"
+        ],
+        [
+          "Simvastatin",
+          "enzyme",
+          "CYP2C9"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 324867
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 324950
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists CYP2C9 for both Sertraline (enzyme) and Simvastatin (enzyme).",
+      "label_passages": [],
+      "tokens": 26
+    },
+    "G63": {
+      "id": "G63",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists CYP2D6 for both Ondansetron (enzyme) and Sertraline (enzyme).",
+      "drugs": [
+        {
+          "name": "Ondansetron",
+          "source": "DrugBank",
+          "id": "DB00904"
+        },
+        {
+          "name": "Sertraline",
+          "source": "DrugBank",
+          "id": "DB01104"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Ondansetron"
+        },
+        {
+          "category": "medication",
+          "name": "Sertraline"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "CYP2D6",
+          "source": "NCBI",
+          "id": "1565"
+        }
+      ],
+      "path": [
+        [
+          "Ondansetron",
+          "enzyme",
+          "CYP2D6"
+        ],
+        [
+          "Sertraline",
+          "enzyme",
+          "CYP2D6"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 323175
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 323211
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists CYP2D6 for both Ondansetron (enzyme) and Sertraline (enzyme).",
+      "label_passages": [
+        {
+          "id": "T233",
+          "terms": [
+            "CYP2D6"
+          ]
+        },
+        {
+          "id": "T234",
+          "terms": [
+            "CYP2D6"
+          ]
+        },
+        {
+          "id": "T237",
+          "terms": [
+            "CYP2D6"
+          ]
+        },
+        {
+          "id": "T240",
+          "terms": [
+            "CYP2D6"
+          ]
+        },
+        {
+          "id": "T241",
+          "terms": [
+            "CYP2D6"
+          ]
+        },
+        {
+          "id": "T243",
+          "terms": [
+            "CYP2D6"
+          ]
+        },
+        {
+          "id": "T248",
+          "terms": [
+            "CYP2D6"
+          ]
+        }
+      ],
+      "tokens": 26
+    },
+    "G64": {
+      "id": "G64",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists CYP2D6 for both Ondansetron (enzyme) and Simvastatin (enzyme).",
+      "drugs": [
+        {
+          "name": "Ondansetron",
+          "source": "DrugBank",
+          "id": "DB00904"
+        },
+        {
+          "name": "Simvastatin",
+          "source": "DrugBank",
+          "id": "DB00641"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Ondansetron"
+        },
+        {
+          "category": "medication",
+          "name": "Simvastatin"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "CYP2D6",
+          "source": "NCBI",
+          "id": "1565"
+        }
+      ],
+      "path": [
+        [
+          "Ondansetron",
+          "enzyme",
+          "CYP2D6"
+        ],
+        [
+          "Simvastatin",
+          "enzyme",
+          "CYP2D6"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 323142
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 323175
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists CYP2D6 for both Ondansetron (enzyme) and Simvastatin (enzyme).",
+      "label_passages": [
+        {
+          "id": "T233",
+          "terms": [
+            "CYP2D6"
+          ]
+        },
+        {
+          "id": "T234",
+          "terms": [
+            "CYP2D6"
+          ]
+        },
+        {
+          "id": "T237",
+          "terms": [
+            "CYP2D6"
+          ]
+        }
+      ],
+      "tokens": 27
+    },
+    "G65": {
+      "id": "G65",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists CYP2D6 for both Ondansetron (enzyme) and Tramadol (enzyme).",
+      "drugs": [
+        {
+          "name": "Ondansetron",
+          "source": "DrugBank",
+          "id": "DB00904"
+        },
+        {
+          "name": "Tramadol",
+          "source": "DrugBank",
+          "id": "DB00193"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Ondansetron"
+        },
+        {
+          "category": "medication",
+          "name": "Tramadol"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "CYP2D6",
+          "source": "NCBI",
+          "id": "1565"
+        }
+      ],
+      "path": [
+        [
+          "Ondansetron",
+          "enzyme",
+          "CYP2D6"
+        ],
+        [
+          "Tramadol",
+          "enzyme",
+          "CYP2D6"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 323048
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 323175
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists CYP2D6 for both Ondansetron (enzyme) and Tramadol (enzyme).",
+      "label_passages": [
+        {
+          "id": "T76",
+          "terms": [
+            "Tramadol"
+          ]
+        },
+        {
+          "id": "T100",
+          "terms": [
+            "Tramadol"
+          ]
+        },
+        {
+          "id": "T123",
+          "terms": [
+            "Tramadol"
+          ]
+        },
+        {
+          "id": "T136",
+          "terms": [
+            "Tramadol"
+          ]
+        },
+        {
+          "id": "T150",
+          "terms": [
+            "Tramadol"
+          ]
+        },
+        {
+          "id": "T212",
+          "terms": [
+            "Tramadol"
+          ]
+        },
+        {
+          "id": "T232",
+          "terms": [
+            "CYP2D6"
+          ]
+        },
+        {
+          "id": "T233",
+          "terms": [
+            "CYP2D6"
+          ]
+        },
+        {
+          "id": "T234",
+          "terms": [
+            "CYP2D6"
+          ]
+        },
+        {
+          "id": "T236",
+          "terms": [
+            "CYP2D6"
+          ]
+        },
+        {
+          "id": "T237",
+          "terms": [
+            "CYP2D6"
+          ]
+        },
+        {
+          "id": "T238",
+          "terms": [
+            "CYP2D6"
+          ]
+        },
+        {
+          "id": "T239",
+          "terms": [
+            "CYP2D6"
+          ]
+        },
+        {
+          "id": "T242",
+          "terms": [
+            "CYP2D6"
+          ]
+        },
+        {
+          "id": "T244",
+          "terms": [
+            "CYP2D6"
+          ]
+        },
+        {
+          "id": "T249",
+          "terms": [
+            "CYP2D6"
+          ]
+        },
+        {
+          "id": "T267",
+          "terms": [
+            "CYP2D6"
+          ]
+        },
+        {
+          "id": "T271",
+          "terms": [
+            "CYP2D6"
+          ]
+        },
+        {
+          "id": "T272",
+          "terms": [
+            "CYP2D6"
+          ]
+        },
+        {
+          "id": "T291",
+          "terms": [
+            "CYP2D6"
+          ]
+        },
+        {
+          "id": "T292",
+          "terms": [
+            "CYP2D6"
+          ]
+        }
+      ],
+      "tokens": 26
+    },
+    "G66": {
+      "id": "G66",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists CYP2D6 for both Sertraline (enzyme) and Simvastatin (enzyme).",
+      "drugs": [
+        {
+          "name": "Sertraline",
+          "source": "DrugBank",
+          "id": "DB01104"
+        },
+        {
+          "name": "Simvastatin",
+          "source": "DrugBank",
+          "id": "DB00641"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Sertraline"
+        },
+        {
+          "category": "medication",
+          "name": "Simvastatin"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "CYP2D6",
+          "source": "NCBI",
+          "id": "1565"
+        }
+      ],
+      "path": [
+        [
+          "Sertraline",
+          "enzyme",
+          "CYP2D6"
+        ],
+        [
+          "Simvastatin",
+          "enzyme",
+          "CYP2D6"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 323142
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 323211
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists CYP2D6 for both Sertraline (enzyme) and Simvastatin (enzyme).",
+      "label_passages": [
+        {
+          "id": "T240",
+          "terms": [
+            "CYP2D6"
+          ]
+        },
+        {
+          "id": "T241",
+          "terms": [
+            "CYP2D6"
+          ]
+        },
+        {
+          "id": "T243",
+          "terms": [
+            "CYP2D6"
+          ]
+        },
+        {
+          "id": "T248",
+          "terms": [
+            "CYP2D6"
+          ]
+        }
+      ],
+      "tokens": 26
+    },
+    "G67": {
+      "id": "G67",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists CYP2D6 for both Tramadol (enzyme) and Sertraline (enzyme).",
+      "drugs": [
+        {
+          "name": "Tramadol",
+          "source": "DrugBank",
+          "id": "DB00193"
+        },
+        {
+          "name": "Sertraline",
+          "source": "DrugBank",
+          "id": "DB01104"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Tramadol"
+        },
+        {
+          "category": "medication",
+          "name": "Sertraline"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "CYP2D6",
+          "source": "NCBI",
+          "id": "1565"
+        }
+      ],
+      "path": [
+        [
+          "Tramadol",
+          "enzyme",
+          "CYP2D6"
+        ],
+        [
+          "Sertraline",
+          "enzyme",
+          "CYP2D6"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 323048
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 323211
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists CYP2D6 for both Tramadol (enzyme) and Sertraline (enzyme).",
+      "label_passages": [
+        {
+          "id": "T21",
+          "terms": [
+            "Tramadol"
+          ]
+        },
+        {
+          "id": "T232",
+          "terms": [
+            "CYP2D6"
+          ]
+        },
+        {
+          "id": "T236",
+          "terms": [
+            "CYP2D6"
+          ]
+        },
+        {
+          "id": "T238",
+          "terms": [
+            "CYP2D6"
+          ]
+        },
+        {
+          "id": "T239",
+          "terms": [
+            "CYP2D6"
+          ]
+        },
+        {
+          "id": "T240",
+          "terms": [
+            "CYP2D6"
+          ]
+        },
+        {
+          "id": "T241",
+          "terms": [
+            "CYP2D6"
+          ]
+        },
+        {
+          "id": "T242",
+          "terms": [
+            "CYP2D6"
+          ]
+        },
+        {
+          "id": "T243",
+          "terms": [
+            "CYP2D6"
+          ]
+        },
+        {
+          "id": "T244",
+          "terms": [
+            "CYP2D6"
+          ]
+        },
+        {
+          "id": "T248",
+          "terms": [
+            "CYP2D6"
+          ]
+        },
+        {
+          "id": "T249",
+          "terms": [
+            "CYP2D6"
+          ]
+        },
+        {
+          "id": "T267",
+          "terms": [
+            "CYP2D6"
+          ]
+        },
+        {
+          "id": "T271",
+          "terms": [
+            "CYP2D6"
+          ]
+        },
+        {
+          "id": "T272",
+          "terms": [
+            "CYP2D6"
+          ]
+        },
+        {
+          "id": "T291",
+          "terms": [
+            "CYP2D6"
+          ]
+        },
+        {
+          "id": "T292",
+          "terms": [
+            "CYP2D6"
+          ]
+        }
+      ],
+      "tokens": 25
+    },
+    "G68": {
+      "id": "G68",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists CYP2D6 for both Tramadol (enzyme) and Simvastatin (enzyme).",
+      "drugs": [
+        {
+          "name": "Tramadol",
+          "source": "DrugBank",
+          "id": "DB00193"
+        },
+        {
+          "name": "Simvastatin",
+          "source": "DrugBank",
+          "id": "DB00641"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Tramadol"
+        },
+        {
+          "category": "medication",
+          "name": "Simvastatin"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "CYP2D6",
+          "source": "NCBI",
+          "id": "1565"
+        }
+      ],
+      "path": [
+        [
+          "Tramadol",
+          "enzyme",
+          "CYP2D6"
+        ],
+        [
+          "Simvastatin",
+          "enzyme",
+          "CYP2D6"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 323048
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 323142
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists CYP2D6 for both Tramadol (enzyme) and Simvastatin (enzyme).",
+      "label_passages": [
+        {
+          "id": "T232",
+          "terms": [
+            "CYP2D6"
+          ]
+        },
+        {
+          "id": "T236",
+          "terms": [
+            "CYP2D6"
+          ]
+        },
+        {
+          "id": "T238",
+          "terms": [
+            "CYP2D6"
+          ]
+        },
+        {
+          "id": "T239",
+          "terms": [
+            "CYP2D6"
+          ]
+        },
+        {
+          "id": "T242",
+          "terms": [
+            "CYP2D6"
+          ]
+        },
+        {
+          "id": "T244",
+          "terms": [
+            "CYP2D6"
+          ]
+        },
+        {
+          "id": "T249",
+          "terms": [
+            "CYP2D6"
+          ]
+        },
+        {
+          "id": "T267",
+          "terms": [
+            "CYP2D6"
+          ]
+        },
+        {
+          "id": "T271",
+          "terms": [
+            "CYP2D6"
+          ]
+        },
+        {
+          "id": "T272",
+          "terms": [
+            "CYP2D6"
+          ]
+        },
+        {
+          "id": "T291",
+          "terms": [
+            "CYP2D6"
+          ]
+        },
+        {
+          "id": "T292",
+          "terms": [
+            "CYP2D6"
+          ]
+        }
+      ],
+      "tokens": 26
+    },
+    "G69": {
+      "id": "G69",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists CYP2E1 for both Ondansetron (enzyme) and Sertraline (enzyme).",
+      "drugs": [
+        {
+          "name": "Ondansetron",
+          "source": "DrugBank",
+          "id": "DB00904"
+        },
+        {
+          "name": "Sertraline",
+          "source": "DrugBank",
+          "id": "DB01104"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Ondansetron"
+        },
+        {
+          "category": "medication",
+          "name": "Sertraline"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "CYP2E1",
+          "source": "NCBI",
+          "id": "1571"
+        }
+      ],
+      "path": [
+        [
+          "Ondansetron",
+          "enzyme",
+          "CYP2E1"
+        ],
+        [
+          "Sertraline",
+          "enzyme",
+          "CYP2E1"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 325565
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 325580
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists CYP2E1 for both Ondansetron (enzyme) and Sertraline (enzyme).",
+      "label_passages": [],
+      "tokens": 26
+    },
+    "G70": {
+      "id": "G70",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists CYP3A4 for both Clarithromycin (enzyme) and Simvastatin (enzyme).",
+      "drugs": [
+        {
+          "name": "Clarithromycin",
+          "source": "DrugBank",
+          "id": "DB01211"
+        },
+        {
+          "name": "Simvastatin",
+          "source": "DrugBank",
+          "id": "DB00641"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Clarithromycin"
+        },
+        {
+          "category": "medication",
+          "name": "Simvastatin"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "CYP3A4",
+          "source": "NCBI",
+          "id": "1576"
+        }
+      ],
+      "path": [
+        [
+          "Clarithromycin",
+          "enzyme",
+          "CYP3A4"
+        ],
+        [
+          "Simvastatin",
+          "enzyme",
+          "CYP3A4"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 323972
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 324168
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists CYP3A4 for both Clarithromycin (enzyme) and Simvastatin (enzyme).",
+      "label_passages": [
+        {
+          "id": "T69",
+          "terms": [
+            "Simvastatin"
+          ]
+        },
+        {
+          "id": "T95",
+          "terms": [
+            "CYP3A4",
+            "Clarithromycin"
+          ]
+        },
+        {
+          "id": "T96",
+          "terms": [
+            "Simvastatin"
+          ]
+        },
+        {
+          "id": "T132",
+          "terms": [
+            "Simvastatin"
+          ]
+        },
+        {
+          "id": "T163",
+          "terms": [
+            "Simvastatin"
+          ]
+        },
+        {
+          "id": "T256",
+          "terms": [
+            "CYP3A4"
+          ]
+        },
+        {
+          "id": "T257",
+          "terms": [
+            "CYP3A4"
+          ]
+        },
+        {
+          "id": "T258",
+          "terms": [
+            "CYP3A4"
+          ]
+        },
+        {
+          "id": "T261",
+          "terms": [
+            "CYP3A4",
+            "Simvastatin"
+          ]
+        },
+        {
+          "id": "T265",
+          "terms": [
+            "CYP3A4",
+            "Simvastatin"
+          ]
+        },
+        {
+          "id": "T277",
+          "terms": [
+            "CYP3A4"
+          ]
+        },
+        {
+          "id": "T282",
+          "terms": [
+            "Clarithromycin"
+          ]
+        },
+        {
+          "id": "T286",
+          "terms": [
+            "CYP3A4",
+            "Clarithromycin"
+          ]
+        },
+        {
+          "id": "T287",
+          "terms": [
+            "CYP3A4",
+            "Clarithromycin"
+          ]
+        }
+      ],
+      "tokens": 29
+    },
+    "G71": {
+      "id": "G71",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists CYP3A4 for both Lorazepam (enzyme) and Clarithromycin (enzyme).",
+      "drugs": [
+        {
+          "name": "Lorazepam",
+          "source": "DrugBank",
+          "id": "DB00186"
+        },
+        {
+          "name": "Clarithromycin",
+          "source": "DrugBank",
+          "id": "DB01211"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Lorazepam"
+        },
+        {
+          "category": "medication",
+          "name": "Clarithromycin"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "CYP3A4",
+          "source": "NCBI",
+          "id": "1576"
+        }
+      ],
+      "path": [
+        [
+          "Lorazepam",
+          "enzyme",
+          "CYP3A4"
+        ],
+        [
+          "Clarithromycin",
+          "enzyme",
+          "CYP3A4"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 323804
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 324168
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists CYP3A4 for both Lorazepam (enzyme) and Clarithromycin (enzyme).",
+      "label_passages": [
+        {
+          "id": "T247",
+          "terms": [
+            "Lorazepam"
+          ]
+        },
+        {
+          "id": "T250",
+          "terms": [
+            "Lorazepam"
+          ]
+        },
+        {
+          "id": "T261",
+          "terms": [
+            "CYP3A4"
+          ]
+        },
+        {
+          "id": "T265",
+          "terms": [
+            "CYP3A4"
+          ]
+        },
+        {
+          "id": "T269",
+          "terms": [
+            "Lorazepam"
+          ]
+        }
+      ],
+      "tokens": 29
+    },
+    "G72": {
+      "id": "G72",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists CYP3A4 for both Lorazepam (enzyme) and Sertraline (enzyme).",
+      "drugs": [
+        {
+          "name": "Lorazepam",
+          "source": "DrugBank",
+          "id": "DB00186"
+        },
+        {
+          "name": "Sertraline",
+          "source": "DrugBank",
+          "id": "DB01104"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Lorazepam"
+        },
+        {
+          "category": "medication",
+          "name": "Sertraline"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "CYP3A4",
+          "source": "NCBI",
+          "id": "1576"
+        }
+      ],
+      "path": [
+        [
+          "Lorazepam",
+          "enzyme",
+          "CYP3A4"
+        ],
+        [
+          "Sertraline",
+          "enzyme",
+          "CYP3A4"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 323804
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 324127
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists CYP3A4 for both Lorazepam (enzyme) and Sertraline (enzyme).",
+      "label_passages": [
+        {
+          "id": "T262",
+          "terms": [
+            "CYP3A4"
+          ]
+        },
+        {
+          "id": "T263",
+          "terms": [
+            "CYP3A4"
+          ]
+        }
+      ],
+      "tokens": 26
+    },
+    "G73": {
+      "id": "G73",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists CYP3A4 for both Lorazepam (enzyme) and Simvastatin (enzyme).",
+      "drugs": [
+        {
+          "name": "Lorazepam",
+          "source": "DrugBank",
+          "id": "DB00186"
+        },
+        {
+          "name": "Simvastatin",
+          "source": "DrugBank",
+          "id": "DB00641"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Lorazepam"
+        },
+        {
+          "category": "medication",
+          "name": "Simvastatin"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "CYP3A4",
+          "source": "NCBI",
+          "id": "1576"
+        }
+      ],
+      "path": [
+        [
+          "Lorazepam",
+          "enzyme",
+          "CYP3A4"
+        ],
+        [
+          "Simvastatin",
+          "enzyme",
+          "CYP3A4"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 323804
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 323972
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists CYP3A4 for both Lorazepam (enzyme) and Simvastatin (enzyme).",
+      "label_passages": [
+        {
+          "id": "T95",
+          "terms": [
+            "CYP3A4"
+          ]
+        },
+        {
+          "id": "T256",
+          "terms": [
+            "CYP3A4"
+          ]
+        },
+        {
+          "id": "T257",
+          "terms": [
+            "CYP3A4"
+          ]
+        },
+        {
+          "id": "T258",
+          "terms": [
+            "CYP3A4"
+          ]
+        },
+        {
+          "id": "T277",
+          "terms": [
+            "CYP3A4"
+          ]
+        },
+        {
+          "id": "T286",
+          "terms": [
+            "CYP3A4"
+          ]
+        },
+        {
+          "id": "T287",
+          "terms": [
+            "CYP3A4"
+          ]
+        }
+      ],
+      "tokens": 27
+    },
+    "G74": {
+      "id": "G74",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists CYP3A4 for both Ondansetron (enzyme) and Clarithromycin (enzyme).",
+      "drugs": [
+        {
+          "name": "Ondansetron",
+          "source": "DrugBank",
+          "id": "DB00904"
+        },
+        {
+          "name": "Clarithromycin",
+          "source": "DrugBank",
+          "id": "DB01211"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Ondansetron"
+        },
+        {
+          "category": "medication",
+          "name": "Clarithromycin"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "CYP3A4",
+          "source": "NCBI",
+          "id": "1576"
+        }
+      ],
+      "path": [
+        [
+          "Ondansetron",
+          "enzyme",
+          "CYP3A4"
+        ],
+        [
+          "Clarithromycin",
+          "enzyme",
+          "CYP3A4"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 324055
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 324168
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists CYP3A4 for both Ondansetron (enzyme) and Clarithromycin (enzyme).",
+      "label_passages": [
+        {
+          "id": "T233",
+          "terms": [
+            "CYP3A4"
+          ]
+        },
+        {
+          "id": "T234",
+          "terms": [
+            "CYP3A4"
+          ]
+        },
+        {
+          "id": "T237",
+          "terms": [
+            "CYP3A4"
+          ]
+        },
+        {
+          "id": "T261",
+          "terms": [
+            "CYP3A4"
+          ]
+        },
+        {
+          "id": "T265",
+          "terms": [
+            "CYP3A4"
+          ]
+        }
+      ],
+      "tokens": 29
+    },
+    "G75": {
+      "id": "G75",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists CYP3A4 for both Ondansetron (enzyme) and Lorazepam (enzyme).",
+      "drugs": [
+        {
+          "name": "Ondansetron",
+          "source": "DrugBank",
+          "id": "DB00904"
+        },
+        {
+          "name": "Lorazepam",
+          "source": "DrugBank",
+          "id": "DB00186"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Ondansetron"
+        },
+        {
+          "category": "medication",
+          "name": "Lorazepam"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "CYP3A4",
+          "source": "NCBI",
+          "id": "1576"
+        }
+      ],
+      "path": [
+        [
+          "Ondansetron",
+          "enzyme",
+          "CYP3A4"
+        ],
+        [
+          "Lorazepam",
+          "enzyme",
+          "CYP3A4"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 323804
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 324055
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists CYP3A4 for both Ondansetron (enzyme) and Lorazepam (enzyme).",
+      "label_passages": [
+        {
+          "id": "T233",
+          "terms": [
+            "CYP3A4"
+          ]
+        },
+        {
+          "id": "T234",
+          "terms": [
+            "CYP3A4"
+          ]
+        },
+        {
+          "id": "T237",
+          "terms": [
+            "CYP3A4"
+          ]
+        }
+      ],
+      "tokens": 27
+    },
+    "G76": {
+      "id": "G76",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists CYP3A4 for both Ondansetron (enzyme) and Sertraline (enzyme).",
+      "drugs": [
+        {
+          "name": "Ondansetron",
+          "source": "DrugBank",
+          "id": "DB00904"
+        },
+        {
+          "name": "Sertraline",
+          "source": "DrugBank",
+          "id": "DB01104"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Ondansetron"
+        },
+        {
+          "category": "medication",
+          "name": "Sertraline"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "CYP3A4",
+          "source": "NCBI",
+          "id": "1576"
+        }
+      ],
+      "path": [
+        [
+          "Ondansetron",
+          "enzyme",
+          "CYP3A4"
+        ],
+        [
+          "Sertraline",
+          "enzyme",
+          "CYP3A4"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 324055
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 324127
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists CYP3A4 for both Ondansetron (enzyme) and Sertraline (enzyme).",
+      "label_passages": [
+        {
+          "id": "T233",
+          "terms": [
+            "CYP3A4"
+          ]
+        },
+        {
+          "id": "T234",
+          "terms": [
+            "CYP3A4"
+          ]
+        },
+        {
+          "id": "T237",
+          "terms": [
+            "CYP3A4"
+          ]
+        },
+        {
+          "id": "T262",
+          "terms": [
+            "CYP3A4"
+          ]
+        },
+        {
+          "id": "T263",
+          "terms": [
+            "CYP3A4"
+          ]
+        }
+      ],
+      "tokens": 26
+    },
+    "G77": {
+      "id": "G77",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists CYP3A4 for both Ondansetron (enzyme) and Simvastatin (enzyme).",
+      "drugs": [
+        {
+          "name": "Ondansetron",
+          "source": "DrugBank",
+          "id": "DB00904"
+        },
+        {
+          "name": "Simvastatin",
+          "source": "DrugBank",
+          "id": "DB00641"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Ondansetron"
+        },
+        {
+          "category": "medication",
+          "name": "Simvastatin"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "CYP3A4",
+          "source": "NCBI",
+          "id": "1576"
+        }
+      ],
+      "path": [
+        [
+          "Ondansetron",
+          "enzyme",
+          "CYP3A4"
+        ],
+        [
+          "Simvastatin",
+          "enzyme",
+          "CYP3A4"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 323972
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 324055
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists CYP3A4 for both Ondansetron (enzyme) and Simvastatin (enzyme).",
+      "label_passages": [
+        {
+          "id": "T95",
+          "terms": [
+            "CYP3A4"
+          ]
+        },
+        {
+          "id": "T233",
+          "terms": [
+            "CYP3A4"
+          ]
+        },
+        {
+          "id": "T234",
+          "terms": [
+            "CYP3A4"
+          ]
+        },
+        {
+          "id": "T237",
+          "terms": [
+            "CYP3A4"
+          ]
+        },
+        {
+          "id": "T256",
+          "terms": [
+            "CYP3A4"
+          ]
+        },
+        {
+          "id": "T257",
+          "terms": [
+            "CYP3A4"
+          ]
+        },
+        {
+          "id": "T258",
+          "terms": [
+            "CYP3A4"
+          ]
+        },
+        {
+          "id": "T277",
+          "terms": [
+            "CYP3A4"
+          ]
+        },
+        {
+          "id": "T286",
+          "terms": [
+            "CYP3A4"
+          ]
+        },
+        {
+          "id": "T287",
+          "terms": [
+            "CYP3A4"
+          ]
+        }
+      ],
+      "tokens": 27
+    },
+    "G78": {
+      "id": "G78",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists CYP3A4 for both Ondansetron (enzyme) and Tramadol (enzyme).",
+      "drugs": [
+        {
+          "name": "Ondansetron",
+          "source": "DrugBank",
+          "id": "DB00904"
+        },
+        {
+          "name": "Tramadol",
+          "source": "DrugBank",
+          "id": "DB00193"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Ondansetron"
+        },
+        {
+          "category": "medication",
+          "name": "Tramadol"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "CYP3A4",
+          "source": "NCBI",
+          "id": "1576"
+        }
+      ],
+      "path": [
+        [
+          "Ondansetron",
+          "enzyme",
+          "CYP3A4"
+        ],
+        [
+          "Tramadol",
+          "enzyme",
+          "CYP3A4"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 323807
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 324055
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists CYP3A4 for both Ondansetron (enzyme) and Tramadol (enzyme).",
+      "label_passages": [
+        {
+          "id": "T76",
+          "terms": [
+            "Tramadol"
+          ]
+        },
+        {
+          "id": "T100",
+          "terms": [
+            "Tramadol"
+          ]
+        },
+        {
+          "id": "T123",
+          "terms": [
+            "Tramadol"
+          ]
+        },
+        {
+          "id": "T136",
+          "terms": [
+            "Tramadol"
+          ]
+        },
+        {
+          "id": "T150",
+          "terms": [
+            "Tramadol"
+          ]
+        },
+        {
+          "id": "T212",
+          "terms": [
+            "Tramadol"
+          ]
+        },
+        {
+          "id": "T232",
+          "terms": [
+            "CYP3A4"
+          ]
+        },
+        {
+          "id": "T233",
+          "terms": [
+            "CYP3A4"
+          ]
+        },
+        {
+          "id": "T234",
+          "terms": [
+            "CYP3A4"
+          ]
+        },
+        {
+          "id": "T237",
+          "terms": [
+            "CYP3A4"
+          ]
+        },
+        {
+          "id": "T239",
+          "terms": [
+            "CYP3A4"
+          ]
+        },
+        {
+          "id": "T242",
+          "terms": [
+            "CYP3A4"
+          ]
+        },
+        {
+          "id": "T249",
+          "terms": [
+            "CYP3A4"
+          ]
+        },
+        {
+          "id": "T270",
+          "terms": [
+            "CYP3A4"
+          ]
+        },
+        {
+          "id": "T274",
+          "terms": [
+            "CYP3A4"
+          ]
+        },
+        {
+          "id": "T278",
+          "terms": [
+            "CYP3A4"
+          ]
+        },
+        {
+          "id": "T291",
+          "terms": [
+            "CYP3A4"
+          ]
+        },
+        {
+          "id": "T292",
+          "terms": [
+            "CYP3A4"
+          ]
+        }
+      ],
+      "tokens": 26
+    },
+    "G79": {
+      "id": "G79",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists CYP3A4 for both Sertraline (enzyme) and Clarithromycin (enzyme).",
+      "drugs": [
+        {
+          "name": "Sertraline",
+          "source": "DrugBank",
+          "id": "DB01104"
+        },
+        {
+          "name": "Clarithromycin",
+          "source": "DrugBank",
+          "id": "DB01211"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Sertraline"
+        },
+        {
+          "category": "medication",
+          "name": "Clarithromycin"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "CYP3A4",
+          "source": "NCBI",
+          "id": "1576"
+        }
+      ],
+      "path": [
+        [
+          "Sertraline",
+          "enzyme",
+          "CYP3A4"
+        ],
+        [
+          "Clarithromycin",
+          "enzyme",
+          "CYP3A4"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 324127
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 324168
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists CYP3A4 for both Sertraline (enzyme) and Clarithromycin (enzyme).",
+      "label_passages": [
+        {
+          "id": "T261",
+          "terms": [
+            "CYP3A4"
+          ]
+        },
+        {
+          "id": "T262",
+          "terms": [
+            "CYP3A4"
+          ]
+        },
+        {
+          "id": "T263",
+          "terms": [
+            "CYP3A4"
+          ]
+        },
+        {
+          "id": "T265",
+          "terms": [
+            "CYP3A4"
+          ]
+        }
+      ],
+      "tokens": 28
+    },
+    "G80": {
+      "id": "G80",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists CYP3A4 for both Sertraline (enzyme) and Simvastatin (enzyme).",
+      "drugs": [
+        {
+          "name": "Sertraline",
+          "source": "DrugBank",
+          "id": "DB01104"
+        },
+        {
+          "name": "Simvastatin",
+          "source": "DrugBank",
+          "id": "DB00641"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Sertraline"
+        },
+        {
+          "category": "medication",
+          "name": "Simvastatin"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "CYP3A4",
+          "source": "NCBI",
+          "id": "1576"
+        }
+      ],
+      "path": [
+        [
+          "Sertraline",
+          "enzyme",
+          "CYP3A4"
+        ],
+        [
+          "Simvastatin",
+          "enzyme",
+          "CYP3A4"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 323972
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 324127
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists CYP3A4 for both Sertraline (enzyme) and Simvastatin (enzyme).",
+      "label_passages": [
+        {
+          "id": "T95",
+          "terms": [
+            "CYP3A4"
+          ]
+        },
+        {
+          "id": "T256",
+          "terms": [
+            "CYP3A4"
+          ]
+        },
+        {
+          "id": "T257",
+          "terms": [
+            "CYP3A4"
+          ]
+        },
+        {
+          "id": "T258",
+          "terms": [
+            "CYP3A4"
+          ]
+        },
+        {
+          "id": "T262",
+          "terms": [
+            "CYP3A4"
+          ]
+        },
+        {
+          "id": "T263",
+          "terms": [
+            "CYP3A4"
+          ]
+        },
+        {
+          "id": "T277",
+          "terms": [
+            "CYP3A4"
+          ]
+        },
+        {
+          "id": "T286",
+          "terms": [
+            "CYP3A4"
+          ]
+        },
+        {
+          "id": "T287",
+          "terms": [
+            "CYP3A4"
+          ]
+        }
+      ],
+      "tokens": 26
+    },
+    "G81": {
+      "id": "G81",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists CYP3A4 for both Tramadol (enzyme) and Clarithromycin (enzyme).",
+      "drugs": [
+        {
+          "name": "Tramadol",
+          "source": "DrugBank",
+          "id": "DB00193"
+        },
+        {
+          "name": "Clarithromycin",
+          "source": "DrugBank",
+          "id": "DB01211"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Tramadol"
+        },
+        {
+          "category": "medication",
+          "name": "Clarithromycin"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "CYP3A4",
+          "source": "NCBI",
+          "id": "1576"
+        }
+      ],
+      "path": [
+        [
+          "Tramadol",
+          "enzyme",
+          "CYP3A4"
+        ],
+        [
+          "Clarithromycin",
+          "enzyme",
+          "CYP3A4"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 323807
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 324168
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists CYP3A4 for both Tramadol (enzyme) and Clarithromycin (enzyme).",
+      "label_passages": [
+        {
+          "id": "T232",
+          "terms": [
+            "CYP3A4"
+          ]
+        },
+        {
+          "id": "T239",
+          "terms": [
+            "CYP3A4"
+          ]
+        },
+        {
+          "id": "T242",
+          "terms": [
+            "CYP3A4"
+          ]
+        },
+        {
+          "id": "T249",
+          "terms": [
+            "CYP3A4"
+          ]
+        },
+        {
+          "id": "T261",
+          "terms": [
+            "CYP3A4"
+          ]
+        },
+        {
+          "id": "T265",
+          "terms": [
+            "CYP3A4"
+          ]
+        },
+        {
+          "id": "T270",
+          "terms": [
+            "CYP3A4"
+          ]
+        },
+        {
+          "id": "T274",
+          "terms": [
+            "CYP3A4"
+          ]
+        },
+        {
+          "id": "T278",
+          "terms": [
+            "CYP3A4"
+          ]
+        },
+        {
+          "id": "T291",
+          "terms": [
+            "CYP3A4"
+          ]
+        },
+        {
+          "id": "T292",
+          "terms": [
+            "CYP3A4"
+          ]
+        }
+      ],
+      "tokens": 28
+    },
+    "G82": {
+      "id": "G82",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists CYP3A4 for both Tramadol (enzyme) and Lorazepam (enzyme).",
+      "drugs": [
+        {
+          "name": "Tramadol",
+          "source": "DrugBank",
+          "id": "DB00193"
+        },
+        {
+          "name": "Lorazepam",
+          "source": "DrugBank",
+          "id": "DB00186"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Tramadol"
+        },
+        {
+          "category": "medication",
+          "name": "Lorazepam"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "CYP3A4",
+          "source": "NCBI",
+          "id": "1576"
+        }
+      ],
+      "path": [
+        [
+          "Tramadol",
+          "enzyme",
+          "CYP3A4"
+        ],
+        [
+          "Lorazepam",
+          "enzyme",
+          "CYP3A4"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 323804
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 323807
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists CYP3A4 for both Tramadol (enzyme) and Lorazepam (enzyme).",
+      "label_passages": [
+        {
+          "id": "T232",
+          "terms": [
+            "CYP3A4"
+          ]
+        },
+        {
+          "id": "T239",
+          "terms": [
+            "CYP3A4"
+          ]
+        },
+        {
+          "id": "T242",
+          "terms": [
+            "CYP3A4"
+          ]
+        },
+        {
+          "id": "T249",
+          "terms": [
+            "CYP3A4"
+          ]
+        },
+        {
+          "id": "T270",
+          "terms": [
+            "CYP3A4"
+          ]
+        },
+        {
+          "id": "T274",
+          "terms": [
+            "CYP3A4"
+          ]
+        },
+        {
+          "id": "T278",
+          "terms": [
+            "CYP3A4"
+          ]
+        },
+        {
+          "id": "T291",
+          "terms": [
+            "CYP3A4"
+          ]
+        },
+        {
+          "id": "T292",
+          "terms": [
+            "CYP3A4"
+          ]
+        }
+      ],
+      "tokens": 26
+    },
+    "G83": {
+      "id": "G83",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists CYP3A4 for both Tramadol (enzyme) and Sertraline (enzyme).",
+      "drugs": [
+        {
+          "name": "Tramadol",
+          "source": "DrugBank",
+          "id": "DB00193"
+        },
+        {
+          "name": "Sertraline",
+          "source": "DrugBank",
+          "id": "DB01104"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Tramadol"
+        },
+        {
+          "category": "medication",
+          "name": "Sertraline"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "CYP3A4",
+          "source": "NCBI",
+          "id": "1576"
+        }
+      ],
+      "path": [
+        [
+          "Tramadol",
+          "enzyme",
+          "CYP3A4"
+        ],
+        [
+          "Sertraline",
+          "enzyme",
+          "CYP3A4"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 323807
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 324127
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists CYP3A4 for both Tramadol (enzyme) and Sertraline (enzyme).",
+      "label_passages": [
+        {
+          "id": "T21",
+          "terms": [
+            "Tramadol"
+          ]
+        },
+        {
+          "id": "T232",
+          "terms": [
+            "CYP3A4"
+          ]
+        },
+        {
+          "id": "T239",
+          "terms": [
+            "CYP3A4"
+          ]
+        },
+        {
+          "id": "T242",
+          "terms": [
+            "CYP3A4"
+          ]
+        },
+        {
+          "id": "T249",
+          "terms": [
+            "CYP3A4"
+          ]
+        },
+        {
+          "id": "T262",
+          "terms": [
+            "CYP3A4"
+          ]
+        },
+        {
+          "id": "T263",
+          "terms": [
+            "CYP3A4"
+          ]
+        },
+        {
+          "id": "T270",
+          "terms": [
+            "CYP3A4"
+          ]
+        },
+        {
+          "id": "T274",
+          "terms": [
+            "CYP3A4"
+          ]
+        },
+        {
+          "id": "T278",
+          "terms": [
+            "CYP3A4"
+          ]
+        },
+        {
+          "id": "T291",
+          "terms": [
+            "CYP3A4"
+          ]
+        },
+        {
+          "id": "T292",
+          "terms": [
+            "CYP3A4"
+          ]
+        }
+      ],
+      "tokens": 25
+    },
+    "G84": {
+      "id": "G84",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists CYP3A4 for both Tramadol (enzyme) and Simvastatin (enzyme).",
+      "drugs": [
+        {
+          "name": "Tramadol",
+          "source": "DrugBank",
+          "id": "DB00193"
+        },
+        {
+          "name": "Simvastatin",
+          "source": "DrugBank",
+          "id": "DB00641"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Tramadol"
+        },
+        {
+          "category": "medication",
+          "name": "Simvastatin"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "CYP3A4",
+          "source": "NCBI",
+          "id": "1576"
+        }
+      ],
+      "path": [
+        [
+          "Tramadol",
+          "enzyme",
+          "CYP3A4"
+        ],
+        [
+          "Simvastatin",
+          "enzyme",
+          "CYP3A4"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 323807
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 323972
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists CYP3A4 for both Tramadol (enzyme) and Simvastatin (enzyme).",
+      "label_passages": [
+        {
+          "id": "T95",
+          "terms": [
+            "CYP3A4"
+          ]
+        },
+        {
+          "id": "T232",
+          "terms": [
+            "CYP3A4"
+          ]
+        },
+        {
+          "id": "T239",
+          "terms": [
+            "CYP3A4"
+          ]
+        },
+        {
+          "id": "T242",
+          "terms": [
+            "CYP3A4"
+          ]
+        },
+        {
+          "id": "T249",
+          "terms": [
+            "CYP3A4"
+          ]
+        },
+        {
+          "id": "T256",
+          "terms": [
+            "CYP3A4"
+          ]
+        },
+        {
+          "id": "T257",
+          "terms": [
+            "CYP3A4"
+          ]
+        },
+        {
+          "id": "T258",
+          "terms": [
+            "CYP3A4"
+          ]
+        },
+        {
+          "id": "T270",
+          "terms": [
+            "CYP3A4"
+          ]
+        },
+        {
+          "id": "T274",
+          "terms": [
+            "CYP3A4"
+          ]
+        },
+        {
+          "id": "T277",
+          "terms": [
+            "CYP3A4"
+          ]
+        },
+        {
+          "id": "T278",
+          "terms": [
+            "CYP3A4"
+          ]
+        },
+        {
+          "id": "T286",
+          "terms": [
+            "CYP3A4"
+          ]
+        },
+        {
+          "id": "T287",
+          "terms": [
+            "CYP3A4"
+          ]
+        },
+        {
+          "id": "T291",
+          "terms": [
+            "CYP3A4"
+          ]
+        },
+        {
+          "id": "T292",
+          "terms": [
+            "CYP3A4"
+          ]
+        }
+      ],
+      "tokens": 26
+    },
+    "G85": {
+      "id": "G85",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists CYP3A5 for both Clarithromycin (enzyme) and Simvastatin (enzyme).",
+      "drugs": [
+        {
+          "name": "Clarithromycin",
+          "source": "DrugBank",
+          "id": "DB01211"
+        },
+        {
+          "name": "Simvastatin",
+          "source": "DrugBank",
+          "id": "DB00641"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Clarithromycin"
+        },
+        {
+          "category": "medication",
+          "name": "Simvastatin"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "CYP3A5",
+          "source": "NCBI",
+          "id": "1577"
+        }
+      ],
+      "path": [
+        [
+          "Clarithromycin",
+          "enzyme",
+          "CYP3A5"
+        ],
+        [
+          "Simvastatin",
+          "enzyme",
+          "CYP3A5"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 322847
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 322914
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists CYP3A5 for both Clarithromycin (enzyme) and Simvastatin (enzyme).",
+      "label_passages": [
+        {
+          "id": "T69",
+          "terms": [
+            "Simvastatin"
+          ]
+        },
+        {
+          "id": "T95",
+          "terms": [
+            "Clarithromycin"
+          ]
+        },
+        {
+          "id": "T96",
+          "terms": [
+            "Simvastatin"
+          ]
+        },
+        {
+          "id": "T132",
+          "terms": [
+            "Simvastatin"
+          ]
+        },
+        {
+          "id": "T163",
+          "terms": [
+            "Simvastatin"
+          ]
+        },
+        {
+          "id": "T261",
+          "terms": [
+            "Simvastatin"
+          ]
+        },
+        {
+          "id": "T265",
+          "terms": [
+            "Simvastatin"
+          ]
+        },
+        {
+          "id": "T282",
+          "terms": [
+            "Clarithromycin"
+          ]
+        },
+        {
+          "id": "T286",
+          "terms": [
+            "Clarithromycin"
+          ]
+        },
+        {
+          "id": "T287",
+          "terms": [
+            "Clarithromycin"
+          ]
+        }
+      ],
+      "tokens": 29
+    },
+    "G86": {
+      "id": "G86",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists CYP3A5 for both Ondansetron (enzyme) and Clarithromycin (enzyme).",
+      "drugs": [
+        {
+          "name": "Ondansetron",
+          "source": "DrugBank",
+          "id": "DB00904"
+        },
+        {
+          "name": "Clarithromycin",
+          "source": "DrugBank",
+          "id": "DB01211"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Ondansetron"
+        },
+        {
+          "category": "medication",
+          "name": "Clarithromycin"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "CYP3A5",
+          "source": "NCBI",
+          "id": "1577"
+        }
+      ],
+      "path": [
+        [
+          "Ondansetron",
+          "enzyme",
+          "CYP3A5"
+        ],
+        [
+          "Clarithromycin",
+          "enzyme",
+          "CYP3A5"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 322882
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 322914
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists CYP3A5 for both Ondansetron (enzyme) and Clarithromycin (enzyme).",
+      "label_passages": [],
+      "tokens": 29
+    },
+    "G87": {
+      "id": "G87",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists CYP3A5 for both Ondansetron (enzyme) and Simvastatin (enzyme).",
+      "drugs": [
+        {
+          "name": "Ondansetron",
+          "source": "DrugBank",
+          "id": "DB00904"
+        },
+        {
+          "name": "Simvastatin",
+          "source": "DrugBank",
+          "id": "DB00641"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Ondansetron"
+        },
+        {
+          "category": "medication",
+          "name": "Simvastatin"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "CYP3A5",
+          "source": "NCBI",
+          "id": "1577"
+        }
+      ],
+      "path": [
+        [
+          "Ondansetron",
+          "enzyme",
+          "CYP3A5"
+        ],
+        [
+          "Simvastatin",
+          "enzyme",
+          "CYP3A5"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 322847
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 322882
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists CYP3A5 for both Ondansetron (enzyme) and Simvastatin (enzyme).",
+      "label_passages": [],
+      "tokens": 27
+    },
+    "G88": {
+      "id": "G88",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists OPRM1 for both Ondansetron (target) and Tramadol (target).",
+      "drugs": [
+        {
+          "name": "Ondansetron",
+          "source": "DrugBank",
+          "id": "DB00904"
+        },
+        {
+          "name": "Tramadol",
+          "source": "DrugBank",
+          "id": "DB00193"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Ondansetron"
+        },
+        {
+          "category": "medication",
+          "name": "Tramadol"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "OPRM1",
+          "source": "NCBI",
+          "id": "4988"
+        }
+      ],
+      "path": [
+        [
+          "Ondansetron",
+          "target",
+          "OPRM1"
+        ],
+        [
+          "Tramadol",
+          "target",
+          "OPRM1"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 333429
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 333450
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists OPRM1 for both Ondansetron (target) and Tramadol (target).",
+      "label_passages": [
+        {
+          "id": "T76",
+          "terms": [
+            "Tramadol"
+          ]
+        },
+        {
+          "id": "T100",
+          "terms": [
+            "Tramadol"
+          ]
+        },
+        {
+          "id": "T123",
+          "terms": [
+            "Tramadol"
+          ]
+        },
+        {
+          "id": "T136",
+          "terms": [
+            "Tramadol"
+          ]
+        },
+        {
+          "id": "T150",
+          "terms": [
+            "Tramadol"
+          ]
+        },
+        {
+          "id": "T212",
+          "terms": [
+            "Tramadol"
+          ]
+        }
+      ],
+      "tokens": 24
+    },
+    "G89": {
+      "id": "G89",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists SLC6A2 for both Tramadol (target) and Sertraline (target).",
+      "drugs": [
+        {
+          "name": "Tramadol",
+          "source": "DrugBank",
+          "id": "DB00193"
+        },
+        {
+          "name": "Sertraline",
+          "source": "DrugBank",
+          "id": "DB01104"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Tramadol"
+        },
+        {
+          "category": "medication",
+          "name": "Sertraline"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "SLC6A2",
+          "source": "NCBI",
+          "id": "6530"
+        }
+      ],
+      "path": [
+        [
+          "Tramadol",
+          "target",
+          "SLC6A2"
+        ],
+        [
+          "Sertraline",
+          "target",
+          "SLC6A2"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 331279
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 331305
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists SLC6A2 for both Tramadol (target) and Sertraline (target).",
+      "label_passages": [
+        {
+          "id": "T21",
+          "terms": [
+            "Tramadol"
+          ]
+        }
+      ],
+      "tokens": 25
+    },
+    "G90": {
+      "id": "G90",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists SLC6A4 for both Tramadol (target) and Sertraline (target).",
+      "drugs": [
+        {
+          "name": "Tramadol",
+          "source": "DrugBank",
+          "id": "DB00193"
+        },
+        {
+          "name": "Sertraline",
+          "source": "DrugBank",
+          "id": "DB01104"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Tramadol"
+        },
+        {
+          "category": "medication",
+          "name": "Sertraline"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "SLC6A4",
+          "source": "NCBI",
+          "id": "6532"
+        }
+      ],
+      "path": [
+        [
+          "Tramadol",
+          "target",
+          "SLC6A4"
+        ],
+        [
+          "Sertraline",
+          "target",
+          "SLC6A4"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 333157
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 333183
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists SLC6A4 for both Tramadol (target) and Sertraline (target).",
+      "label_passages": [
+        {
+          "id": "T21",
+          "terms": [
+            "Tramadol"
+          ]
+        }
+      ],
+      "tokens": 25
+    },
+    "G91": {
+      "id": "G91",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists SLCO1B1 for both Clarithromycin (target, transporter) and Simvastatin (transporter).",
+      "drugs": [
+        {
+          "name": "Clarithromycin",
+          "source": "DrugBank",
+          "id": "DB01211"
+        },
+        {
+          "name": "Simvastatin",
+          "source": "DrugBank",
+          "id": "DB00641"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Clarithromycin"
+        },
+        {
+          "category": "medication",
+          "name": "Simvastatin"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "SLCO1B1",
+          "source": "NCBI",
+          "id": "10599"
+        }
+      ],
+      "path": [
+        [
+          "Clarithromycin",
+          "target, transporter",
+          "SLCO1B1"
+        ],
+        [
+          "Simvastatin",
+          "transporter",
+          "SLCO1B1"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 334929
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 344163
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 344196
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists SLCO1B1 for both Clarithromycin (target, transporter) and Simvastatin (transporter).",
+      "label_passages": [
+        {
+          "id": "T69",
+          "terms": [
+            "Simvastatin"
+          ]
+        },
+        {
+          "id": "T95",
+          "terms": [
+            "Clarithromycin"
+          ]
+        },
+        {
+          "id": "T96",
+          "terms": [
+            "Simvastatin"
+          ]
+        },
+        {
+          "id": "T132",
+          "terms": [
+            "Simvastatin"
+          ]
+        },
+        {
+          "id": "T163",
+          "terms": [
+            "Simvastatin"
+          ]
+        },
+        {
+          "id": "T261",
+          "terms": [
+            "Simvastatin"
+          ]
+        },
+        {
+          "id": "T265",
+          "terms": [
+            "Simvastatin"
+          ]
+        },
+        {
+          "id": "T282",
+          "terms": [
+            "Clarithromycin"
+          ]
+        },
+        {
+          "id": "T286",
+          "terms": [
+            "Clarithromycin"
+          ]
+        },
+        {
+          "id": "T287",
+          "terms": [
+            "Clarithromycin"
+          ]
+        }
+      ],
+      "tokens": 33
+    },
+    "G92": {
+      "id": "G92",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists SLCO1B3 for both Clarithromycin (target, transporter) and Simvastatin (transporter).",
+      "drugs": [
+        {
+          "name": "Clarithromycin",
+          "source": "DrugBank",
+          "id": "DB01211"
+        },
+        {
+          "name": "Simvastatin",
+          "source": "DrugBank",
+          "id": "DB00641"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Clarithromycin"
+        },
+        {
+          "category": "medication",
+          "name": "Simvastatin"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "SLCO1B3",
+          "source": "NCBI",
+          "id": "28234"
+        }
+      ],
+      "path": [
+        [
+          "Clarithromycin",
+          "target, transporter",
+          "SLCO1B3"
+        ],
+        [
+          "Simvastatin",
+          "transporter",
+          "SLCO1B3"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 338718
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 346252
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 346271
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists SLCO1B3 for both Clarithromycin (target, transporter) and Simvastatin (transporter).",
+      "label_passages": [
+        {
+          "id": "T69",
+          "terms": [
+            "Simvastatin"
+          ]
+        },
+        {
+          "id": "T95",
+          "terms": [
+            "Clarithromycin"
+          ]
+        },
+        {
+          "id": "T96",
+          "terms": [
+            "Simvastatin"
+          ]
+        },
+        {
+          "id": "T132",
+          "terms": [
+            "Simvastatin"
+          ]
+        },
+        {
+          "id": "T163",
+          "terms": [
+            "Simvastatin"
+          ]
+        },
+        {
+          "id": "T261",
+          "terms": [
+            "Simvastatin"
+          ]
+        },
+        {
+          "id": "T265",
+          "terms": [
+            "Simvastatin"
+          ]
+        },
+        {
+          "id": "T282",
+          "terms": [
+            "Clarithromycin"
+          ]
+        },
+        {
+          "id": "T286",
+          "terms": [
+            "Clarithromycin"
+          ]
+        },
+        {
+          "id": "T287",
+          "terms": [
+            "Clarithromycin"
+          ]
+        }
+      ],
+      "tokens": 33
+    },
+    "G93": {
+      "id": "G93",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists UGT1A1 for both Tramadol (enzyme) and Simvastatin (enzyme).",
+      "drugs": [
+        {
+          "name": "Tramadol",
+          "source": "DrugBank",
+          "id": "DB00193"
+        },
+        {
+          "name": "Simvastatin",
+          "source": "DrugBank",
+          "id": "DB00641"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Tramadol"
+        },
+        {
+          "category": "medication",
+          "name": "Simvastatin"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "UGT1A1",
+          "source": "NCBI",
+          "id": "54658"
+        }
+      ],
+      "path": [
+        [
+          "Tramadol",
+          "enzyme",
+          "UGT1A1"
+        ],
+        [
+          "Simvastatin",
+          "enzyme",
+          "UGT1A1"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 326044
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 326067
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists UGT1A1 for both Tramadol (enzyme) and Simvastatin (enzyme).",
+      "label_passages": [],
+      "tokens": 25
+    },
+    "G14": {
+      "id": "G14",
+      "template": "drug_condition",
+      "match": "exact",
+      "statement": "PrimeKG lists Lorazepam as used off-label for insomnia (disease), which matches the patient's condition \"Insomnia\".",
+      "drugs": [
+        {
+          "name": "Lorazepam",
+          "source": "DrugBank",
+          "id": "DB00186"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "condition",
+          "name": "Insomnia"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "insomnia (disease)",
+          "source": "MONDO",
+          "id": "13600"
+        }
+      ],
+      "path": [
+        [
+          "Lorazepam",
+          "used off-label for",
+          "insomnia (disease)"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 349023
+        }
+      ],
+      "relation": "off_label_use",
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Lorazepam as used off-label for insomnia (disease), which matches the patient's condition \"Insomnia\".",
+      "label_passages": [
+        {
+          "id": "T56",
+          "terms": [
+            "Insomnia",
+            "insomnia (disease)"
+          ]
+        },
+        {
+          "id": "T70",
+          "terms": [
+            "Insomnia",
+            "insomnia (disease)"
+          ]
+        },
+        {
+          "id": "T99",
+          "terms": [
+            "Insomnia",
+            "insomnia (disease)"
+          ]
+        },
+        {
+          "id": "T179",
+          "terms": [
+            "Insomnia",
+            "insomnia (disease)"
+          ]
+        }
+      ],
+      "tokens": 34
+    },
+    "G16": {
+      "id": "G16",
+      "template": "drug_condition",
+      "match": "hierarchy_1hop",
+      "statement": "PrimeKG lists Clarithromycin as indicated for bacterial pneumonia; bacterial pneumonia is one hierarchy step from pneumonia, which the patient's condition \"Pneumonia\" maps to.",
+      "drugs": [
+        {
+          "name": "Clarithromycin",
+          "source": "DrugBank",
+          "id": "DB01211"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "condition",
+          "name": "Pneumonia"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "bacterial pneumonia",
+          "source": "MONDO",
+          "id": "4652"
+        },
+        {
+          "name": "pneumonia",
+          "source": "MONDO",
+          "id": "5249"
+        }
+      ],
+      "path": [
+        [
+          "Clarithromycin",
+          "indicated for",
+          "bacterial pneumonia"
+        ],
+        [
+          "bacterial pneumonia",
+          "parent-child",
+          "pneumonia"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 371995
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3322143
+        }
+      ],
+      "relation": "indication",
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Clarithromycin as indicated for bacterial pneumonia; bacterial pneumonia is one hierarchy step from pneumonia, which the patient's condition \"Pneumonia\" maps to.",
+      "label_passages": [],
+      "tokens": 37
+    },
+    "G19": {
+      "id": "G19",
+      "template": "drug_condition",
+      "match": "hierarchy_1hop",
+      "statement": "PrimeKG lists Lorazepam as indicated for anxiety disorder; anxiety disorder is one hierarchy step from insomnia (disease), which the patient's condition \"Insomnia\" maps to.",
+      "drugs": [
+        {
+          "name": "Lorazepam",
+          "source": "DrugBank",
+          "id": "DB00186"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "condition",
+          "name": "Insomnia"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "anxiety disorder",
+          "source": "MONDO_grouped",
+          "id": "8187_2050_5618_5451_5371_100081_5383_1942_1098_3265_11924_12384"
+        },
+        {
+          "name": "insomnia (disease)",
+          "source": "MONDO",
+          "id": "13600"
+        }
+      ],
+      "path": [
+        [
+          "Lorazepam",
+          "indicated for",
+          "anxiety disorder"
+        ],
+        [
+          "anxiety disorder",
+          "parent-child",
+          "insomnia (disease)"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 378130
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 6048867
+        }
+      ],
+      "relation": "indication",
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Lorazepam as indicated for anxiety disorder; anxiety disorder is one hierarchy step from insomnia (disease), which the patient's condition \"Insomnia\" maps to.",
+      "label_passages": [],
+      "tokens": 42
+    },
+    "G20": {
+      "id": "G20",
+      "template": "drug_condition",
+      "match": "hierarchy_1hop",
+      "statement": "PrimeKG lists Lorazepam as indicated for anxiety disorder; anxiety disorder is one hierarchy step from major depressive disorder, which the patient's condition \"Major depressive disorder\" maps to.",
+      "drugs": [
+        {
+          "name": "Lorazepam",
+          "source": "DrugBank",
+          "id": "DB00186"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "condition",
+          "name": "Major depressive disorder"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "anxiety disorder",
+          "source": "MONDO_grouped",
+          "id": "8187_2050_5618_5451_5371_100081_5383_1942_1098_3265_11924_12384"
+        },
+        {
+          "name": "major depressive disorder",
+          "source": "MONDO_grouped",
+          "id": "2009_12050_12100"
+        }
+      ],
+      "path": [
+        [
+          "Lorazepam",
+          "indicated for",
+          "anxiety disorder"
+        ],
+        [
+          "anxiety disorder",
+          "parent-child",
+          "major depressive disorder"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 378130
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 6032358
+        }
+      ],
+      "relation": "indication",
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Lorazepam as indicated for anxiety disorder; anxiety disorder is one hierarchy step from major depressive disorder, which the patient's condition \"Major depressive disorder\" maps to.",
+      "label_passages": [],
+      "tokens": 41
+    },
+    "G21": {
+      "id": "G21",
+      "template": "drug_condition",
+      "match": "hierarchy_1hop",
+      "statement": "PrimeKG lists Sertraline as indicated for anxiety disorder; anxiety disorder is one hierarchy step from insomnia (disease), which the patient's condition \"Insomnia\" maps to.",
+      "drugs": [
+        {
+          "name": "Sertraline",
+          "source": "DrugBank",
+          "id": "DB01104"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "condition",
+          "name": "Insomnia"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "anxiety disorder",
+          "source": "MONDO_grouped",
+          "id": "8187_2050_5618_5451_5371_100081_5383_1942_1098_3265_11924_12384"
+        },
+        {
+          "name": "insomnia (disease)",
+          "source": "MONDO",
+          "id": "13600"
+        }
+      ],
+      "path": [
+        [
+          "Sertraline",
+          "indicated for",
+          "anxiety disorder"
+        ],
+        [
+          "anxiety disorder",
+          "parent-child",
+          "insomnia (disease)"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 349521
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 6048867
+        }
+      ],
+      "relation": "indication",
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Sertraline as indicated for anxiety disorder; anxiety disorder is one hierarchy step from insomnia (disease), which the patient's condition \"Insomnia\" maps to.",
+      "label_passages": [
+        {
+          "id": "T122",
+          "terms": [
+            "anxiety disorder"
+          ]
+        }
+      ],
+      "tokens": 41
+    },
+    "G22": {
+      "id": "G22",
+      "template": "drug_condition",
+      "match": "hierarchy_1hop",
+      "statement": "PrimeKG lists Sertraline as indicated for anxiety disorder; anxiety disorder is one hierarchy step from major depressive disorder, which the patient's condition \"Major depressive disorder\" maps to.",
+      "drugs": [
+        {
+          "name": "Sertraline",
+          "source": "DrugBank",
+          "id": "DB01104"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "condition",
+          "name": "Major depressive disorder"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "anxiety disorder",
+          "source": "MONDO_grouped",
+          "id": "8187_2050_5618_5451_5371_100081_5383_1942_1098_3265_11924_12384"
+        },
+        {
+          "name": "major depressive disorder",
+          "source": "MONDO_grouped",
+          "id": "2009_12050_12100"
+        }
+      ],
+      "path": [
+        [
+          "Sertraline",
+          "indicated for",
+          "anxiety disorder"
+        ],
+        [
+          "anxiety disorder",
+          "parent-child",
+          "major depressive disorder"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 349521
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 6032358
+        }
+      ],
+      "relation": "indication",
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Sertraline as indicated for anxiety disorder; anxiety disorder is one hierarchy step from major depressive disorder, which the patient's condition \"Major depressive disorder\" maps to.",
+      "label_passages": [
+        {
+          "id": "T122",
+          "terms": [
+            "anxiety disorder"
+          ]
+        }
+      ],
+      "tokens": 40
+    },
+    "G23": {
+      "id": "G23",
+      "template": "drug_condition",
+      "match": "hierarchy_1hop",
+      "statement": "PrimeKG lists Sertraline as used off-label for endogenous depression; endogenous depression is one hierarchy step from major depressive disorder, which the patient's condition \"Major depressive disorder\" maps to.",
+      "drugs": [
+        {
+          "name": "Sertraline",
+          "source": "DrugBank",
+          "id": "DB01104"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "condition",
+          "name": "Major depressive disorder"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "endogenous depression",
+          "source": "MONDO",
+          "id": "12048"
+        },
+        {
+          "name": "major depressive disorder",
+          "source": "MONDO_grouped",
+          "id": "2009_12050_12100"
+        }
+      ],
+      "path": [
+        [
+          "Sertraline",
+          "used off-label for",
+          "endogenous depression"
+        ],
+        [
+          "endogenous depression",
+          "parent-child",
+          "major depressive disorder"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 385928
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3333551
+        }
+      ],
+      "relation": "off_label_use",
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Sertraline as used off-label for endogenous depression; endogenous depression is one hierarchy step from major depressive disorder, which the patient's condition \"Major depressive disorder\" maps to.",
+      "label_passages": [],
+      "tokens": 47
+    },
+    "G24": {
+      "id": "G24",
+      "template": "drug_condition",
+      "match": "hierarchy_1hop",
+      "statement": "PrimeKG lists Simvastatin as indicated for hypertriglyceridemia (disease); hypertriglyceridemia (disease) is one hierarchy step from hyperlipidemia, which the patient's condition \"Hyperlipidemia\" maps to.",
+      "drugs": [
+        {
+          "name": "Simvastatin",
+          "source": "DrugBank",
+          "id": "DB00641"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "condition",
+          "name": "Hyperlipidemia"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "hypertriglyceridemia (disease)",
+          "source": "MONDO",
+          "id": "5347"
+        },
+        {
+          "name": "hyperlipidemia",
+          "source": "MONDO_grouped",
+          "id": "21187_11237_11470"
+        }
+      ],
+      "path": [
+        [
+          "Simvastatin",
+          "indicated for",
+          "hypertriglyceridemia (disease)"
+        ],
+        [
+          "hypertriglyceridemia (disease)",
+          "parent-child",
+          "hyperlipidemia"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 362772
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3348316
+        }
+      ],
+      "relation": "indication",
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Simvastatin as indicated for hypertriglyceridemia (disease); hypertriglyceridemia (disease) is one hierarchy step from hyperlipidemia, which the patient's condition \"Hyperlipidemia\" maps to.",
+      "label_passages": [],
+      "tokens": 55
+    }
+  },
+  "analysis": {
+    "summary": "QTc 502 ms with potassium 3.4 mmol/L and new myalgia with CK 2400 U/L are the most urgent findings: clarithromycin increases arrhythmia risk with ondansetron and likely precipitated muscle injury with simvastatin. New agitation, tremor, and sweating also warrant urgent assessment for possible serotonin toxicity from tramadol plus sertraline, potentially amplified by clarithromycin.",
+    "conflicts": [
+      {
+        "conflict_id": "C1",
+        "title": "Clarithromycin and ondansetron: marked QT prolongation",
+        "category": "drug_drug_interaction",
+        "drugs": [
+          "clarithromycin",
+          "ondansetron"
+        ],
+        "patient_findings": [
+          "QTc 502 ms on 2026-11-17 (usual adult male upper limit approximately 450 ms)",
+          "Potassium 3.4 mmol/L on 2026-11-17 (usual adult range 3.5–5.0 mmol/L)",
+          "Age 72; clarithromycin 500 mg twice daily started 2026-11-12; ondansetron 8 mg every 8 hours as needed since 2026-10-12, with recent use unconfirmed"
+        ],
+        "pathway": "Clarithromycin prolongs ventricular repolarization; recent ondansetron use, if confirmed, adds to that effect. Low potassium further increases the risk of torsades de pointes.",
+        "severity": "high",
+        "severity_rationale": "QTc above 500 ms with low potassium warrants immediate clinician review of the QT-prolonging drugs, electrolyte correction, and ECG monitoring, even if ondansetron was not taken recently.",
+        "evidence_ids": [
+          "G4"
+        ],
+        "evidence_support": "partially_supported",
+        "support_explanation": "G4 identifies the drug pair but does not specify QT prolongation or its severity. Additive QT effects and the increased arrhythmia risk with low potassium come from general pharmacology; the ECG and potassium are documented in the record."
+      },
+      {
+        "conflict_id": "C2",
+        "title": "Clarithromycin and simvastatin: acute muscle injury",
+        "category": "drug_drug_interaction",
+        "drugs": [
+          "clarithromycin",
+          "simvastatin"
+        ],
+        "patient_findings": [
+          "Simvastatin 40 mg nightly since 2014; clarithromycin 500 mg twice daily added 2026-11-12",
+          "New thigh and shoulder myalgia on 2026-11-16",
+          "CK 2400 U/L on 2026-11-17 (assumed adult male range 40–200 U/L; varies by laboratory)",
+          "Creatinine 1.2 mg/dL (usual adult male range approximately 0.7–1.3 mg/dL); age 72, estimated eGFR approximately 64 mL/min/1.73 m² if creatinine is stable; baseline unavailable"
+        ],
+        "pathway": "Clarithromycin strongly inhibits CYP3A4, raising simvastatin exposure. Myalgia began four days after clarithromycin was added to years of simvastatin use, with marked CK elevation the next day.",
+        "severity": "high",
+        "severity_rationale": "Symptomatic CK elevation to approximately 12 times the assumed upper limit is concerning for rhabdomyolysis and warrants immediate review of the contraindicated combination and assessment for acute kidney injury. A single creatinine value does not exclude evolving injury.",
+        "evidence_ids": [
+          "G1",
+          "G37",
+          "G70"
+        ],
+        "evidence_support": "partially_supported",
+        "support_explanation": "G1 identifies the interaction, G37 lists simvastatin-associated myalgia, and G70 shows a shared CYP3A4 association. The direction of inhibition, the contraindication to coadministration, and the link to severe muscle injury come from general pharmacology."
+      },
+      {
+        "conflict_id": "C3",
+        "title": "Tramadol and sertraline: possible serotonin toxicity",
+        "category": "drug_drug_interaction",
+        "drugs": [
+          "tramadol",
+          "sertraline",
+          "clarithromycin"
+        ],
+        "patient_findings": [
+          "Sertraline 100 mg daily since 2018; tramadol 50 mg every 6 hours as needed since 2026-10-05, with recent use unconfirmed",
+          "Clarithromycin 500 mg twice daily started 2026-11-12",
+          "New agitation, bilateral hand tremor, and sweating at rest on 2026-11-15"
+        ],
+        "pathway": "Tramadol and sertraline both inhibit serotonin reuptake. Clarithromycin may increase parent tramadol exposure through CYP3A4 inhibition if tramadol was taken, potentially contributing to the symptom cluster that appeared three days after clarithromycin started.",
+        "severity": "high",
+        "severity_rationale": "The new mental-status, motor, and autonomic findings warrant urgent bedside assessment because serotonin toxicity can progress. The record does not establish the diagnosis: clonus, reflexes, temperature, and recent tramadol doses are not documented.",
+        "evidence_ids": [
+          "G12",
+          "G90",
+          "G10",
+          "G81",
+          "G27",
+          "G32",
+          "G44"
+        ],
+        "evidence_support": "partially_supported",
+        "support_explanation": "G12 and G90 identify the tramadol–sertraline interaction and shared serotonin transporter; G10 and G81 identify the tramadol–clarithromycin interaction and shared CYP3A4 association. The toxicity mechanism comes from general pharmacology. G27, G32, and G44 also list the three symptoms individually for clarithromycin, so the cluster is not specific for serotonin toxicity."
+      },
+      {
+        "conflict_id": "C4",
+        "title": "Tramadol and lorazepam: sedation and respiratory depression",
+        "category": "drug_drug_interaction",
+        "drugs": [
+          "tramadol",
+          "lorazepam"
+        ],
+        "patient_findings": [
+          "Age 72 with active pneumonia since 2026-11-12",
+          "Lorazepam 1 mg nightly since 2022 and tramadol 50 mg every 6 hours as needed since 2026-10-05",
+          "No oversedation or respiratory depression documented; recent tramadol doses and respiratory measurements unavailable"
+        ],
+        "pathway": "When taken together, tramadol and lorazepam can additively suppress alertness and ventilation. Older age increases vulnerability to sedation and falls, and pneumonia reduces tolerance of respiratory depression.",
+        "severity": "moderate",
+        "severity_rationale": "The combination merits close review during acute pneumonia, but the record does not show current respiratory compromise or confirm overlapping doses.",
+        "evidence_ids": [
+          "G11"
+        ],
+        "evidence_support": "partially_supported",
+        "support_explanation": "G11 identifies the interaction. Additive opioid–benzodiazepine sedation and respiratory depression, and the relevance of age and pneumonia, come from general pharmacology."
+      },
+      {
+        "conflict_id": "C5",
+        "title": "Possible tramadol-induced nausea treated with ondansetron",
+        "category": "prescribing_cascade",
+        "drugs": [
+          "tramadol",
+          "ondansetron"
+        ],
+        "patient_findings": [
+          "Tramadol started 2026-10-05",
+          "Mild, mostly morning nausea began 2026-10-08",
+          "Ondansetron 8 mg every 8 hours as needed started for nausea on 2026-10-12"
+        ],
+        "pathway": "Nausea began three days after tramadol was started; ondansetron was added four days later for the symptom. This may have added a QT-prolonging drug for a tramadol adverse effect; the resulting cardiac risk is assessed in C1.",
+        "severity": "low",
+        "severity_rationale": "The nausea itself was mild, and the timing suggests but does not establish a cascade. The separate immediate risk from QT prolongation is captured in C1.",
+        "evidence_ids": [
+          "G43"
+        ],
+        "evidence_support": "supported",
+        "support_explanation": "G43 directly identifies nausea as a tramadol adverse effect. The record supplies the sequence and the reason ondansetron was prescribed; it does not prove that tramadol caused the nausea."
+      }
+    ],
+    "not_conflicts": [
+      "Sertraline for depression, simvastatin for hyperlipidemia, and clarithromycin for suspected bacterial pneumonia are treatment indications, not conflicts by themselves. G16 supports the bacterial-pneumonia indication through a hierarchy match; the pneumonia etiology is not confirmed. Lorazepam's off-label use for insomnia (G14) is not itself a contraindication; its safety risk with tramadol is addressed in C4.",
+      "The hyperlipidemia contraindication for tramadol in G15 was not treated as clinically actionable: hyperlipidemia alone is not a recognized tramadol contraindication in general clinical pharmacology, and no label text was available to verify the graph entry.",
+      "The anxiety-disorder contraindication links in G17, G18, G25, and G26 do not establish contraindications in this patient's insomnia or depression; they are indirect hierarchy matches.",
+      "The clarithromycin–lorazepam interaction and shared CYP3A4 entries (G2, G71) do not establish clinically important lorazepam accumulation. From general pharmacology, lorazepam is cleared primarily by glucuronidation rather than CYP3A4.",
+      "Clarithromycin can cause nausea (G39), but it was started more than a month after this patient's nausea began and does not explain its onset."
+    ],
+    "evidence_gaps": [
+      "This run retrieved graph facts only. All six medications had indexed label text and graph data, but no FDA label passages were retrieved to verify contraindications, warnings, or dosing guidance. The graph interaction entries do not specify mechanism or severity.",
+      "Low back pain did not map to PrimeKG, so indication-specific graph evidence for tramadol could not be checked. All 93 retrieved items fit the evidence budget.",
+      "Recent tramadol and ondansetron doses, baseline QTc and creatinine, repeat CK and creatinine, serum magnesium, urine findings, respiratory measurements, and a focused neuromuscular exam were unavailable. These gaps limit attribution and assessment of complications."
+    ]
+  },
+  "recommendations": {
+    "recommendations": [
+      {
+        "conflict_id": "C1",
+        "action": "discontinue",
+        "recommendation": "Stop clarithromycin 500 mg twice daily and hold ondansetron 8 mg as needed today; at age 72, QTc 502 ms (usual adult male upper limit about 450 ms) and potassium 3.4 mmol/L (usual adult range 3.5–5.0 mmol/L) warrant monitored assessment even if no ondansetron was taken. Correct electrolytes and reassess pneumonia coverage today so that any needed antibiotic treatment continues without interruption.",
+        "alternatives": [
+          {
+            "option": "No replacement antibiotic if an adequate effective course has already been completed and the pneumonia is clinically stable.",
+            "rationale": "Clarithromycin started November 12; verify doses actually taken and clinical response before extending treatment.",
+            "cautions": "Do not leave pneumonia undertreated if the patient is unstable, has a complication, or has not received adequate effective therapy."
+          },
+          {
+            "option": "If antibiotic treatment is still needed, consider a non-QT-prolonging regimen, such as amoxicillin 1 g orally every 8 hours for stable, uncomplicated community-acquired pneumonia when typical-pathogen coverage alone is appropriate.",
+            "rationale": "Amoxicillin does not prolong QT or inhibit CYP3A4, has no clinically important interaction with the listed medicines, and generally needs no dose adjustment at the current estimated kidney function if stable.",
+            "cautions": "Confirm allergy history, disease severity, and likely pathogen; amoxicillin alone does not cover atypical pathogens. Reassess dosing if kidney function worsens."
+          }
+        ],
+        "monitoring": [
+          "Repeat the ECG promptly today and use telemetry while QTc remains markedly prolonged or arrhythmic symptoms are present.",
+          "Check magnesium and repeat potassium and creatinine today; recheck electrolytes and QTc after correction and withdrawal of QT-prolonging drugs.",
+          "Assess oxygenation and pneumonia stability today before deciding whether further antibiotic coverage is needed."
+        ],
+        "urgency": "urgent",
+        "evidence_ids": [
+          "G4"
+        ],
+        "basis": "both"
+      },
+      {
+        "conflict_id": "C2",
+        "action": "discontinue",
+        "recommendation": "Hold simvastatin 40 mg nightly now and stop clarithromycin through C1; new myalgia with CK 2400 U/L (assumed adult male range 40–200 U/L) warrants same-day evaluation for rhabdomyolysis and evolving kidney injury. Creatinine 1.2 mg/dL corresponds to an estimated eGFR of about 64 mL/min/1.73 m² if stable, but a single value does not exclude acute kidney injury.",
+        "alternatives": [
+          {
+            "option": "After symptoms and CK resolve and kidney function is stable, consider rosuvastatin 5 mg daily if cardiovascular risk justifies a statin rechallenge.",
+            "rationale": "This low starting dose avoids simvastatin's dependence on CYP3A4 and has no clinically important interaction with the remaining listed medicines after clarithromycin is stopped.",
+            "cautions": "Do not start during active muscle injury. Muscle toxicity can recur; weigh the severity of this episode and the strength of the prevention indication before rechallenge."
+          }
+        ],
+        "monitoring": [
+          "Repeat CK, creatinine, and electrolytes today; check urinalysis and urine output, and assess volume status and the need for IV fluids.",
+          "Trend CK, renal function, and electrolytes within 24 hours or sooner if worsening, then until CK is clearly falling and renal function is stable."
+        ],
+        "urgency": "urgent",
+        "evidence_ids": [
+          "G1",
+          "G37",
+          "G70"
+        ],
+        "basis": "both"
+      },
+      {
+        "conflict_id": "C3",
+        "action": "discontinue",
+        "recommendation": "Stop tramadol 50 mg every 6 hours as needed and assess for serotonin toxicity today; if toxicity remains suspected, temporarily hold sertraline 100 mg daily as well and reassess resumption after symptoms resolve. Stopping clarithromycin under C1 also removes a possible contributor to increased tramadol exposure.",
+        "alternatives": [
+          {
+            "option": "If an analgesic is still needed, consider a short trial of acetaminophen 500–1,000 mg orally every 8 hours as needed, maximum 3,000 mg/day from all sources.",
+            "rationale": "It does not add serotonergic effects, QT prolongation, or respiratory depression to the listed regimen and generally needs no adjustment at the current estimated kidney function if stable.",
+            "cautions": "Benefit for low back pain may be limited; review liver disease, alcohol intake, and use of combination products before selecting a dose."
+          }
+        ],
+        "monitoring": [
+          "Check temperature, heart rate, blood pressure, mental status, clonus, hyperreflexia, and rigidity now; reassess serially today if symptoms persist or progress.",
+          "Confirm recent tramadol doses and whether use was daily; monitor for withdrawal if use was regular and reassess pain and function within days."
+        ],
+        "urgency": "urgent",
+        "evidence_ids": [
+          "G12",
+          "G90",
+          "G10",
+          "G81",
+          "G27",
+          "G32",
+          "G44"
+        ],
+        "basis": "both"
+      },
+      {
+        "conflict_id": "C4",
+        "action": "monitor",
+        "recommendation": "Use the tramadol stop in C3 to resolve the opioid–benzodiazepine overlap, and assess ventilation and alertness today given age 72 and active pneumonia. Do not routinely stop lorazepam 1 mg nightly abruptly after years of use; once the acute illness stabilizes, review whether it is still needed and consider a gradual taper if appropriate.",
+        "alternatives": [],
+        "monitoring": [
+          "Check respiratory rate, oxygen saturation, and level of alertness today; repeat assessments if doses recently overlapped or respiratory status worsens.",
+          "Review falls, daytime sedation, and insomnia control at follow-up."
+        ],
+        "urgency": "urgent",
+        "evidence_ids": [
+          "G11"
+        ],
+        "basis": "both"
+      },
+      {
+        "conflict_id": "C5",
+        "action": "review_indication",
+        "recommendation": "Keep ondansetron 8 mg every 8 hours as needed off the regimen after the acute hold in C1 unless an ongoing indication is established. Reassess nausea after tramadol is removed under C3 rather than adding another antiemetic for a possible prescribing cascade.",
+        "alternatives": [],
+        "monitoring": [
+          "Review nausea, oral intake, and hydration over the next 48–72 hours; investigate other causes if nausea persists or worsens despite tramadol withdrawal."
+        ],
+        "urgency": "soon",
+        "evidence_ids": [
+          "G43"
+        ],
+        "basis": "both"
+      }
+    ],
+    "overall_plan": "Arrange same-day monitored assessment for QTc 502 ms, possible rhabdomyolysis, and possible serotonin toxicity. Stop clarithromycin and hold ondansetron and simvastatin today; correct electrolytes, check for evolving kidney injury, and confirm whether pneumonia needs replacement coverage. Stop tramadol once to address C3 and C4 and test the suspected cascade in C5; within days, reassess nausea and pain, then revisit lipid therapy after muscle recovery and lorazepam after acute stabilization. The retrieved graph facts identify associations but do not establish mechanism or severity; the management details and alternative choices rely on general clinical pharmacology, as no FDA label passages were retrieved and low back pain did not map to the graph.",
+    "questions_for_clinician": [
+      "When were the last doses of tramadol, ondansetron, clarithromycin, simvastatin, and lorazepam? How often has tramadol actually been used, and are there any additional QT-prolonging, serotonergic, or sedating drugs or substances?",
+      "Are there palpitations, presyncope or syncope, or prior QTc measurements? What are the repeat ECG, potassium, and magnesium results?",
+      "Are there clonus, hyperreflexia, rigidity, fever, altered alertness, or impaired ventilation on today's exam?",
+      "What is the baseline creatinine, and are there dark urine, reduced urine output, weakness, or worsening CK or renal function?",
+      "How many effective antibiotic doses were taken, and is the pneumonia clinically stable? Do allergy history, microbiology, imaging, or severity findings change the coverage still needed?",
+      "Is lipid therapy for primary or secondary prevention? Are ongoing analgesia, an antiemetic, or nightly lorazepam still needed, and what is the plan for resuming sertraline if it is held?"
+    ]
+  },
+  "citation_check": {
+    "citations": 26,
+    "valid": 26,
+    "unknown_handles": [],
+    "conflicts_without_evidence": []
+  },
+  "usage": {
+    "analysis": {
+      "input_tokens": 9842,
+      "output_tokens": 2487,
+      "total_tokens": 12329,
+      "input_token_details": {
+        "audio": 0,
+        "cache_read": 1198,
+        "cache_creation": 8641
+      },
+      "output_token_details": {
+        "audio": 0,
+        "reasoning": 226
+      }
+    },
+    "recommendations": {
+      "input_tokens": 11525,
+      "output_tokens": 2230,
+      "total_tokens": 13755,
+      "input_token_details": {
+        "audio": 0,
+        "cache_read": 1043,
+        "cache_creation": 10479
+      },
+      "output_token_details": {
+        "audio": 0,
+        "reasoning": 322
+      }
+    }
+  }
+}

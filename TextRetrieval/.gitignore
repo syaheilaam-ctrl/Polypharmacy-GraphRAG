@@ -1,3 +1,5 @@
 models/
-output*/
-verification/
+output/*
+!output/output_cough_search.txt
+!output/output_text_patients.txt
+!output/validation_report.json

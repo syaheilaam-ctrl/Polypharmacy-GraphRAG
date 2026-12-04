@@ -1,0 +1,7611 @@
+{
+  "package": {
+    "items": [
+      "G1",
+      "G2",
+      "G3",
+      "G4",
+      "G5",
+      "G6",
+      "G7",
+      "G8",
+      "G9",
+      "G10",
+      "G12",
+      "G15",
+      "G16",
+      "G17",
+      "G18",
+      "G19",
+      "G20",
+      "G21",
+      "G22",
+      "G24",
+      "G25",
+      "G26",
+      "G23",
+      "G27",
+      "G28",
+      "G29",
+      "G30",
+      "G31",
+      "G32",
+      "G33",
+      "G34",
+      "G35",
+      "G36",
+      "G37",
+      "G38",
+      "G39",
+      "G40",
+      "G41",
+      "G42",
+      "G43",
+      "G44",
+      "G45",
+      "G46",
+      "G47",
+      "G48",
+      "G49",
+      "G50",
+      "G51",
+      "G52",
+      "G53",
+      "G54",
+      "G55",
+      "G56",
+      "G57",
+      "G58",
+      "G59",
+      "G60",
+      "G61",
+      "G62",
+      "G63",
+      "G64",
+      "G65",
+      "G66",
+      "G67",
+      "G68",
+      "G69",
+      "G70",
+      "G71",
+      "G72",
+      "G73",
+      "G74",
+      "G75",
+      "G76",
+      "G77",
+      "G78",
+      "G79",
+      "G80",
+      "G81",
+      "G82",
+      "G83",
+      "G84",
+      "G85",
+      "G86",
+      "G87",
+      "G11",
+      "G13",
+      "G14"
+    ],
+    "tokens": 2534,
+    "omitted": 0
+  },
+  "evidence": {
+    "G1": {
+      "id": "G1",
+      "template": "drug_interaction",
+      "match": "exact",
+      "statement": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Amiodarone and Clopidogrel.",
+      "drugs": [
+        {
+          "name": "Amiodarone",
+          "source": "DrugBank",
+          "id": "DB01118"
+        },
+        {
+          "name": "Clopidogrel",
+          "source": "DrugBank",
+          "id": "DB00758"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Amiodarone"
+        },
+        {
+          "category": "medication",
+          "name": "Clopidogrel"
+        }
+      ],
+      "graph_nodes": [],
+      "path": [
+        [
+          "Amiodarone",
+          "synergistic interaction",
+          "Clopidogrel"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 630585
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 1732738
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Amiodarone and Clopidogrel.",
+      "label_passages": [
+        {
+          "id": "T69",
+          "terms": [
+            "Clopidogrel"
+          ]
+        },
+        {
+          "id": "T85",
+          "terms": [
+            "Clopidogrel"
+          ]
+        },
+        {
+          "id": "T102",
+          "terms": [
+            "Clopidogrel"
+          ]
+        }
+      ],
+      "tokens": 27
+    },
+    "G2": {
+      "id": "G2",
+      "template": "drug_interaction",
+      "match": "exact",
+      "statement": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Amiodarone and Ibuprofen.",
+      "drugs": [
+        {
+          "name": "Amiodarone",
+          "source": "DrugBank",
+          "id": "DB01118"
+        },
+        {
+          "name": "Ibuprofen",
+          "source": "DrugBank",
+          "id": "DB01050"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Amiodarone"
+        },
+        {
+          "category": "medication",
+          "name": "Ibuprofen"
+        }
+      ],
+      "graph_nodes": [],
+      "path": [
+        [
+          "Amiodarone",
+          "synergistic interaction",
+          "Ibuprofen"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 1487092
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 1732902
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Amiodarone and Ibuprofen.",
+      "label_passages": [],
+      "tokens": 26
+    },
+    "G3": {
+      "id": "G3",
+      "template": "drug_interaction",
+      "match": "exact",
+      "statement": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Amiodarone and Omeprazole.",
+      "drugs": [
+        {
+          "name": "Amiodarone",
+          "source": "DrugBank",
+          "id": "DB01118"
+        },
+        {
+          "name": "Omeprazole",
+          "source": "DrugBank",
+          "id": "DB00338"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Amiodarone"
+        },
+        {
+          "category": "medication",
+          "name": "Omeprazole"
+        }
+      ],
+      "graph_nodes": [],
+      "path": [
+        [
+          "Amiodarone",
+          "synergistic interaction",
+          "Omeprazole"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 1379755
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 1732482
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Amiodarone and Omeprazole.",
+      "label_passages": [],
+      "tokens": 26
+    },
+    "G4": {
+      "id": "G4",
+      "template": "drug_interaction",
+      "match": "exact",
+      "statement": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Amiodarone and Warfarin.",
+      "drugs": [
+        {
+          "name": "Amiodarone",
+          "source": "DrugBank",
+          "id": "DB01118"
+        },
+        {
+          "name": "Warfarin",
+          "source": "DrugBank",
+          "id": "DB00682"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Amiodarone"
+        },
+        {
+          "category": "medication",
+          "name": "Warfarin"
+        }
+      ],
+      "graph_nodes": [],
+      "path": [
+        [
+          "Amiodarone",
+          "synergistic interaction",
+          "Warfarin"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 769208
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 1732686
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Amiodarone and Warfarin.",
+      "label_passages": [
+        {
+          "id": "T105",
+          "terms": [
+            "Amiodarone"
+          ]
+        },
+        {
+          "id": "T125",
+          "terms": [
+            "Warfarin"
+          ]
+        },
+        {
+          "id": "T185",
+          "terms": [
+            "Warfarin"
+          ]
+        },
+        {
+          "id": "T195",
+          "terms": [
+            "Amiodarone"
+          ]
+        }
+      ],
+      "tokens": 25
+    },
+    "G5": {
+      "id": "G5",
+      "template": "drug_interaction",
+      "match": "exact",
+      "statement": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Ibuprofen and Clopidogrel.",
+      "drugs": [
+        {
+          "name": "Ibuprofen",
+          "source": "DrugBank",
+          "id": "DB01050"
+        },
+        {
+          "name": "Clopidogrel",
+          "source": "DrugBank",
+          "id": "DB00758"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Ibuprofen"
+        },
+        {
+          "category": "medication",
+          "name": "Clopidogrel"
+        }
+      ],
+      "graph_nodes": [],
+      "path": [
+        [
+          "Ibuprofen",
+          "synergistic interaction",
+          "Clopidogrel"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 630551
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 1486879
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Ibuprofen and Clopidogrel.",
+      "label_passages": [],
+      "tokens": 28
+    },
+    "G6": {
+      "id": "G6",
+      "template": "drug_interaction",
+      "match": "exact",
+      "statement": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Ibuprofen and Omeprazole.",
+      "drugs": [
+        {
+          "name": "Ibuprofen",
+          "source": "DrugBank",
+          "id": "DB01050"
+        },
+        {
+          "name": "Omeprazole",
+          "source": "DrugBank",
+          "id": "DB00338"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Ibuprofen"
+        },
+        {
+          "category": "medication",
+          "name": "Omeprazole"
+        }
+      ],
+      "graph_nodes": [],
+      "path": [
+        [
+          "Ibuprofen",
+          "synergistic interaction",
+          "Omeprazole"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 1379725
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 1486634
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Ibuprofen and Omeprazole.",
+      "label_passages": [],
+      "tokens": 27
+    },
+    "G7": {
+      "id": "G7",
+      "template": "drug_interaction",
+      "match": "exact",
+      "statement": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Ibuprofen and Warfarin.",
+      "drugs": [
+        {
+          "name": "Ibuprofen",
+          "source": "DrugBank",
+          "id": "DB01050"
+        },
+        {
+          "name": "Warfarin",
+          "source": "DrugBank",
+          "id": "DB00682"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Ibuprofen"
+        },
+        {
+          "category": "medication",
+          "name": "Warfarin"
+        }
+      ],
+      "graph_nodes": [],
+      "path": [
+        [
+          "Ibuprofen",
+          "synergistic interaction",
+          "Warfarin"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 769165
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 1486831
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Ibuprofen and Warfarin.",
+      "label_passages": [
+        {
+          "id": "T23",
+          "terms": [
+            "Warfarin"
+          ]
+        },
+        {
+          "id": "T30",
+          "terms": [
+            "Ibuprofen"
+          ]
+        },
+        {
+          "id": "T88",
+          "terms": [
+            "Ibuprofen"
+          ]
+        },
+        {
+          "id": "T114",
+          "terms": [
+            "Warfarin"
+          ]
+        },
+        {
+          "id": "T119",
+          "terms": [
+            "Warfarin"
+          ]
+        },
+        {
+          "id": "T134",
+          "terms": [
+            "Warfarin"
+          ]
+        },
+        {
+          "id": "T149",
+          "terms": [
+            "Ibuprofen"
+          ]
+        }
+      ],
+      "tokens": 26
+    },
+    "G8": {
+      "id": "G8",
+      "template": "drug_interaction",
+      "match": "exact",
+      "statement": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Omeprazole and Clopidogrel.",
+      "drugs": [
+        {
+          "name": "Omeprazole",
+          "source": "DrugBank",
+          "id": "DB00338"
+        },
+        {
+          "name": "Clopidogrel",
+          "source": "DrugBank",
+          "id": "DB00758"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Omeprazole"
+        },
+        {
+          "category": "medication",
+          "name": "Clopidogrel"
+        }
+      ],
+      "graph_nodes": [],
+      "path": [
+        [
+          "Omeprazole",
+          "synergistic interaction",
+          "Clopidogrel"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 630240
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 1379629
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Omeprazole and Clopidogrel.",
+      "label_passages": [
+        {
+          "id": "T24",
+          "terms": [
+            "Clopidogrel"
+          ]
+        },
+        {
+          "id": "T34",
+          "terms": [
+            "Clopidogrel"
+          ]
+        },
+        {
+          "id": "T51",
+          "terms": [
+            "Omeprazole"
+          ]
+        },
+        {
+          "id": "T57",
+          "terms": [
+            "Omeprazole"
+          ]
+        },
+        {
+          "id": "T74",
+          "terms": [
+            "Omeprazole"
+          ]
+        },
+        {
+          "id": "T90",
+          "terms": [
+            "Omeprazole"
+          ]
+        },
+        {
+          "id": "T103",
+          "terms": [
+            "Omeprazole"
+          ]
+        }
+      ],
+      "tokens": 28
+    },
+    "G9": {
+      "id": "G9",
+      "template": "drug_interaction",
+      "match": "exact",
+      "statement": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Warfarin and Clopidogrel.",
+      "drugs": [
+        {
+          "name": "Warfarin",
+          "source": "DrugBank",
+          "id": "DB00682"
+        },
+        {
+          "name": "Clopidogrel",
+          "source": "DrugBank",
+          "id": "DB00758"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Warfarin"
+        },
+        {
+          "category": "medication",
+          "name": "Clopidogrel"
+        }
+      ],
+      "graph_nodes": [],
+      "path": [
+        [
+          "Warfarin",
+          "synergistic interaction",
+          "Clopidogrel"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 630391
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 768978
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Warfarin and Clopidogrel.",
+      "label_passages": [
+        {
+          "id": "T149",
+          "terms": [
+            "Clopidogrel"
+          ]
+        },
+        {
+          "id": "T177",
+          "terms": [
+            "Warfarin"
+          ]
+        },
+        {
+          "id": "T178",
+          "terms": [
+            "Warfarin"
+          ]
+        },
+        {
+          "id": "T180",
+          "terms": [
+            "Warfarin"
+          ]
+        },
+        {
+          "id": "T186",
+          "terms": [
+            "Warfarin"
+          ]
+        }
+      ],
+      "tokens": 27
+    },
+    "G10": {
+      "id": "G10",
+      "template": "drug_interaction",
+      "match": "exact",
+      "statement": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Warfarin and Omeprazole.",
+      "drugs": [
+        {
+          "name": "Warfarin",
+          "source": "DrugBank",
+          "id": "DB00682"
+        },
+        {
+          "name": "Omeprazole",
+          "source": "DrugBank",
+          "id": "DB00338"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Warfarin"
+        },
+        {
+          "category": "medication",
+          "name": "Omeprazole"
+        }
+      ],
+      "graph_nodes": [],
+      "path": [
+        [
+          "Warfarin",
+          "synergistic interaction",
+          "Omeprazole"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 768703
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 1379595
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Warfarin and Omeprazole.",
+      "label_passages": [
+        {
+          "id": "T7",
+          "terms": [
+            "Warfarin"
+          ]
+        },
+        {
+          "id": "T105",
+          "terms": [
+            "Omeprazole"
+          ]
+        },
+        {
+          "id": "T154",
+          "terms": [
+            "Warfarin"
+          ]
+        }
+      ],
+      "tokens": 26
+    },
+    "G12": {
+      "id": "G12",
+      "template": "drug_condition",
+      "match": "exact",
+      "statement": "PrimeKG lists Ibuprofen as contraindicated in coronary artery disease, which matches the patient's condition \"Coronary artery disease\".",
+      "drugs": [
+        {
+          "name": "Ibuprofen",
+          "source": "DrugBank",
+          "id": "DB01050"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "condition",
+          "name": "Coronary artery disease"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "coronary artery disease",
+          "source": "MONDO",
+          "id": "5010"
+        }
+      ],
+      "path": [
+        [
+          "Ibuprofen",
+          "contraindicated in",
+          "coronary artery disease"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 369282
+        }
+      ],
+      "relation": "contraindication",
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Ibuprofen as contraindicated in coronary artery disease, which matches the patient's condition \"Coronary artery disease\".",
+      "label_passages": [],
+      "tokens": 32
+    },
+    "G15": {
+      "id": "G15",
+      "template": "side_effect",
+      "match": "exact",
+      "statement": "PrimeKG lists Fatigue as a side effect of Amiodarone, which matches the patient's symptom \"Fatigue\".",
+      "drugs": [
+        {
+          "name": "Amiodarone",
+          "source": "DrugBank",
+          "id": "DB01118"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "symptom",
+          "name": "Fatigue"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "Fatigue",
+          "source": "HPO",
+          "id": "12378"
+        }
+      ],
+      "path": [
+        [
+          "Amiodarone",
+          "side effect",
+          "Fatigue"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3352874
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Fatigue as a side effect of Amiodarone, which matches the patient's symptom \"Fatigue\".",
+      "label_passages": [],
+      "tokens": 27
+    },
+    "G16": {
+      "id": "G16",
+      "template": "side_effect",
+      "match": "exact",
+      "statement": "PrimeKG lists Fatigue as a side effect of Clopidogrel, which matches the patient's symptom \"Fatigue\".",
+      "drugs": [
+        {
+          "name": "Clopidogrel",
+          "source": "DrugBank",
+          "id": "DB00758"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "symptom",
+          "name": "Fatigue"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "Fatigue",
+          "source": "HPO",
+          "id": "12378"
+        }
+      ],
+      "path": [
+        [
+          "Clopidogrel",
+          "side effect",
+          "Fatigue"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3359749
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Fatigue as a side effect of Clopidogrel, which matches the patient's symptom \"Fatigue\".",
+      "label_passages": [],
+      "tokens": 29
+    },
+    "G17": {
+      "id": "G17",
+      "template": "side_effect",
+      "match": "exact",
+      "statement": "PrimeKG lists Fatigue as a side effect of Ibuprofen, which matches the patient's symptom \"Fatigue\".",
+      "drugs": [
+        {
+          "name": "Ibuprofen",
+          "source": "DrugBank",
+          "id": "DB01050"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "symptom",
+          "name": "Fatigue"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "Fatigue",
+          "source": "HPO",
+          "id": "12378"
+        }
+      ],
+      "path": [
+        [
+          "Ibuprofen",
+          "side effect",
+          "Fatigue"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3368700
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Fatigue as a side effect of Ibuprofen, which matches the patient's symptom \"Fatigue\".",
+      "label_passages": [
+        {
+          "id": "T93",
+          "terms": [
+            "Fatigue"
+          ]
+        },
+        {
+          "id": "T160",
+          "terms": [
+            "Fatigue"
+          ]
+        }
+      ],
+      "tokens": 28
+    },
+    "G18": {
+      "id": "G18",
+      "template": "side_effect",
+      "match": "exact",
+      "statement": "PrimeKG lists Fatigue as a side effect of Omeprazole, which matches the patient's symptom \"Fatigue\".",
+      "drugs": [
+        {
+          "name": "Omeprazole",
+          "source": "DrugBank",
+          "id": "DB00338"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "symptom",
+          "name": "Fatigue"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "Fatigue",
+          "source": "HPO",
+          "id": "12378"
+        }
+      ],
+      "path": [
+        [
+          "Omeprazole",
+          "side effect",
+          "Fatigue"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3378202
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Fatigue as a side effect of Omeprazole, which matches the patient's symptom \"Fatigue\".",
+      "label_passages": [],
+      "tokens": 28
+    },
+    "G19": {
+      "id": "G19",
+      "template": "side_effect",
+      "match": "exact",
+      "statement": "PrimeKG lists Fatigue as a side effect of Warfarin, which matches the patient's symptom \"Fatigue\".",
+      "drugs": [
+        {
+          "name": "Warfarin",
+          "source": "DrugBank",
+          "id": "DB00682"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "symptom",
+          "name": "Fatigue"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "Fatigue",
+          "source": "HPO",
+          "id": "12378"
+        }
+      ],
+      "path": [
+        [
+          "Warfarin",
+          "side effect",
+          "Fatigue"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3408581
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Fatigue as a side effect of Warfarin, which matches the patient's symptom \"Fatigue\".",
+      "label_passages": [],
+      "tokens": 27
+    },
+    "G20": {
+      "id": "G20",
+      "template": "side_effect",
+      "match": "exact",
+      "statement": "PrimeKG lists Melena as a side effect of Ibuprofen, which matches the patient's symptom \"Melena\".",
+      "drugs": [
+        {
+          "name": "Ibuprofen",
+          "source": "DrugBank",
+          "id": "DB01050"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "symptom",
+          "name": "Melena"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "Melena",
+          "source": "HPO",
+          "id": "2249"
+        }
+      ],
+      "path": [
+        [
+          "Ibuprofen",
+          "side effect",
+          "Melena"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3368726
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Melena as a side effect of Ibuprofen, which matches the patient's symptom \"Melena\".",
+      "label_passages": [
+        {
+          "id": "T50",
+          "terms": [
+            "Melena"
+          ]
+        },
+        {
+          "id": "T79",
+          "terms": [
+            "Melena"
+          ]
+        },
+        {
+          "id": "T142",
+          "terms": [
+            "Melena"
+          ]
+        }
+      ],
+      "tokens": 30
+    },
+    "G21": {
+      "id": "G21",
+      "template": "side_effect",
+      "match": "exact",
+      "statement": "PrimeKG lists Melena as a side effect of Omeprazole, which matches the patient's symptom \"Melena\".",
+      "drugs": [
+        {
+          "name": "Omeprazole",
+          "source": "DrugBank",
+          "id": "DB00338"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "symptom",
+          "name": "Melena"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "Melena",
+          "source": "HPO",
+          "id": "2249"
+        }
+      ],
+      "path": [
+        [
+          "Omeprazole",
+          "side effect",
+          "Melena"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3378286
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Melena as a side effect of Omeprazole, which matches the patient's symptom \"Melena\".",
+      "label_passages": [],
+      "tokens": 30
+    },
+    "G22": {
+      "id": "G22",
+      "template": "side_effect",
+      "match": "exact",
+      "statement": "PrimeKG lists Melena as a side effect of Warfarin, which matches the patient's symptom \"Melena\".",
+      "drugs": [
+        {
+          "name": "Warfarin",
+          "source": "DrugBank",
+          "id": "DB00682"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "symptom",
+          "name": "Melena"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "Melena",
+          "source": "HPO",
+          "id": "2249"
+        }
+      ],
+      "path": [
+        [
+          "Warfarin",
+          "side effect",
+          "Melena"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3408593
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Melena as a side effect of Warfarin, which matches the patient's symptom \"Melena\".",
+      "label_passages": [
+        {
+          "id": "T59",
+          "terms": [
+            "Melena"
+          ]
+        },
+        {
+          "id": "T80",
+          "terms": [
+            "Melena"
+          ]
+        }
+      ],
+      "tokens": 29
+    },
+    "G24": {
+      "id": "G24",
+      "template": "prescribing_cascade",
+      "match": "pattern",
+      "statement": "Prescribing-cascade pattern: PrimeKG lists Arthritis as side effect of Clopidogrel; osteoarthritis has it as a feature, and Ibuprofen is indicated for osteoarthritis. Started: Clopidogrel 2025-06-12, Ibuprofen 2026-10-20.",
+      "drugs": [
+        {
+          "name": "Clopidogrel",
+          "source": "DrugBank",
+          "id": "DB00758"
+        },
+        {
+          "name": "Ibuprofen",
+          "source": "DrugBank",
+          "id": "DB01050"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Clopidogrel"
+        },
+        {
+          "category": "medication",
+          "name": "Ibuprofen"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "osteoarthritis",
+          "source": "MONDO_grouped",
+          "id": "5178_6629_5416_6630_6631_6632"
+        },
+        {
+          "id": "1369",
+          "name": "Arthritis",
+          "source": "HPO"
+        }
+      ],
+      "path": [
+        [
+          "Clopidogrel",
+          "side effect",
+          "Arthritis"
+        ],
+        [
+          "osteoarthritis",
+          "has feature",
+          "Arthritis"
+        ],
+        [
+          "Ibuprofen",
+          "indicated for",
+          "osteoarthritis"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 382034
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3359727
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 5949366
+        }
+      ],
+      "start_dates": {
+        "Clopidogrel": "2025-06-12",
+        "Ibuprofen": "2026-10-20"
+      },
+      "second_started_after_first": true,
+      "kind": "graph_fact",
+      "text": "Prescribing-cascade pattern: PrimeKG lists Arthritis as side effect of Clopidogrel; osteoarthritis has it as a feature, and Ibuprofen is indicated for osteoarthritis. Started: Clopidogrel 2025-06-12, Ibuprofen 2026-10-20.",
+      "label_passages": [
+        {
+          "id": "T19",
+          "terms": [
+            "osteoarthritis"
+          ]
+        },
+        {
+          "id": "T75",
+          "terms": [
+            "osteoarthritis"
+          ]
+        },
+        {
+          "id": "T91",
+          "terms": [
+            "osteoarthritis"
+          ]
+        },
+        {
+          "id": "T111",
+          "terms": [
+            "Arthritis"
+          ]
+        },
+        {
+          "id": "T155",
+          "terms": [
+            "osteoarthritis"
+          ]
+        }
+      ],
+      "tokens": 75
+    },
+    "G25": {
+      "id": "G25",
+      "template": "prescribing_cascade",
+      "match": "pattern",
+      "statement": "Prescribing-cascade pattern: PrimeKG lists Arthritis as side effect of Omeprazole; osteoarthritis has it as a feature, and Ibuprofen is indicated for osteoarthritis. Started: Omeprazole 2020-03-01, Ibuprofen 2026-10-20.",
+      "drugs": [
+        {
+          "name": "Omeprazole",
+          "source": "DrugBank",
+          "id": "DB00338"
+        },
+        {
+          "name": "Ibuprofen",
+          "source": "DrugBank",
+          "id": "DB01050"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Omeprazole"
+        },
+        {
+          "category": "medication",
+          "name": "Ibuprofen"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "osteoarthritis",
+          "source": "MONDO_grouped",
+          "id": "5178_6629_5416_6630_6631_6632"
+        },
+        {
+          "id": "1369",
+          "name": "Arthritis",
+          "source": "HPO"
+        }
+      ],
+      "path": [
+        [
+          "Omeprazole",
+          "side effect",
+          "Arthritis"
+        ],
+        [
+          "osteoarthritis",
+          "has feature",
+          "Arthritis"
+        ],
+        [
+          "Ibuprofen",
+          "indicated for",
+          "osteoarthritis"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 382034
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3378297
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 5949366
+        }
+      ],
+      "start_dates": {
+        "Omeprazole": "2020-03-01",
+        "Ibuprofen": "2026-10-20"
+      },
+      "second_started_after_first": true,
+      "kind": "graph_fact",
+      "text": "Prescribing-cascade pattern: PrimeKG lists Arthritis as side effect of Omeprazole; osteoarthritis has it as a feature, and Ibuprofen is indicated for osteoarthritis. Started: Omeprazole 2020-03-01, Ibuprofen 2026-10-20.",
+      "label_passages": [
+        {
+          "id": "T19",
+          "terms": [
+            "osteoarthritis"
+          ]
+        },
+        {
+          "id": "T75",
+          "terms": [
+            "osteoarthritis"
+          ]
+        },
+        {
+          "id": "T91",
+          "terms": [
+            "osteoarthritis"
+          ]
+        },
+        {
+          "id": "T155",
+          "terms": [
+            "osteoarthritis"
+          ]
+        }
+      ],
+      "tokens": 72
+    },
+    "G26": {
+      "id": "G26",
+      "template": "prescribing_cascade",
+      "match": "pattern",
+      "statement": "Prescribing-cascade pattern: PrimeKG lists Gastroesophageal reflux as side effect of Ibuprofen; gastroesophageal reflux disease has it as a feature, and Omeprazole is indicated for gastroesophageal reflux disease. Started: Ibuprofen 2026-10-20, Omeprazole 2020-03-01.",
+      "drugs": [
+        {
+          "name": "Ibuprofen",
+          "source": "DrugBank",
+          "id": "DB01050"
+        },
+        {
+          "name": "Omeprazole",
+          "source": "DrugBank",
+          "id": "DB00338"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Ibuprofen"
+        },
+        {
+          "category": "medication",
+          "name": "Omeprazole"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "gastroesophageal reflux disease",
+          "source": "MONDO",
+          "id": "7186"
+        },
+        {
+          "id": "2020",
+          "name": "Gastroesophageal reflux",
+          "source": "HPO"
+        }
+      ],
+      "path": [
+        [
+          "Ibuprofen",
+          "side effect",
+          "Gastroesophageal reflux"
+        ],
+        [
+          "gastroesophageal reflux disease",
+          "has feature",
+          "Gastroesophageal reflux"
+        ],
+        [
+          "Omeprazole",
+          "indicated for",
+          "gastroesophageal reflux disease"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 375389
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3094314
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3368701
+        }
+      ],
+      "start_dates": {
+        "Ibuprofen": "2026-10-20",
+        "Omeprazole": "2020-03-01"
+      },
+      "second_started_after_first": false,
+      "kind": "graph_fact",
+      "text": "Prescribing-cascade pattern: PrimeKG lists Gastroesophageal reflux as side effect of Ibuprofen; gastroesophageal reflux disease has it as a feature, and Omeprazole is indicated for gastroesophageal reflux disease. Started: Ibuprofen 2026-10-20, Omeprazole 2020-03-01.",
+      "label_passages": [],
+      "tokens": 88
+    },
+    "G23": {
+      "id": "G23",
+      "template": "side_effect",
+      "match": "hierarchy_1hop",
+      "statement": "PrimeKG lists Gastrointestinal hemorrhage as a side effect of Clopidogrel; Gastrointestinal hemorrhage is one hierarchy step from Melena, which the patient's symptom \"Melena\" maps to.",
+      "drugs": [
+        {
+          "name": "Clopidogrel",
+          "source": "DrugBank",
+          "id": "DB00758"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "symptom",
+          "name": "Melena"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "Gastrointestinal hemorrhage",
+          "source": "HPO",
+          "id": "2239"
+        },
+        {
+          "name": "Melena",
+          "source": "HPO",
+          "id": "2249"
+        }
+      ],
+      "path": [
+        [
+          "Clopidogrel",
+          "side effect",
+          "Gastrointestinal hemorrhage"
+        ],
+        [
+          "Gastrointestinal hemorrhage",
+          "parent-child",
+          "Melena"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3359753
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 5781225
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Gastrointestinal hemorrhage as a side effect of Clopidogrel; Gastrointestinal hemorrhage is one hierarchy step from Melena, which the patient's symptom \"Melena\" maps to.",
+      "label_passages": [
+        {
+          "id": "T147",
+          "terms": [
+            "Gastrointestinal hemorrhage"
+          ]
+        },
+        {
+          "id": "T166",
+          "terms": [
+            "Gastrointestinal hemorrhage"
+          ]
+        }
+      ],
+      "tokens": 54
+    },
+    "G27": {
+      "id": "G27",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists ABCB1 for both Amiodarone (transporter) and Clopidogrel (transporter).",
+      "drugs": [
+        {
+          "name": "Amiodarone",
+          "source": "DrugBank",
+          "id": "DB01118"
+        },
+        {
+          "name": "Clopidogrel",
+          "source": "DrugBank",
+          "id": "DB00758"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Amiodarone"
+        },
+        {
+          "category": "medication",
+          "name": "Clopidogrel"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "ABCB1",
+          "source": "NCBI",
+          "id": "5243"
+        }
+      ],
+      "path": [
+        [
+          "Amiodarone",
+          "transporter",
+          "ABCB1"
+        ],
+        [
+          "Clopidogrel",
+          "transporter",
+          "ABCB1"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 344485
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 344548
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists ABCB1 for both Amiodarone (transporter) and Clopidogrel (transporter).",
+      "label_passages": [
+        {
+          "id": "T69",
+          "terms": [
+            "Clopidogrel"
+          ]
+        },
+        {
+          "id": "T85",
+          "terms": [
+            "Clopidogrel"
+          ]
+        },
+        {
+          "id": "T102",
+          "terms": [
+            "Clopidogrel"
+          ]
+        }
+      ],
+      "tokens": 27
+    },
+    "G28": {
+      "id": "G28",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists ABCB1 for both Amiodarone (transporter) and Ibuprofen (transporter).",
+      "drugs": [
+        {
+          "name": "Amiodarone",
+          "source": "DrugBank",
+          "id": "DB01118"
+        },
+        {
+          "name": "Ibuprofen",
+          "source": "DrugBank",
+          "id": "DB01050"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Amiodarone"
+        },
+        {
+          "category": "medication",
+          "name": "Ibuprofen"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "ABCB1",
+          "source": "NCBI",
+          "id": "5243"
+        }
+      ],
+      "path": [
+        [
+          "Amiodarone",
+          "transporter",
+          "ABCB1"
+        ],
+        [
+          "Ibuprofen",
+          "transporter",
+          "ABCB1"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 344534
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 344548
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists ABCB1 for both Amiodarone (transporter) and Ibuprofen (transporter).",
+      "label_passages": [],
+      "tokens": 26
+    },
+    "G29": {
+      "id": "G29",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists ABCB1 for both Amiodarone (transporter) and Omeprazole (transporter).",
+      "drugs": [
+        {
+          "name": "Amiodarone",
+          "source": "DrugBank",
+          "id": "DB01118"
+        },
+        {
+          "name": "Omeprazole",
+          "source": "DrugBank",
+          "id": "DB00338"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Amiodarone"
+        },
+        {
+          "category": "medication",
+          "name": "Omeprazole"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "ABCB1",
+          "source": "NCBI",
+          "id": "5243"
+        }
+      ],
+      "path": [
+        [
+          "Amiodarone",
+          "transporter",
+          "ABCB1"
+        ],
+        [
+          "Omeprazole",
+          "transporter",
+          "ABCB1"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 344386
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 344548
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists ABCB1 for both Amiodarone (transporter) and Omeprazole (transporter).",
+      "label_passages": [],
+      "tokens": 26
+    },
+    "G30": {
+      "id": "G30",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists ABCB1 for both Ibuprofen (transporter) and Clopidogrel (transporter).",
+      "drugs": [
+        {
+          "name": "Ibuprofen",
+          "source": "DrugBank",
+          "id": "DB01050"
+        },
+        {
+          "name": "Clopidogrel",
+          "source": "DrugBank",
+          "id": "DB00758"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Ibuprofen"
+        },
+        {
+          "category": "medication",
+          "name": "Clopidogrel"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "ABCB1",
+          "source": "NCBI",
+          "id": "5243"
+        }
+      ],
+      "path": [
+        [
+          "Ibuprofen",
+          "transporter",
+          "ABCB1"
+        ],
+        [
+          "Clopidogrel",
+          "transporter",
+          "ABCB1"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 344485
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 344534
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists ABCB1 for both Ibuprofen (transporter) and Clopidogrel (transporter).",
+      "label_passages": [],
+      "tokens": 28
+    },
+    "G31": {
+      "id": "G31",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists ABCB1 for both Ibuprofen (transporter) and Omeprazole (transporter).",
+      "drugs": [
+        {
+          "name": "Ibuprofen",
+          "source": "DrugBank",
+          "id": "DB01050"
+        },
+        {
+          "name": "Omeprazole",
+          "source": "DrugBank",
+          "id": "DB00338"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Ibuprofen"
+        },
+        {
+          "category": "medication",
+          "name": "Omeprazole"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "ABCB1",
+          "source": "NCBI",
+          "id": "5243"
+        }
+      ],
+      "path": [
+        [
+          "Ibuprofen",
+          "transporter",
+          "ABCB1"
+        ],
+        [
+          "Omeprazole",
+          "transporter",
+          "ABCB1"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 344386
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 344534
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists ABCB1 for both Ibuprofen (transporter) and Omeprazole (transporter).",
+      "label_passages": [],
+      "tokens": 27
+    },
+    "G32": {
+      "id": "G32",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists ABCB1 for both Omeprazole (transporter) and Clopidogrel (transporter).",
+      "drugs": [
+        {
+          "name": "Omeprazole",
+          "source": "DrugBank",
+          "id": "DB00338"
+        },
+        {
+          "name": "Clopidogrel",
+          "source": "DrugBank",
+          "id": "DB00758"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Omeprazole"
+        },
+        {
+          "category": "medication",
+          "name": "Clopidogrel"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "ABCB1",
+          "source": "NCBI",
+          "id": "5243"
+        }
+      ],
+      "path": [
+        [
+          "Omeprazole",
+          "transporter",
+          "ABCB1"
+        ],
+        [
+          "Clopidogrel",
+          "transporter",
+          "ABCB1"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 344386
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 344485
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists ABCB1 for both Omeprazole (transporter) and Clopidogrel (transporter).",
+      "label_passages": [
+        {
+          "id": "T24",
+          "terms": [
+            "Clopidogrel"
+          ]
+        },
+        {
+          "id": "T34",
+          "terms": [
+            "Clopidogrel"
+          ]
+        },
+        {
+          "id": "T51",
+          "terms": [
+            "Omeprazole"
+          ]
+        },
+        {
+          "id": "T57",
+          "terms": [
+            "Omeprazole"
+          ]
+        },
+        {
+          "id": "T74",
+          "terms": [
+            "Omeprazole"
+          ]
+        },
+        {
+          "id": "T90",
+          "terms": [
+            "Omeprazole"
+          ]
+        },
+        {
+          "id": "T103",
+          "terms": [
+            "Omeprazole"
+          ]
+        }
+      ],
+      "tokens": 28
+    },
+    "G33": {
+      "id": "G33",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists ALB for both Amiodarone (carrier) and Ibuprofen (carrier).",
+      "drugs": [
+        {
+          "name": "Amiodarone",
+          "source": "DrugBank",
+          "id": "DB01118"
+        },
+        {
+          "name": "Ibuprofen",
+          "source": "DrugBank",
+          "id": "DB01050"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Amiodarone"
+        },
+        {
+          "category": "medication",
+          "name": "Ibuprofen"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "ALB",
+          "source": "NCBI",
+          "id": "213"
+        }
+      ],
+      "path": [
+        [
+          "Amiodarone",
+          "carrier",
+          "ALB"
+        ],
+        [
+          "Ibuprofen",
+          "carrier",
+          "ALB"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 321369
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 321384
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists ALB for both Amiodarone (carrier) and Ibuprofen (carrier).",
+      "label_passages": [],
+      "tokens": 23
+    },
+    "G34": {
+      "id": "G34",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists ALB for both Amiodarone (carrier) and Warfarin (carrier).",
+      "drugs": [
+        {
+          "name": "Amiodarone",
+          "source": "DrugBank",
+          "id": "DB01118"
+        },
+        {
+          "name": "Warfarin",
+          "source": "DrugBank",
+          "id": "DB00682"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Amiodarone"
+        },
+        {
+          "category": "medication",
+          "name": "Warfarin"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "ALB",
+          "source": "NCBI",
+          "id": "213"
+        }
+      ],
+      "path": [
+        [
+          "Amiodarone",
+          "carrier",
+          "ALB"
+        ],
+        [
+          "Warfarin",
+          "carrier",
+          "ALB"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 321294
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 321384
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists ALB for both Amiodarone (carrier) and Warfarin (carrier).",
+      "label_passages": [
+        {
+          "id": "T105",
+          "terms": [
+            "Amiodarone"
+          ]
+        },
+        {
+          "id": "T125",
+          "terms": [
+            "Warfarin"
+          ]
+        },
+        {
+          "id": "T185",
+          "terms": [
+            "Warfarin"
+          ]
+        },
+        {
+          "id": "T195",
+          "terms": [
+            "Amiodarone"
+          ]
+        }
+      ],
+      "tokens": 22
+    },
+    "G35": {
+      "id": "G35",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists ALB for both Ibuprofen (carrier) and Warfarin (carrier).",
+      "drugs": [
+        {
+          "name": "Ibuprofen",
+          "source": "DrugBank",
+          "id": "DB01050"
+        },
+        {
+          "name": "Warfarin",
+          "source": "DrugBank",
+          "id": "DB00682"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Ibuprofen"
+        },
+        {
+          "category": "medication",
+          "name": "Warfarin"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "ALB",
+          "source": "NCBI",
+          "id": "213"
+        }
+      ],
+      "path": [
+        [
+          "Ibuprofen",
+          "carrier",
+          "ALB"
+        ],
+        [
+          "Warfarin",
+          "carrier",
+          "ALB"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 321294
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 321369
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists ALB for both Ibuprofen (carrier) and Warfarin (carrier).",
+      "label_passages": [
+        {
+          "id": "T23",
+          "terms": [
+            "Warfarin"
+          ]
+        },
+        {
+          "id": "T30",
+          "terms": [
+            "Ibuprofen"
+          ]
+        },
+        {
+          "id": "T88",
+          "terms": [
+            "Ibuprofen"
+          ]
+        },
+        {
+          "id": "T114",
+          "terms": [
+            "Warfarin"
+          ]
+        },
+        {
+          "id": "T119",
+          "terms": [
+            "Warfarin"
+          ]
+        },
+        {
+          "id": "T134",
+          "terms": [
+            "Warfarin"
+          ]
+        },
+        {
+          "id": "T149",
+          "terms": [
+            "Ibuprofen"
+          ]
+        }
+      ],
+      "tokens": 23
+    },
+    "G36": {
+      "id": "G36",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists CYP1A1 for both Amiodarone (enzyme) and Omeprazole (enzyme).",
+      "drugs": [
+        {
+          "name": "Amiodarone",
+          "source": "DrugBank",
+          "id": "DB01118"
+        },
+        {
+          "name": "Omeprazole",
+          "source": "DrugBank",
+          "id": "DB00338"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Amiodarone"
+        },
+        {
+          "category": "medication",
+          "name": "Omeprazole"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "CYP1A1",
+          "source": "NCBI",
+          "id": "1543"
+        }
+      ],
+      "path": [
+        [
+          "Amiodarone",
+          "enzyme",
+          "CYP1A1"
+        ],
+        [
+          "Omeprazole",
+          "enzyme",
+          "CYP1A1"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 326166
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 326215
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists CYP1A1 for both Amiodarone (enzyme) and Omeprazole (enzyme).",
+      "label_passages": [],
+      "tokens": 25
+    },
+    "G37": {
+      "id": "G37",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists CYP1A2 for both Amiodarone (enzyme) and Clopidogrel (enzyme).",
+      "drugs": [
+        {
+          "name": "Amiodarone",
+          "source": "DrugBank",
+          "id": "DB01118"
+        },
+        {
+          "name": "Clopidogrel",
+          "source": "DrugBank",
+          "id": "DB00758"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Amiodarone"
+        },
+        {
+          "category": "medication",
+          "name": "Clopidogrel"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "CYP1A2",
+          "source": "NCBI",
+          "id": "1544"
+        }
+      ],
+      "path": [
+        [
+          "Amiodarone",
+          "enzyme",
+          "CYP1A2"
+        ],
+        [
+          "Clopidogrel",
+          "enzyme",
+          "CYP1A2"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 323551
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 323600
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists CYP1A2 for both Amiodarone (enzyme) and Clopidogrel (enzyme).",
+      "label_passages": [
+        {
+          "id": "T69",
+          "terms": [
+            "Clopidogrel"
+          ]
+        },
+        {
+          "id": "T85",
+          "terms": [
+            "Clopidogrel"
+          ]
+        },
+        {
+          "id": "T102",
+          "terms": [
+            "Clopidogrel"
+          ]
+        },
+        {
+          "id": "T165",
+          "terms": [
+            "CYP1A2"
+          ]
+        },
+        {
+          "id": "T194",
+          "terms": [
+            "CYP1A2"
+          ]
+        }
+      ],
+      "tokens": 27
+    },
+    "G38": {
+      "id": "G38",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists CYP1A2 for both Amiodarone (enzyme) and Omeprazole (enzyme).",
+      "drugs": [
+        {
+          "name": "Amiodarone",
+          "source": "DrugBank",
+          "id": "DB01118"
+        },
+        {
+          "name": "Omeprazole",
+          "source": "DrugBank",
+          "id": "DB00338"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Amiodarone"
+        },
+        {
+          "category": "medication",
+          "name": "Omeprazole"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "CYP1A2",
+          "source": "NCBI",
+          "id": "1544"
+        }
+      ],
+      "path": [
+        [
+          "Amiodarone",
+          "enzyme",
+          "CYP1A2"
+        ],
+        [
+          "Omeprazole",
+          "enzyme",
+          "CYP1A2"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 323484
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 323600
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists CYP1A2 for both Amiodarone (enzyme) and Omeprazole (enzyme).",
+      "label_passages": [
+        {
+          "id": "T165",
+          "terms": [
+            "CYP1A2"
+          ]
+        },
+        {
+          "id": "T194",
+          "terms": [
+            "CYP1A2"
+          ]
+        }
+      ],
+      "tokens": 26
+    },
+    "G39": {
+      "id": "G39",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists CYP1A2 for both Amiodarone (enzyme) and Warfarin (enzyme).",
+      "drugs": [
+        {
+          "name": "Amiodarone",
+          "source": "DrugBank",
+          "id": "DB01118"
+        },
+        {
+          "name": "Warfarin",
+          "source": "DrugBank",
+          "id": "DB00682"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Amiodarone"
+        },
+        {
+          "category": "medication",
+          "name": "Warfarin"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "CYP1A2",
+          "source": "NCBI",
+          "id": "1544"
+        }
+      ],
+      "path": [
+        [
+          "Amiodarone",
+          "enzyme",
+          "CYP1A2"
+        ],
+        [
+          "Warfarin",
+          "enzyme",
+          "CYP1A2"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 323541
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 323600
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists CYP1A2 for both Amiodarone (enzyme) and Warfarin (enzyme).",
+      "label_passages": [
+        {
+          "id": "T71",
+          "terms": [
+            "CYP1A2"
+          ]
+        },
+        {
+          "id": "T105",
+          "terms": [
+            "Amiodarone"
+          ]
+        },
+        {
+          "id": "T125",
+          "terms": [
+            "Warfarin"
+          ]
+        },
+        {
+          "id": "T165",
+          "terms": [
+            "CYP1A2"
+          ]
+        },
+        {
+          "id": "T167",
+          "terms": [
+            "CYP1A2"
+          ]
+        },
+        {
+          "id": "T168",
+          "terms": [
+            "CYP1A2"
+          ]
+        },
+        {
+          "id": "T185",
+          "terms": [
+            "Warfarin"
+          ]
+        },
+        {
+          "id": "T194",
+          "terms": [
+            "CYP1A2"
+          ]
+        },
+        {
+          "id": "T195",
+          "terms": [
+            "Amiodarone"
+          ]
+        }
+      ],
+      "tokens": 25
+    },
+    "G40": {
+      "id": "G40",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists CYP1A2 for both Omeprazole (enzyme) and Clopidogrel (enzyme).",
+      "drugs": [
+        {
+          "name": "Omeprazole",
+          "source": "DrugBank",
+          "id": "DB00338"
+        },
+        {
+          "name": "Clopidogrel",
+          "source": "DrugBank",
+          "id": "DB00758"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Omeprazole"
+        },
+        {
+          "category": "medication",
+          "name": "Clopidogrel"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "CYP1A2",
+          "source": "NCBI",
+          "id": "1544"
+        }
+      ],
+      "path": [
+        [
+          "Omeprazole",
+          "enzyme",
+          "CYP1A2"
+        ],
+        [
+          "Clopidogrel",
+          "enzyme",
+          "CYP1A2"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 323484
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 323551
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists CYP1A2 for both Omeprazole (enzyme) and Clopidogrel (enzyme).",
+      "label_passages": [
+        {
+          "id": "T24",
+          "terms": [
+            "Clopidogrel"
+          ]
+        },
+        {
+          "id": "T34",
+          "terms": [
+            "Clopidogrel"
+          ]
+        },
+        {
+          "id": "T51",
+          "terms": [
+            "Omeprazole"
+          ]
+        },
+        {
+          "id": "T57",
+          "terms": [
+            "Omeprazole"
+          ]
+        },
+        {
+          "id": "T74",
+          "terms": [
+            "Omeprazole"
+          ]
+        },
+        {
+          "id": "T90",
+          "terms": [
+            "Omeprazole"
+          ]
+        },
+        {
+          "id": "T103",
+          "terms": [
+            "Omeprazole"
+          ]
+        }
+      ],
+      "tokens": 28
+    },
+    "G41": {
+      "id": "G41",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists CYP1A2 for both Warfarin (enzyme) and Clopidogrel (enzyme).",
+      "drugs": [
+        {
+          "name": "Warfarin",
+          "source": "DrugBank",
+          "id": "DB00682"
+        },
+        {
+          "name": "Clopidogrel",
+          "source": "DrugBank",
+          "id": "DB00758"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Warfarin"
+        },
+        {
+          "category": "medication",
+          "name": "Clopidogrel"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "CYP1A2",
+          "source": "NCBI",
+          "id": "1544"
+        }
+      ],
+      "path": [
+        [
+          "Warfarin",
+          "enzyme",
+          "CYP1A2"
+        ],
+        [
+          "Clopidogrel",
+          "enzyme",
+          "CYP1A2"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 323541
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 323551
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists CYP1A2 for both Warfarin (enzyme) and Clopidogrel (enzyme).",
+      "label_passages": [
+        {
+          "id": "T71",
+          "terms": [
+            "CYP1A2"
+          ]
+        },
+        {
+          "id": "T149",
+          "terms": [
+            "Clopidogrel"
+          ]
+        },
+        {
+          "id": "T167",
+          "terms": [
+            "CYP1A2"
+          ]
+        },
+        {
+          "id": "T168",
+          "terms": [
+            "CYP1A2"
+          ]
+        },
+        {
+          "id": "T177",
+          "terms": [
+            "Warfarin"
+          ]
+        },
+        {
+          "id": "T178",
+          "terms": [
+            "Warfarin"
+          ]
+        },
+        {
+          "id": "T180",
+          "terms": [
+            "Warfarin"
+          ]
+        },
+        {
+          "id": "T186",
+          "terms": [
+            "Warfarin"
+          ]
+        }
+      ],
+      "tokens": 27
+    },
+    "G42": {
+      "id": "G42",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists CYP1A2 for both Warfarin (enzyme) and Omeprazole (enzyme).",
+      "drugs": [
+        {
+          "name": "Warfarin",
+          "source": "DrugBank",
+          "id": "DB00682"
+        },
+        {
+          "name": "Omeprazole",
+          "source": "DrugBank",
+          "id": "DB00338"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Warfarin"
+        },
+        {
+          "category": "medication",
+          "name": "Omeprazole"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "CYP1A2",
+          "source": "NCBI",
+          "id": "1544"
+        }
+      ],
+      "path": [
+        [
+          "Warfarin",
+          "enzyme",
+          "CYP1A2"
+        ],
+        [
+          "Omeprazole",
+          "enzyme",
+          "CYP1A2"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 323484
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 323541
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists CYP1A2 for both Warfarin (enzyme) and Omeprazole (enzyme).",
+      "label_passages": [
+        {
+          "id": "T7",
+          "terms": [
+            "Warfarin"
+          ]
+        },
+        {
+          "id": "T71",
+          "terms": [
+            "CYP1A2"
+          ]
+        },
+        {
+          "id": "T105",
+          "terms": [
+            "Omeprazole"
+          ]
+        },
+        {
+          "id": "T154",
+          "terms": [
+            "Warfarin"
+          ]
+        },
+        {
+          "id": "T167",
+          "terms": [
+            "CYP1A2"
+          ]
+        },
+        {
+          "id": "T168",
+          "terms": [
+            "CYP1A2"
+          ]
+        }
+      ],
+      "tokens": 26
+    },
+    "G43": {
+      "id": "G43",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists CYP2C18 for both Warfarin (enzyme) and Omeprazole (enzyme).",
+      "drugs": [
+        {
+          "name": "Warfarin",
+          "source": "DrugBank",
+          "id": "DB00682"
+        },
+        {
+          "name": "Omeprazole",
+          "source": "DrugBank",
+          "id": "DB00338"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Warfarin"
+        },
+        {
+          "category": "medication",
+          "name": "Omeprazole"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "CYP2C18",
+          "source": "NCBI",
+          "id": "1562"
+        }
+      ],
+      "path": [
+        [
+          "Warfarin",
+          "enzyme",
+          "CYP2C18"
+        ],
+        [
+          "Omeprazole",
+          "enzyme",
+          "CYP2C18"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 326546
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 326553
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists CYP2C18 for both Warfarin (enzyme) and Omeprazole (enzyme).",
+      "label_passages": [
+        {
+          "id": "T7",
+          "terms": [
+            "Warfarin"
+          ]
+        },
+        {
+          "id": "T105",
+          "terms": [
+            "Omeprazole"
+          ]
+        },
+        {
+          "id": "T154",
+          "terms": [
+            "Warfarin"
+          ]
+        }
+      ],
+      "tokens": 26
+    },
+    "G44": {
+      "id": "G44",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists CYP2C19 for both Amiodarone (enzyme) and Clopidogrel (enzyme).",
+      "drugs": [
+        {
+          "name": "Amiodarone",
+          "source": "DrugBank",
+          "id": "DB01118"
+        },
+        {
+          "name": "Clopidogrel",
+          "source": "DrugBank",
+          "id": "DB00758"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Amiodarone"
+        },
+        {
+          "category": "medication",
+          "name": "Clopidogrel"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "CYP2C19",
+          "source": "NCBI",
+          "id": "1557"
+        }
+      ],
+      "path": [
+        [
+          "Amiodarone",
+          "enzyme",
+          "CYP2C19"
+        ],
+        [
+          "Clopidogrel",
+          "enzyme",
+          "CYP2C19"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 325755
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 325801
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists CYP2C19 for both Amiodarone (enzyme) and Clopidogrel (enzyme).",
+      "label_passages": [
+        {
+          "id": "T69",
+          "terms": [
+            "Clopidogrel"
+          ]
+        },
+        {
+          "id": "T72",
+          "terms": [
+            "CYP2C19"
+          ]
+        },
+        {
+          "id": "T85",
+          "terms": [
+            "Clopidogrel"
+          ]
+        },
+        {
+          "id": "T102",
+          "terms": [
+            "Clopidogrel"
+          ]
+        },
+        {
+          "id": "T169",
+          "terms": [
+            "CYP2C19"
+          ]
+        },
+        {
+          "id": "T170",
+          "terms": [
+            "CYP2C19"
+          ]
+        },
+        {
+          "id": "T171",
+          "terms": [
+            "CYP2C19"
+          ]
+        },
+        {
+          "id": "T186",
+          "terms": [
+            "CYP2C19"
+          ]
+        }
+      ],
+      "tokens": 27
+    },
+    "G45": {
+      "id": "G45",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists CYP2C19 for both Amiodarone (enzyme) and Ibuprofen (enzyme).",
+      "drugs": [
+        {
+          "name": "Amiodarone",
+          "source": "DrugBank",
+          "id": "DB01118"
+        },
+        {
+          "name": "Ibuprofen",
+          "source": "DrugBank",
+          "id": "DB01050"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Amiodarone"
+        },
+        {
+          "category": "medication",
+          "name": "Ibuprofen"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "CYP2C19",
+          "source": "NCBI",
+          "id": "1557"
+        }
+      ],
+      "path": [
+        [
+          "Amiodarone",
+          "enzyme",
+          "CYP2C19"
+        ],
+        [
+          "Ibuprofen",
+          "enzyme",
+          "CYP2C19"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 325792
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 325801
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists CYP2C19 for both Amiodarone (enzyme) and Ibuprofen (enzyme).",
+      "label_passages": [],
+      "tokens": 26
+    },
+    "G46": {
+      "id": "G46",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists CYP2C19 for both Amiodarone (enzyme) and Omeprazole (enzyme).",
+      "drugs": [
+        {
+          "name": "Amiodarone",
+          "source": "DrugBank",
+          "id": "DB01118"
+        },
+        {
+          "name": "Omeprazole",
+          "source": "DrugBank",
+          "id": "DB00338"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Amiodarone"
+        },
+        {
+          "category": "medication",
+          "name": "Omeprazole"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "CYP2C19",
+          "source": "NCBI",
+          "id": "1557"
+        }
+      ],
+      "path": [
+        [
+          "Amiodarone",
+          "enzyme",
+          "CYP2C19"
+        ],
+        [
+          "Omeprazole",
+          "enzyme",
+          "CYP2C19"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 325687
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 325801
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists CYP2C19 for both Amiodarone (enzyme) and Omeprazole (enzyme).",
+      "label_passages": [
+        {
+          "id": "T24",
+          "terms": [
+            "CYP2C19"
+          ]
+        },
+        {
+          "id": "T38",
+          "terms": [
+            "CYP2C19"
+          ]
+        },
+        {
+          "id": "T145",
+          "terms": [
+            "CYP2C19"
+          ]
+        }
+      ],
+      "tokens": 26
+    },
+    "G47": {
+      "id": "G47",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists CYP2C19 for both Amiodarone (enzyme) and Warfarin (enzyme).",
+      "drugs": [
+        {
+          "name": "Amiodarone",
+          "source": "DrugBank",
+          "id": "DB01118"
+        },
+        {
+          "name": "Warfarin",
+          "source": "DrugBank",
+          "id": "DB00682"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Amiodarone"
+        },
+        {
+          "category": "medication",
+          "name": "Warfarin"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "CYP2C19",
+          "source": "NCBI",
+          "id": "1557"
+        }
+      ],
+      "path": [
+        [
+          "Amiodarone",
+          "enzyme",
+          "CYP2C19"
+        ],
+        [
+          "Warfarin",
+          "enzyme",
+          "CYP2C19"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 325744
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 325801
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists CYP2C19 for both Amiodarone (enzyme) and Warfarin (enzyme).",
+      "label_passages": [
+        {
+          "id": "T105",
+          "terms": [
+            "Amiodarone"
+          ]
+        },
+        {
+          "id": "T125",
+          "terms": [
+            "Warfarin"
+          ]
+        },
+        {
+          "id": "T185",
+          "terms": [
+            "Warfarin"
+          ]
+        },
+        {
+          "id": "T195",
+          "terms": [
+            "Amiodarone"
+          ]
+        }
+      ],
+      "tokens": 25
+    },
+    "G48": {
+      "id": "G48",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists CYP2C19 for both Ibuprofen (enzyme) and Clopidogrel (enzyme).",
+      "drugs": [
+        {
+          "name": "Ibuprofen",
+          "source": "DrugBank",
+          "id": "DB01050"
+        },
+        {
+          "name": "Clopidogrel",
+          "source": "DrugBank",
+          "id": "DB00758"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Ibuprofen"
+        },
+        {
+          "category": "medication",
+          "name": "Clopidogrel"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "CYP2C19",
+          "source": "NCBI",
+          "id": "1557"
+        }
+      ],
+      "path": [
+        [
+          "Ibuprofen",
+          "enzyme",
+          "CYP2C19"
+        ],
+        [
+          "Clopidogrel",
+          "enzyme",
+          "CYP2C19"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 325755
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 325792
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists CYP2C19 for both Ibuprofen (enzyme) and Clopidogrel (enzyme).",
+      "label_passages": [
+        {
+          "id": "T72",
+          "terms": [
+            "CYP2C19"
+          ]
+        },
+        {
+          "id": "T169",
+          "terms": [
+            "CYP2C19"
+          ]
+        },
+        {
+          "id": "T170",
+          "terms": [
+            "CYP2C19"
+          ]
+        },
+        {
+          "id": "T171",
+          "terms": [
+            "CYP2C19"
+          ]
+        },
+        {
+          "id": "T186",
+          "terms": [
+            "CYP2C19"
+          ]
+        }
+      ],
+      "tokens": 28
+    },
+    "G49": {
+      "id": "G49",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists CYP2C19 for both Ibuprofen (enzyme) and Omeprazole (enzyme).",
+      "drugs": [
+        {
+          "name": "Ibuprofen",
+          "source": "DrugBank",
+          "id": "DB01050"
+        },
+        {
+          "name": "Omeprazole",
+          "source": "DrugBank",
+          "id": "DB00338"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Ibuprofen"
+        },
+        {
+          "category": "medication",
+          "name": "Omeprazole"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "CYP2C19",
+          "source": "NCBI",
+          "id": "1557"
+        }
+      ],
+      "path": [
+        [
+          "Ibuprofen",
+          "enzyme",
+          "CYP2C19"
+        ],
+        [
+          "Omeprazole",
+          "enzyme",
+          "CYP2C19"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 325687
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 325792
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists CYP2C19 for both Ibuprofen (enzyme) and Omeprazole (enzyme).",
+      "label_passages": [
+        {
+          "id": "T24",
+          "terms": [
+            "CYP2C19"
+          ]
+        },
+        {
+          "id": "T38",
+          "terms": [
+            "CYP2C19"
+          ]
+        },
+        {
+          "id": "T145",
+          "terms": [
+            "CYP2C19"
+          ]
+        }
+      ],
+      "tokens": 27
+    },
+    "G50": {
+      "id": "G50",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists CYP2C19 for both Ibuprofen (enzyme) and Warfarin (enzyme).",
+      "drugs": [
+        {
+          "name": "Ibuprofen",
+          "source": "DrugBank",
+          "id": "DB01050"
+        },
+        {
+          "name": "Warfarin",
+          "source": "DrugBank",
+          "id": "DB00682"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Ibuprofen"
+        },
+        {
+          "category": "medication",
+          "name": "Warfarin"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "CYP2C19",
+          "source": "NCBI",
+          "id": "1557"
+        }
+      ],
+      "path": [
+        [
+          "Ibuprofen",
+          "enzyme",
+          "CYP2C19"
+        ],
+        [
+          "Warfarin",
+          "enzyme",
+          "CYP2C19"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 325744
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 325792
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists CYP2C19 for both Ibuprofen (enzyme) and Warfarin (enzyme).",
+      "label_passages": [
+        {
+          "id": "T23",
+          "terms": [
+            "Warfarin"
+          ]
+        },
+        {
+          "id": "T30",
+          "terms": [
+            "Ibuprofen"
+          ]
+        },
+        {
+          "id": "T88",
+          "terms": [
+            "Ibuprofen"
+          ]
+        },
+        {
+          "id": "T114",
+          "terms": [
+            "Warfarin"
+          ]
+        },
+        {
+          "id": "T119",
+          "terms": [
+            "Warfarin"
+          ]
+        },
+        {
+          "id": "T134",
+          "terms": [
+            "Warfarin"
+          ]
+        },
+        {
+          "id": "T149",
+          "terms": [
+            "Ibuprofen"
+          ]
+        }
+      ],
+      "tokens": 26
+    },
+    "G51": {
+      "id": "G51",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists CYP2C19 for both Omeprazole (enzyme) and Clopidogrel (enzyme).",
+      "drugs": [
+        {
+          "name": "Omeprazole",
+          "source": "DrugBank",
+          "id": "DB00338"
+        },
+        {
+          "name": "Clopidogrel",
+          "source": "DrugBank",
+          "id": "DB00758"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Omeprazole"
+        },
+        {
+          "category": "medication",
+          "name": "Clopidogrel"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "CYP2C19",
+          "source": "NCBI",
+          "id": "1557"
+        }
+      ],
+      "path": [
+        [
+          "Omeprazole",
+          "enzyme",
+          "CYP2C19"
+        ],
+        [
+          "Clopidogrel",
+          "enzyme",
+          "CYP2C19"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 325687
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 325755
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists CYP2C19 for both Omeprazole (enzyme) and Clopidogrel (enzyme).",
+      "label_passages": [
+        {
+          "id": "T24",
+          "terms": [
+            "CYP2C19",
+            "Clopidogrel"
+          ]
+        },
+        {
+          "id": "T34",
+          "terms": [
+            "Clopidogrel"
+          ]
+        },
+        {
+          "id": "T38",
+          "terms": [
+            "CYP2C19"
+          ]
+        },
+        {
+          "id": "T51",
+          "terms": [
+            "Omeprazole"
+          ]
+        },
+        {
+          "id": "T57",
+          "terms": [
+            "Omeprazole"
+          ]
+        },
+        {
+          "id": "T72",
+          "terms": [
+            "CYP2C19"
+          ]
+        },
+        {
+          "id": "T74",
+          "terms": [
+            "Omeprazole"
+          ]
+        },
+        {
+          "id": "T90",
+          "terms": [
+            "Omeprazole"
+          ]
+        },
+        {
+          "id": "T103",
+          "terms": [
+            "Omeprazole"
+          ]
+        },
+        {
+          "id": "T145",
+          "terms": [
+            "CYP2C19"
+          ]
+        },
+        {
+          "id": "T169",
+          "terms": [
+            "CYP2C19"
+          ]
+        },
+        {
+          "id": "T170",
+          "terms": [
+            "CYP2C19"
+          ]
+        },
+        {
+          "id": "T171",
+          "terms": [
+            "CYP2C19"
+          ]
+        },
+        {
+          "id": "T186",
+          "terms": [
+            "CYP2C19"
+          ]
+        }
+      ],
+      "tokens": 28
+    },
+    "G52": {
+      "id": "G52",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists CYP2C19 for both Warfarin (enzyme) and Clopidogrel (enzyme).",
+      "drugs": [
+        {
+          "name": "Warfarin",
+          "source": "DrugBank",
+          "id": "DB00682"
+        },
+        {
+          "name": "Clopidogrel",
+          "source": "DrugBank",
+          "id": "DB00758"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Warfarin"
+        },
+        {
+          "category": "medication",
+          "name": "Clopidogrel"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "CYP2C19",
+          "source": "NCBI",
+          "id": "1557"
+        }
+      ],
+      "path": [
+        [
+          "Warfarin",
+          "enzyme",
+          "CYP2C19"
+        ],
+        [
+          "Clopidogrel",
+          "enzyme",
+          "CYP2C19"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 325744
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 325755
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists CYP2C19 for both Warfarin (enzyme) and Clopidogrel (enzyme).",
+      "label_passages": [
+        {
+          "id": "T72",
+          "terms": [
+            "CYP2C19"
+          ]
+        },
+        {
+          "id": "T149",
+          "terms": [
+            "Clopidogrel"
+          ]
+        },
+        {
+          "id": "T169",
+          "terms": [
+            "CYP2C19"
+          ]
+        },
+        {
+          "id": "T170",
+          "terms": [
+            "CYP2C19"
+          ]
+        },
+        {
+          "id": "T171",
+          "terms": [
+            "CYP2C19"
+          ]
+        },
+        {
+          "id": "T177",
+          "terms": [
+            "Warfarin"
+          ]
+        },
+        {
+          "id": "T178",
+          "terms": [
+            "Warfarin"
+          ]
+        },
+        {
+          "id": "T180",
+          "terms": [
+            "Warfarin"
+          ]
+        },
+        {
+          "id": "T186",
+          "terms": [
+            "CYP2C19",
+            "Warfarin"
+          ]
+        }
+      ],
+      "tokens": 27
+    },
+    "G53": {
+      "id": "G53",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists CYP2C19 for both Warfarin (enzyme) and Omeprazole (enzyme).",
+      "drugs": [
+        {
+          "name": "Warfarin",
+          "source": "DrugBank",
+          "id": "DB00682"
+        },
+        {
+          "name": "Omeprazole",
+          "source": "DrugBank",
+          "id": "DB00338"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Warfarin"
+        },
+        {
+          "category": "medication",
+          "name": "Omeprazole"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "CYP2C19",
+          "source": "NCBI",
+          "id": "1557"
+        }
+      ],
+      "path": [
+        [
+          "Warfarin",
+          "enzyme",
+          "CYP2C19"
+        ],
+        [
+          "Omeprazole",
+          "enzyme",
+          "CYP2C19"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 325687
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 325744
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists CYP2C19 for both Warfarin (enzyme) and Omeprazole (enzyme).",
+      "label_passages": [
+        {
+          "id": "T7",
+          "terms": [
+            "Warfarin"
+          ]
+        },
+        {
+          "id": "T24",
+          "terms": [
+            "CYP2C19"
+          ]
+        },
+        {
+          "id": "T38",
+          "terms": [
+            "CYP2C19"
+          ]
+        },
+        {
+          "id": "T105",
+          "terms": [
+            "Omeprazole"
+          ]
+        },
+        {
+          "id": "T145",
+          "terms": [
+            "CYP2C19"
+          ]
+        },
+        {
+          "id": "T154",
+          "terms": [
+            "Warfarin"
+          ]
+        }
+      ],
+      "tokens": 26
+    },
+    "G54": {
+      "id": "G54",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists CYP2C8 for both Amiodarone (enzyme) and Clopidogrel (enzyme).",
+      "drugs": [
+        {
+          "name": "Amiodarone",
+          "source": "DrugBank",
+          "id": "DB01118"
+        },
+        {
+          "name": "Clopidogrel",
+          "source": "DrugBank",
+          "id": "DB00758"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Amiodarone"
+        },
+        {
+          "category": "medication",
+          "name": "Clopidogrel"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "CYP2C8",
+          "source": "NCBI",
+          "id": "1558"
+        }
+      ],
+      "path": [
+        [
+          "Amiodarone",
+          "enzyme",
+          "CYP2C8"
+        ],
+        [
+          "Clopidogrel",
+          "enzyme",
+          "CYP2C8"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 325219
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 325266
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists CYP2C8 for both Amiodarone (enzyme) and Clopidogrel (enzyme).",
+      "label_passages": [
+        {
+          "id": "T69",
+          "terms": [
+            "Clopidogrel"
+          ]
+        },
+        {
+          "id": "T72",
+          "terms": [
+            "CYP2C8"
+          ]
+        },
+        {
+          "id": "T85",
+          "terms": [
+            "Clopidogrel"
+          ]
+        },
+        {
+          "id": "T102",
+          "terms": [
+            "Clopidogrel"
+          ]
+        },
+        {
+          "id": "T112",
+          "terms": [
+            "CYP2C8"
+          ]
+        },
+        {
+          "id": "T133",
+          "terms": [
+            "CYP2C8"
+          ]
+        },
+        {
+          "id": "T158",
+          "terms": [
+            "CYP2C8"
+          ]
+        },
+        {
+          "id": "T162",
+          "terms": [
+            "CYP2C8"
+          ]
+        },
+        {
+          "id": "T164",
+          "terms": [
+            "CYP2C8"
+          ]
+        },
+        {
+          "id": "T165",
+          "terms": [
+            "CYP2C8"
+          ]
+        },
+        {
+          "id": "T172",
+          "terms": [
+            "CYP2C8"
+          ]
+        },
+        {
+          "id": "T173",
+          "terms": [
+            "CYP2C8"
+          ]
+        },
+        {
+          "id": "T174",
+          "terms": [
+            "CYP2C8"
+          ]
+        },
+        {
+          "id": "T184",
+          "terms": [
+            "CYP2C8"
+          ]
+        }
+      ],
+      "tokens": 27
+    },
+    "G55": {
+      "id": "G55",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists CYP2C8 for both Amiodarone (enzyme) and Ibuprofen (enzyme).",
+      "drugs": [
+        {
+          "name": "Amiodarone",
+          "source": "DrugBank",
+          "id": "DB01118"
+        },
+        {
+          "name": "Ibuprofen",
+          "source": "DrugBank",
+          "id": "DB01050"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Amiodarone"
+        },
+        {
+          "category": "medication",
+          "name": "Ibuprofen"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "CYP2C8",
+          "source": "NCBI",
+          "id": "1558"
+        }
+      ],
+      "path": [
+        [
+          "Amiodarone",
+          "enzyme",
+          "CYP2C8"
+        ],
+        [
+          "Ibuprofen",
+          "enzyme",
+          "CYP2C8"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 325257
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 325266
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists CYP2C8 for both Amiodarone (enzyme) and Ibuprofen (enzyme).",
+      "label_passages": [
+        {
+          "id": "T158",
+          "terms": [
+            "CYP2C8"
+          ]
+        },
+        {
+          "id": "T162",
+          "terms": [
+            "CYP2C8"
+          ]
+        },
+        {
+          "id": "T164",
+          "terms": [
+            "CYP2C8"
+          ]
+        },
+        {
+          "id": "T165",
+          "terms": [
+            "CYP2C8"
+          ]
+        },
+        {
+          "id": "T184",
+          "terms": [
+            "CYP2C8"
+          ]
+        }
+      ],
+      "tokens": 26
+    },
+    "G56": {
+      "id": "G56",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists CYP2C8 for both Amiodarone (enzyme) and Omeprazole (enzyme).",
+      "drugs": [
+        {
+          "name": "Amiodarone",
+          "source": "DrugBank",
+          "id": "DB01118"
+        },
+        {
+          "name": "Omeprazole",
+          "source": "DrugBank",
+          "id": "DB00338"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Amiodarone"
+        },
+        {
+          "category": "medication",
+          "name": "Omeprazole"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "CYP2C8",
+          "source": "NCBI",
+          "id": "1558"
+        }
+      ],
+      "path": [
+        [
+          "Amiodarone",
+          "enzyme",
+          "CYP2C8"
+        ],
+        [
+          "Omeprazole",
+          "enzyme",
+          "CYP2C8"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 325163
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 325266
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists CYP2C8 for both Amiodarone (enzyme) and Omeprazole (enzyme).",
+      "label_passages": [
+        {
+          "id": "T158",
+          "terms": [
+            "CYP2C8"
+          ]
+        },
+        {
+          "id": "T162",
+          "terms": [
+            "CYP2C8"
+          ]
+        },
+        {
+          "id": "T164",
+          "terms": [
+            "CYP2C8"
+          ]
+        },
+        {
+          "id": "T165",
+          "terms": [
+            "CYP2C8"
+          ]
+        },
+        {
+          "id": "T184",
+          "terms": [
+            "CYP2C8"
+          ]
+        }
+      ],
+      "tokens": 26
+    },
+    "G57": {
+      "id": "G57",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists CYP2C8 for both Amiodarone (enzyme) and Warfarin (enzyme).",
+      "drugs": [
+        {
+          "name": "Amiodarone",
+          "source": "DrugBank",
+          "id": "DB01118"
+        },
+        {
+          "name": "Warfarin",
+          "source": "DrugBank",
+          "id": "DB00682"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Amiodarone"
+        },
+        {
+          "category": "medication",
+          "name": "Warfarin"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "CYP2C8",
+          "source": "NCBI",
+          "id": "1558"
+        }
+      ],
+      "path": [
+        [
+          "Amiodarone",
+          "enzyme",
+          "CYP2C8"
+        ],
+        [
+          "Warfarin",
+          "enzyme",
+          "CYP2C8"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 325214
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 325266
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists CYP2C8 for both Amiodarone (enzyme) and Warfarin (enzyme).",
+      "label_passages": [
+        {
+          "id": "T105",
+          "terms": [
+            "Amiodarone"
+          ]
+        },
+        {
+          "id": "T125",
+          "terms": [
+            "Warfarin"
+          ]
+        },
+        {
+          "id": "T158",
+          "terms": [
+            "CYP2C8"
+          ]
+        },
+        {
+          "id": "T162",
+          "terms": [
+            "CYP2C8"
+          ]
+        },
+        {
+          "id": "T164",
+          "terms": [
+            "CYP2C8"
+          ]
+        },
+        {
+          "id": "T165",
+          "terms": [
+            "CYP2C8"
+          ]
+        },
+        {
+          "id": "T184",
+          "terms": [
+            "CYP2C8"
+          ]
+        },
+        {
+          "id": "T185",
+          "terms": [
+            "Warfarin"
+          ]
+        },
+        {
+          "id": "T195",
+          "terms": [
+            "Amiodarone"
+          ]
+        }
+      ],
+      "tokens": 25
+    },
+    "G58": {
+      "id": "G58",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists CYP2C8 for both Ibuprofen (enzyme) and Clopidogrel (enzyme).",
+      "drugs": [
+        {
+          "name": "Ibuprofen",
+          "source": "DrugBank",
+          "id": "DB01050"
+        },
+        {
+          "name": "Clopidogrel",
+          "source": "DrugBank",
+          "id": "DB00758"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Ibuprofen"
+        },
+        {
+          "category": "medication",
+          "name": "Clopidogrel"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "CYP2C8",
+          "source": "NCBI",
+          "id": "1558"
+        }
+      ],
+      "path": [
+        [
+          "Ibuprofen",
+          "enzyme",
+          "CYP2C8"
+        ],
+        [
+          "Clopidogrel",
+          "enzyme",
+          "CYP2C8"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 325219
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 325257
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists CYP2C8 for both Ibuprofen (enzyme) and Clopidogrel (enzyme).",
+      "label_passages": [
+        {
+          "id": "T72",
+          "terms": [
+            "CYP2C8"
+          ]
+        },
+        {
+          "id": "T112",
+          "terms": [
+            "CYP2C8"
+          ]
+        },
+        {
+          "id": "T133",
+          "terms": [
+            "CYP2C8"
+          ]
+        },
+        {
+          "id": "T172",
+          "terms": [
+            "CYP2C8"
+          ]
+        },
+        {
+          "id": "T173",
+          "terms": [
+            "CYP2C8"
+          ]
+        },
+        {
+          "id": "T174",
+          "terms": [
+            "CYP2C8"
+          ]
+        }
+      ],
+      "tokens": 28
+    },
+    "G59": {
+      "id": "G59",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists CYP2C8 for both Ibuprofen (enzyme) and Omeprazole (enzyme).",
+      "drugs": [
+        {
+          "name": "Ibuprofen",
+          "source": "DrugBank",
+          "id": "DB01050"
+        },
+        {
+          "name": "Omeprazole",
+          "source": "DrugBank",
+          "id": "DB00338"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Ibuprofen"
+        },
+        {
+          "category": "medication",
+          "name": "Omeprazole"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "CYP2C8",
+          "source": "NCBI",
+          "id": "1558"
+        }
+      ],
+      "path": [
+        [
+          "Ibuprofen",
+          "enzyme",
+          "CYP2C8"
+        ],
+        [
+          "Omeprazole",
+          "enzyme",
+          "CYP2C8"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 325163
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 325257
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists CYP2C8 for both Ibuprofen (enzyme) and Omeprazole (enzyme).",
+      "label_passages": [],
+      "tokens": 27
+    },
+    "G60": {
+      "id": "G60",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists CYP2C8 for both Ibuprofen (enzyme) and Warfarin (enzyme).",
+      "drugs": [
+        {
+          "name": "Ibuprofen",
+          "source": "DrugBank",
+          "id": "DB01050"
+        },
+        {
+          "name": "Warfarin",
+          "source": "DrugBank",
+          "id": "DB00682"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Ibuprofen"
+        },
+        {
+          "category": "medication",
+          "name": "Warfarin"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "CYP2C8",
+          "source": "NCBI",
+          "id": "1558"
+        }
+      ],
+      "path": [
+        [
+          "Ibuprofen",
+          "enzyme",
+          "CYP2C8"
+        ],
+        [
+          "Warfarin",
+          "enzyme",
+          "CYP2C8"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 325214
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 325257
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists CYP2C8 for both Ibuprofen (enzyme) and Warfarin (enzyme).",
+      "label_passages": [
+        {
+          "id": "T23",
+          "terms": [
+            "Warfarin"
+          ]
+        },
+        {
+          "id": "T30",
+          "terms": [
+            "Ibuprofen"
+          ]
+        },
+        {
+          "id": "T88",
+          "terms": [
+            "Ibuprofen"
+          ]
+        },
+        {
+          "id": "T114",
+          "terms": [
+            "Warfarin"
+          ]
+        },
+        {
+          "id": "T119",
+          "terms": [
+            "Warfarin"
+          ]
+        },
+        {
+          "id": "T134",
+          "terms": [
+            "Warfarin"
+          ]
+        },
+        {
+          "id": "T149",
+          "terms": [
+            "Ibuprofen"
+          ]
+        }
+      ],
+      "tokens": 26
+    },
+    "G61": {
+      "id": "G61",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists CYP2C8 for both Omeprazole (enzyme) and Clopidogrel (enzyme).",
+      "drugs": [
+        {
+          "name": "Omeprazole",
+          "source": "DrugBank",
+          "id": "DB00338"
+        },
+        {
+          "name": "Clopidogrel",
+          "source": "DrugBank",
+          "id": "DB00758"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Omeprazole"
+        },
+        {
+          "category": "medication",
+          "name": "Clopidogrel"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "CYP2C8",
+          "source": "NCBI",
+          "id": "1558"
+        }
+      ],
+      "path": [
+        [
+          "Omeprazole",
+          "enzyme",
+          "CYP2C8"
+        ],
+        [
+          "Clopidogrel",
+          "enzyme",
+          "CYP2C8"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 325163
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 325219
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists CYP2C8 for both Omeprazole (enzyme) and Clopidogrel (enzyme).",
+      "label_passages": [
+        {
+          "id": "T24",
+          "terms": [
+            "Clopidogrel"
+          ]
+        },
+        {
+          "id": "T34",
+          "terms": [
+            "Clopidogrel"
+          ]
+        },
+        {
+          "id": "T51",
+          "terms": [
+            "Omeprazole"
+          ]
+        },
+        {
+          "id": "T57",
+          "terms": [
+            "Omeprazole"
+          ]
+        },
+        {
+          "id": "T72",
+          "terms": [
+            "CYP2C8"
+          ]
+        },
+        {
+          "id": "T74",
+          "terms": [
+            "Omeprazole"
+          ]
+        },
+        {
+          "id": "T90",
+          "terms": [
+            "Omeprazole"
+          ]
+        },
+        {
+          "id": "T103",
+          "terms": [
+            "Omeprazole"
+          ]
+        },
+        {
+          "id": "T112",
+          "terms": [
+            "CYP2C8"
+          ]
+        },
+        {
+          "id": "T133",
+          "terms": [
+            "CYP2C8"
+          ]
+        },
+        {
+          "id": "T172",
+          "terms": [
+            "CYP2C8"
+          ]
+        },
+        {
+          "id": "T173",
+          "terms": [
+            "CYP2C8"
+          ]
+        },
+        {
+          "id": "T174",
+          "terms": [
+            "CYP2C8"
+          ]
+        }
+      ],
+      "tokens": 28
+    },
+    "G62": {
+      "id": "G62",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists CYP2C8 for both Warfarin (enzyme) and Clopidogrel (enzyme).",
+      "drugs": [
+        {
+          "name": "Warfarin",
+          "source": "DrugBank",
+          "id": "DB00682"
+        },
+        {
+          "name": "Clopidogrel",
+          "source": "DrugBank",
+          "id": "DB00758"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Warfarin"
+        },
+        {
+          "category": "medication",
+          "name": "Clopidogrel"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "CYP2C8",
+          "source": "NCBI",
+          "id": "1558"
+        }
+      ],
+      "path": [
+        [
+          "Warfarin",
+          "enzyme",
+          "CYP2C8"
+        ],
+        [
+          "Clopidogrel",
+          "enzyme",
+          "CYP2C8"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 325214
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 325219
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists CYP2C8 for both Warfarin (enzyme) and Clopidogrel (enzyme).",
+      "label_passages": [
+        {
+          "id": "T72",
+          "terms": [
+            "CYP2C8"
+          ]
+        },
+        {
+          "id": "T112",
+          "terms": [
+            "CYP2C8"
+          ]
+        },
+        {
+          "id": "T133",
+          "terms": [
+            "CYP2C8"
+          ]
+        },
+        {
+          "id": "T149",
+          "terms": [
+            "Clopidogrel"
+          ]
+        },
+        {
+          "id": "T172",
+          "terms": [
+            "CYP2C8"
+          ]
+        },
+        {
+          "id": "T173",
+          "terms": [
+            "CYP2C8"
+          ]
+        },
+        {
+          "id": "T174",
+          "terms": [
+            "CYP2C8"
+          ]
+        },
+        {
+          "id": "T177",
+          "terms": [
+            "Warfarin"
+          ]
+        },
+        {
+          "id": "T178",
+          "terms": [
+            "Warfarin"
+          ]
+        },
+        {
+          "id": "T180",
+          "terms": [
+            "Warfarin"
+          ]
+        },
+        {
+          "id": "T186",
+          "terms": [
+            "Warfarin"
+          ]
+        }
+      ],
+      "tokens": 27
+    },
+    "G63": {
+      "id": "G63",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists CYP2C8 for both Warfarin (enzyme) and Omeprazole (enzyme).",
+      "drugs": [
+        {
+          "name": "Warfarin",
+          "source": "DrugBank",
+          "id": "DB00682"
+        },
+        {
+          "name": "Omeprazole",
+          "source": "DrugBank",
+          "id": "DB00338"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Warfarin"
+        },
+        {
+          "category": "medication",
+          "name": "Omeprazole"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "CYP2C8",
+          "source": "NCBI",
+          "id": "1558"
+        }
+      ],
+      "path": [
+        [
+          "Warfarin",
+          "enzyme",
+          "CYP2C8"
+        ],
+        [
+          "Omeprazole",
+          "enzyme",
+          "CYP2C8"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 325163
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 325214
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists CYP2C8 for both Warfarin (enzyme) and Omeprazole (enzyme).",
+      "label_passages": [
+        {
+          "id": "T7",
+          "terms": [
+            "Warfarin"
+          ]
+        },
+        {
+          "id": "T105",
+          "terms": [
+            "Omeprazole"
+          ]
+        },
+        {
+          "id": "T154",
+          "terms": [
+            "Warfarin"
+          ]
+        }
+      ],
+      "tokens": 26
+    },
+    "G64": {
+      "id": "G64",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists CYP2C9 for both Amiodarone (enzyme) and Clopidogrel (enzyme).",
+      "drugs": [
+        {
+          "name": "Amiodarone",
+          "source": "DrugBank",
+          "id": "DB01118"
+        },
+        {
+          "name": "Clopidogrel",
+          "source": "DrugBank",
+          "id": "DB00758"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Amiodarone"
+        },
+        {
+          "category": "medication",
+          "name": "Clopidogrel"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "CYP2C9",
+          "source": "NCBI",
+          "id": "1559"
+        }
+      ],
+      "path": [
+        [
+          "Amiodarone",
+          "enzyme",
+          "CYP2C9"
+        ],
+        [
+          "Clopidogrel",
+          "enzyme",
+          "CYP2C9"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 324889
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 324954
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists CYP2C9 for both Amiodarone (enzyme) and Clopidogrel (enzyme).",
+      "label_passages": [
+        {
+          "id": "T69",
+          "terms": [
+            "Clopidogrel"
+          ]
+        },
+        {
+          "id": "T85",
+          "terms": [
+            "Clopidogrel"
+          ]
+        },
+        {
+          "id": "T102",
+          "terms": [
+            "Clopidogrel"
+          ]
+        },
+        {
+          "id": "T125",
+          "terms": [
+            "CYP2C9"
+          ]
+        },
+        {
+          "id": "T165",
+          "terms": [
+            "CYP2C9"
+          ]
+        },
+        {
+          "id": "T177",
+          "terms": [
+            "CYP2C9"
+          ]
+        },
+        {
+          "id": "T178",
+          "terms": [
+            "CYP2C9"
+          ]
+        },
+        {
+          "id": "T180",
+          "terms": [
+            "CYP2C9"
+          ]
+        },
+        {
+          "id": "T194",
+          "terms": [
+            "CYP2C9"
+          ]
+        }
+      ],
+      "tokens": 27
+    },
+    "G65": {
+      "id": "G65",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists CYP2C9 for both Amiodarone (enzyme) and Ibuprofen (enzyme).",
+      "drugs": [
+        {
+          "name": "Amiodarone",
+          "source": "DrugBank",
+          "id": "DB01118"
+        },
+        {
+          "name": "Ibuprofen",
+          "source": "DrugBank",
+          "id": "DB01050"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Amiodarone"
+        },
+        {
+          "category": "medication",
+          "name": "Ibuprofen"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "CYP2C9",
+          "source": "NCBI",
+          "id": "1559"
+        }
+      ],
+      "path": [
+        [
+          "Amiodarone",
+          "enzyme",
+          "CYP2C9"
+        ],
+        [
+          "Ibuprofen",
+          "enzyme",
+          "CYP2C9"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 324938
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 324954
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists CYP2C9 for both Amiodarone (enzyme) and Ibuprofen (enzyme).",
+      "label_passages": [
+        {
+          "id": "T125",
+          "terms": [
+            "CYP2C9"
+          ]
+        },
+        {
+          "id": "T165",
+          "terms": [
+            "CYP2C9"
+          ]
+        },
+        {
+          "id": "T194",
+          "terms": [
+            "CYP2C9"
+          ]
+        }
+      ],
+      "tokens": 26
+    },
+    "G66": {
+      "id": "G66",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists CYP2C9 for both Amiodarone (enzyme) and Omeprazole (enzyme).",
+      "drugs": [
+        {
+          "name": "Amiodarone",
+          "source": "DrugBank",
+          "id": "DB01118"
+        },
+        {
+          "name": "Omeprazole",
+          "source": "DrugBank",
+          "id": "DB00338"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Amiodarone"
+        },
+        {
+          "category": "medication",
+          "name": "Omeprazole"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "CYP2C9",
+          "source": "NCBI",
+          "id": "1559"
+        }
+      ],
+      "path": [
+        [
+          "Amiodarone",
+          "enzyme",
+          "CYP2C9"
+        ],
+        [
+          "Omeprazole",
+          "enzyme",
+          "CYP2C9"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 324806
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 324954
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists CYP2C9 for both Amiodarone (enzyme) and Omeprazole (enzyme).",
+      "label_passages": [
+        {
+          "id": "T125",
+          "terms": [
+            "CYP2C9"
+          ]
+        },
+        {
+          "id": "T165",
+          "terms": [
+            "CYP2C9"
+          ]
+        },
+        {
+          "id": "T194",
+          "terms": [
+            "CYP2C9"
+          ]
+        }
+      ],
+      "tokens": 26
+    },
+    "G67": {
+      "id": "G67",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists CYP2C9 for both Amiodarone (enzyme) and Warfarin (enzyme).",
+      "drugs": [
+        {
+          "name": "Amiodarone",
+          "source": "DrugBank",
+          "id": "DB01118"
+        },
+        {
+          "name": "Warfarin",
+          "source": "DrugBank",
+          "id": "DB00682"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Amiodarone"
+        },
+        {
+          "category": "medication",
+          "name": "Warfarin"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "CYP2C9",
+          "source": "NCBI",
+          "id": "1559"
+        }
+      ],
+      "path": [
+        [
+          "Amiodarone",
+          "enzyme",
+          "CYP2C9"
+        ],
+        [
+          "Warfarin",
+          "enzyme",
+          "CYP2C9"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 324875
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 324954
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists CYP2C9 for both Amiodarone (enzyme) and Warfarin (enzyme).",
+      "label_passages": [
+        {
+          "id": "T78",
+          "terms": [
+            "CYP2C9"
+          ]
+        },
+        {
+          "id": "T105",
+          "terms": [
+            "Amiodarone"
+          ]
+        },
+        {
+          "id": "T125",
+          "terms": [
+            "CYP2C9",
+            "Warfarin"
+          ]
+        },
+        {
+          "id": "T165",
+          "terms": [
+            "CYP2C9"
+          ]
+        },
+        {
+          "id": "T167",
+          "terms": [
+            "CYP2C9"
+          ]
+        },
+        {
+          "id": "T168",
+          "terms": [
+            "CYP2C9"
+          ]
+        },
+        {
+          "id": "T175",
+          "terms": [
+            "CYP2C9"
+          ]
+        },
+        {
+          "id": "T176",
+          "terms": [
+            "CYP2C9"
+          ]
+        },
+        {
+          "id": "T185",
+          "terms": [
+            "Warfarin"
+          ]
+        },
+        {
+          "id": "T194",
+          "terms": [
+            "CYP2C9"
+          ]
+        },
+        {
+          "id": "T195",
+          "terms": [
+            "Amiodarone",
+            "CYP2C9"
+          ]
+        },
+        {
+          "id": "T198",
+          "terms": [
+            "CYP2C9"
+          ]
+        }
+      ],
+      "tokens": 25
+    },
+    "G68": {
+      "id": "G68",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists CYP2C9 for both Ibuprofen (enzyme) and Clopidogrel (enzyme).",
+      "drugs": [
+        {
+          "name": "Ibuprofen",
+          "source": "DrugBank",
+          "id": "DB01050"
+        },
+        {
+          "name": "Clopidogrel",
+          "source": "DrugBank",
+          "id": "DB00758"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Ibuprofen"
+        },
+        {
+          "category": "medication",
+          "name": "Clopidogrel"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "CYP2C9",
+          "source": "NCBI",
+          "id": "1559"
+        }
+      ],
+      "path": [
+        [
+          "Ibuprofen",
+          "enzyme",
+          "CYP2C9"
+        ],
+        [
+          "Clopidogrel",
+          "enzyme",
+          "CYP2C9"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 324889
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 324938
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists CYP2C9 for both Ibuprofen (enzyme) and Clopidogrel (enzyme).",
+      "label_passages": [
+        {
+          "id": "T177",
+          "terms": [
+            "CYP2C9"
+          ]
+        },
+        {
+          "id": "T178",
+          "terms": [
+            "CYP2C9"
+          ]
+        },
+        {
+          "id": "T180",
+          "terms": [
+            "CYP2C9"
+          ]
+        }
+      ],
+      "tokens": 28
+    },
+    "G69": {
+      "id": "G69",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists CYP2C9 for both Ibuprofen (enzyme) and Omeprazole (enzyme).",
+      "drugs": [
+        {
+          "name": "Ibuprofen",
+          "source": "DrugBank",
+          "id": "DB01050"
+        },
+        {
+          "name": "Omeprazole",
+          "source": "DrugBank",
+          "id": "DB00338"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Ibuprofen"
+        },
+        {
+          "category": "medication",
+          "name": "Omeprazole"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "CYP2C9",
+          "source": "NCBI",
+          "id": "1559"
+        }
+      ],
+      "path": [
+        [
+          "Ibuprofen",
+          "enzyme",
+          "CYP2C9"
+        ],
+        [
+          "Omeprazole",
+          "enzyme",
+          "CYP2C9"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 324806
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 324938
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists CYP2C9 for both Ibuprofen (enzyme) and Omeprazole (enzyme).",
+      "label_passages": [],
+      "tokens": 27
+    },
+    "G70": {
+      "id": "G70",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists CYP2C9 for both Ibuprofen (enzyme) and Warfarin (enzyme).",
+      "drugs": [
+        {
+          "name": "Ibuprofen",
+          "source": "DrugBank",
+          "id": "DB01050"
+        },
+        {
+          "name": "Warfarin",
+          "source": "DrugBank",
+          "id": "DB00682"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Ibuprofen"
+        },
+        {
+          "category": "medication",
+          "name": "Warfarin"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "CYP2C9",
+          "source": "NCBI",
+          "id": "1559"
+        }
+      ],
+      "path": [
+        [
+          "Ibuprofen",
+          "enzyme",
+          "CYP2C9"
+        ],
+        [
+          "Warfarin",
+          "enzyme",
+          "CYP2C9"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 324875
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 324938
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists CYP2C9 for both Ibuprofen (enzyme) and Warfarin (enzyme).",
+      "label_passages": [
+        {
+          "id": "T23",
+          "terms": [
+            "Warfarin"
+          ]
+        },
+        {
+          "id": "T30",
+          "terms": [
+            "Ibuprofen"
+          ]
+        },
+        {
+          "id": "T78",
+          "terms": [
+            "CYP2C9"
+          ]
+        },
+        {
+          "id": "T88",
+          "terms": [
+            "Ibuprofen"
+          ]
+        },
+        {
+          "id": "T114",
+          "terms": [
+            "Warfarin"
+          ]
+        },
+        {
+          "id": "T119",
+          "terms": [
+            "Warfarin"
+          ]
+        },
+        {
+          "id": "T134",
+          "terms": [
+            "Warfarin"
+          ]
+        },
+        {
+          "id": "T149",
+          "terms": [
+            "Ibuprofen"
+          ]
+        },
+        {
+          "id": "T167",
+          "terms": [
+            "CYP2C9"
+          ]
+        },
+        {
+          "id": "T168",
+          "terms": [
+            "CYP2C9"
+          ]
+        },
+        {
+          "id": "T175",
+          "terms": [
+            "CYP2C9"
+          ]
+        },
+        {
+          "id": "T176",
+          "terms": [
+            "CYP2C9"
+          ]
+        },
+        {
+          "id": "T195",
+          "terms": [
+            "CYP2C9"
+          ]
+        },
+        {
+          "id": "T198",
+          "terms": [
+            "CYP2C9"
+          ]
+        }
+      ],
+      "tokens": 26
+    },
+    "G71": {
+      "id": "G71",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists CYP2C9 for both Omeprazole (enzyme) and Clopidogrel (enzyme).",
+      "drugs": [
+        {
+          "name": "Omeprazole",
+          "source": "DrugBank",
+          "id": "DB00338"
+        },
+        {
+          "name": "Clopidogrel",
+          "source": "DrugBank",
+          "id": "DB00758"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Omeprazole"
+        },
+        {
+          "category": "medication",
+          "name": "Clopidogrel"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "CYP2C9",
+          "source": "NCBI",
+          "id": "1559"
+        }
+      ],
+      "path": [
+        [
+          "Omeprazole",
+          "enzyme",
+          "CYP2C9"
+        ],
+        [
+          "Clopidogrel",
+          "enzyme",
+          "CYP2C9"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 324806
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 324889
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists CYP2C9 for both Omeprazole (enzyme) and Clopidogrel (enzyme).",
+      "label_passages": [
+        {
+          "id": "T24",
+          "terms": [
+            "Clopidogrel"
+          ]
+        },
+        {
+          "id": "T34",
+          "terms": [
+            "Clopidogrel"
+          ]
+        },
+        {
+          "id": "T51",
+          "terms": [
+            "Omeprazole"
+          ]
+        },
+        {
+          "id": "T57",
+          "terms": [
+            "Omeprazole"
+          ]
+        },
+        {
+          "id": "T74",
+          "terms": [
+            "Omeprazole"
+          ]
+        },
+        {
+          "id": "T90",
+          "terms": [
+            "Omeprazole"
+          ]
+        },
+        {
+          "id": "T103",
+          "terms": [
+            "Omeprazole"
+          ]
+        },
+        {
+          "id": "T177",
+          "terms": [
+            "CYP2C9"
+          ]
+        },
+        {
+          "id": "T178",
+          "terms": [
+            "CYP2C9"
+          ]
+        },
+        {
+          "id": "T180",
+          "terms": [
+            "CYP2C9"
+          ]
+        }
+      ],
+      "tokens": 28
+    },
+    "G72": {
+      "id": "G72",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists CYP2C9 for both Warfarin (enzyme) and Clopidogrel (enzyme).",
+      "drugs": [
+        {
+          "name": "Warfarin",
+          "source": "DrugBank",
+          "id": "DB00682"
+        },
+        {
+          "name": "Clopidogrel",
+          "source": "DrugBank",
+          "id": "DB00758"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Warfarin"
+        },
+        {
+          "category": "medication",
+          "name": "Clopidogrel"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "CYP2C9",
+          "source": "NCBI",
+          "id": "1559"
+        }
+      ],
+      "path": [
+        [
+          "Warfarin",
+          "enzyme",
+          "CYP2C9"
+        ],
+        [
+          "Clopidogrel",
+          "enzyme",
+          "CYP2C9"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 324875
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 324889
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists CYP2C9 for both Warfarin (enzyme) and Clopidogrel (enzyme).",
+      "label_passages": [
+        {
+          "id": "T78",
+          "terms": [
+            "CYP2C9"
+          ]
+        },
+        {
+          "id": "T149",
+          "terms": [
+            "Clopidogrel"
+          ]
+        },
+        {
+          "id": "T167",
+          "terms": [
+            "CYP2C9"
+          ]
+        },
+        {
+          "id": "T168",
+          "terms": [
+            "CYP2C9"
+          ]
+        },
+        {
+          "id": "T175",
+          "terms": [
+            "CYP2C9"
+          ]
+        },
+        {
+          "id": "T176",
+          "terms": [
+            "CYP2C9"
+          ]
+        },
+        {
+          "id": "T177",
+          "terms": [
+            "CYP2C9",
+            "Warfarin"
+          ]
+        },
+        {
+          "id": "T178",
+          "terms": [
+            "CYP2C9",
+            "Warfarin"
+          ]
+        },
+        {
+          "id": "T180",
+          "terms": [
+            "CYP2C9",
+            "Warfarin"
+          ]
+        },
+        {
+          "id": "T186",
+          "terms": [
+            "Warfarin"
+          ]
+        },
+        {
+          "id": "T195",
+          "terms": [
+            "CYP2C9"
+          ]
+        },
+        {
+          "id": "T198",
+          "terms": [
+            "CYP2C9"
+          ]
+        }
+      ],
+      "tokens": 27
+    },
+    "G73": {
+      "id": "G73",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists CYP2C9 for both Warfarin (enzyme) and Omeprazole (enzyme).",
+      "drugs": [
+        {
+          "name": "Warfarin",
+          "source": "DrugBank",
+          "id": "DB00682"
+        },
+        {
+          "name": "Omeprazole",
+          "source": "DrugBank",
+          "id": "DB00338"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Warfarin"
+        },
+        {
+          "category": "medication",
+          "name": "Omeprazole"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "CYP2C9",
+          "source": "NCBI",
+          "id": "1559"
+        }
+      ],
+      "path": [
+        [
+          "Warfarin",
+          "enzyme",
+          "CYP2C9"
+        ],
+        [
+          "Omeprazole",
+          "enzyme",
+          "CYP2C9"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 324806
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 324875
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists CYP2C9 for both Warfarin (enzyme) and Omeprazole (enzyme).",
+      "label_passages": [
+        {
+          "id": "T7",
+          "terms": [
+            "Warfarin"
+          ]
+        },
+        {
+          "id": "T78",
+          "terms": [
+            "CYP2C9"
+          ]
+        },
+        {
+          "id": "T105",
+          "terms": [
+            "Omeprazole"
+          ]
+        },
+        {
+          "id": "T154",
+          "terms": [
+            "Warfarin"
+          ]
+        },
+        {
+          "id": "T167",
+          "terms": [
+            "CYP2C9"
+          ]
+        },
+        {
+          "id": "T168",
+          "terms": [
+            "CYP2C9"
+          ]
+        },
+        {
+          "id": "T175",
+          "terms": [
+            "CYP2C9"
+          ]
+        },
+        {
+          "id": "T176",
+          "terms": [
+            "CYP2C9"
+          ]
+        },
+        {
+          "id": "T195",
+          "terms": [
+            "CYP2C9"
+          ]
+        },
+        {
+          "id": "T198",
+          "terms": [
+            "CYP2C9"
+          ]
+        }
+      ],
+      "tokens": 26
+    },
+    "G74": {
+      "id": "G74",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists CYP2D6 for both Amiodarone (enzyme) and Omeprazole (enzyme).",
+      "drugs": [
+        {
+          "name": "Amiodarone",
+          "source": "DrugBank",
+          "id": "DB01118"
+        },
+        {
+          "name": "Omeprazole",
+          "source": "DrugBank",
+          "id": "DB00338"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Amiodarone"
+        },
+        {
+          "category": "medication",
+          "name": "Omeprazole"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "CYP2D6",
+          "source": "NCBI",
+          "id": "1565"
+        }
+      ],
+      "path": [
+        [
+          "Amiodarone",
+          "enzyme",
+          "CYP2D6"
+        ],
+        [
+          "Omeprazole",
+          "enzyme",
+          "CYP2D6"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 323079
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 323215
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists CYP2D6 for both Amiodarone (enzyme) and Omeprazole (enzyme).",
+      "label_passages": [
+        {
+          "id": "T163",
+          "terms": [
+            "CYP2D6"
+          ]
+        },
+        {
+          "id": "T165",
+          "terms": [
+            "CYP2D6"
+          ]
+        },
+        {
+          "id": "T194",
+          "terms": [
+            "CYP2D6"
+          ]
+        }
+      ],
+      "tokens": 26
+    },
+    "G75": {
+      "id": "G75",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists CYP3A4 for both Amiodarone (enzyme) and Clopidogrel (enzyme).",
+      "drugs": [
+        {
+          "name": "Amiodarone",
+          "source": "DrugBank",
+          "id": "DB01118"
+        },
+        {
+          "name": "Clopidogrel",
+          "source": "DrugBank",
+          "id": "DB00758"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Amiodarone"
+        },
+        {
+          "category": "medication",
+          "name": "Clopidogrel"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "CYP3A4",
+          "source": "NCBI",
+          "id": "1576"
+        }
+      ],
+      "path": [
+        [
+          "Amiodarone",
+          "enzyme",
+          "CYP3A4"
+        ],
+        [
+          "Clopidogrel",
+          "enzyme",
+          "CYP3A4"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 324011
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 324133
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists CYP3A4 for both Amiodarone (enzyme) and Clopidogrel (enzyme).",
+      "label_passages": [
+        {
+          "id": "T69",
+          "terms": [
+            "Clopidogrel"
+          ]
+        },
+        {
+          "id": "T85",
+          "terms": [
+            "Clopidogrel"
+          ]
+        },
+        {
+          "id": "T102",
+          "terms": [
+            "Clopidogrel"
+          ]
+        }
+      ],
+      "tokens": 27
+    },
+    "G76": {
+      "id": "G76",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists CYP3A4 for both Amiodarone (enzyme) and Ibuprofen (enzyme).",
+      "drugs": [
+        {
+          "name": "Amiodarone",
+          "source": "DrugBank",
+          "id": "DB01118"
+        },
+        {
+          "name": "Ibuprofen",
+          "source": "DrugBank",
+          "id": "DB01050"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Amiodarone"
+        },
+        {
+          "category": "medication",
+          "name": "Ibuprofen"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "CYP3A4",
+          "source": "NCBI",
+          "id": "1576"
+        }
+      ],
+      "path": [
+        [
+          "Amiodarone",
+          "enzyme",
+          "CYP3A4"
+        ],
+        [
+          "Ibuprofen",
+          "enzyme",
+          "CYP3A4"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 324110
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 324133
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists CYP3A4 for both Amiodarone (enzyme) and Ibuprofen (enzyme).",
+      "label_passages": [],
+      "tokens": 26
+    },
+    "G77": {
+      "id": "G77",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists CYP3A4 for both Amiodarone (enzyme) and Omeprazole (enzyme).",
+      "drugs": [
+        {
+          "name": "Amiodarone",
+          "source": "DrugBank",
+          "id": "DB01118"
+        },
+        {
+          "name": "Omeprazole",
+          "source": "DrugBank",
+          "id": "DB00338"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Amiodarone"
+        },
+        {
+          "category": "medication",
+          "name": "Omeprazole"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "CYP3A4",
+          "source": "NCBI",
+          "id": "1576"
+        }
+      ],
+      "path": [
+        [
+          "Amiodarone",
+          "enzyme",
+          "CYP3A4"
+        ],
+        [
+          "Omeprazole",
+          "enzyme",
+          "CYP3A4"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 323866
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 324133
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists CYP3A4 for both Amiodarone (enzyme) and Omeprazole (enzyme).",
+      "label_passages": [
+        {
+          "id": "T38",
+          "terms": [
+            "CYP3A4"
+          ]
+        },
+        {
+          "id": "T145",
+          "terms": [
+            "CYP3A4"
+          ]
+        }
+      ],
+      "tokens": 26
+    },
+    "G78": {
+      "id": "G78",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists CYP3A4 for both Amiodarone (enzyme) and Warfarin (enzyme).",
+      "drugs": [
+        {
+          "name": "Amiodarone",
+          "source": "DrugBank",
+          "id": "DB01118"
+        },
+        {
+          "name": "Warfarin",
+          "source": "DrugBank",
+          "id": "DB00682"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Amiodarone"
+        },
+        {
+          "category": "medication",
+          "name": "Warfarin"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "CYP3A4",
+          "source": "NCBI",
+          "id": "1576"
+        }
+      ],
+      "path": [
+        [
+          "Amiodarone",
+          "enzyme",
+          "CYP3A4"
+        ],
+        [
+          "Warfarin",
+          "enzyme",
+          "CYP3A4"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 323985
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 324133
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists CYP3A4 for both Amiodarone (enzyme) and Warfarin (enzyme).",
+      "label_passages": [
+        {
+          "id": "T105",
+          "terms": [
+            "Amiodarone",
+            "CYP3A4"
+          ]
+        },
+        {
+          "id": "T125",
+          "terms": [
+            "Warfarin"
+          ]
+        },
+        {
+          "id": "T185",
+          "terms": [
+            "Warfarin"
+          ]
+        },
+        {
+          "id": "T195",
+          "terms": [
+            "Amiodarone"
+          ]
+        }
+      ],
+      "tokens": 25
+    },
+    "G79": {
+      "id": "G79",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists CYP3A4 for both Ibuprofen (enzyme) and Clopidogrel (enzyme).",
+      "drugs": [
+        {
+          "name": "Ibuprofen",
+          "source": "DrugBank",
+          "id": "DB01050"
+        },
+        {
+          "name": "Clopidogrel",
+          "source": "DrugBank",
+          "id": "DB00758"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Ibuprofen"
+        },
+        {
+          "category": "medication",
+          "name": "Clopidogrel"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "CYP3A4",
+          "source": "NCBI",
+          "id": "1576"
+        }
+      ],
+      "path": [
+        [
+          "Ibuprofen",
+          "enzyme",
+          "CYP3A4"
+        ],
+        [
+          "Clopidogrel",
+          "enzyme",
+          "CYP3A4"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 324011
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 324110
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists CYP3A4 for both Ibuprofen (enzyme) and Clopidogrel (enzyme).",
+      "label_passages": [],
+      "tokens": 28
+    },
+    "G80": {
+      "id": "G80",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists CYP3A4 for both Ibuprofen (enzyme) and Omeprazole (enzyme).",
+      "drugs": [
+        {
+          "name": "Ibuprofen",
+          "source": "DrugBank",
+          "id": "DB01050"
+        },
+        {
+          "name": "Omeprazole",
+          "source": "DrugBank",
+          "id": "DB00338"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Ibuprofen"
+        },
+        {
+          "category": "medication",
+          "name": "Omeprazole"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "CYP3A4",
+          "source": "NCBI",
+          "id": "1576"
+        }
+      ],
+      "path": [
+        [
+          "Ibuprofen",
+          "enzyme",
+          "CYP3A4"
+        ],
+        [
+          "Omeprazole",
+          "enzyme",
+          "CYP3A4"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 323866
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 324110
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists CYP3A4 for both Ibuprofen (enzyme) and Omeprazole (enzyme).",
+      "label_passages": [
+        {
+          "id": "T38",
+          "terms": [
+            "CYP3A4"
+          ]
+        },
+        {
+          "id": "T145",
+          "terms": [
+            "CYP3A4"
+          ]
+        }
+      ],
+      "tokens": 27
+    },
+    "G81": {
+      "id": "G81",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists CYP3A4 for both Ibuprofen (enzyme) and Warfarin (enzyme).",
+      "drugs": [
+        {
+          "name": "Ibuprofen",
+          "source": "DrugBank",
+          "id": "DB01050"
+        },
+        {
+          "name": "Warfarin",
+          "source": "DrugBank",
+          "id": "DB00682"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Ibuprofen"
+        },
+        {
+          "category": "medication",
+          "name": "Warfarin"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "CYP3A4",
+          "source": "NCBI",
+          "id": "1576"
+        }
+      ],
+      "path": [
+        [
+          "Ibuprofen",
+          "enzyme",
+          "CYP3A4"
+        ],
+        [
+          "Warfarin",
+          "enzyme",
+          "CYP3A4"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 323985
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 324110
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists CYP3A4 for both Ibuprofen (enzyme) and Warfarin (enzyme).",
+      "label_passages": [
+        {
+          "id": "T23",
+          "terms": [
+            "Warfarin"
+          ]
+        },
+        {
+          "id": "T30",
+          "terms": [
+            "Ibuprofen"
+          ]
+        },
+        {
+          "id": "T88",
+          "terms": [
+            "Ibuprofen"
+          ]
+        },
+        {
+          "id": "T105",
+          "terms": [
+            "CYP3A4"
+          ]
+        },
+        {
+          "id": "T114",
+          "terms": [
+            "Warfarin"
+          ]
+        },
+        {
+          "id": "T119",
+          "terms": [
+            "Warfarin"
+          ]
+        },
+        {
+          "id": "T134",
+          "terms": [
+            "Warfarin"
+          ]
+        },
+        {
+          "id": "T149",
+          "terms": [
+            "Ibuprofen"
+          ]
+        }
+      ],
+      "tokens": 26
+    },
+    "G82": {
+      "id": "G82",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists CYP3A4 for both Omeprazole (enzyme) and Clopidogrel (enzyme).",
+      "drugs": [
+        {
+          "name": "Omeprazole",
+          "source": "DrugBank",
+          "id": "DB00338"
+        },
+        {
+          "name": "Clopidogrel",
+          "source": "DrugBank",
+          "id": "DB00758"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Omeprazole"
+        },
+        {
+          "category": "medication",
+          "name": "Clopidogrel"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "CYP3A4",
+          "source": "NCBI",
+          "id": "1576"
+        }
+      ],
+      "path": [
+        [
+          "Omeprazole",
+          "enzyme",
+          "CYP3A4"
+        ],
+        [
+          "Clopidogrel",
+          "enzyme",
+          "CYP3A4"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 323866
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 324011
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists CYP3A4 for both Omeprazole (enzyme) and Clopidogrel (enzyme).",
+      "label_passages": [
+        {
+          "id": "T24",
+          "terms": [
+            "Clopidogrel"
+          ]
+        },
+        {
+          "id": "T34",
+          "terms": [
+            "Clopidogrel"
+          ]
+        },
+        {
+          "id": "T38",
+          "terms": [
+            "CYP3A4"
+          ]
+        },
+        {
+          "id": "T51",
+          "terms": [
+            "Omeprazole"
+          ]
+        },
+        {
+          "id": "T57",
+          "terms": [
+            "Omeprazole"
+          ]
+        },
+        {
+          "id": "T74",
+          "terms": [
+            "Omeprazole"
+          ]
+        },
+        {
+          "id": "T90",
+          "terms": [
+            "Omeprazole"
+          ]
+        },
+        {
+          "id": "T103",
+          "terms": [
+            "Omeprazole"
+          ]
+        },
+        {
+          "id": "T145",
+          "terms": [
+            "CYP3A4"
+          ]
+        }
+      ],
+      "tokens": 28
+    },
+    "G83": {
+      "id": "G83",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists CYP3A4 for both Warfarin (enzyme) and Clopidogrel (enzyme).",
+      "drugs": [
+        {
+          "name": "Warfarin",
+          "source": "DrugBank",
+          "id": "DB00682"
+        },
+        {
+          "name": "Clopidogrel",
+          "source": "DrugBank",
+          "id": "DB00758"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Warfarin"
+        },
+        {
+          "category": "medication",
+          "name": "Clopidogrel"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "CYP3A4",
+          "source": "NCBI",
+          "id": "1576"
+        }
+      ],
+      "path": [
+        [
+          "Warfarin",
+          "enzyme",
+          "CYP3A4"
+        ],
+        [
+          "Clopidogrel",
+          "enzyme",
+          "CYP3A4"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 323985
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 324011
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists CYP3A4 for both Warfarin (enzyme) and Clopidogrel (enzyme).",
+      "label_passages": [
+        {
+          "id": "T105",
+          "terms": [
+            "CYP3A4"
+          ]
+        },
+        {
+          "id": "T149",
+          "terms": [
+            "Clopidogrel"
+          ]
+        },
+        {
+          "id": "T177",
+          "terms": [
+            "Warfarin"
+          ]
+        },
+        {
+          "id": "T178",
+          "terms": [
+            "Warfarin"
+          ]
+        },
+        {
+          "id": "T180",
+          "terms": [
+            "Warfarin"
+          ]
+        },
+        {
+          "id": "T186",
+          "terms": [
+            "Warfarin"
+          ]
+        }
+      ],
+      "tokens": 27
+    },
+    "G84": {
+      "id": "G84",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists CYP3A4 for both Warfarin (enzyme) and Omeprazole (enzyme).",
+      "drugs": [
+        {
+          "name": "Warfarin",
+          "source": "DrugBank",
+          "id": "DB00682"
+        },
+        {
+          "name": "Omeprazole",
+          "source": "DrugBank",
+          "id": "DB00338"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Warfarin"
+        },
+        {
+          "category": "medication",
+          "name": "Omeprazole"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "CYP3A4",
+          "source": "NCBI",
+          "id": "1576"
+        }
+      ],
+      "path": [
+        [
+          "Warfarin",
+          "enzyme",
+          "CYP3A4"
+        ],
+        [
+          "Omeprazole",
+          "enzyme",
+          "CYP3A4"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 323866
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 323985
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists CYP3A4 for both Warfarin (enzyme) and Omeprazole (enzyme).",
+      "label_passages": [
+        {
+          "id": "T7",
+          "terms": [
+            "Warfarin"
+          ]
+        },
+        {
+          "id": "T38",
+          "terms": [
+            "CYP3A4"
+          ]
+        },
+        {
+          "id": "T105",
+          "terms": [
+            "CYP3A4",
+            "Omeprazole"
+          ]
+        },
+        {
+          "id": "T145",
+          "terms": [
+            "CYP3A4"
+          ]
+        },
+        {
+          "id": "T154",
+          "terms": [
+            "Warfarin"
+          ]
+        }
+      ],
+      "tokens": 26
+    },
+    "G85": {
+      "id": "G85",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists PPARA for both Amiodarone (target) and Ibuprofen (target).",
+      "drugs": [
+        {
+          "name": "Amiodarone",
+          "source": "DrugBank",
+          "id": "DB01118"
+        },
+        {
+          "name": "Ibuprofen",
+          "source": "DrugBank",
+          "id": "DB01050"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Amiodarone"
+        },
+        {
+          "category": "medication",
+          "name": "Ibuprofen"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "PPARA",
+          "source": "NCBI",
+          "id": "5465"
+        }
+      ],
+      "path": [
+        [
+          "Amiodarone",
+          "target",
+          "PPARA"
+        ],
+        [
+          "Ibuprofen",
+          "target",
+          "PPARA"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 327961
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 327962
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists PPARA for both Amiodarone (target) and Ibuprofen (target).",
+      "label_passages": [],
+      "tokens": 23
+    },
+    "G86": {
+      "id": "G86",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists PPARG for both Amiodarone (target) and Ibuprofen (target).",
+      "drugs": [
+        {
+          "name": "Amiodarone",
+          "source": "DrugBank",
+          "id": "DB01118"
+        },
+        {
+          "name": "Ibuprofen",
+          "source": "DrugBank",
+          "id": "DB01050"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Amiodarone"
+        },
+        {
+          "category": "medication",
+          "name": "Ibuprofen"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "PPARG",
+          "source": "NCBI",
+          "id": "5468"
+        }
+      ],
+      "path": [
+        [
+          "Amiodarone",
+          "target",
+          "PPARG"
+        ],
+        [
+          "Ibuprofen",
+          "target",
+          "PPARG"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 329050
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 329052
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists PPARG for both Amiodarone (target) and Ibuprofen (target).",
+      "label_passages": [],
+      "tokens": 24
+    },
+    "G87": {
+      "id": "G87",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists SLC22A2 for both Amiodarone (transporter) and Clopidogrel (transporter).",
+      "drugs": [
+        {
+          "name": "Amiodarone",
+          "source": "DrugBank",
+          "id": "DB01118"
+        },
+        {
+          "name": "Clopidogrel",
+          "source": "DrugBank",
+          "id": "DB00758"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Amiodarone"
+        },
+        {
+          "category": "medication",
+          "name": "Clopidogrel"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "SLC22A2",
+          "source": "NCBI",
+          "id": "6582"
+        }
+      ],
+      "path": [
+        [
+          "Amiodarone",
+          "transporter",
+          "SLC22A2"
+        ],
+        [
+          "Clopidogrel",
+          "transporter",
+          "SLC22A2"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 345888
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 345907
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists SLC22A2 for both Amiodarone (transporter) and Clopidogrel (transporter).",
+      "label_passages": [
+        {
+          "id": "T69",
+          "terms": [
+            "Clopidogrel"
+          ]
+        },
+        {
+          "id": "T85",
+          "terms": [
+            "Clopidogrel"
+          ]
+        },
+        {
+          "id": "T102",
+          "terms": [
+            "Clopidogrel"
+          ]
+        }
+      ],
+      "tokens": 29
+    },
+    "G11": {
+      "id": "G11",
+      "template": "drug_condition",
+      "match": "exact",
+      "statement": "PrimeKG lists Amiodarone as used off-label for atrial fibrillation (disease), which matches the patient's condition \"Atrial fibrillation\".",
+      "drugs": [
+        {
+          "name": "Amiodarone",
+          "source": "DrugBank",
+          "id": "DB01118"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "condition",
+          "name": "Atrial fibrillation"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "atrial fibrillation (disease)",
+          "source": "MONDO",
+          "id": "4981"
+        }
+      ],
+      "path": [
+        [
+          "Amiodarone",
+          "used off-label for",
+          "atrial fibrillation (disease)"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 360120
+        }
+      ],
+      "relation": "off_label_use",
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Amiodarone as used off-label for atrial fibrillation (disease), which matches the patient's condition \"Atrial fibrillation\".",
+      "label_passages": [
+        {
+          "id": "T43",
+          "terms": [
+            "Atrial fibrillation",
+            "atrial fibrillation (disease)"
+          ]
+        }
+      ],
+      "tokens": 37
+    },
+    "G13": {
+      "id": "G13",
+      "template": "drug_condition",
+      "match": "exact",
+      "statement": "PrimeKG lists Ibuprofen as indicated for osteoarthritis, which matches the patient's condition \"Osteoarthritis\".",
+      "drugs": [
+        {
+          "name": "Ibuprofen",
+          "source": "DrugBank",
+          "id": "DB01050"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "condition",
+          "name": "Osteoarthritis"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "osteoarthritis",
+          "source": "MONDO_grouped",
+          "id": "5178_6629_5416_6630_6631_6632"
+        }
+      ],
+      "path": [
+        [
+          "Ibuprofen",
+          "indicated for",
+          "osteoarthritis"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 382034
+        }
+      ],
+      "relation": "indication",
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Ibuprofen as indicated for osteoarthritis, which matches the patient's condition \"Osteoarthritis\".",
+      "label_passages": [
+        {
+          "id": "T19",
+          "terms": [
+            "Osteoarthritis",
+            "osteoarthritis"
+          ]
+        },
+        {
+          "id": "T75",
+          "terms": [
+            "Osteoarthritis",
+            "osteoarthritis"
+          ]
+        },
+        {
+          "id": "T91",
+          "terms": [
+            "Osteoarthritis",
+            "osteoarthritis"
+          ]
+        },
+        {
+          "id": "T155",
+          "terms": [
+            "Osteoarthritis",
+            "osteoarthritis"
+          ]
+        }
+      ],
+      "tokens": 34
+    },
+    "G14": {
+      "id": "G14",
+      "template": "drug_condition",
+      "match": "exact",
+      "statement": "PrimeKG lists Omeprazole as indicated for gastroesophageal reflux disease, which matches the patient's condition \"Gastroesophageal reflux disease\".",
+      "drugs": [
+        {
+          "name": "Omeprazole",
+          "source": "DrugBank",
+          "id": "DB00338"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "condition",
+          "name": "Gastroesophageal reflux disease"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "gastroesophageal reflux disease",
+          "source": "MONDO",
+          "id": "7186"
+        }
+      ],
+      "path": [
+        [
+          "Omeprazole",
+          "indicated for",
+          "gastroesophageal reflux disease"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 375389
+        }
+      ],
+      "relation": "indication",
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Omeprazole as indicated for gastroesophageal reflux disease, which matches the patient's condition \"Gastroesophageal reflux disease\".",
+      "label_passages": [],
+      "tokens": 42
+    }
+  },
+  "coverage": {
+    "graph": {
+      "medications": [
+        {
+          "name": "Warfarin",
+          "mapping_status": "mapped",
+          "primekg": {
+            "source": "DrugBank",
+            "id": "DB00682",
+            "name": "Warfarin"
+          },
+          "in_graph": true,
+          "graph_targets_by_relation": {
+            "CONTRAINDICATION": 55,
+            "DRUG_DRUG": 19,
+            "DRUG_EFFECT": 46,
+            "DRUG_PROTEIN": 10,
+            "HAS_LABEL": 6,
+            "INDICATION": 3,
+            "OFF_LABEL_USE": 1
+          }
+        },
+        {
+          "name": "Clopidogrel",
+          "mapping_status": "mapped",
+          "primekg": {
+            "source": "DrugBank",
+            "id": "DB00758",
+            "name": "Clopidogrel"
+          },
+          "in_graph": true,
+          "graph_targets_by_relation": {
+            "CONTRAINDICATION": 7,
+            "DRUG_DRUG": 14,
+            "DRUG_EFFECT": 103,
+            "DRUG_PROTEIN": 12,
+            "HAS_LABEL": 6,
+            "INDICATION": 3
+          }
+        },
+        {
+          "name": "Amiodarone",
+          "mapping_status": "mapped",
+          "primekg": {
+            "source": "DrugBank",
+            "id": "DB01118",
+            "name": "Amiodarone"
+          },
+          "in_graph": true,
+          "graph_targets_by_relation": {
+            "CONTRAINDICATION": 27,
+            "DRUG_DRUG": 21,
+            "DRUG_EFFECT": 112,
+            "DRUG_PROTEIN": 31,
+            "HAS_LABEL": 6,
+            "INDICATION": 1,
+            "OFF_LABEL_USE": 1
+          }
+        },
+        {
+          "name": "Ibuprofen",
+          "mapping_status": "mapped",
+          "primekg": {
+            "source": "DrugBank",
+            "id": "DB01050",
+            "name": "Ibuprofen"
+          },
+          "in_graph": true,
+          "graph_targets_by_relation": {
+            "CONTRAINDICATION": 81,
+            "DRUG_DRUG": 19,
+            "DRUG_EFFECT": 144,
+            "DRUG_PROTEIN": 27,
+            "HAS_LABEL": 6,
+            "INDICATION": 9
+          }
+        },
+        {
+          "name": "Omeprazole",
+          "mapping_status": "mapped",
+          "primekg": {
+            "source": "DrugBank",
+            "id": "DB00338",
+            "name": "Omeprazole"
+          },
+          "in_graph": true,
+          "graph_targets_by_relation": {
+            "CONTRAINDICATION": 8,
+            "DRUG_DRUG": 15,
+            "DRUG_EFFECT": 123,
+            "DRUG_PROTEIN": 14,
+            "HAS_LABEL": 6,
+            "INDICATION": 9
+          }
+        }
+      ],
+      "symptoms": [
+        {
+          "name": "Melena",
+          "mapping_status": "mapped",
+          "primekg": {
+            "source": "HPO",
+            "id": "2249",
+            "name": "Melena"
+          },
+          "in_graph": true
+        },
+        {
+          "name": "Ecchymosis",
+          "mapping_status": "mapped",
+          "primekg": {
+            "source": "HPO",
+            "id": "31364",
+            "name": "Ecchymosis"
+          },
+          "in_graph": true
+        },
+        {
+          "name": "Fatigue",
+          "mapping_status": "mapped",
+          "primekg": {
+            "source": "HPO",
+            "id": "12378",
+            "name": "Fatigue"
+          },
+          "in_graph": true
+        }
+      ],
+      "conditions": [
+        {
+          "name": "Atrial fibrillation",
+          "mapping_status": "mapped",
+          "primekg": {
+            "source": "MONDO",
+            "id": "4981",
+            "name": "atrial fibrillation (disease)"
+          },
+          "in_graph": true
+        },
+        {
+          "name": "Coronary artery disease",
+          "mapping_status": "mapped",
+          "primekg": {
+            "source": "MONDO",
+            "id": "5010",
+            "name": "coronary artery disease"
+          },
+          "in_graph": true
+        },
+        {
+          "name": "Gastroesophageal reflux disease",
+          "mapping_status": "mapped",
+          "primekg": {
+            "source": "MONDO",
+            "id": "7186",
+            "name": "gastroesophageal reflux disease"
+          },
+          "in_graph": true
+        },
+        {
+          "name": "Osteoarthritis",
+          "mapping_status": "mapped",
+          "primekg": {
+            "source": "MONDO_grouped",
+            "id": "5178_6629_5416_6630_6631_6632",
+            "name": "osteoarthritis"
+          },
+          "in_graph": true
+        }
+      ]
+    },
+    "text": [
+      {
+        "drug_name": "Warfarin",
+        "drug_source": "DrugBank",
+        "drug_id": "DB00682",
+        "status": "indexed"
+      },
+      {
+        "drug_name": "Clopidogrel",
+        "drug_source": "DrugBank",
+        "drug_id": "DB00758",
+        "status": "indexed"
+      },
+      {
+        "drug_name": "Amiodarone",
+        "drug_source": "DrugBank",
+        "drug_id": "DB01118",
+        "status": "indexed"
+      },
+      {
+        "drug_name": "Ibuprofen",
+        "drug_source": "DrugBank",
+        "drug_id": "DB01050",
+        "status": "indexed"
+      },
+      {
+        "drug_name": "Omeprazole",
+        "drug_source": "DrugBank",
+        "drug_id": "DB00338",
+        "status": "indexed"
+      }
+    ]
+  }
+}

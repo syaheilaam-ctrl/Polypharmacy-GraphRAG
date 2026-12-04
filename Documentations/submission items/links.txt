@@ -1,0 +1,31 @@
+LINKS
+
+Model files trained further than downloaded
+None. This project does not train or fine-tune any model. The embedding model is used exactly
+as downloaded, and the LLM is called through the OpenAI API.
+
+Data files that are not in the repository (too large to commit)
+PrimeKG knowledge graph, kg.csv (about 1 GB, needed to expand the graph around each patient):
+  https://doi.org/10.7910/DVN/IXA7BM
+  Official source and download instructions: https://github.com/mims-harvard/PrimeKG
+  Download and checksum-verify it with: python -m DataMapping.download_primekg
+  (saved to DataMapping/primeKGDataset/kg.csv)
+
+PrimeKG node catalog (about 2.5 MB; pinned original file, used for entity linking):
+  https://dataverse.harvard.edu/api/access/datafile/6180617?format=original
+  Download with: python -m DataMapping.main download-nodes
+
+Downloaded embedding model (pretrained, not trained further, about 90 MB):
+  https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/tree/1110a243fdf4706b3f48f1d95db1a4f5529b4d41
+  Download with: python -m TextRetrieval.engine download-model
+  (the notebook's first cell also downloads it if it is missing)
+
+Drug-label text (public web APIs, fetched by DataMapping and cached under LLMReport/work/):
+  DailyMed: https://dailymed.nlm.nih.gov/dailymed/services/
+  openFDA drug label API: https://open.fda.gov/apis/drug/label/
+
+Included in the repository
+The four fictional patient records, the answer key, and the 12 saved LLM reports with the
+evidence each one used (LLMReport/reports/). The notebook reads these saved reports, so it
+reproduces the results without calling any API.
+

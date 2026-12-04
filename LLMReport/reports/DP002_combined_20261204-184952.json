@@ -1,0 +1,2956 @@
+{
+  "patient_id": "DP002",
+  "arm": "combined",
+  "model": "gpt-6.2-sol",
+  "reasoning_effort": null,
+  "dataset": "dummy",
+  "generated_utc": "2026-12-04T18:49:52+00:00",
+  "budget_tokens": 3000,
+  "graph_share": 0.4,
+  "coverage": "Medications:\n- Lisinopril: label text indexed; graph: contraindication 43, drug drug 13, drug effect 125, drug protein 4, indication 6, off label use 10\n- Spironolactone: label text indexed; graph: contraindication 19, drug drug 17, drug effect 26, drug protein 46, indication 7, off label use 1\n- Potassium chloride: label text indexed; graph: contraindication 100, drug drug 12, drug effect 22, drug protein 6, indication 2\n- Metformin: label text indexed; graph: contraindication 78, drug drug 17, drug effect 58, drug protein 9, indication 2, off label use 2\n- Naproxen: label text indexed; graph: contraindication 54, drug drug 20, drug effect 170, drug protein 18, indication 20\n- Atorvastatin: label text indexed; graph: contraindication 17, drug drug 13, drug effect 112, drug protein 26, indication 12\nPatient terms not mapped to PrimeKG (no graph lookup; label text was still searched by their wording): none\nEvidence budget: 48 items (2975 tokens) fit; 224 lower-ranked items were left out.",
+  "source_file": "C:\\Northeastern\\NLP\\analysis\\Polypharmacy-GraphRAG\\DummyPatientRecord\\patient_DP002.txt",
+  "include_notes": false,
+  "retrieval": {
+    "top_k": 5,
+    "guided_top_k": 3,
+    "links_per_fact": 2,
+    "graph_share": 0.4,
+    "fact_order": "risk facts, hierarchy hops, shared proteins, indications",
+    "mode": "demo_unreviewed",
+    "index_signature": "50cb0fd081779fd1c599717d28f107b839307e88296c589843959339a3e82c10",
+    "graph": {
+      "status": "complete",
+      "kg_file": "kg.csv",
+      "kg_sha256": "0a5a010fcd88dcec572a573d98c26c1c244a11567092b6161d3ded611cfb5c69",
+      "edges": 4112,
+      "nodes": 1217,
+      "loaded_utc": "2026-12-04T18:34:58.362686+00:00"
+    }
+  },
+  "prompt_sha256": {
+    "system": "fc38b87539f314227a86b1d1a2839ea76531e9b8d2f247b164129391e3e9426f",
+    "analysis": "8d5ffbc8ac55c9317fbe3814deb27d2bb135e74ac0563d1694062e6023e4b93e",
+    "recommendation": "4074f22a02dd1db0bbaa4529314a3940ecfe47168693502fca9d1baf33126d80"
+  },
+  "package": {
+    "items": [
+      "G1",
+      "G2",
+      "G3",
+      "G4",
+      "G5",
+      "G6",
+      "G7",
+      "G8",
+      "G9",
+      "G10",
+      "G11",
+      "G12",
+      "G13",
+      "G14",
+      "G17",
+      "G19",
+      "G20",
+      "G34",
+      "G35",
+      "G36",
+      "G37",
+      "G38",
+      "G39",
+      "G40",
+      "G41",
+      "G42",
+      "G43",
+      "G44",
+      "G22",
+      "G23",
+      "G24",
+      "G25",
+      "G26",
+      "G27",
+      "G28",
+      "T191",
+      "T223",
+      "T55",
+      "T86",
+      "T96",
+      "T176",
+      "T108",
+      "T60",
+      "T136",
+      "T59",
+      "T127",
+      "T27",
+      "T52"
+    ],
+    "tokens": 2975,
+    "omitted": 224
+  },
+  "evidence": {
+    "G1": {
+      "id": "G1",
+      "template": "drug_interaction",
+      "match": "exact",
+      "statement": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Metformin and Atorvastatin.",
+      "drugs": [
+        {
+          "name": "Metformin",
+          "source": "DrugBank",
+          "id": "DB00331"
+        },
+        {
+          "name": "Atorvastatin",
+          "source": "DrugBank",
+          "id": "DB01076"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Metformin"
+        },
+        {
+          "category": "medication",
+          "name": "Atorvastatin"
+        }
+      ],
+      "graph_nodes": [],
+      "path": [
+        [
+          "Metformin",
+          "synergistic interaction",
+          "Atorvastatin"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 1805635
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 2407134
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Metformin and Atorvastatin.",
+      "label_passages": [],
+      "tokens": 27
+    },
+    "G2": {
+      "id": "G2",
+      "template": "drug_interaction",
+      "match": "exact",
+      "statement": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Metformin and Lisinopril.",
+      "drugs": [
+        {
+          "name": "Metformin",
+          "source": "DrugBank",
+          "id": "DB00331"
+        },
+        {
+          "name": "Lisinopril",
+          "source": "DrugBank",
+          "id": "DB00722"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Metformin"
+        },
+        {
+          "category": "medication",
+          "name": "Lisinopril"
+        }
+      ],
+      "graph_nodes": [],
+      "path": [
+        [
+          "Metformin",
+          "synergistic interaction",
+          "Lisinopril"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 2160006
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 2406978
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Metformin and Lisinopril.",
+      "label_passages": [],
+      "tokens": 26
+    },
+    "G3": {
+      "id": "G3",
+      "template": "drug_interaction",
+      "match": "exact",
+      "statement": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Metformin and Naproxen.",
+      "drugs": [
+        {
+          "name": "Metformin",
+          "source": "DrugBank",
+          "id": "DB00331"
+        },
+        {
+          "name": "Naproxen",
+          "source": "DrugBank",
+          "id": "DB00788"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Metformin"
+        },
+        {
+          "category": "medication",
+          "name": "Naproxen"
+        }
+      ],
+      "graph_nodes": [],
+      "path": [
+        [
+          "Metformin",
+          "synergistic interaction",
+          "Naproxen"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 472421
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 2407005
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Metformin and Naproxen.",
+      "label_passages": [],
+      "tokens": 26
+    },
+    "G4": {
+      "id": "G4",
+      "template": "drug_interaction",
+      "match": "exact",
+      "statement": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Metformin and Potassium chloride.",
+      "drugs": [
+        {
+          "name": "Metformin",
+          "source": "DrugBank",
+          "id": "DB00331"
+        },
+        {
+          "name": "Potassium chloride",
+          "source": "DrugBank",
+          "id": "DB00761"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Metformin"
+        },
+        {
+          "category": "medication",
+          "name": "Potassium chloride"
+        }
+      ],
+      "graph_nodes": [],
+      "path": [
+        [
+          "Metformin",
+          "synergistic interaction",
+          "Potassium chloride"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 2163927
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 2406994
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Metformin and Potassium chloride.",
+      "label_passages": [],
+      "tokens": 24
+    },
+    "G5": {
+      "id": "G5",
+      "template": "drug_interaction",
+      "match": "exact",
+      "statement": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Metformin and Spironolactone.",
+      "drugs": [
+        {
+          "name": "Metformin",
+          "source": "DrugBank",
+          "id": "DB00331"
+        },
+        {
+          "name": "Spironolactone",
+          "source": "DrugBank",
+          "id": "DB00421"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Metformin"
+        },
+        {
+          "category": "medication",
+          "name": "Spironolactone"
+        }
+      ],
+      "graph_nodes": [],
+      "path": [
+        [
+          "Metformin",
+          "synergistic interaction",
+          "Spironolactone"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 2357492
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 2406836
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Metformin and Spironolactone.",
+      "label_passages": [],
+      "tokens": 28
+    },
+    "G6": {
+      "id": "G6",
+      "template": "drug_interaction",
+      "match": "exact",
+      "statement": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Naproxen and Atorvastatin.",
+      "drugs": [
+        {
+          "name": "Naproxen",
+          "source": "DrugBank",
+          "id": "DB00788"
+        },
+        {
+          "name": "Atorvastatin",
+          "source": "DrugBank",
+          "id": "DB01076"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Naproxen"
+        },
+        {
+          "category": "medication",
+          "name": "Atorvastatin"
+        }
+      ],
+      "graph_nodes": [],
+      "path": [
+        [
+          "Naproxen",
+          "synergistic interaction",
+          "Atorvastatin"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 472876
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 1805785
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Naproxen and Atorvastatin.",
+      "label_passages": [],
+      "tokens": 28
+    },
+    "G7": {
+      "id": "G7",
+      "template": "drug_interaction",
+      "match": "exact",
+      "statement": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Naproxen and Lisinopril.",
+      "drugs": [
+        {
+          "name": "Naproxen",
+          "source": "DrugBank",
+          "id": "DB00788"
+        },
+        {
+          "name": "Lisinopril",
+          "source": "DrugBank",
+          "id": "DB00722"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Naproxen"
+        },
+        {
+          "category": "medication",
+          "name": "Lisinopril"
+        }
+      ],
+      "graph_nodes": [],
+      "path": [
+        [
+          "Naproxen",
+          "synergistic interaction",
+          "Lisinopril"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 472663
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 2160213
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Naproxen and Lisinopril.",
+      "label_passages": [],
+      "tokens": 27
+    },
+    "G8": {
+      "id": "G8",
+      "template": "drug_interaction",
+      "match": "exact",
+      "statement": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Naproxen and Potassium chloride.",
+      "drugs": [
+        {
+          "name": "Naproxen",
+          "source": "DrugBank",
+          "id": "DB00788"
+        },
+        {
+          "name": "Potassium chloride",
+          "source": "DrugBank",
+          "id": "DB00761"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Naproxen"
+        },
+        {
+          "category": "medication",
+          "name": "Potassium chloride"
+        }
+      ],
+      "graph_nodes": [],
+      "path": [
+        [
+          "Naproxen",
+          "synergistic interaction",
+          "Potassium chloride"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 472685
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 2164112
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Naproxen and Potassium chloride.",
+      "label_passages": [],
+      "tokens": 25
+    },
+    "G9": {
+      "id": "G9",
+      "template": "drug_interaction",
+      "match": "exact",
+      "statement": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Naproxen and Spironolactone.",
+      "drugs": [
+        {
+          "name": "Naproxen",
+          "source": "DrugBank",
+          "id": "DB00788"
+        },
+        {
+          "name": "Spironolactone",
+          "source": "DrugBank",
+          "id": "DB00421"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Naproxen"
+        },
+        {
+          "category": "medication",
+          "name": "Spironolactone"
+        }
+      ],
+      "graph_nodes": [],
+      "path": [
+        [
+          "Naproxen",
+          "synergistic interaction",
+          "Spironolactone"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 472475
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 2357709
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Naproxen and Spironolactone.",
+      "label_passages": [],
+      "tokens": 29
+    },
+    "G10": {
+      "id": "G10",
+      "template": "drug_interaction",
+      "match": "exact",
+      "statement": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Potassium chloride and Lisinopril.",
+      "drugs": [
+        {
+          "name": "Potassium chloride",
+          "source": "DrugBank",
+          "id": "DB00761"
+        },
+        {
+          "name": "Lisinopril",
+          "source": "DrugBank",
+          "id": "DB00722"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Potassium chloride"
+        },
+        {
+          "category": "medication",
+          "name": "Lisinopril"
+        }
+      ],
+      "graph_nodes": [],
+      "path": [
+        [
+          "Potassium chloride",
+          "synergistic interaction",
+          "Lisinopril"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 2160201
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 2164088
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Potassium chloride and Lisinopril.",
+      "label_passages": [],
+      "tokens": 25
+    },
+    "G11": {
+      "id": "G11",
+      "template": "drug_interaction",
+      "match": "exact",
+      "statement": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Potassium chloride and Spironolactone.",
+      "drugs": [
+        {
+          "name": "Potassium chloride",
+          "source": "DrugBank",
+          "id": "DB00761"
+        },
+        {
+          "name": "Spironolactone",
+          "source": "DrugBank",
+          "id": "DB00421"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Potassium chloride"
+        },
+        {
+          "category": "medication",
+          "name": "Spironolactone"
+        }
+      ],
+      "graph_nodes": [],
+      "path": [
+        [
+          "Potassium chloride",
+          "synergistic interaction",
+          "Spironolactone"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 2163970
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 2357698
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Potassium chloride and Spironolactone.",
+      "label_passages": [
+        {
+          "id": "T94",
+          "terms": [
+            "Spironolactone"
+          ]
+        },
+        {
+          "id": "T191",
+          "terms": [
+            "Spironolactone"
+          ]
+        },
+        {
+          "id": "T223",
+          "terms": [
+            "Spironolactone"
+          ]
+        }
+      ],
+      "tokens": 27
+    },
+    "G12": {
+      "id": "G12",
+      "template": "drug_interaction",
+      "match": "exact",
+      "statement": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Spironolactone and Atorvastatin.",
+      "drugs": [
+        {
+          "name": "Spironolactone",
+          "source": "DrugBank",
+          "id": "DB00421"
+        },
+        {
+          "name": "Atorvastatin",
+          "source": "DrugBank",
+          "id": "DB01076"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Spironolactone"
+        },
+        {
+          "category": "medication",
+          "name": "Atorvastatin"
+        }
+      ],
+      "graph_nodes": [],
+      "path": [
+        [
+          "Spironolactone",
+          "synergistic interaction",
+          "Atorvastatin"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 1805662
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 2357847
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Spironolactone and Atorvastatin.",
+      "label_passages": [],
+      "tokens": 30
+    },
+    "G13": {
+      "id": "G13",
+      "template": "drug_interaction",
+      "match": "exact",
+      "statement": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Spironolactone and Lisinopril.",
+      "drugs": [
+        {
+          "name": "Spironolactone",
+          "source": "DrugBank",
+          "id": "DB00421"
+        },
+        {
+          "name": "Lisinopril",
+          "source": "DrugBank",
+          "id": "DB00722"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Spironolactone"
+        },
+        {
+          "category": "medication",
+          "name": "Lisinopril"
+        }
+      ],
+      "graph_nodes": [],
+      "path": [
+        [
+          "Spironolactone",
+          "synergistic interaction",
+          "Lisinopril"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 2160049
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 2357680
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Spironolactone and Lisinopril.",
+      "label_passages": [
+        {
+          "id": "T55",
+          "terms": [
+            "Spironolactone"
+          ]
+        },
+        {
+          "id": "T86",
+          "terms": [
+            "Spironolactone"
+          ]
+        },
+        {
+          "id": "T111",
+          "terms": [
+            "Spironolactone"
+          ]
+        }
+      ],
+      "tokens": 29
+    },
+    "G14": {
+      "id": "G14",
+      "template": "drug_condition",
+      "match": "exact",
+      "statement": "PrimeKG lists Lisinopril as contraindicated in gout, which matches the patient's condition \"Gout\".",
+      "drugs": [
+        {
+          "name": "Lisinopril",
+          "source": "DrugBank",
+          "id": "DB00722"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "condition",
+          "name": "Gout"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "gout",
+          "source": "MONDO",
+          "id": "5393"
+        }
+      ],
+      "path": [
+        [
+          "Lisinopril",
+          "contraindicated in",
+          "gout"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 361269
+        }
+      ],
+      "relation": "contraindication",
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Lisinopril as contraindicated in gout, which matches the patient's condition \"Gout\".",
+      "label_passages": [
+        {
+          "id": "T96",
+          "terms": [
+            "Gout",
+            "gout"
+          ]
+        },
+        {
+          "id": "T176",
+          "terms": [
+            "Gout",
+            "gout"
+          ]
+        }
+      ],
+      "tokens": 28
+    },
+    "G17": {
+      "id": "G17",
+      "template": "drug_condition",
+      "match": "exact",
+      "statement": "PrimeKG lists Naproxen as contraindicated in hypertensive disorder, which matches the patient's condition \"Hypertensive disorder\".",
+      "drugs": [
+        {
+          "name": "Naproxen",
+          "source": "DrugBank",
+          "id": "DB00788"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "condition",
+          "name": "Hypertensive disorder"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "hypertensive disorder",
+          "source": "MONDO",
+          "id": "5044"
+        }
+      ],
+      "path": [
+        [
+          "Naproxen",
+          "contraindicated in",
+          "hypertensive disorder"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 347336
+        }
+      ],
+      "relation": "contraindication",
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Naproxen as contraindicated in hypertensive disorder, which matches the patient's condition \"Hypertensive disorder\".",
+      "label_passages": [],
+      "tokens": 32
+    },
+    "G19": {
+      "id": "G19",
+      "template": "drug_condition",
+      "match": "exact",
+      "statement": "PrimeKG lists Potassium chloride as contraindicated in hypertensive disorder, which matches the patient's condition \"Hypertensive disorder\".",
+      "drugs": [
+        {
+          "name": "Potassium chloride",
+          "source": "DrugBank",
+          "id": "DB00761"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "condition",
+          "name": "Hypertensive disorder"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "hypertensive disorder",
+          "source": "MONDO",
+          "id": "5044"
+        }
+      ],
+      "path": [
+        [
+          "Potassium chloride",
+          "contraindicated in",
+          "hypertensive disorder"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 346890
+        }
+      ],
+      "relation": "contraindication",
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Potassium chloride as contraindicated in hypertensive disorder, which matches the patient's condition \"Hypertensive disorder\".",
+      "label_passages": [],
+      "tokens": 30
+    },
+    "G20": {
+      "id": "G20",
+      "template": "drug_condition",
+      "match": "exact",
+      "statement": "PrimeKG lists Spironolactone as contraindicated in gout, which matches the patient's condition \"Gout\".",
+      "drugs": [
+        {
+          "name": "Spironolactone",
+          "source": "DrugBank",
+          "id": "DB00421"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "condition",
+          "name": "Gout"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "gout",
+          "source": "MONDO",
+          "id": "5393"
+        }
+      ],
+      "path": [
+        [
+          "Spironolactone",
+          "contraindicated in",
+          "gout"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 361305
+        }
+      ],
+      "relation": "contraindication",
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Spironolactone as contraindicated in gout, which matches the patient's condition \"Gout\".",
+      "label_passages": [],
+      "tokens": 30
+    },
+    "G34": {
+      "id": "G34",
+      "template": "side_effect",
+      "match": "exact",
+      "statement": "PrimeKG lists Muscle weakness as a side effect of Atorvastatin, which matches the patient's symptom \"Muscle weakness\".",
+      "drugs": [
+        {
+          "name": "Atorvastatin",
+          "source": "DrugBank",
+          "id": "DB01076"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "symptom",
+          "name": "Muscle weakness"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "Muscle weakness",
+          "source": "HPO",
+          "id": "1324"
+        }
+      ],
+      "path": [
+        [
+          "Atorvastatin",
+          "side effect",
+          "Muscle weakness"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3353900
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Muscle weakness as a side effect of Atorvastatin, which matches the patient's symptom \"Muscle weakness\".",
+      "label_passages": [],
+      "tokens": 31
+    },
+    "G35": {
+      "id": "G35",
+      "template": "side_effect",
+      "match": "exact",
+      "statement": "PrimeKG lists Muscle weakness as a side effect of Naproxen, which matches the patient's symptom \"Muscle weakness\".",
+      "drugs": [
+        {
+          "name": "Naproxen",
+          "source": "DrugBank",
+          "id": "DB00788"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "symptom",
+          "name": "Muscle weakness"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "Muscle weakness",
+          "source": "HPO",
+          "id": "1324"
+        }
+      ],
+      "path": [
+        [
+          "Naproxen",
+          "side effect",
+          "Muscle weakness"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3350841
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Muscle weakness as a side effect of Naproxen, which matches the patient's symptom \"Muscle weakness\".",
+      "label_passages": [],
+      "tokens": 30
+    },
+    "G36": {
+      "id": "G36",
+      "template": "side_effect",
+      "match": "exact",
+      "statement": "PrimeKG lists Nausea as a side effect of Atorvastatin, which matches the patient's symptom \"Nausea\".",
+      "drugs": [
+        {
+          "name": "Atorvastatin",
+          "source": "DrugBank",
+          "id": "DB01076"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "symptom",
+          "name": "Nausea"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "Nausea",
+          "source": "HPO",
+          "id": "2018"
+        }
+      ],
+      "path": [
+        [
+          "Atorvastatin",
+          "side effect",
+          "Nausea"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3353861
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Nausea as a side effect of Atorvastatin, which matches the patient's symptom \"Nausea\".",
+      "label_passages": [
+        {
+          "id": "T60",
+          "terms": [
+            "Nausea"
+          ]
+        },
+        {
+          "id": "T88",
+          "terms": [
+            "Nausea"
+          ]
+        },
+        {
+          "id": "T108",
+          "terms": [
+            "Nausea"
+          ]
+        },
+        {
+          "id": "T190",
+          "terms": [
+            "Nausea"
+          ]
+        }
+      ],
+      "tokens": 29
+    },
+    "G37": {
+      "id": "G37",
+      "template": "side_effect",
+      "match": "exact",
+      "statement": "PrimeKG lists Nausea as a side effect of Lisinopril, which matches the patient's symptom \"Nausea\".",
+      "drugs": [
+        {
+          "name": "Lisinopril",
+          "source": "DrugBank",
+          "id": "DB00722"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "symptom",
+          "name": "Nausea"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "Nausea",
+          "source": "HPO",
+          "id": "2018"
+        }
+      ],
+      "path": [
+        [
+          "Lisinopril",
+          "side effect",
+          "Nausea"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3372111
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Nausea as a side effect of Lisinopril, which matches the patient's symptom \"Nausea\".",
+      "label_passages": [
+        {
+          "id": "T136",
+          "terms": [
+            "Nausea"
+          ]
+        }
+      ],
+      "tokens": 28
+    },
+    "G38": {
+      "id": "G38",
+      "template": "side_effect",
+      "match": "exact",
+      "statement": "PrimeKG lists Nausea as a side effect of Metformin, which matches the patient's symptom \"Nausea\".",
+      "drugs": [
+        {
+          "name": "Metformin",
+          "source": "DrugBank",
+          "id": "DB00331"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "symptom",
+          "name": "Nausea"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "Nausea",
+          "source": "HPO",
+          "id": "2018"
+        }
+      ],
+      "path": [
+        [
+          "Metformin",
+          "side effect",
+          "Nausea"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3373700
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Nausea as a side effect of Metformin, which matches the patient's symptom \"Nausea\".",
+      "label_passages": [
+        {
+          "id": "T59",
+          "terms": [
+            "Nausea"
+          ]
+        },
+        {
+          "id": "T127",
+          "terms": [
+            "Nausea"
+          ]
+        },
+        {
+          "id": "T187",
+          "terms": [
+            "Nausea"
+          ]
+        }
+      ],
+      "tokens": 27
+    },
+    "G39": {
+      "id": "G39",
+      "template": "side_effect",
+      "match": "exact",
+      "statement": "PrimeKG lists Nausea as a side effect of Naproxen, which matches the patient's symptom \"Nausea\".",
+      "drugs": [
+        {
+          "name": "Naproxen",
+          "source": "DrugBank",
+          "id": "DB00788"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "symptom",
+          "name": "Nausea"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "Nausea",
+          "source": "HPO",
+          "id": "2018"
+        }
+      ],
+      "path": [
+        [
+          "Naproxen",
+          "side effect",
+          "Nausea"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3350780
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Nausea as a side effect of Naproxen, which matches the patient's symptom \"Nausea\".",
+      "label_passages": [
+        {
+          "id": "T27",
+          "terms": [
+            "Nausea"
+          ]
+        },
+        {
+          "id": "T52",
+          "terms": [
+            "Nausea"
+          ]
+        }
+      ],
+      "tokens": 28
+    },
+    "G40": {
+      "id": "G40",
+      "template": "side_effect",
+      "match": "exact",
+      "statement": "PrimeKG lists Nausea as a side effect of Spironolactone, which matches the patient's symptom \"Nausea\".",
+      "drugs": [
+        {
+          "name": "Spironolactone",
+          "source": "DrugBank",
+          "id": "DB00421"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "symptom",
+          "name": "Nausea"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "Nausea",
+          "source": "HPO",
+          "id": "2018"
+        }
+      ],
+      "path": [
+        [
+          "Spironolactone",
+          "side effect",
+          "Nausea"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3385980
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Nausea as a side effect of Spironolactone, which matches the patient's symptom \"Nausea\".",
+      "label_passages": [
+        {
+          "id": "T30",
+          "terms": [
+            "Nausea"
+          ]
+        },
+        {
+          "id": "T77",
+          "terms": [
+            "Nausea"
+          ]
+        }
+      ],
+      "tokens": 30
+    },
+    "G41": {
+      "id": "G41",
+      "template": "side_effect",
+      "match": "exact",
+      "statement": "PrimeKG lists Palpitations as a side effect of Atorvastatin, which matches the patient's symptom \"Palpitations\".",
+      "drugs": [
+        {
+          "name": "Atorvastatin",
+          "source": "DrugBank",
+          "id": "DB01076"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "symptom",
+          "name": "Palpitations"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "Palpitations",
+          "source": "HPO",
+          "id": "1962"
+        }
+      ],
+      "path": [
+        [
+          "Atorvastatin",
+          "side effect",
+          "Palpitations"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3353866
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Palpitations as a side effect of Atorvastatin, which matches the patient's symptom \"Palpitations\".",
+      "label_passages": [
+        {
+          "id": "T60",
+          "terms": [
+            "Palpitations"
+          ]
+        }
+      ],
+      "tokens": 33
+    },
+    "G42": {
+      "id": "G42",
+      "template": "side_effect",
+      "match": "exact",
+      "statement": "PrimeKG lists Palpitations as a side effect of Lisinopril, which matches the patient's symptom \"Palpitations\".",
+      "drugs": [
+        {
+          "name": "Lisinopril",
+          "source": "DrugBank",
+          "id": "DB00722"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "symptom",
+          "name": "Palpitations"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "Palpitations",
+          "source": "HPO",
+          "id": "1962"
+        }
+      ],
+      "path": [
+        [
+          "Lisinopril",
+          "side effect",
+          "Palpitations"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3372115
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Palpitations as a side effect of Lisinopril, which matches the patient's symptom \"Palpitations\".",
+      "label_passages": [],
+      "tokens": 32
+    },
+    "G43": {
+      "id": "G43",
+      "template": "side_effect",
+      "match": "exact",
+      "statement": "PrimeKG lists Palpitations as a side effect of Metformin, which matches the patient's symptom \"Palpitations\".",
+      "drugs": [
+        {
+          "name": "Metformin",
+          "source": "DrugBank",
+          "id": "DB00331"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "symptom",
+          "name": "Palpitations"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "Palpitations",
+          "source": "HPO",
+          "id": "1962"
+        }
+      ],
+      "path": [
+        [
+          "Metformin",
+          "side effect",
+          "Palpitations"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3373702
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Palpitations as a side effect of Metformin, which matches the patient's symptom \"Palpitations\".",
+      "label_passages": [],
+      "tokens": 31
+    },
+    "G44": {
+      "id": "G44",
+      "template": "side_effect",
+      "match": "exact",
+      "statement": "PrimeKG lists Palpitations as a side effect of Naproxen, which matches the patient's symptom \"Palpitations\".",
+      "drugs": [
+        {
+          "name": "Naproxen",
+          "source": "DrugBank",
+          "id": "DB00788"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "symptom",
+          "name": "Palpitations"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "Palpitations",
+          "source": "HPO",
+          "id": "1962"
+        }
+      ],
+      "path": [
+        [
+          "Naproxen",
+          "side effect",
+          "Palpitations"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3350793
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Palpitations as a side effect of Naproxen, which matches the patient's symptom \"Palpitations\".",
+      "label_passages": [],
+      "tokens": 32
+    },
+    "G22": {
+      "id": "G22",
+      "template": "drug_condition",
+      "match": "hierarchy_1hop",
+      "statement": "PrimeKG lists Lisinopril as contraindicated in diabetes mellitus (disease); diabetes mellitus (disease) is one hierarchy step from type 2 diabetes mellitus, which the patient's condition \"Type 2 diabetes mellitus\" maps to.",
+      "drugs": [
+        {
+          "name": "Lisinopril",
+          "source": "DrugBank",
+          "id": "DB00722"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "condition",
+          "name": "Type 2 diabetes mellitus"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "diabetes mellitus (disease)",
+          "source": "MONDO",
+          "id": "5015"
+        },
+        {
+          "name": "type 2 diabetes mellitus",
+          "source": "MONDO",
+          "id": "5148"
+        }
+      ],
+      "path": [
+        [
+          "Lisinopril",
+          "contraindicated in",
+          "diabetes mellitus (disease)"
+        ],
+        [
+          "diabetes mellitus (disease)",
+          "parent-child",
+          "type 2 diabetes mellitus"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 358827
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 6036934
+        }
+      ],
+      "relation": "contraindication",
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Lisinopril as contraindicated in diabetes mellitus (disease); diabetes mellitus (disease) is one hierarchy step from type 2 diabetes mellitus, which the patient's condition \"Type 2 diabetes mellitus\" maps to.",
+      "label_passages": [
+        {
+          "id": "T12",
+          "terms": [
+            "diabetes mellitus (disease)"
+          ]
+        },
+        {
+          "id": "T96",
+          "terms": [
+            "diabetes mellitus (disease)"
+          ]
+        },
+        {
+          "id": "T176",
+          "terms": [
+            "diabetes mellitus (disease)"
+          ]
+        },
+        {
+          "id": "T195",
+          "terms": [
+            "diabetes mellitus (disease)"
+          ]
+        }
+      ],
+      "tokens": 57
+    },
+    "G23": {
+      "id": "G23",
+      "template": "drug_condition",
+      "match": "hierarchy_1hop",
+      "statement": "PrimeKG lists Lisinopril as contraindicated in diabetic ketoacidosis; diabetic ketoacidosis is one hierarchy step from type 2 diabetes mellitus, which the patient's condition \"Type 2 diabetes mellitus\" maps to.",
+      "drugs": [
+        {
+          "name": "Lisinopril",
+          "source": "DrugBank",
+          "id": "DB00722"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "condition",
+          "name": "Type 2 diabetes mellitus"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "diabetic ketoacidosis",
+          "source": "MONDO",
+          "id": "12819"
+        },
+        {
+          "name": "type 2 diabetes mellitus",
+          "source": "MONDO",
+          "id": "5148"
+        }
+      ],
+      "path": [
+        [
+          "Lisinopril",
+          "contraindicated in",
+          "diabetic ketoacidosis"
+        ],
+        [
+          "diabetic ketoacidosis",
+          "parent-child",
+          "type 2 diabetes mellitus"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 358828
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3334240
+        }
+      ],
+      "relation": "contraindication",
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Lisinopril as contraindicated in diabetic ketoacidosis; diabetic ketoacidosis is one hierarchy step from type 2 diabetes mellitus, which the patient's condition \"Type 2 diabetes mellitus\" maps to.",
+      "label_passages": [],
+      "tokens": 59
+    },
+    "G24": {
+      "id": "G24",
+      "template": "drug_condition",
+      "match": "hierarchy_1hop",
+      "statement": "PrimeKG lists Metformin as contraindicated in congestive heart failure; congestive heart failure is one hierarchy step from heart failure, which the patient's condition \"Heart failure\" maps to.",
+      "drugs": [
+        {
+          "name": "Metformin",
+          "source": "DrugBank",
+          "id": "DB00331"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "condition",
+          "name": "Heart failure"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "congestive heart failure",
+          "source": "MONDO",
+          "id": "5009"
+        },
+        {
+          "name": "heart failure",
+          "source": "MONDO",
+          "id": "5252"
+        }
+      ],
+      "path": [
+        [
+          "Metformin",
+          "contraindicated in",
+          "congestive heart failure"
+        ],
+        [
+          "congestive heart failure",
+          "parent-child",
+          "heart failure"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 353609
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3322621
+        }
+      ],
+      "relation": "contraindication",
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Metformin as contraindicated in congestive heart failure; congestive heart failure is one hierarchy step from heart failure, which the patient's condition \"Heart failure\" maps to.",
+      "label_passages": [
+        {
+          "id": "T160",
+          "terms": [
+            "congestive heart failure"
+          ]
+        }
+      ],
+      "tokens": 44
+    },
+    "G25": {
+      "id": "G25",
+      "template": "drug_condition",
+      "match": "hierarchy_1hop",
+      "statement": "PrimeKG lists Naproxen as contraindicated in congestive heart failure; congestive heart failure is one hierarchy step from heart failure, which the patient's condition \"Heart failure\" maps to.",
+      "drugs": [
+        {
+          "name": "Naproxen",
+          "source": "DrugBank",
+          "id": "DB00788"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "condition",
+          "name": "Heart failure"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "congestive heart failure",
+          "source": "MONDO",
+          "id": "5009"
+        },
+        {
+          "name": "heart failure",
+          "source": "MONDO",
+          "id": "5252"
+        }
+      ],
+      "path": [
+        [
+          "Naproxen",
+          "contraindicated in",
+          "congestive heart failure"
+        ],
+        [
+          "congestive heart failure",
+          "parent-child",
+          "heart failure"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 353660
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3322621
+        }
+      ],
+      "relation": "contraindication",
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Naproxen as contraindicated in congestive heart failure; congestive heart failure is one hierarchy step from heart failure, which the patient's condition \"Heart failure\" maps to.",
+      "label_passages": [
+        {
+          "id": "T8",
+          "terms": [
+            "congestive heart failure"
+          ]
+        }
+      ],
+      "tokens": 45
+    },
+    "G26": {
+      "id": "G26",
+      "template": "drug_condition",
+      "match": "hierarchy_1hop",
+      "statement": "PrimeKG lists Naproxen as contraindicated in diabetes mellitus (disease); diabetes mellitus (disease) is one hierarchy step from type 2 diabetes mellitus, which the patient's condition \"Type 2 diabetes mellitus\" maps to.",
+      "drugs": [
+        {
+          "name": "Naproxen",
+          "source": "DrugBank",
+          "id": "DB00788"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "condition",
+          "name": "Type 2 diabetes mellitus"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "diabetes mellitus (disease)",
+          "source": "MONDO",
+          "id": "5015"
+        },
+        {
+          "name": "type 2 diabetes mellitus",
+          "source": "MONDO",
+          "id": "5148"
+        }
+      ],
+      "path": [
+        [
+          "Naproxen",
+          "contraindicated in",
+          "diabetes mellitus (disease)"
+        ],
+        [
+          "diabetes mellitus (disease)",
+          "parent-child",
+          "type 2 diabetes mellitus"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 359189
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 6036934
+        }
+      ],
+      "relation": "contraindication",
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Naproxen as contraindicated in diabetes mellitus (disease); diabetes mellitus (disease) is one hierarchy step from type 2 diabetes mellitus, which the patient's condition \"Type 2 diabetes mellitus\" maps to.",
+      "label_passages": [],
+      "tokens": 57
+    },
+    "G27": {
+      "id": "G27",
+      "template": "drug_condition",
+      "match": "hierarchy_1hop",
+      "statement": "PrimeKG lists Naproxen as contraindicated in diabetic ketoacidosis; diabetic ketoacidosis is one hierarchy step from type 2 diabetes mellitus, which the patient's condition \"Type 2 diabetes mellitus\" maps to.",
+      "drugs": [
+        {
+          "name": "Naproxen",
+          "source": "DrugBank",
+          "id": "DB00788"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "condition",
+          "name": "Type 2 diabetes mellitus"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "diabetic ketoacidosis",
+          "source": "MONDO",
+          "id": "12819"
+        },
+        {
+          "name": "type 2 diabetes mellitus",
+          "source": "MONDO",
+          "id": "5148"
+        }
+      ],
+      "path": [
+        [
+          "Naproxen",
+          "contraindicated in",
+          "diabetic ketoacidosis"
+        ],
+        [
+          "diabetic ketoacidosis",
+          "parent-child",
+          "type 2 diabetes mellitus"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 359190
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3334240
+        }
+      ],
+      "relation": "contraindication",
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Naproxen as contraindicated in diabetic ketoacidosis; diabetic ketoacidosis is one hierarchy step from type 2 diabetes mellitus, which the patient's condition \"Type 2 diabetes mellitus\" maps to.",
+      "label_passages": [],
+      "tokens": 59
+    },
+    "G28": {
+      "id": "G28",
+      "template": "drug_condition",
+      "match": "hierarchy_1hop",
+      "statement": "PrimeKG lists Naproxen as contraindicated in heart disease; heart disease is one hierarchy step from heart failure, which the patient's condition \"Heart failure\" maps to.",
+      "drugs": [
+        {
+          "name": "Naproxen",
+          "source": "DrugBank",
+          "id": "DB00788"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "condition",
+          "name": "Heart failure"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "heart disease",
+          "source": "MONDO",
+          "id": "5267"
+        },
+        {
+          "name": "heart failure",
+          "source": "MONDO",
+          "id": "5252"
+        }
+      ],
+      "path": [
+        [
+          "Naproxen",
+          "contraindicated in",
+          "heart disease"
+        ],
+        [
+          "heart disease",
+          "parent-child",
+          "heart failure"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 372452
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 6037063
+        }
+      ],
+      "relation": "contraindication",
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Naproxen as contraindicated in heart disease; heart disease is one hierarchy step from heart failure, which the patient's condition \"Heart failure\" maps to.",
+      "label_passages": [
+        {
+          "id": "T139",
+          "terms": [
+            "heart disease"
+          ]
+        },
+        {
+          "id": "T169",
+          "terms": [
+            "heart disease"
+          ]
+        },
+        {
+          "id": "T198",
+          "terms": [
+            "heart disease"
+          ]
+        }
+      ],
+      "tokens": 39
+    },
+    "T191": {
+      "kind": "label_passage",
+      "chunk_id": "87ed241f67d9c98282236bd7dd3365de51db5dc0a850292b78c60857ff60be16",
+      "text": "amiloride can produce severe hyperkalemia. Concomitant use is contraindicated [see Contraindications (4) ]. 7.2 Renin-angiotensin-aldosterone Inhibitors Drugs that inhibit the renin-angiotensin-aldosterone system (RAAS) including angiotensin converting enzyme (ACE) inhibitors, angiotensin receptor blockers (ARBs), spironolactone, eplerenone, or aliskiren produce potassium retention by inhibiting aldosterone production. Closely monitor potassium in patients on concomitant RAAS inhibitors.",
+      "drug": {
+        "name": "Potassium chloride",
+        "source": "DrugBank",
+        "id": "DB00761"
+      },
+      "section": "drug_interactions",
+      "best_score": 0.7150856256484985,
+      "rrf": 0.015385,
+      "labels": [
+        {
+          "api": "openfda",
+          "set_id": "00615fad-ad3b-46e8-a89d-48290d937ae2",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00615fad-ad3b-46e8-a89d-48290d937ae2",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q32",
+          "origin": "patient_query",
+          "rank": 5,
+          "score": 0.7150856256484985
+        }
+      ],
+      "graph_facts": [
+        {
+          "id": "G11",
+          "terms": [
+            "Spironolactone"
+          ]
+        }
+      ],
+      "tokens": 130
+    },
+    "T223": {
+      "kind": "label_passage",
+      "chunk_id": "0e9a74011f1b17ccf20c24a8f5ad4f69ac0bbc960f4d45d93dbc8c5491202194",
+      "text": "in converting enzyme (ACE) inhibitors, angiotensin receptor blockers (ARBs), spironolactone, eplerenone, or aliskiren produce potassium retention by inhibiting aldosterone production. Closely monitor potassium in patients receiving concomitant RAAS therapy. 7.3 Nonsteroidal Anti-Inflammatory Drugs (NSAIDs) NSAIDS may produce potassium retention by reducing renal synthesis of prostaglandin E and impairing the renin-angiotensin system. Closely monitor potassium in patients on concomitant NSAIDs.",
+      "drug": {
+        "name": "Potassium chloride",
+        "source": "DrugBank",
+        "id": "DB00761"
+      },
+      "section": "drug_interactions",
+      "best_score": 0.6807251572608948,
+      "rrf": 0.0,
+      "labels": [
+        {
+          "api": "openfda",
+          "set_id": "0128a879-7185-4b70-b0bb-d108ff1c9542",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0128a879-7185-4b70-b0bb-d108ff1c9542",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q105",
+          "origin": "graph_guided",
+          "rank": 1,
+          "score": 0.6807251572608948
+        }
+      ],
+      "graph_facts": [
+        {
+          "id": "G11",
+          "terms": [
+            "Spironolactone"
+          ]
+        }
+      ],
+      "tokens": 120
+    },
+    "T55": {
+      "kind": "label_passage",
+      "chunk_id": "93e8e517d30ecc730456d6d3335d1ac28cf883cde5f0cf254725fae98c79c418",
+      "text": "when lisinopril was used concomitantly with propranolol, digoxin, or hydrochlorothiazide. The presence of food in the stomach does not alter the bioavailability of lisinopril. Agents Increasing Serum Potassium: Lisinopril attenuates potassium loss caused by thiazide-type diuretics. Use of lisinopril with potassium-sparing diuretics (e.g., spironolactone, eplerenone, triamterene, or amiloride), potassium supplements, or potassium-containing salt substitutes may lead to significant increases in serum potassium.",
+      "drug": {
+        "name": "Lisinopril",
+        "source": "DrugBank",
+        "id": "DB00722"
+      },
+      "section": "drug_interactions",
+      "best_score": 0.7770990133285522,
+      "rrf": 0.032018,
+      "labels": [
+        {
+          "api": "openfda",
+          "set_id": "00b266d9-ac4a-e931-e063-6294a90a6a0b",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00b266d9-ac4a-e931-e063-6294a90a6a0b",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q9",
+          "origin": "patient_query",
+          "rank": 4,
+          "score": 0.7198002338409424
+        },
+        {
+          "query": "Q14",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.6851323246955872
+        },
+        {
+          "query": "Q104",
+          "origin": "graph_guided",
+          "rank": 1,
+          "score": 0.7770990133285522
+        },
+        {
+          "query": "Q110",
+          "origin": "graph_guided",
+          "rank": 1,
+          "score": 0.6306887865066528
+        }
+      ],
+      "graph_facts": [
+        {
+          "id": "G13",
+          "terms": [
+            "Spironolactone"
+          ]
+        }
+      ],
+      "tokens": 139
+    },
+    "T86": {
+      "kind": "label_passage",
+      "chunk_id": "0491144234848710704e99b8717df3675b6ce17916805f71d7f0b14724b2bf08",
+      "text": "or hydrochlorothiazide. The presence of food in the stomach does not alter the bioavailability of lisinopril. Agents Increasing Serum Potassium: Lisinopril attenuates potassium loss caused by thiazide-type diuretics. Use of lisinopril with potassium-sparing diuretics (e.g., spironolactone, eplerenone, triamterene, or amiloride), potassium supplements, or potassium-containing salt substitutes may lead to significant increases in serum potassium. Therefore, if concomitant use of these agents is indicated, because of demonstrated hypokalemia, they should be used with caution and with frequent monitoring of serum potassium.",
+      "drug": {
+        "name": "Lisinopril",
+        "source": "DrugBank",
+        "id": "DB00722"
+      },
+      "section": "drug_interactions",
+      "best_score": 0.7669275999069214,
+      "rrf": 0.016393,
+      "labels": [
+        {
+          "api": "openfda",
+          "set_id": "00f67e1a-6999-4295-9c9f-fcb1ce9711b8",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00f67e1a-6999-4295-9c9f-fcb1ce9711b8",
+          "review_required": true
+        },
+        {
+          "api": "openfda",
+          "set_id": "019ac336-0dc3-ec89-3e0a-09110e0fc30b",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=019ac336-0dc3-ec89-3e0a-09110e0fc30b",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q9",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.7380355000495911
+        },
+        {
+          "query": "Q104",
+          "origin": "graph_guided",
+          "rank": 2,
+          "score": 0.7669275999069214
+        }
+      ],
+      "graph_facts": [
+        {
+          "id": "G13",
+          "terms": [
+            "Spironolactone"
+          ]
+        }
+      ],
+      "tokens": 155
+    },
+    "T96": {
+      "kind": "label_passage",
+      "chunk_id": "5da95bf13e2278411103a680c5f69f24446267794c2104d71cdd22a95217e48e",
+      "text": "anorexia, flatulence, increased salivation; Endocrine : Diabetes mellitus, inappropriate antidiuretic hormone secretion. Hematologic: Rare cases of bone marrow depression, hemolytic anemia, leukopenia/neutropenia and thrombocytopenia have been reported in which a causal relationship to lisinopril can not be excluded; Metabolic: Gout, weight loss, dehydration, fluid overload, weight gain; Musculoskeletal: Arthritis, arthralgia, neck pain, hip pain, joint pain, leg pain, arm pain, lumbago; Nervous System/Psychiatric: Ataxia, memory impairment, tremor, insomnia, stroke, nervousness, confusion, peripheral neuropathy (e",
+      "drug": {
+        "name": "Lisinopril",
+        "source": "DrugBank",
+        "id": "DB00722"
+      },
+      "section": "adverse_reactions",
+      "best_score": 0.6424545645713806,
+      "rrf": 0.016393,
+      "labels": [
+        {
+          "api": "openfda",
+          "set_id": "00f67e1a-6999-4295-9c9f-fcb1ce9711b8",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00f67e1a-6999-4295-9c9f-fcb1ce9711b8",
+          "review_required": true
+        },
+        {
+          "api": "openfda",
+          "set_id": "019ac336-0dc3-ec89-3e0a-09110e0fc30b",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=019ac336-0dc3-ec89-3e0a-09110e0fc30b",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q8",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.6424545645713806
+        }
+      ],
+      "graph_facts": [
+        {
+          "id": "G14",
+          "terms": [
+            "Gout",
+            "gout"
+          ]
+        },
+        {
+          "id": "G22",
+          "terms": [
+            "diabetes mellitus (disease)"
+          ]
+        }
+      ],
+      "tokens": 164
+    },
+    "T176": {
+      "kind": "label_passage",
+      "chunk_id": "ad449d8c8ab7a372aa8d6c242f0e333d73ab64ac7c4a69e2c1a92503e3626980",
+      "text": ": Pancreatitis, hepatitis (hepatocellular or cholestatic jaundice) (see WARNINGS, Hepatic Failure ), gastritis, anorexia, flatulence, increased salivation; Endocrine: Diabetes mellitus, syndrome of inappropriate antidiuretic hormone secretion (SIADH); Hematologic: Rare cases of neutropenia, thrombocytopenia, and bone marrow depression have been reported. Hemolytic anemia has been reported; a causal relationship to lisinopril cannot be excluded; Metabolic: Gout, weight loss, dehydration, fluid overload, weight gain; Musculoskeletal: Arthritis, arthralgia, neck pain, hip pain, joint pain, leg",
+      "drug": {
+        "name": "Lisinopril",
+        "source": "DrugBank",
+        "id": "DB00722"
+      },
+      "section": "adverse_reactions",
+      "best_score": 0.6247446537017822,
+      "rrf": 0.015625,
+      "labels": [
+        {
+          "api": "openfda",
+          "set_id": "00b266d9-ac4a-e931-e063-6294a90a6a0b",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00b266d9-ac4a-e931-e063-6294a90a6a0b",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q8",
+          "origin": "patient_query",
+          "rank": 4,
+          "score": 0.6247446537017822
+        }
+      ],
+      "graph_facts": [
+        {
+          "id": "G14",
+          "terms": [
+            "Gout",
+            "gout"
+          ]
+        },
+        {
+          "id": "G22",
+          "terms": [
+            "diabetes mellitus (disease)"
+          ]
+        }
+      ],
+      "tokens": 164
+    },
+    "T108": {
+      "kind": "label_passage",
+      "chunk_id": "d0aebbd75ba3495213cc238189e4a9c0579b34e5b0e1017a1eb9e9623c8d97e2",
+      "text": "ation and occurred at a rate greater than placebo were: myalgia (0.7%), diarrhea (0.5%), nausea (0.4%), alanine aminotransferase increase (0.4%), and hepatic enzyme increase (0.4%). Table 2 summarizes adverse reactions, reported in ≥ 2% and at a rate greater than placebo in patients treated with atorvastatin (n=8,755), from seventeen placebo-controlled trials. Table 2.",
+      "drug": {
+        "name": "Atorvastatin",
+        "source": "DrugBank",
+        "id": "DB01076"
+      },
+      "section": "adverse_reactions",
+      "best_score": 0.7687345743179321,
+      "rrf": 0.016129,
+      "labels": [
+        {
+          "api": "openfda",
+          "set_id": "043c4742-081d-4bc4-bf27-dad92bb2dfbc",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=043c4742-081d-4bc4-bf27-dad92bb2dfbc",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q73",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.7687345743179321
+        },
+        {
+          "query": "Q128",
+          "origin": "graph_guided",
+          "rank": 2,
+          "score": 0.7687345743179321
+        }
+      ],
+      "graph_facts": [
+        {
+          "id": "G36",
+          "terms": [
+            "Nausea"
+          ]
+        }
+      ],
+      "tokens": 119
+    },
+    "T60": {
+      "kind": "label_passage",
+      "chunk_id": "9ab5d37eee2c25912c590f343d88e9b0cde22f0917cbdce4f84fa5176382ba4b",
+      "text": "not clearly dose related but were reported at an incidence greater than 1.0% in placebo-controlled clinical trials include the following: Amlodipine (%) (N=1,730) Placebo (%) (N=1,250) Fatigue 4.5 2.8 Nausea 2.9 1.9 Abdominal Pain 1.6 0.3 Somnolece 1.4 0.6 Edema, flushing, palpitations, and somnolence appear to be more common in women than in men.",
+      "drug": {
+        "name": "Atorvastatin",
+        "source": "DrugBank",
+        "id": "DB01076"
+      },
+      "section": "adverse_reactions",
+      "best_score": 0.761574923992157,
+      "rrf": 0.031754,
+      "labels": [
+        {
+          "api": "openfda",
+          "set_id": "043c4742-081d-4bc4-bf27-dad92bb2dfbc",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=043c4742-081d-4bc4-bf27-dad92bb2dfbc",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q72",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.7017937898635864
+        },
+        {
+          "query": "Q73",
+          "origin": "patient_query",
+          "rank": 4,
+          "score": 0.761574923992157
+        },
+        {
+          "query": "Q133",
+          "origin": "graph_guided",
+          "rank": 2,
+          "score": 0.7017937898635864
+        }
+      ],
+      "graph_facts": [
+        {
+          "id": "G36",
+          "terms": [
+            "Nausea"
+          ]
+        },
+        {
+          "id": "G41",
+          "terms": [
+            "Palpitations"
+          ]
+        }
+      ],
+      "tokens": 111
+    },
+    "T136": {
+      "kind": "label_passage",
+      "chunk_id": "51d54435859da0b816f5d9b7189bfaaaae3a111681dedc512f93c9804183983b",
+      "text": "rrhea 2.5 (0.2) 2.4 Nausea 2.2 (0.1) 2.4 Upper Respiratory Infection 2.2 (0.0) 0.0 Muscle Cramps 2.0 (0.4) 0.5 Asthenia 1.8 (0.2) 1.0 Paresthesia 1.5 (0.1) 0.0 Hypotension 1.4 (0.3) 0.5 Vomiting 1.4 (0.1) 0.5 Dyspepsia 1.3 (0.0) 0.0 Rash 1.2 (0.1) 0.5 Impotence 1.2 (0.3) 0.0 Clinical adverse experiences occurring in 0.3 to 1.0 % of",
+      "drug": {
+        "name": "Lisinopril",
+        "source": "DrugBank",
+        "id": "DB00722"
+      },
+      "section": "adverse_reactions",
+      "best_score": 0.718284010887146,
+      "rrf": 0.015873,
+      "labels": [
+        {
+          "api": "openfda",
+          "set_id": "00f67e1a-6999-4295-9c9f-fcb1ce9711b8",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00f67e1a-6999-4295-9c9f-fcb1ce9711b8",
+          "review_required": true
+        },
+        {
+          "api": "openfda",
+          "set_id": "019ac336-0dc3-ec89-3e0a-09110e0fc30b",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=019ac336-0dc3-ec89-3e0a-09110e0fc30b",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q1",
+          "origin": "patient_query",
+          "rank": 3,
+          "score": 0.718284010887146
+        }
+      ],
+      "graph_facts": [
+        {
+          "id": "G37",
+          "terms": [
+            "Nausea"
+          ]
+        }
+      ],
+      "tokens": 164
+    },
+    "T59": {
+      "kind": "label_passage",
+      "chunk_id": "4a7b999808e8c980a7fb162d5fd8912da23215dbf8ae5750a228f16026edaaaa",
+      "text": "6 ADVERSE REACTIONS The following adverse reactions are also discussed elsewhere in the labeling: Lactic Acidosis [ see Boxed Warning and Warnings and Precautions (5.1) ]. Vitamin B12 Deficiency [ see Warnings and Precautions (5.2) ]. Hypoglycemia [ see Warnings and Precautions (5.3) For metformin hydrochloride tablets, the most common adverse reactions (>5.0%) are diarrhea, nausea/vomiting, flatulence, asthenia, indigestion, abdominal discomfort, and headache.",
+      "drug": {
+        "name": "Metformin",
+        "source": "DrugBank",
+        "id": "DB00331"
+      },
+      "section": "adverse_reactions",
+      "best_score": 0.7975142002105713,
+      "rrf": 0.031754,
+      "labels": [
+        {
+          "api": "openfda",
+          "set_id": "011de1a5-1ac0-4831-9e8d-26ec79ba2205",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=011de1a5-1ac0-4831-9e8d-26ec79ba2205",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q44",
+          "origin": "patient_query",
+          "rank": 4,
+          "score": 0.6760671138763428
+        },
+        {
+          "query": "Q45",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.7975142002105713
+        },
+        {
+          "query": "Q130",
+          "origin": "graph_guided",
+          "rank": 2,
+          "score": 0.7975142002105713
+        }
+      ],
+      "graph_facts": [
+        {
+          "id": "G38",
+          "terms": [
+            "Nausea"
+          ]
+        }
+      ],
+      "tokens": 116
+    },
+    "T127": {
+      "kind": "label_passage",
+      "chunk_id": "df4e573511a532fae4a62ac7d0dae47b816c1b615a1a12738ea768d5725568e4",
+      "text": "364 N = 372 N = 237 N = 464 Diarrhea 7 (4) 5 (2.8) 28 (7.7) 28 (7.5) 6 (2.5) 11 (2.4) Nausea 2 (1.1) 2 (1.1) 20 (5.5) 18 (4.8) 2 (0.8) 6 (1.3) Vomiting 1 (0.6) 0 (0) 2 (0.5) 8 (2.2) 2 (0.8) 5 (1.1) Abdominal Pain Abdominal discomfort was included in the analysis of abdominal pain in the trial of initial therapy.",
+      "drug": {
+        "name": "Metformin",
+        "source": "DrugBank",
+        "id": "DB00331"
+      },
+      "section": "adverse_reactions",
+      "best_score": 0.7787078619003296,
+      "rrf": 0.015873,
+      "labels": [
+        {
+          "api": "openfda",
+          "set_id": "0098dec4-f0e5-45d5-8aa4-5d0faf9ab142",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0098dec4-f0e5-45d5-8aa4-5d0faf9ab142",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q45",
+          "origin": "patient_query",
+          "rank": 3,
+          "score": 0.7787078619003296
+        },
+        {
+          "query": "Q130",
+          "origin": "graph_guided",
+          "rank": 3,
+          "score": 0.7787078619003296
+        }
+      ],
+      "graph_facts": [
+        {
+          "id": "G38",
+          "terms": [
+            "Nausea"
+          ]
+        }
+      ],
+      "tokens": 141
+    },
+    "T27": {
+      "kind": "label_passage",
+      "chunk_id": "439aa8f84f88f5f26309066b6132c7edc864704849b4ec128aed17440bbd306d",
+      "text": "see Warnings and Precautions ( 5.7 ) ] • Serious Skin Reactions [ see Warnings and Precautions ( 5.9 ) ] • Hematologic Toxicity [ see Warnings and Precautions ( 5.12 ) ] Most common adverse reactions to naproxen were dyspepsia, abdominal pain, nausea, headache, rash, ecchymosis, and edema. ( 6.1 ) To report SUSPECTED ADVERSE REACTIONS, contact Glenmark Pharmaceuticals Inc., USA at 1 (888) 721-7115 or FDA at 1-800-FDA-1088 or www.fda.gov/medwatch.",
+      "drug": {
+        "name": "Naproxen",
+        "source": "DrugBank",
+        "id": "DB00788"
+      },
+      "section": "adverse_reactions",
+      "best_score": 0.8117618560791016,
+      "rrf": 0.048412,
+      "labels": [
+        {
+          "api": "openfda",
+          "set_id": "000155a8-709c-44e5-a75f-cd890f3a7caf",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=000155a8-709c-44e5-a75f-cd890f3a7caf",
+          "review_required": true
+        },
+        {
+          "api": "openfda",
+          "set_id": "0041b483-34db-49a6-8665-f87e286cd0b8",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0041b483-34db-49a6-8665-f87e286cd0b8",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q57",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.6579986214637756
+        },
+        {
+          "query": "Q59",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.8117618560791016
+        },
+        {
+          "query": "Q61",
+          "origin": "patient_query",
+          "rank": 4,
+          "score": 0.6645335555076599
+        },
+        {
+          "query": "Q127",
+          "origin": "graph_guided",
+          "rank": 1,
+          "score": 0.6579986214637756
+        },
+        {
+          "query": "Q131",
+          "origin": "graph_guided",
+          "rank": 1,
+          "score": 0.8117618560791016
+        }
+      ],
+      "graph_facts": [
+        {
+          "id": "G39",
+          "terms": [
+            "Nausea"
+          ]
+        }
+      ],
+      "tokens": 126
+    },
+    "T52": {
+      "kind": "label_passage",
+      "chunk_id": "14679ef01f38622613488076b9510ca44e361c0ed483fd4f9fd8ca4305a96655",
+      "text": "prolonged bleeding times were greater, the incidence of gastrointestinal and central nervous system reactions were about the same, and the incidence of other reactions were lower in pediatric patients than in adults. In patients taking naproxen in clinical trials, the most frequently reported adverse experiences in approximately 1% to 10% of patients were: Gastrointestinal (GI) Experiences, including: heartburn*, abdominal pain*, nausea*, constipation*, diarrhea, dyspepsia, stomatitis Central Nervous System: headache*, dizziness*, drowsiness*, lightheadedness, vertigo Dermatologic: pruritus (itching)*, skin eruptions*, ecchymoses*, sweating, purpura Special Senses: tinni",
+      "drug": {
+        "name": "Naproxen",
+        "source": "DrugBank",
+        "id": "DB00788"
+      },
+      "section": "adverse_reactions",
+      "best_score": 0.7883375287055969,
+      "rrf": 0.032266,
+      "labels": [
+        {
+          "api": "openfda",
+          "set_id": "000155a8-709c-44e5-a75f-cd890f3a7caf",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=000155a8-709c-44e5-a75f-cd890f3a7caf",
+          "review_required": true
+        },
+        {
+          "api": "openfda",
+          "set_id": "0041b483-34db-49a6-8665-f87e286cd0b8",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0041b483-34db-49a6-8665-f87e286cd0b8",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q58",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.6923449635505676
+        },
+        {
+          "query": "Q59",
+          "origin": "patient_query",
+          "rank": 3,
+          "score": 0.7883375287055969
+        },
+        {
+          "query": "Q131",
+          "origin": "graph_guided",
+          "rank": 3,
+          "score": 0.7883375287055969
+        },
+        {
+          "query": "Q136",
+          "origin": "graph_guided",
+          "rank": 1,
+          "score": 0.6923449635505676
+        }
+      ],
+      "graph_facts": [
+        {
+          "id": "G39",
+          "terms": [
+            "Nausea"
+          ]
+        }
+      ],
+      "tokens": 164
+    }
+  },
+  "analysis": {
+    "summary": "Potassium 6.3 mmol/L with new weakness and palpitations is the immediate priority: this warrants emergency ECG assessment and repeat potassium, with urgent review of potassium chloride, lisinopril, spironolactone, and recently added naproxen. Naproxen plausibly contributed to the decline in kidney function; the current eGFR of 28 mL/min/1.73 m² also makes continued metformin unsafe, although the low bicarbonate does not establish lactic acidosis.",
+    "conflicts": [
+      {
+        "conflict_id": "C1",
+        "title": "Severe hyperkalemia from potassium supplementation and impaired potassium excretion",
+        "category": "drug_drug_interaction",
+        "drugs": [
+          "potassium chloride",
+          "lisinopril",
+          "spironolactone",
+          "naproxen"
+        ],
+        "patient_findings": [
+          "Potassium 6.3 mmol/L on 2026-11-10 (usual adult range 3.5–5.0 mmol/L)",
+          "Leg weakness since 2026-11-08 and intermittent palpitations at rest since 2026-11-09",
+          "Stage 3 CKD; creatinine rose from 1.5 to 2.2 mg/dL and current eGFR is 28 mL/min/1.73 m²",
+          "Potassium chloride 20 mEq/day was started for hypokalemia on a former thiazide; naproxen 500 mg twice daily was added on 2026-10-25"
+        ],
+        "pathway": "Potassium chloride adds a potassium load; lisinopril reduces aldosterone production and spironolactone blocks its action, limiting potassium excretion. CKD and recent naproxen further limit excretion, plausibly triggering severe hyperkalemia on a previously established regimen. The original reason for potassium supplementation no longer justifies it at the current potassium level.",
+        "severity": "high",
+        "severity_rationale": "Potassium 6.3 mmol/L with weakness and palpitations can precede a life-threatening arrhythmia. The result is two days old with no documented resolution; emergency ECG and repeat potassium are warranted without delaying assessment for confirmation.",
+        "evidence_ids": [
+          "T86",
+          "T191",
+          "T223",
+          "G10",
+          "G11",
+          "G13"
+        ],
+        "evidence_support": "supported",
+        "support_explanation": "T86 and T191 warn that combining potassium supplements with lisinopril or spironolactone can raise potassium; T223 adds NSAID-related potassium retention. CKD as an amplifier and hyperkalemia as the likely explanation for weakness and palpitations are clinical inferences from general pharmacology and the patient findings."
+      },
+      {
+        "conflict_id": "C2",
+        "title": "Naproxen plus lisinopril: suspected hemodynamic kidney injury",
+        "category": "drug_drug_interaction",
+        "drugs": [
+          "naproxen",
+          "lisinopril"
+        ],
+        "patient_findings": [
+          "Age 77, stage 3 CKD, and heart failure",
+          "Naproxen 500 mg twice daily started on 2026-10-25",
+          "Creatinine 2.2 mg/dL on 2026-11-10 versus 1.5 mg/dL on 2026-08-02 (usual adult male range approximately 0.7–1.3 mg/dL)",
+          "eGFR 28 mL/min/1.73 m² on 2026-11-10"
+        ],
+        "pathway": "Naproxen reduces prostaglandin-mediated afferent arteriolar dilation; lisinopril reduces efferent arteriolar tone. Together they can lower glomerular filtration in a patient with limited renal reserve. The worsening was measured after naproxen initiation, but the available creatinine values do not establish when it began.",
+        "severity": "high",
+        "severity_rationale": "Creatinine is about 47% above baseline, with concurrent severe hyperkalemia and medication safety consequences. This warrants urgent reassessment even though acute kidney injury cannot be staged from the available dates.",
+        "evidence_ids": [
+          "G7",
+          "T223"
+        ],
+        "evidence_support": "partially_supported",
+        "support_explanation": "G7 identifies the pair without specifying mechanism or severity. T223 describes NSAID suppression of renal prostaglandin synthesis in the context of potassium retention; the combined effect on glomerular filtration is from general pharmacology."
+      },
+      {
+        "conflict_id": "C3",
+        "title": "Metformin at eGFR below 30: accumulation and lactic acidosis risk",
+        "category": "dose_or_lab_concern",
+        "drugs": [
+          "metformin"
+        ],
+        "patient_findings": [
+          "Metformin 1,000 mg twice daily; age 77",
+          "eGFR 28 mL/min/1.73 m² and creatinine 2.2 mg/dL on 2026-11-10, versus baseline creatinine 1.5 mg/dL",
+          "Bicarbonate 19 mmol/L (usual adult range approximately 22–29 mmol/L)",
+          "Nausea since 2026-11-06 and weakness since 2026-11-08"
+        ],
+        "pathway": "Worsening renal function reduces metformin clearance, allowing accumulation and increasing lactic acidosis risk. Nausea and low bicarbonate are nonspecific and do not establish metformin-associated lactic acidosis.",
+        "severity": "high",
+        "severity_rationale": "The current eGFR is below the usual contraindication threshold of 30 mL/min/1.73 m². The renal decline and low bicarbonate support holding metformin in the acute assessment and evaluating acid–base status and lactate.",
+        "evidence_ids": [
+          "T59"
+        ],
+        "evidence_support": "partially_supported",
+        "support_explanation": "T59 points to the boxed warning for lactic acidosis and lists nausea as a common adverse effect. Renal clearance, the eGFR threshold, and how to interpret the low bicarbonate are from general pharmacology; the retrieved passage does not give the renal threshold."
+      },
+      {
+        "conflict_id": "C4",
+        "title": "Naproxen may worsen heart failure and blood pressure control",
+        "category": "drug_condition",
+        "drugs": [
+          "naproxen"
+        ],
+        "patient_findings": [
+          "Heart failure and hypertension",
+          "Naproxen 500 mg twice daily since 2026-10-25",
+          "No current blood pressure, weight trend, or congestion findings documented"
+        ],
+        "pathway": "Naproxen can promote renal sodium and water retention, raising blood pressure or precipitating congestion. This is a separate risk from the observed renal decline; heart failure decompensation is not documented.",
+        "severity": "moderate",
+        "severity_rationale": "Established heart failure makes systemic NSAID use clinically important even without documented congestion or loss of blood pressure control.",
+        "evidence_ids": [
+          "G17",
+          "G25",
+          "T27"
+        ],
+        "evidence_support": "partially_supported",
+        "support_explanation": "T27 lists edema. G17 flags hypertension and G25 flags congestive heart failure through a hierarchy match. These do not establish blanket contraindications; the sodium-retention mechanism and risk of worsening heart failure or blood pressure are from general pharmacology."
+      },
+      {
+        "conflict_id": "C5",
+        "title": "Naproxen may explain new nausea",
+        "category": "side_effect_explains_symptom",
+        "drugs": [
+          "naproxen"
+        ],
+        "patient_findings": [
+          "Mild nausea began on 2026-11-06, 12 days after naproxen 500 mg twice daily was started"
+        ],
+        "pathway": "Naproxen can cause gastrointestinal intolerance, which plausibly accounts for nausea after initiation. Renal and metabolic abnormalities are competing explanations.",
+        "severity": "low",
+        "severity_rationale": "The nausea is mild as an isolated adverse effect, but should not be attributed to gastrointestinal intolerance alone during evaluation of the higher-priority abnormalities.",
+        "evidence_ids": [
+          "G39",
+          "T27",
+          "T52"
+        ],
+        "evidence_support": "supported",
+        "support_explanation": "T27 and T52 list nausea with naproxen. G39 reflects the same label-derived adverse effect, not independent confirmation. The timing supports but does not prove attribution."
+      },
+      {
+        "conflict_id": "C6",
+        "title": "Atorvastatin-related muscle symptoms are a secondary possibility",
+        "category": "side_effect_explains_symptom",
+        "drugs": [
+          "atorvastatin"
+        ],
+        "patient_findings": [
+          "Atorvastatin 40 mg daily since 2016, with no documented recent dose change",
+          "New leg weakness on 2026-11-08; potassium 6.3 mmol/L and creatinine 2.2 mg/dL on 2026-11-10",
+          "No creatine kinase result or myalgia documented"
+        ],
+        "pathway": "Atorvastatin can cause muscle symptoms, but the abrupt onset after years on a stable dose and concurrent severe hyperkalemia favor an electrolyte-related cause. Muscle injury remains a consideration if weakness persists after potassium correction or other findings point to it.",
+        "severity": "uncertain",
+        "severity_rationale": "The record does not establish statin myopathy or rhabdomyolysis; severe hyperkalemia is the more compelling immediate explanation.",
+        "evidence_ids": [
+          "G34",
+          "T108"
+        ],
+        "evidence_support": "supported",
+        "support_explanation": "G34 lists muscle weakness and T108 reports myalgia with atorvastatin. The relative likelihood in this patient is a clinical inference based on timing and the documented potassium level."
+      }
+    ],
+    "not_conflicts": [
+      "Lisinopril and spironolactone are not duplicate therapy simply because both treat heart failure. Their clinically important overlap is potassium retention, captured in C1.",
+      "Naproxen for a gout flare and metformin for type 2 diabetes are indications, not conflicts by themselves. The relevant risks are the renal, electrolyte, and cardiovascular findings above.",
+      "The gout and diabetes graph flags do not establish that lisinopril is contraindicated: T96 and T176 are adverse-reaction listings, not contraindication passages. G20 alone does not establish a spironolactone–gout conflict. The record does not support a gout-related prescribing cascade or equate type 2 diabetes with ketoacidosis.",
+      "Heart failure alone does not establish a metformin contraindication; no acute hypoxic or decompensated heart failure is documented. The current metformin concern is renal function.",
+      "No separate direct atorvastatin interaction or drug-induced palpitation syndrome is established by the graph flags. T60 discusses amlodipine, not atorvastatin, and hyperkalemia is a more compelling explanation for the palpitations.",
+      "No separate prescribing cascade is established among the current drugs. Potassium supplementation for prior thiazide-associated hypokalemia is historical; its continued use is part of C1."
+    ],
+    "evidence_gaps": [
+      "All six medications had indexed label text and graph data, and all patient terms mapped. Only 48 evidence items fit; 224 were omitted. The retrieved excerpts do not provide metformin renal dosing thresholds, detailed naproxen renal and heart-failure warnings, or spironolactone renal eligibility thresholds.",
+      "No repeat potassium, specimen hemolysis status, ECG, or interval creatinine values are available. The current potassium, rhythm, and timing of renal decline are therefore unconfirmed.",
+      "No pH, lactate, or anion gap is available to characterize the low bicarbonate, and no creatine kinase is available to assess muscle injury.",
+      "Current blood pressure, volume status, heart failure severity, and weight trend are not documented."
+    ]
+  },
+  "recommendations": {
+    "recommendations": [
+      {
+        "conflict_id": "C1",
+        "action": "discontinue",
+        "recommendation": "Arrange emergency assessment now for potassium 6.3 mmol/L (usual adult range 3.5–5.0) with weakness and palpitations; do not wait for an outpatient repeat. Stop potassium chloride 20 mEq daily because the thiazide-related indication no longer applies, and temporarily hold lisinopril 20 mg daily and spironolactone 25 mg daily during acute assessment; stop naproxen as in C2.",
+        "alternatives": [],
+        "monitoring": [
+          "Obtain a 12-lead ECG, cardiac monitoring, and repeat potassium and renal chemistries immediately; manage hyperkalemia per emergency protocol and follow potassium serially for rebound.",
+          "Once potassium, renal function, and blood pressure stabilize, reassess the heart-failure indication and prioritize restarting lisinopril if safe to restore its heart-failure benefit. Consider restarting spironolactone only if still indicated, with stable eGFR above 30 mL/min/1.73 m² and potassium below 5.0 mmol/L.",
+          "Recheck potassium and creatinine within 3–7 days of restarting either drug or changing its dose."
+        ],
+        "urgency": "urgent",
+        "evidence_ids": [
+          "T86",
+          "T191",
+          "T223"
+        ],
+        "basis": "both"
+      },
+      {
+        "conflict_id": "C2",
+        "action": "discontinue",
+        "recommendation": "Stop naproxen 500 mg twice daily today: at age 77, with heart failure, CKD, and creatinine rising from 1.5 to 2.2 mg/dL, it is a plausible contributor to the renal decline and hyperkalemia. This single discontinuation also addresses C4 and C5; replace naproxen only if the gout flare remains active.",
+        "alternatives": [
+          {
+            "option": "Intra-articular glucocorticoid for a persistent flare confined to an accessible joint",
+            "rationale": "Treats local inflammation without the renal hemodynamic and fluid-retention effects of systemic NSAIDs.",
+            "cautions": "Exclude septic arthritis before injection and monitor for transient hyperglycemia over the next few days."
+          }
+        ],
+        "monitoring": [
+          "Repeat creatinine and electrolytes today and follow serially until stable; assess urine output and volume status during the acute evaluation.",
+          "Confirm whether the gout flare is still active and reassess renal recovery within days after discharge, if applicable."
+        ],
+        "urgency": "urgent",
+        "evidence_ids": [
+          "G7",
+          "T223"
+        ],
+        "basis": "both"
+      },
+      {
+        "conflict_id": "C3",
+        "action": "discontinue",
+        "recommendation": "Hold metformin 1,000 mg twice daily today during the acute renal decline; the reported eGFR of 28 mL/min/1.73 m² is below the usual cutoff of 30. Reconsider only after the acute illness and acid–base disturbance resolve and renal function is stable at eGFR 30 or above; if resuming at eGFR 30–44, use no more than 1,000 mg/day rather than the prior 2,000 mg/day.",
+        "alternatives": [
+          {
+            "option": "Linagliptin 5 mg once daily after stabilization, if glucose remains above the individualized target and metformin cannot be resumed",
+            "rationale": "Requires no renal dose adjustment, has low hypoglycemia risk when used alone, and has no expected clinically meaningful interaction with the listed drugs.",
+            "cautions": "Glucose-lowering is modest; it is not a treatment for acute or marked hyperglycemia."
+          }
+        ],
+        "monitoring": [
+          "Check glucose, lactate, venous pH, and anion gap today. Bicarbonate 19 mmol/L (usual adult range 22–29) does not by itself establish lactic acidosis.",
+          "Follow glucose while metformin is held and review renal function and recent HbA1c before choosing a longer-term regimen."
+        ],
+        "urgency": "urgent",
+        "evidence_ids": [
+          "T59"
+        ],
+        "basis": "both"
+      },
+      {
+        "conflict_id": "C4",
+        "action": "monitor",
+        "recommendation": "With naproxen 500 mg twice daily stopped under C2, assess for congestion or loss of blood pressure control in this 77-year-old with heart failure and CKD. Do not add a diuretic or intensify antihypertensive therapy solely on the basis of NSAID exposure.",
+        "alternatives": [],
+        "monitoring": [
+          "Check blood pressure, weight relative to baseline, dyspnea, edema, and volume status during today's assessment; reassess blood pressure and weight within days after stabilization."
+        ],
+        "urgency": "urgent",
+        "evidence_ids": [
+          "G17",
+          "G25",
+          "T27"
+        ],
+        "basis": "both"
+      },
+      {
+        "conflict_id": "C5",
+        "action": "monitor",
+        "recommendation": "Reassess nausea after the naproxen discontinuation in C2 rather than adding a drug for mild nausea. Evaluate renal and acid–base causes today before attributing the symptom to naproxen.",
+        "alternatives": [],
+        "monitoring": [
+          "Assess nausea, oral intake, and any abdominal pain or evidence of gastrointestinal bleeding today; review whether nausea improves over the next few days."
+        ],
+        "urgency": "soon",
+        "evidence_ids": [
+          "G39",
+          "T27",
+          "T52"
+        ],
+        "basis": "both"
+      },
+      {
+        "conflict_id": "C6",
+        "action": "monitor",
+        "recommendation": "Do not routinely change atorvastatin 40 mg daily solely for new weakness after years on a stable dose; severe hyperkalemia is the more immediate explanation. Given concurrent renal deterioration, check for muscle injury during the acute assessment and hold atorvastatin if findings suggest myopathy or rhabdomyolysis.",
+        "alternatives": [],
+        "monitoring": [
+          "Check creatine kinase today without delaying hyperkalemia care; assess for muscle pain, dark urine, and objective weakness.",
+          "Reassess strength after potassium correction; investigate persistent or progressive weakness."
+        ],
+        "urgency": "soon",
+        "evidence_ids": [
+          "G34",
+          "T108"
+        ],
+        "basis": "both"
+      }
+    ],
+    "overall_plan": "Treat the unresolved symptomatic hyperkalemia as an emergency: obtain an ECG and repeat potassium immediately while stopping potassium chloride and naproxen and temporarily holding lisinopril, spironolactone, and metformin. Assess renal function, acid–base status, and volume status during the same encounter; stopping naproxen addresses the shared cause in C2, C4, and C5. After stabilization, reassess heart-failure therapy, glycemic needs, and any ongoing gout symptoms rather than automatically replacing the stopped drugs. The retrieved excerpts do not establish the metformin or spironolactone renal thresholds; those recommendations rely on general clinical knowledge.",
+    "questions_for_clinician": [
+      "Has the November 10 potassium already been repeated or treated, and is there an ECG or a report of specimen hemolysis? Do not delay emergency assessment while obtaining this history.",
+      "Is there any ongoing indication for potassium supplementation, or any unrecorded potassium intake from salt substitutes or supplements, NSAID use, or recent change in diuretics?",
+      "What are the heart-failure phenotype, most recent ejection fraction, current blood pressure, and volume status? Which heart-failure drugs should be restarted first once potassium and renal function permit?",
+      "Is the gout flare still active, which joints are involved, and is infection a concern before considering a joint injection?",
+      "What are the recent glucose readings, HbA1c, and individualized glycemic target, and is replacement therapy needed while metformin is held?",
+      "Is there objective weakness, muscle pain, dark urine, or a recent medication change that raises concern for muscle injury?"
+    ]
+  },
+  "citation_check": {
+    "citations": 31,
+    "valid": 31,
+    "unknown_handles": [],
+    "conflicts_without_evidence": []
+  },
+  "usage": {
+    "analysis": {
+      "input_tokens": 7826,
+      "output_tokens": 2857,
+      "total_tokens": 10683,
+      "input_token_details": {
+        "audio": 0,
+        "cache_read": 1198,
+        "cache_creation": 6625
+      },
+      "output_token_details": {
+        "audio": 0,
+        "reasoning": 231
+      }
+    },
+    "recommendations": {
+      "input_tokens": 9889,
+      "output_tokens": 1962,
+      "total_tokens": 11851,
+      "input_token_details": {
+        "audio": 0,
+        "cache_read": 1043,
+        "cache_creation": 8843
+      },
+      "output_token_details": {
+        "audio": 0,
+        "reasoning": 182
+      }
+    }
+  }
+}

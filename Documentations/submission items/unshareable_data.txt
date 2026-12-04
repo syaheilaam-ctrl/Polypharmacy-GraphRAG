@@ -1,0 +1,13 @@
+No private or unshareable patient data is used by this project.
+
+All patient records are fictional: the four dummy patients used for the results
+(DummyPatientRecord/) and three earlier example cases (Patients/data/). No real patient
+information was collected or used.
+
+The knowledge graph (PrimeKG) and the drug-label sources (DailyMed, openFDA) are public. The
+large PrimeKG file and the model weights are left out of the repository only because of their
+size, not because they are private; download links are in links.txt.
+
+Secrets are not data and are not shared: the Neo4j credentials file (DataMapping/neo4jkey/)
+and the OpenAI API key (LLMReport/.env) stay on each member's own computer, are git-ignored,
+and are not included anywhere in the submission.

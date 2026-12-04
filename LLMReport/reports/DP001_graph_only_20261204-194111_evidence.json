@@ -1,0 +1,3468 @@
+{
+  "package": {
+    "items": [
+      "G1",
+      "G2",
+      "G3",
+      "G4",
+      "G5",
+      "G6",
+      "G7",
+      "G8",
+      "G12",
+      "G14",
+      "G15",
+      "G18",
+      "G19",
+      "G20",
+      "G21",
+      "G22",
+      "G23",
+      "G24",
+      "G25",
+      "G16",
+      "G17",
+      "G26",
+      "G27",
+      "G28",
+      "G29",
+      "G30",
+      "G31",
+      "G32",
+      "G33",
+      "G34",
+      "G35",
+      "G36",
+      "G37",
+      "G38",
+      "G39",
+      "G40",
+      "G9",
+      "G10",
+      "G11",
+      "G13"
+    ],
+    "tokens": 1429,
+    "omitted": 0
+  },
+  "evidence": {
+    "G1": {
+      "id": "G1",
+      "template": "drug_interaction",
+      "match": "exact",
+      "statement": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Furosemide and Amlodipine.",
+      "drugs": [
+        {
+          "name": "Furosemide",
+          "source": "DrugBank",
+          "id": "DB00695"
+        },
+        {
+          "name": "Amlodipine",
+          "source": "DrugBank",
+          "id": "DB00381"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Furosemide"
+        },
+        {
+          "category": "medication",
+          "name": "Amlodipine"
+        }
+      ],
+      "graph_nodes": [],
+      "path": [
+        [
+          "Furosemide",
+          "synergistic interaction",
+          "Amlodipine"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 2352972
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 2540729
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Furosemide and Amlodipine.",
+      "label_passages": [],
+      "tokens": 26
+    },
+    "G2": {
+      "id": "G2",
+      "template": "drug_interaction",
+      "match": "exact",
+      "statement": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Furosemide and Levothyroxine.",
+      "drugs": [
+        {
+          "name": "Furosemide",
+          "source": "DrugBank",
+          "id": "DB00695"
+        },
+        {
+          "name": "Levothyroxine",
+          "source": "DrugBank",
+          "id": "DB00451"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Furosemide"
+        },
+        {
+          "category": "medication",
+          "name": "Levothyroxine"
+        }
+      ],
+      "graph_nodes": [],
+      "path": [
+        [
+          "Furosemide",
+          "synergistic interaction",
+          "Levothyroxine"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 2353004
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 2507942
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Furosemide and Levothyroxine.",
+      "label_passages": [],
+      "tokens": 27
+    },
+    "G3": {
+      "id": "G3",
+      "template": "drug_interaction",
+      "match": "exact",
+      "statement": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Furosemide and Metoclopramide.",
+      "drugs": [
+        {
+          "name": "Furosemide",
+          "source": "DrugBank",
+          "id": "DB00695"
+        },
+        {
+          "name": "Metoclopramide",
+          "source": "DrugBank",
+          "id": "DB01233"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Furosemide"
+        },
+        {
+          "category": "medication",
+          "name": "Metoclopramide"
+        }
+      ],
+      "graph_nodes": [],
+      "path": [
+        [
+          "Furosemide",
+          "synergistic interaction",
+          "Metoclopramide"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 1568350
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 2353437
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Furosemide and Metoclopramide.",
+      "label_passages": [],
+      "tokens": 28
+    },
+    "G4": {
+      "id": "G4",
+      "template": "drug_interaction",
+      "match": "exact",
+      "statement": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Levodopa and Amlodipine.",
+      "drugs": [
+        {
+          "name": "Levodopa",
+          "source": "DrugBank",
+          "id": "DB01235"
+        },
+        {
+          "name": "Amlodipine",
+          "source": "DrugBank",
+          "id": "DB00381"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Levodopa"
+        },
+        {
+          "category": "medication",
+          "name": "Amlodipine"
+        }
+      ],
+      "graph_nodes": [],
+      "path": [
+        [
+          "Levodopa",
+          "synergistic interaction",
+          "Amlodipine"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 2540946
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 2732110
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Levodopa and Amlodipine.",
+      "label_passages": [],
+      "tokens": 26
+    },
+    "G5": {
+      "id": "G5",
+      "template": "drug_interaction",
+      "match": "exact",
+      "statement": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Levodopa and Furosemide.",
+      "drugs": [
+        {
+          "name": "Levodopa",
+          "source": "DrugBank",
+          "id": "DB01235"
+        },
+        {
+          "name": "Furosemide",
+          "source": "DrugBank",
+          "id": "DB00695"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Levodopa"
+        },
+        {
+          "category": "medication",
+          "name": "Furosemide"
+        }
+      ],
+      "graph_nodes": [],
+      "path": [
+        [
+          "Levodopa",
+          "synergistic interaction",
+          "Furosemide"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 2353439
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 2732224
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Levodopa and Furosemide.",
+      "label_passages": [],
+      "tokens": 25
+    },
+    "G6": {
+      "id": "G6",
+      "template": "drug_interaction",
+      "match": "exact",
+      "statement": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Levodopa and Metoclopramide.",
+      "drugs": [
+        {
+          "name": "Levodopa",
+          "source": "DrugBank",
+          "id": "DB01235"
+        },
+        {
+          "name": "Metoclopramide",
+          "source": "DrugBank",
+          "id": "DB01233"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Levodopa"
+        },
+        {
+          "category": "medication",
+          "name": "Metoclopramide"
+        }
+      ],
+      "graph_nodes": [],
+      "path": [
+        [
+          "Levodopa",
+          "synergistic interaction",
+          "Metoclopramide"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 1568724
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 2732424
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Levodopa and Metoclopramide.",
+      "label_passages": [
+        {
+          "id": "T57",
+          "terms": [
+            "Metoclopramide"
+          ]
+        },
+        {
+          "id": "T105",
+          "terms": [
+            "Levodopa"
+          ]
+        },
+        {
+          "id": "T184",
+          "terms": [
+            "Metoclopramide"
+          ]
+        },
+        {
+          "id": "T190",
+          "terms": [
+            "Metoclopramide"
+          ]
+        }
+      ],
+      "tokens": 28
+    },
+    "G7": {
+      "id": "G7",
+      "template": "drug_interaction",
+      "match": "exact",
+      "statement": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Levothyroxine and Metoclopramide.",
+      "drugs": [
+        {
+          "name": "Levothyroxine",
+          "source": "DrugBank",
+          "id": "DB00451"
+        },
+        {
+          "name": "Metoclopramide",
+          "source": "DrugBank",
+          "id": "DB01233"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Levothyroxine"
+        },
+        {
+          "category": "medication",
+          "name": "Metoclopramide"
+        }
+      ],
+      "graph_nodes": [],
+      "path": [
+        [
+          "Levothyroxine",
+          "synergistic interaction",
+          "Metoclopramide"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 1568181
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 2508056
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Levothyroxine and Metoclopramide.",
+      "label_passages": [],
+      "tokens": 30
+    },
+    "G8": {
+      "id": "G8",
+      "template": "drug_condition",
+      "match": "exact",
+      "statement": "PrimeKG lists Amlodipine as contraindicated in hypothyroidism, which matches the patient's condition \"Hypothyroidism\".",
+      "drugs": [
+        {
+          "name": "Amlodipine",
+          "source": "DrugBank",
+          "id": "DB00381"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "condition",
+          "name": "Hypothyroidism"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "hypothyroidism",
+          "source": "MONDO_grouped",
+          "id": "5420_16412_15777"
+        }
+      ],
+      "path": [
+        [
+          "Amlodipine",
+          "contraindicated in",
+          "hypothyroidism"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 354842
+        }
+      ],
+      "relation": "contraindication",
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Amlodipine as contraindicated in hypothyroidism, which matches the patient's condition \"Hypothyroidism\".",
+      "label_passages": [],
+      "tokens": 36
+    },
+    "G12": {
+      "id": "G12",
+      "template": "drug_condition",
+      "match": "exact",
+      "statement": "PrimeKG lists Levothyroxine as contraindicated in hypertensive disorder, which matches the patient's condition \"Hypertensive disorder\".",
+      "drugs": [
+        {
+          "name": "Levothyroxine",
+          "source": "DrugBank",
+          "id": "DB00451"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "condition",
+          "name": "Hypertensive disorder"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "hypertensive disorder",
+          "source": "MONDO",
+          "id": "5044"
+        }
+      ],
+      "path": [
+        [
+          "Levothyroxine",
+          "contraindicated in",
+          "hypertensive disorder"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 347122
+        }
+      ],
+      "relation": "contraindication",
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Levothyroxine as contraindicated in hypertensive disorder, which matches the patient's condition \"Hypertensive disorder\".",
+      "label_passages": [],
+      "tokens": 33
+    },
+    "G14": {
+      "id": "G14",
+      "template": "drug_condition",
+      "match": "exact",
+      "statement": "PrimeKG lists Metoclopramide as contraindicated in Parkinson disease, which matches the patient's condition \"Parkinson disease\".",
+      "drugs": [
+        {
+          "name": "Metoclopramide",
+          "source": "DrugBank",
+          "id": "DB01233"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "condition",
+          "name": "Parkinson disease"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "Parkinson disease",
+          "source": "MONDO_grouped",
+          "id": "11764_11658_13625_8199_14604_11613_14233_11562_8200_14796_17279_5180_6966_828_10796_10360_11737_13167"
+        }
+      ],
+      "path": [
+        [
+          "Metoclopramide",
+          "contraindicated in",
+          "Parkinson disease"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 383192
+        }
+      ],
+      "relation": "contraindication",
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Metoclopramide as contraindicated in Parkinson disease, which matches the patient's condition \"Parkinson disease\".",
+      "label_passages": [
+        {
+          "id": "T75",
+          "terms": [
+            "Parkinson disease"
+          ]
+        }
+      ],
+      "tokens": 30
+    },
+    "G15": {
+      "id": "G15",
+      "template": "drug_condition",
+      "match": "exact",
+      "statement": "PrimeKG lists Metoclopramide as contraindicated in hypertensive disorder, which matches the patient's condition \"Hypertensive disorder\".",
+      "drugs": [
+        {
+          "name": "Metoclopramide",
+          "source": "DrugBank",
+          "id": "DB01233"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "condition",
+          "name": "Hypertensive disorder"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "hypertensive disorder",
+          "source": "MONDO",
+          "id": "5044"
+        }
+      ],
+      "path": [
+        [
+          "Metoclopramide",
+          "contraindicated in",
+          "hypertensive disorder"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 347230
+        }
+      ],
+      "relation": "contraindication",
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Metoclopramide as contraindicated in hypertensive disorder, which matches the patient's condition \"Hypertensive disorder\".",
+      "label_passages": [],
+      "tokens": 34
+    },
+    "G18": {
+      "id": "G18",
+      "template": "side_effect",
+      "match": "exact",
+      "statement": "PrimeKG lists Bradykinesia as a side effect of Metoclopramide, which matches the patient's symptom \"Bradykinesia\".",
+      "drugs": [
+        {
+          "name": "Metoclopramide",
+          "source": "DrugBank",
+          "id": "DB01233"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "symptom",
+          "name": "Bradykinesia"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "Bradykinesia",
+          "source": "HPO",
+          "id": "2067"
+        }
+      ],
+      "path": [
+        [
+          "Metoclopramide",
+          "side effect",
+          "Bradykinesia"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3374493
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Bradykinesia as a side effect of Metoclopramide, which matches the patient's symptom \"Bradykinesia\".",
+      "label_passages": [
+        {
+          "id": "T60",
+          "terms": [
+            "Bradykinesia"
+          ]
+        },
+        {
+          "id": "T78",
+          "terms": [
+            "Bradykinesia"
+          ]
+        },
+        {
+          "id": "T125",
+          "terms": [
+            "Bradykinesia"
+          ]
+        }
+      ],
+      "tokens": 36
+    },
+    "G19": {
+      "id": "G19",
+      "template": "side_effect",
+      "match": "exact",
+      "statement": "PrimeKG lists Tremor as a side effect of Amlodipine, which matches the patient's symptom \"Tremor\".",
+      "drugs": [
+        {
+          "name": "Amlodipine",
+          "source": "DrugBank",
+          "id": "DB00381"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "symptom",
+          "name": "Tremor"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "Tremor",
+          "source": "HPO",
+          "id": "1337"
+        }
+      ],
+      "path": [
+        [
+          "Amlodipine",
+          "side effect",
+          "Tremor"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3353132
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Tremor as a side effect of Amlodipine, which matches the patient's symptom \"Tremor\".",
+      "label_passages": [
+        {
+          "id": "T2",
+          "terms": [
+            "Tremor"
+          ]
+        },
+        {
+          "id": "T4",
+          "terms": [
+            "Tremor"
+          ]
+        }
+      ],
+      "tokens": 28
+    },
+    "G20": {
+      "id": "G20",
+      "template": "side_effect",
+      "match": "exact",
+      "statement": "PrimeKG lists Tremor as a side effect of Levothyroxine, which matches the patient's symptom \"Tremor\".",
+      "drugs": [
+        {
+          "name": "Levothyroxine",
+          "source": "DrugBank",
+          "id": "DB00451"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "symptom",
+          "name": "Tremor"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "Tremor",
+          "source": "HPO",
+          "id": "1337"
+        }
+      ],
+      "path": [
+        [
+          "Levothyroxine",
+          "side effect",
+          "Tremor"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3350132
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Tremor as a side effect of Levothyroxine, which matches the patient's symptom \"Tremor\".",
+      "label_passages": [],
+      "tokens": 29
+    },
+    "G21": {
+      "id": "G21",
+      "template": "side_effect",
+      "match": "exact",
+      "statement": "PrimeKG lists Tremor as a side effect of Metoclopramide, which matches the patient's symptom \"Tremor\".",
+      "drugs": [
+        {
+          "name": "Metoclopramide",
+          "source": "DrugBank",
+          "id": "DB01233"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "symptom",
+          "name": "Tremor"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "Tremor",
+          "source": "HPO",
+          "id": "1337"
+        }
+      ],
+      "path": [
+        [
+          "Metoclopramide",
+          "side effect",
+          "Tremor"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3374480
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Tremor as a side effect of Metoclopramide, which matches the patient's symptom \"Tremor\".",
+      "label_passages": [
+        {
+          "id": "T60",
+          "terms": [
+            "Tremor"
+          ]
+        },
+        {
+          "id": "T78",
+          "terms": [
+            "Tremor"
+          ]
+        },
+        {
+          "id": "T125",
+          "terms": [
+            "Tremor"
+          ]
+        }
+      ],
+      "tokens": 30
+    },
+    "G22": {
+      "id": "G22",
+      "template": "prescribing_cascade",
+      "match": "pattern",
+      "statement": "Prescribing-cascade pattern: PrimeKG lists Agitation, Akinesia, Anxiety, Bradykinesia, Dyskinesia, Hallucinations, Mask-like facies, Nausea, Rigidity, Tremor as side effects of Metoclopramide; Parkinson disease has them as a feature, and Levodopa is indicated for Parkinson disease. Started: Metoclopramide 2025-09-15, Levodopa 2026-02-20.",
+      "drugs": [
+        {
+          "name": "Metoclopramide",
+          "source": "DrugBank",
+          "id": "DB01233"
+        },
+        {
+          "name": "Levodopa",
+          "source": "DrugBank",
+          "id": "DB01235"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Metoclopramide"
+        },
+        {
+          "category": "medication",
+          "name": "Levodopa"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "Parkinson disease",
+          "source": "MONDO_grouped",
+          "id": "11764_11658_13625_8199_14604_11613_14233_11562_8200_14796_17279_5180_6966_828_10796_10360_11737_13167"
+        },
+        {
+          "id": "713",
+          "name": "Agitation",
+          "source": "HPO"
+        },
+        {
+          "id": "2304",
+          "name": "Akinesia",
+          "source": "HPO"
+        },
+        {
+          "id": "739",
+          "name": "Anxiety",
+          "source": "HPO"
+        },
+        {
+          "id": "2067",
+          "name": "Bradykinesia",
+          "source": "HPO"
+        },
+        {
+          "id": "100660",
+          "name": "Dyskinesia",
+          "source": "HPO"
+        },
+        {
+          "id": "738",
+          "name": "Hallucinations",
+          "source": "HPO"
+        },
+        {
+          "id": "298",
+          "name": "Mask-like facies",
+          "source": "HPO"
+        },
+        {
+          "id": "2018",
+          "name": "Nausea",
+          "source": "HPO"
+        },
+        {
+          "id": "2063",
+          "name": "Rigidity",
+          "source": "HPO"
+        },
+        {
+          "id": "1337",
+          "name": "Tremor",
+          "source": "HPO"
+        }
+      ],
+      "path": [
+        [
+          "Metoclopramide",
+          "side effect",
+          "Agitation, Akinesia, Anxiety, Bradykinesia, Dyskinesia, Hallucinations, Mask-like facies, Nausea, Rigidity, Tremor"
+        ],
+        [
+          "Parkinson disease",
+          "has feature",
+          "Agitation, Akinesia, Anxiety, Bradykinesia, Dyskinesia, Hallucinations, Mask-like facies, Nausea, Rigidity, Tremor"
+        ],
+        [
+          "Levodopa",
+          "indicated for",
+          "Parkinson disease"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 347627
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3097367
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3097369
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3098403
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3098404
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3108006
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3108007
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3112924
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3112931
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3177883
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3177892
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3374449
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3374461
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3374471
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3374472
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3374480
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3374486
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3374487
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3374493
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3374497
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3374498
+        }
+      ],
+      "start_dates": {
+        "Metoclopramide": "2025-09-15",
+        "Levodopa": "2026-02-20"
+      },
+      "second_started_after_first": true,
+      "kind": "graph_fact",
+      "text": "Prescribing-cascade pattern: PrimeKG lists Agitation, Akinesia, Anxiety, Bradykinesia, Dyskinesia, Hallucinations, Mask-like facies, Nausea, Rigidity, Tremor as side effects of Metoclopramide; Parkinson disease has them as a feature, and Levodopa is indicated for Parkinson disease. Started: Metoclopramide 2025-09-15, Levodopa 2026-02-20.",
+      "label_passages": [
+        {
+          "id": "T22",
+          "terms": [
+            "Parkinson disease"
+          ]
+        },
+        {
+          "id": "T36",
+          "terms": [
+            "Anxiety"
+          ]
+        },
+        {
+          "id": "T60",
+          "terms": [
+            "Bradykinesia",
+            "Mask-like facies",
+            "Rigidity",
+            "Tremor"
+          ]
+        },
+        {
+          "id": "T70",
+          "terms": [
+            "Hallucinations"
+          ]
+        },
+        {
+          "id": "T76",
+          "terms": [
+            "Parkinson disease"
+          ]
+        },
+        {
+          "id": "T78",
+          "terms": [
+            "Bradykinesia",
+            "Dyskinesia",
+            "Mask-like facies",
+            "Rigidity",
+            "Tremor"
+          ]
+        },
+        {
+          "id": "T99",
+          "terms": [
+            "Parkinson disease"
+          ]
+        },
+        {
+          "id": "T101",
+          "terms": [
+            "Dyskinesia"
+          ]
+        },
+        {
+          "id": "T103",
+          "terms": [
+            "Nausea",
+            "Rigidity"
+          ]
+        },
+        {
+          "id": "T107",
+          "terms": [
+            "Hallucinations"
+          ]
+        },
+        {
+          "id": "T119",
+          "terms": [
+            "Parkinson disease"
+          ]
+        },
+        {
+          "id": "T121",
+          "terms": [
+            "Dyskinesia"
+          ]
+        },
+        {
+          "id": "T125",
+          "terms": [
+            "Agitation",
+            "Anxiety",
+            "Bradykinesia",
+            "Dyskinesia",
+            "Mask-like facies",
+            "Rigidity",
+            "Tremor"
+          ]
+        },
+        {
+          "id": "T145",
+          "terms": [
+            "Parkinson disease"
+          ]
+        },
+        {
+          "id": "T148",
+          "terms": [
+            "Nausea"
+          ]
+        },
+        {
+          "id": "T177",
+          "terms": [
+            "Dyskinesia"
+          ]
+        },
+        {
+          "id": "T180",
+          "terms": [
+            "Nausea"
+          ]
+        },
+        {
+          "id": "T197",
+          "terms": [
+            "Parkinson disease"
+          ]
+        },
+        {
+          "id": "T198",
+          "terms": [
+            "Parkinson disease"
+          ]
+        },
+        {
+          "id": "T200",
+          "terms": [
+            "Parkinson disease"
+          ]
+        },
+        {
+          "id": "T204",
+          "terms": [
+            "Parkinson disease"
+          ]
+        }
+      ],
+      "tokens": 101
+    },
+    "G23": {
+      "id": "G23",
+      "template": "prescribing_cascade",
+      "match": "pattern",
+      "statement": "Prescribing-cascade pattern: PrimeKG lists Agitation, Anxiety, Apathy, Diplopia, Dysphagia, Nausea, Tremor as side effects of Amlodipine; Parkinson disease has them as a feature, and Levodopa is indicated for Parkinson disease. Started: Amlodipine 2025-03-10, Levodopa 2026-02-20.",
+      "drugs": [
+        {
+          "name": "Amlodipine",
+          "source": "DrugBank",
+          "id": "DB00381"
+        },
+        {
+          "name": "Levodopa",
+          "source": "DrugBank",
+          "id": "DB01235"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Amlodipine"
+        },
+        {
+          "category": "medication",
+          "name": "Levodopa"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "Parkinson disease",
+          "source": "MONDO_grouped",
+          "id": "11764_11658_13625_8199_14604_11613_14233_11562_8200_14796_17279_5180_6966_828_10796_10360_11737_13167"
+        },
+        {
+          "id": "713",
+          "name": "Agitation",
+          "source": "HPO"
+        },
+        {
+          "id": "739",
+          "name": "Anxiety",
+          "source": "HPO"
+        },
+        {
+          "id": "741",
+          "name": "Apathy",
+          "source": "HPO"
+        },
+        {
+          "id": "651",
+          "name": "Diplopia",
+          "source": "HPO"
+        },
+        {
+          "id": "2015",
+          "name": "Dysphagia",
+          "source": "HPO"
+        },
+        {
+          "id": "2018",
+          "name": "Nausea",
+          "source": "HPO"
+        },
+        {
+          "id": "1337",
+          "name": "Tremor",
+          "source": "HPO"
+        }
+      ],
+      "path": [
+        [
+          "Amlodipine",
+          "side effect",
+          "Agitation, Anxiety, Apathy, Diplopia, Dysphagia, Nausea, Tremor"
+        ],
+        [
+          "Parkinson disease",
+          "has feature",
+          "Agitation, Anxiety, Apathy, Diplopia, Dysphagia, Nausea, Tremor"
+        ],
+        [
+          "Levodopa",
+          "indicated for",
+          "Parkinson disease"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 347627
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3098404
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3108007
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3112930
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3177879
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3177883
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3177891
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3177892
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3353079
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3353089
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3353091
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3353115
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3353132
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3353141
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3353142
+        }
+      ],
+      "start_dates": {
+        "Amlodipine": "2025-03-10",
+        "Levodopa": "2026-02-20"
+      },
+      "second_started_after_first": true,
+      "kind": "graph_fact",
+      "text": "Prescribing-cascade pattern: PrimeKG lists Agitation, Anxiety, Apathy, Diplopia, Dysphagia, Nausea, Tremor as side effects of Amlodipine; Parkinson disease has them as a feature, and Levodopa is indicated for Parkinson disease. Started: Amlodipine 2025-03-10, Levodopa 2026-02-20.",
+      "label_passages": [
+        {
+          "id": "T2",
+          "terms": [
+            "Dysphagia",
+            "Tremor"
+          ]
+        },
+        {
+          "id": "T4",
+          "terms": [
+            "Dysphagia",
+            "Tremor"
+          ]
+        },
+        {
+          "id": "T8",
+          "terms": [
+            "Diplopia"
+          ]
+        },
+        {
+          "id": "T9",
+          "terms": [
+            "Diplopia"
+          ]
+        },
+        {
+          "id": "T10",
+          "terms": [
+            "Anxiety",
+            "Diplopia"
+          ]
+        },
+        {
+          "id": "T14",
+          "terms": [
+            "Anxiety",
+            "Diplopia"
+          ]
+        },
+        {
+          "id": "T22",
+          "terms": [
+            "Parkinson disease"
+          ]
+        },
+        {
+          "id": "T76",
+          "terms": [
+            "Parkinson disease"
+          ]
+        },
+        {
+          "id": "T99",
+          "terms": [
+            "Parkinson disease"
+          ]
+        },
+        {
+          "id": "T119",
+          "terms": [
+            "Parkinson disease"
+          ]
+        },
+        {
+          "id": "T145",
+          "terms": [
+            "Parkinson disease"
+          ]
+        },
+        {
+          "id": "T166",
+          "terms": [
+            "Nausea"
+          ]
+        },
+        {
+          "id": "T167",
+          "terms": [
+            "Nausea"
+          ]
+        },
+        {
+          "id": "T197",
+          "terms": [
+            "Parkinson disease"
+          ]
+        },
+        {
+          "id": "T198",
+          "terms": [
+            "Parkinson disease"
+          ]
+        },
+        {
+          "id": "T200",
+          "terms": [
+            "Parkinson disease"
+          ]
+        },
+        {
+          "id": "T204",
+          "terms": [
+            "Parkinson disease"
+          ]
+        }
+      ],
+      "tokens": 81
+    },
+    "G24": {
+      "id": "G24",
+      "template": "prescribing_cascade",
+      "match": "pattern",
+      "statement": "Prescribing-cascade pattern: PrimeKG lists Agitation, Anxiety, Dysphagia, Nausea, Tremor as side effects of Levothyroxine; Parkinson disease has them as a feature, and Levodopa is indicated for Parkinson disease. Started: Levothyroxine 2010-05-01, Levodopa 2026-02-20.",
+      "drugs": [
+        {
+          "name": "Levothyroxine",
+          "source": "DrugBank",
+          "id": "DB00451"
+        },
+        {
+          "name": "Levodopa",
+          "source": "DrugBank",
+          "id": "DB01235"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Levothyroxine"
+        },
+        {
+          "category": "medication",
+          "name": "Levodopa"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "Parkinson disease",
+          "source": "MONDO_grouped",
+          "id": "11764_11658_13625_8199_14604_11613_14233_11562_8200_14796_17279_5180_6966_828_10796_10360_11737_13167"
+        },
+        {
+          "id": "713",
+          "name": "Agitation",
+          "source": "HPO"
+        },
+        {
+          "id": "739",
+          "name": "Anxiety",
+          "source": "HPO"
+        },
+        {
+          "id": "2015",
+          "name": "Dysphagia",
+          "source": "HPO"
+        },
+        {
+          "id": "2018",
+          "name": "Nausea",
+          "source": "HPO"
+        },
+        {
+          "id": "1337",
+          "name": "Tremor",
+          "source": "HPO"
+        }
+      ],
+      "path": [
+        [
+          "Levothyroxine",
+          "side effect",
+          "Agitation, Anxiety, Dysphagia, Nausea, Tremor"
+        ],
+        [
+          "Parkinson disease",
+          "has feature",
+          "Agitation, Anxiety, Dysphagia, Nausea, Tremor"
+        ],
+        [
+          "Levodopa",
+          "indicated for",
+          "Parkinson disease"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 347627
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3098404
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3108007
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3112930
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3177883
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3177892
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3350105
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3350112
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3350126
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3350132
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3350144
+        }
+      ],
+      "start_dates": {
+        "Levothyroxine": "2010-05-01",
+        "Levodopa": "2026-02-20"
+      },
+      "second_started_after_first": true,
+      "kind": "graph_fact",
+      "text": "Prescribing-cascade pattern: PrimeKG lists Agitation, Anxiety, Dysphagia, Nausea, Tremor as side effects of Levothyroxine; Parkinson disease has them as a feature, and Levodopa is indicated for Parkinson disease. Started: Levothyroxine 2010-05-01, Levodopa 2026-02-20.",
+      "label_passages": [
+        {
+          "id": "T22",
+          "terms": [
+            "Parkinson disease"
+          ]
+        },
+        {
+          "id": "T24",
+          "terms": [
+            "Anxiety"
+          ]
+        },
+        {
+          "id": "T48",
+          "terms": [
+            "Anxiety"
+          ]
+        },
+        {
+          "id": "T51",
+          "terms": [
+            "Anxiety"
+          ]
+        },
+        {
+          "id": "T63",
+          "terms": [
+            "Anxiety"
+          ]
+        },
+        {
+          "id": "T76",
+          "terms": [
+            "Parkinson disease"
+          ]
+        },
+        {
+          "id": "T90",
+          "terms": [
+            "Nausea"
+          ]
+        },
+        {
+          "id": "T99",
+          "terms": [
+            "Parkinson disease"
+          ]
+        },
+        {
+          "id": "T119",
+          "terms": [
+            "Parkinson disease"
+          ]
+        },
+        {
+          "id": "T139",
+          "terms": [
+            "Nausea"
+          ]
+        },
+        {
+          "id": "T143",
+          "terms": [
+            "Nausea"
+          ]
+        },
+        {
+          "id": "T145",
+          "terms": [
+            "Parkinson disease"
+          ]
+        },
+        {
+          "id": "T151",
+          "terms": [
+            "Anxiety"
+          ]
+        },
+        {
+          "id": "T171",
+          "terms": [
+            "Nausea"
+          ]
+        },
+        {
+          "id": "T173",
+          "terms": [
+            "Nausea"
+          ]
+        },
+        {
+          "id": "T197",
+          "terms": [
+            "Parkinson disease"
+          ]
+        },
+        {
+          "id": "T198",
+          "terms": [
+            "Parkinson disease"
+          ]
+        },
+        {
+          "id": "T200",
+          "terms": [
+            "Parkinson disease"
+          ]
+        },
+        {
+          "id": "T204",
+          "terms": [
+            "Parkinson disease"
+          ]
+        }
+      ],
+      "tokens": 75
+    },
+    "G25": {
+      "id": "G25",
+      "template": "prescribing_cascade",
+      "match": "pattern",
+      "statement": "Prescribing-cascade pattern: PrimeKG lists Agitation, Apathy, Nausea as side effects of Furosemide; Parkinson disease has them as a feature, and Levodopa is indicated for Parkinson disease. Started: Furosemide 2025-07-02, Levodopa 2026-02-20.",
+      "drugs": [
+        {
+          "name": "Furosemide",
+          "source": "DrugBank",
+          "id": "DB00695"
+        },
+        {
+          "name": "Levodopa",
+          "source": "DrugBank",
+          "id": "DB01235"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Furosemide"
+        },
+        {
+          "category": "medication",
+          "name": "Levodopa"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "Parkinson disease",
+          "source": "MONDO_grouped",
+          "id": "11764_11658_13625_8199_14604_11613_14233_11562_8200_14796_17279_5180_6966_828_10796_10360_11737_13167"
+        },
+        {
+          "id": "713",
+          "name": "Agitation",
+          "source": "HPO"
+        },
+        {
+          "id": "741",
+          "name": "Apathy",
+          "source": "HPO"
+        },
+        {
+          "id": "2018",
+          "name": "Nausea",
+          "source": "HPO"
+        }
+      ],
+      "path": [
+        [
+          "Furosemide",
+          "side effect",
+          "Agitation, Apathy, Nausea"
+        ],
+        [
+          "Parkinson disease",
+          "has feature",
+          "Agitation, Apathy, Nausea"
+        ],
+        [
+          "Levodopa",
+          "indicated for",
+          "Parkinson disease"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 347627
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3177879
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3177883
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3177892
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3366529
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3366549
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3366550
+        }
+      ],
+      "start_dates": {
+        "Furosemide": "2025-07-02",
+        "Levodopa": "2026-02-20"
+      },
+      "second_started_after_first": true,
+      "kind": "graph_fact",
+      "text": "Prescribing-cascade pattern: PrimeKG lists Agitation, Apathy, Nausea as side effects of Furosemide; Parkinson disease has them as a feature, and Levodopa is indicated for Parkinson disease. Started: Furosemide 2025-07-02, Levodopa 2026-02-20.",
+      "label_passages": [
+        {
+          "id": "T22",
+          "terms": [
+            "Parkinson disease"
+          ]
+        },
+        {
+          "id": "T76",
+          "terms": [
+            "Parkinson disease"
+          ]
+        },
+        {
+          "id": "T99",
+          "terms": [
+            "Parkinson disease"
+          ]
+        },
+        {
+          "id": "T119",
+          "terms": [
+            "Parkinson disease"
+          ]
+        },
+        {
+          "id": "T145",
+          "terms": [
+            "Parkinson disease"
+          ]
+        },
+        {
+          "id": "T176",
+          "terms": [
+            "Nausea"
+          ]
+        },
+        {
+          "id": "T178",
+          "terms": [
+            "Nausea"
+          ]
+        },
+        {
+          "id": "T197",
+          "terms": [
+            "Parkinson disease"
+          ]
+        },
+        {
+          "id": "T198",
+          "terms": [
+            "Parkinson disease"
+          ]
+        },
+        {
+          "id": "T200",
+          "terms": [
+            "Parkinson disease"
+          ]
+        },
+        {
+          "id": "T204",
+          "terms": [
+            "Parkinson disease"
+          ]
+        }
+      ],
+      "tokens": 66
+    },
+    "G16": {
+      "id": "G16",
+      "template": "drug_condition",
+      "match": "hierarchy_1hop",
+      "statement": "PrimeKG lists Furosemide as contraindicated in orthostatic hypotension; orthostatic hypotension is one hierarchy step from Parkinson disease, which the patient's condition \"Parkinson disease\" maps to.",
+      "drugs": [
+        {
+          "name": "Furosemide",
+          "source": "DrugBank",
+          "id": "DB00695"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "condition",
+          "name": "Parkinson disease"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "orthostatic hypotension",
+          "source": "MONDO_grouped",
+          "id": "20751_5469_15914_21272"
+        },
+        {
+          "name": "Parkinson disease",
+          "source": "MONDO_grouped",
+          "id": "11764_11658_13625_8199_14604_11613_14233_11562_8200_14796_17279_5180_6966_828_10796_10360_11737_13167"
+        }
+      ],
+      "path": [
+        [
+          "Furosemide",
+          "contraindicated in",
+          "orthostatic hypotension"
+        ],
+        [
+          "orthostatic hypotension",
+          "parent-child",
+          "Parkinson disease"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 347843
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 6053035
+        }
+      ],
+      "relation": "contraindication",
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Furosemide as contraindicated in orthostatic hypotension; orthostatic hypotension is one hierarchy step from Parkinson disease, which the patient's condition \"Parkinson disease\" maps to.",
+      "label_passages": [],
+      "tokens": 52
+    },
+    "G17": {
+      "id": "G17",
+      "template": "drug_condition",
+      "match": "hierarchy_1hop",
+      "statement": "PrimeKG lists Levodopa as contraindicated in orthostatic hypotension; orthostatic hypotension is one hierarchy step from Parkinson disease, which the patient's condition \"Parkinson disease\" maps to.",
+      "drugs": [
+        {
+          "name": "Levodopa",
+          "source": "DrugBank",
+          "id": "DB01235"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "condition",
+          "name": "Parkinson disease"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "orthostatic hypotension",
+          "source": "MONDO_grouped",
+          "id": "20751_5469_15914_21272"
+        },
+        {
+          "name": "Parkinson disease",
+          "source": "MONDO_grouped",
+          "id": "11764_11658_13625_8199_14604_11613_14233_11562_8200_14796_17279_5180_6966_828_10796_10360_11737_13167"
+        }
+      ],
+      "path": [
+        [
+          "Levodopa",
+          "contraindicated in",
+          "orthostatic hypotension"
+        ],
+        [
+          "orthostatic hypotension",
+          "parent-child",
+          "Parkinson disease"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 347798
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 6053035
+        }
+      ],
+      "relation": "contraindication",
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Levodopa as contraindicated in orthostatic hypotension; orthostatic hypotension is one hierarchy step from Parkinson disease, which the patient's condition \"Parkinson disease\" maps to.",
+      "label_passages": [
+        {
+          "id": "T30",
+          "terms": [
+            "orthostatic hypotension"
+          ]
+        },
+        {
+          "id": "T37",
+          "terms": [
+            "orthostatic hypotension"
+          ]
+        },
+        {
+          "id": "T41",
+          "terms": [
+            "orthostatic hypotension"
+          ]
+        },
+        {
+          "id": "T45",
+          "terms": [
+            "orthostatic hypotension"
+          ]
+        },
+        {
+          "id": "T50",
+          "terms": [
+            "orthostatic hypotension"
+          ]
+        },
+        {
+          "id": "T123",
+          "terms": [
+            "orthostatic hypotension"
+          ]
+        },
+        {
+          "id": "T149",
+          "terms": [
+            "orthostatic hypotension"
+          ]
+        },
+        {
+          "id": "T153",
+          "terms": [
+            "orthostatic hypotension"
+          ]
+        },
+        {
+          "id": "T183",
+          "terms": [
+            "orthostatic hypotension"
+          ]
+        },
+        {
+          "id": "T186",
+          "terms": [
+            "orthostatic hypotension"
+          ]
+        }
+      ],
+      "tokens": 52
+    },
+    "G26": {
+      "id": "G26",
+      "template": "condition_explains",
+      "match": "exact",
+      "statement": "PrimeKG lists Bradykinesia as a feature of Parkinson disease (the patient's condition \"Parkinson disease\"), a possible alternative explanation for the patient's symptom \"Bradykinesia\".",
+      "drugs": [],
+      "patient_terms": [
+        {
+          "category": "condition",
+          "name": "Parkinson disease"
+        },
+        {
+          "category": "symptom",
+          "name": "Bradykinesia"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "Parkinson disease",
+          "source": "MONDO_grouped",
+          "id": "11764_11658_13625_8199_14604_11613_14233_11562_8200_14796_17279_5180_6966_828_10796_10360_11737_13167"
+        },
+        {
+          "name": "Bradykinesia",
+          "source": "HPO",
+          "id": "2067"
+        }
+      ],
+      "path": [
+        [
+          "Parkinson disease",
+          "has feature",
+          "Bradykinesia"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3097367
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Bradykinesia as a feature of Parkinson disease (the patient's condition \"Parkinson disease\"), a possible alternative explanation for the patient's symptom \"Bradykinesia\".",
+      "label_passages": [],
+      "tokens": 45
+    },
+    "G27": {
+      "id": "G27",
+      "template": "condition_explains",
+      "match": "exact",
+      "statement": "PrimeKG lists Tremor as a feature of Parkinson disease (the patient's condition \"Parkinson disease\"), a possible alternative explanation for the patient's symptom \"Tremor\".",
+      "drugs": [],
+      "patient_terms": [
+        {
+          "category": "condition",
+          "name": "Parkinson disease"
+        },
+        {
+          "category": "symptom",
+          "name": "Tremor"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "Parkinson disease",
+          "source": "MONDO_grouped",
+          "id": "11764_11658_13625_8199_14604_11613_14233_11562_8200_14796_17279_5180_6966_828_10796_10360_11737_13167"
+        },
+        {
+          "name": "Tremor",
+          "source": "HPO",
+          "id": "1337"
+        }
+      ],
+      "path": [
+        [
+          "Parkinson disease",
+          "has feature",
+          "Tremor"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3108007
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Tremor as a feature of Parkinson disease (the patient's condition \"Parkinson disease\"), a possible alternative explanation for the patient's symptom \"Tremor\".",
+      "label_passages": [],
+      "tokens": 39
+    },
+    "G28": {
+      "id": "G28",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists ABCB1 for both Levothyroxine (enzyme, transporter) and Amlodipine (transporter).",
+      "drugs": [
+        {
+          "name": "Levothyroxine",
+          "source": "DrugBank",
+          "id": "DB00451"
+        },
+        {
+          "name": "Amlodipine",
+          "source": "DrugBank",
+          "id": "DB00381"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Levothyroxine"
+        },
+        {
+          "category": "medication",
+          "name": "Amlodipine"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "ABCB1",
+          "source": "NCBI",
+          "id": "5243"
+        }
+      ],
+      "path": [
+        [
+          "Levothyroxine",
+          "enzyme, transporter",
+          "ABCB1"
+        ],
+        [
+          "Amlodipine",
+          "transporter",
+          "ABCB1"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 322373
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 344397
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 344411
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists ABCB1 for both Levothyroxine (enzyme, transporter) and Amlodipine (transporter).",
+      "label_passages": [],
+      "tokens": 30
+    },
+    "G29": {
+      "id": "G29",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists ABCB1 for both Levothyroxine (enzyme, transporter) and Metoclopramide (transporter).",
+      "drugs": [
+        {
+          "name": "Levothyroxine",
+          "source": "DrugBank",
+          "id": "DB00451"
+        },
+        {
+          "name": "Metoclopramide",
+          "source": "DrugBank",
+          "id": "DB01233"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Levothyroxine"
+        },
+        {
+          "category": "medication",
+          "name": "Metoclopramide"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "ABCB1",
+          "source": "NCBI",
+          "id": "5243"
+        }
+      ],
+      "path": [
+        [
+          "Levothyroxine",
+          "enzyme, transporter",
+          "ABCB1"
+        ],
+        [
+          "Metoclopramide",
+          "transporter",
+          "ABCB1"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 322373
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 344411
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 344580
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists ABCB1 for both Levothyroxine (enzyme, transporter) and Metoclopramide (transporter).",
+      "label_passages": [],
+      "tokens": 32
+    },
+    "G30": {
+      "id": "G30",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists ABCB1 for both Metoclopramide (transporter) and Amlodipine (transporter).",
+      "drugs": [
+        {
+          "name": "Metoclopramide",
+          "source": "DrugBank",
+          "id": "DB01233"
+        },
+        {
+          "name": "Amlodipine",
+          "source": "DrugBank",
+          "id": "DB00381"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Metoclopramide"
+        },
+        {
+          "category": "medication",
+          "name": "Amlodipine"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "ABCB1",
+          "source": "NCBI",
+          "id": "5243"
+        }
+      ],
+      "path": [
+        [
+          "Metoclopramide",
+          "transporter",
+          "ABCB1"
+        ],
+        [
+          "Amlodipine",
+          "transporter",
+          "ABCB1"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 344397
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 344580
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists ABCB1 for both Metoclopramide (transporter) and Amlodipine (transporter).",
+      "label_passages": [],
+      "tokens": 29
+    },
+    "G31": {
+      "id": "G31",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists ALB for both Furosemide (carrier) and Levothyroxine (carrier).",
+      "drugs": [
+        {
+          "name": "Furosemide",
+          "source": "DrugBank",
+          "id": "DB00695"
+        },
+        {
+          "name": "Levothyroxine",
+          "source": "DrugBank",
+          "id": "DB00451"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Furosemide"
+        },
+        {
+          "category": "medication",
+          "name": "Levothyroxine"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "ALB",
+          "source": "NCBI",
+          "id": "213"
+        }
+      ],
+      "path": [
+        [
+          "Furosemide",
+          "carrier",
+          "ALB"
+        ],
+        [
+          "Levothyroxine",
+          "carrier",
+          "ALB"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 321245
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 321296
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists ALB for both Furosemide (carrier) and Levothyroxine (carrier).",
+      "label_passages": [],
+      "tokens": 24
+    },
+    "G32": {
+      "id": "G32",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists ALB for both Levodopa (carrier) and Furosemide (carrier).",
+      "drugs": [
+        {
+          "name": "Levodopa",
+          "source": "DrugBank",
+          "id": "DB01235"
+        },
+        {
+          "name": "Furosemide",
+          "source": "DrugBank",
+          "id": "DB00695"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Levodopa"
+        },
+        {
+          "category": "medication",
+          "name": "Furosemide"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "ALB",
+          "source": "NCBI",
+          "id": "213"
+        }
+      ],
+      "path": [
+        [
+          "Levodopa",
+          "carrier",
+          "ALB"
+        ],
+        [
+          "Furosemide",
+          "carrier",
+          "ALB"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 321296
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 321404
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists ALB for both Levodopa (carrier) and Furosemide (carrier).",
+      "label_passages": [],
+      "tokens": 22
+    },
+    "G33": {
+      "id": "G33",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists ALB for both Levodopa (carrier) and Levothyroxine (carrier).",
+      "drugs": [
+        {
+          "name": "Levodopa",
+          "source": "DrugBank",
+          "id": "DB01235"
+        },
+        {
+          "name": "Levothyroxine",
+          "source": "DrugBank",
+          "id": "DB00451"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Levodopa"
+        },
+        {
+          "category": "medication",
+          "name": "Levothyroxine"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "ALB",
+          "source": "NCBI",
+          "id": "213"
+        }
+      ],
+      "path": [
+        [
+          "Levodopa",
+          "carrier",
+          "ALB"
+        ],
+        [
+          "Levothyroxine",
+          "carrier",
+          "ALB"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 321245
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 321404
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists ALB for both Levodopa (carrier) and Levothyroxine (carrier).",
+      "label_passages": [],
+      "tokens": 24
+    },
+    "G34": {
+      "id": "G34",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists CYP2C8 for both Levothyroxine (enzyme) and Amlodipine (enzyme).",
+      "drugs": [
+        {
+          "name": "Levothyroxine",
+          "source": "DrugBank",
+          "id": "DB00451"
+        },
+        {
+          "name": "Amlodipine",
+          "source": "DrugBank",
+          "id": "DB00381"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Levothyroxine"
+        },
+        {
+          "category": "medication",
+          "name": "Amlodipine"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "CYP2C8",
+          "source": "NCBI",
+          "id": "1558"
+        }
+      ],
+      "path": [
+        [
+          "Levothyroxine",
+          "enzyme",
+          "CYP2C8"
+        ],
+        [
+          "Amlodipine",
+          "enzyme",
+          "CYP2C8"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 325169
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 325179
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists CYP2C8 for both Levothyroxine (enzyme) and Amlodipine (enzyme).",
+      "label_passages": [],
+      "tokens": 28
+    },
+    "G35": {
+      "id": "G35",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists CYP2D6 for both Metoclopramide (enzyme) and Amlodipine (enzyme).",
+      "drugs": [
+        {
+          "name": "Metoclopramide",
+          "source": "DrugBank",
+          "id": "DB01233"
+        },
+        {
+          "name": "Amlodipine",
+          "source": "DrugBank",
+          "id": "DB00381"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Metoclopramide"
+        },
+        {
+          "category": "medication",
+          "name": "Amlodipine"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "CYP2D6",
+          "source": "NCBI",
+          "id": "1565"
+        }
+      ],
+      "path": [
+        [
+          "Metoclopramide",
+          "enzyme",
+          "CYP2D6"
+        ],
+        [
+          "Amlodipine",
+          "enzyme",
+          "CYP2D6"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 323090
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 323242
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists CYP2D6 for both Metoclopramide (enzyme) and Amlodipine (enzyme).",
+      "label_passages": [],
+      "tokens": 29
+    },
+    "G36": {
+      "id": "G36",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists CYP3A4 for both Metoclopramide (enzyme) and Amlodipine (enzyme).",
+      "drugs": [
+        {
+          "name": "Metoclopramide",
+          "source": "DrugBank",
+          "id": "DB01233"
+        },
+        {
+          "name": "Amlodipine",
+          "source": "DrugBank",
+          "id": "DB00381"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Metoclopramide"
+        },
+        {
+          "category": "medication",
+          "name": "Amlodipine"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "CYP3A4",
+          "source": "NCBI",
+          "id": "1576"
+        }
+      ],
+      "path": [
+        [
+          "Metoclopramide",
+          "enzyme",
+          "CYP3A4"
+        ],
+        [
+          "Amlodipine",
+          "enzyme",
+          "CYP3A4"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 323886
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 324181
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists CYP3A4 for both Metoclopramide (enzyme) and Amlodipine (enzyme).",
+      "label_passages": [],
+      "tokens": 29
+    },
+    "G37": {
+      "id": "G37",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists DRD2 for both Levodopa (target) and Metoclopramide (target).",
+      "drugs": [
+        {
+          "name": "Levodopa",
+          "source": "DrugBank",
+          "id": "DB01235"
+        },
+        {
+          "name": "Metoclopramide",
+          "source": "DrugBank",
+          "id": "DB01233"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Levodopa"
+        },
+        {
+          "category": "medication",
+          "name": "Metoclopramide"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "DRD2",
+          "source": "NCBI",
+          "id": "1813"
+        }
+      ],
+      "path": [
+        [
+          "Levodopa",
+          "target",
+          "DRD2"
+        ],
+        [
+          "Metoclopramide",
+          "target",
+          "DRD2"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 333290
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 333291
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists DRD2 for both Levodopa (target) and Metoclopramide (target).",
+      "label_passages": [
+        {
+          "id": "T57",
+          "terms": [
+            "Metoclopramide"
+          ]
+        },
+        {
+          "id": "T105",
+          "terms": [
+            "Levodopa"
+          ]
+        },
+        {
+          "id": "T184",
+          "terms": [
+            "Metoclopramide"
+          ]
+        },
+        {
+          "id": "T190",
+          "terms": [
+            "Metoclopramide"
+          ]
+        }
+      ],
+      "tokens": 26
+    },
+    "G38": {
+      "id": "G38",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists SERPINA7 for both Furosemide (carrier) and Levothyroxine (carrier).",
+      "drugs": [
+        {
+          "name": "Furosemide",
+          "source": "DrugBank",
+          "id": "DB00695"
+        },
+        {
+          "name": "Levothyroxine",
+          "source": "DrugBank",
+          "id": "DB00451"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Furosemide"
+        },
+        {
+          "category": "medication",
+          "name": "Levothyroxine"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "SERPINA7",
+          "source": "NCBI",
+          "id": "6906"
+        }
+      ],
+      "path": [
+        [
+          "Furosemide",
+          "carrier",
+          "SERPINA7"
+        ],
+        [
+          "Levothyroxine",
+          "carrier",
+          "SERPINA7"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 321603
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 321610
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists SERPINA7 for both Furosemide (carrier) and Levothyroxine (carrier).",
+      "label_passages": [],
+      "tokens": 25
+    },
+    "G39": {
+      "id": "G39",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists SLC7A5 for both Levodopa (transporter) and Levothyroxine (transporter).",
+      "drugs": [
+        {
+          "name": "Levodopa",
+          "source": "DrugBank",
+          "id": "DB01235"
+        },
+        {
+          "name": "Levothyroxine",
+          "source": "DrugBank",
+          "id": "DB00451"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Levodopa"
+        },
+        {
+          "category": "medication",
+          "name": "Levothyroxine"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "SLC7A5",
+          "source": "NCBI",
+          "id": "8140"
+        }
+      ],
+      "path": [
+        [
+          "Levodopa",
+          "transporter",
+          "SLC7A5"
+        ],
+        [
+          "Levothyroxine",
+          "transporter",
+          "SLC7A5"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 343731
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 343735
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists SLC7A5 for both Levodopa (transporter) and Levothyroxine (transporter).",
+      "label_passages": [],
+      "tokens": 29
+    },
+    "G40": {
+      "id": "G40",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists UGT1A1 for both Furosemide (enzyme) and Levothyroxine (enzyme).",
+      "drugs": [
+        {
+          "name": "Furosemide",
+          "source": "DrugBank",
+          "id": "DB00695"
+        },
+        {
+          "name": "Levothyroxine",
+          "source": "DrugBank",
+          "id": "DB00451"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Furosemide"
+        },
+        {
+          "category": "medication",
+          "name": "Levothyroxine"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "UGT1A1",
+          "source": "NCBI",
+          "id": "54658"
+        }
+      ],
+      "path": [
+        [
+          "Furosemide",
+          "enzyme",
+          "UGT1A1"
+        ],
+        [
+          "Levothyroxine",
+          "enzyme",
+          "UGT1A1"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 326059
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 326070
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists UGT1A1 for both Furosemide (enzyme) and Levothyroxine (enzyme).",
+      "label_passages": [],
+      "tokens": 26
+    },
+    "G9": {
+      "id": "G9",
+      "template": "drug_condition",
+      "match": "exact",
+      "statement": "PrimeKG lists Amlodipine as indicated for hypertensive disorder, which matches the patient's condition \"Hypertensive disorder\".",
+      "drugs": [
+        {
+          "name": "Amlodipine",
+          "source": "DrugBank",
+          "id": "DB00381"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "condition",
+          "name": "Hypertensive disorder"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "hypertensive disorder",
+          "source": "MONDO",
+          "id": "5044"
+        }
+      ],
+      "path": [
+        [
+          "Amlodipine",
+          "indicated for",
+          "hypertensive disorder"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 346770
+        }
+      ],
+      "relation": "indication",
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Amlodipine as indicated for hypertensive disorder, which matches the patient's condition \"Hypertensive disorder\".",
+      "label_passages": [],
+      "tokens": 30
+    },
+    "G10": {
+      "id": "G10",
+      "template": "drug_condition",
+      "match": "exact",
+      "statement": "PrimeKG lists Furosemide as indicated for hypertensive disorder, which matches the patient's condition \"Hypertensive disorder\".",
+      "drugs": [
+        {
+          "name": "Furosemide",
+          "source": "DrugBank",
+          "id": "DB00695"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "condition",
+          "name": "Hypertensive disorder"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "hypertensive disorder",
+          "source": "MONDO",
+          "id": "5044"
+        }
+      ],
+      "path": [
+        [
+          "Furosemide",
+          "indicated for",
+          "hypertensive disorder"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 347074
+        }
+      ],
+      "relation": "indication",
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Furosemide as indicated for hypertensive disorder, which matches the patient's condition \"Hypertensive disorder\".",
+      "label_passages": [],
+      "tokens": 29
+    },
+    "G11": {
+      "id": "G11",
+      "template": "drug_condition",
+      "match": "exact",
+      "statement": "PrimeKG lists Levodopa as indicated for Parkinson disease, which matches the patient's condition \"Parkinson disease\".",
+      "drugs": [
+        {
+          "name": "Levodopa",
+          "source": "DrugBank",
+          "id": "DB01235"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "condition",
+          "name": "Parkinson disease"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "Parkinson disease",
+          "source": "MONDO_grouped",
+          "id": "11764_11658_13625_8199_14604_11613_14233_11562_8200_14796_17279_5180_6966_828_10796_10360_11737_13167"
+        }
+      ],
+      "path": [
+        [
+          "Levodopa",
+          "indicated for",
+          "Parkinson disease"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 347627
+        }
+      ],
+      "relation": "indication",
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Levodopa as indicated for Parkinson disease, which matches the patient's condition \"Parkinson disease\".",
+      "label_passages": [
+        {
+          "id": "T22",
+          "terms": [
+            "Parkinson disease"
+          ]
+        },
+        {
+          "id": "T76",
+          "terms": [
+            "Parkinson disease"
+          ]
+        },
+        {
+          "id": "T99",
+          "terms": [
+            "Parkinson disease"
+          ]
+        },
+        {
+          "id": "T119",
+          "terms": [
+            "Parkinson disease"
+          ]
+        },
+        {
+          "id": "T145",
+          "terms": [
+            "Parkinson disease"
+          ]
+        },
+        {
+          "id": "T197",
+          "terms": [
+            "Parkinson disease"
+          ]
+        },
+        {
+          "id": "T198",
+          "terms": [
+            "Parkinson disease"
+          ]
+        },
+        {
+          "id": "T200",
+          "terms": [
+            "Parkinson disease"
+          ]
+        },
+        {
+          "id": "T204",
+          "terms": [
+            "Parkinson disease"
+          ]
+        }
+      ],
+      "tokens": 25
+    },
+    "G13": {
+      "id": "G13",
+      "template": "drug_condition",
+      "match": "exact",
+      "statement": "PrimeKG lists Levothyroxine as indicated for hypothyroidism, which matches the patient's condition \"Hypothyroidism\".",
+      "drugs": [
+        {
+          "name": "Levothyroxine",
+          "source": "DrugBank",
+          "id": "DB00451"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "condition",
+          "name": "Hypothyroidism"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "hypothyroidism",
+          "source": "MONDO_grouped",
+          "id": "5420_16412_15777"
+        }
+      ],
+      "path": [
+        [
+          "Levothyroxine",
+          "indicated for",
+          "hypothyroidism"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 355019
+        }
+      ],
+      "relation": "indication",
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Levothyroxine as indicated for hypothyroidism, which matches the patient's condition \"Hypothyroidism\".",
+      "label_passages": [
+        {
+          "id": "T39",
+          "terms": [
+            "Hypothyroidism",
+            "hypothyroidism"
+          ]
+        },
+        {
+          "id": "T47",
+          "terms": [
+            "Hypothyroidism",
+            "hypothyroidism"
+          ]
+        },
+        {
+          "id": "T56",
+          "terms": [
+            "Hypothyroidism",
+            "hypothyroidism"
+          ]
+        },
+        {
+          "id": "T72",
+          "terms": [
+            "Hypothyroidism",
+            "hypothyroidism"
+          ]
+        },
+        {
+          "id": "T74",
+          "terms": [
+            "Hypothyroidism",
+            "hypothyroidism"
+          ]
+        },
+        {
+          "id": "T98",
+          "terms": [
+            "Hypothyroidism",
+            "hypothyroidism"
+          ]
+        },
+        {
+          "id": "T113",
+          "terms": [
+            "Hypothyroidism",
+            "hypothyroidism"
+          ]
+        },
+        {
+          "id": "T118",
+          "terms": [
+            "Hypothyroidism",
+            "hypothyroidism"
+          ]
+        },
+        {
+          "id": "T144",
+          "terms": [
+            "Hypothyroidism",
+            "hypothyroidism"
+          ]
+        },
+        {
+          "id": "T150",
+          "terms": [
+            "Hypothyroidism",
+            "hypothyroidism"
+          ]
+        },
+        {
+          "id": "T168",
+          "terms": [
+            "Hypothyroidism",
+            "hypothyroidism"
+          ]
+        },
+        {
+          "id": "T203",
+          "terms": [
+            "Hypothyroidism",
+            "hypothyroidism"
+          ]
+        }
+      ],
+      "tokens": 35
+    }
+  },
+  "coverage": {
+    "graph": {
+      "medications": [
+        {
+          "name": "Amlodipine",
+          "mapping_status": "mapped",
+          "primekg": {
+            "source": "DrugBank",
+            "id": "DB00381",
+            "name": "Amlodipine"
+          },
+          "in_graph": true,
+          "graph_targets_by_relation": {
+            "CONTRAINDICATION": 51,
+            "DRUG_DRUG": 13,
+            "DRUG_EFFECT": 86,
+            "DRUG_PROTEIN": 14,
+            "HAS_LABEL": 6,
+            "INDICATION": 7
+          }
+        },
+        {
+          "name": "Furosemide",
+          "mapping_status": "mapped",
+          "primekg": {
+            "source": "DrugBank",
+            "id": "DB00695",
+            "name": "Furosemide"
+          },
+          "in_graph": true,
+          "graph_targets_by_relation": {
+            "CONTRAINDICATION": 24,
+            "DRUG_DRUG": 14,
+            "DRUG_EFFECT": 71,
+            "DRUG_PROTEIN": 13,
+            "HAS_LABEL": 6,
+            "INDICATION": 3,
+            "OFF_LABEL_USE": 3
+          }
+        },
+        {
+          "name": "Metoclopramide",
+          "mapping_status": "mapped",
+          "primekg": {
+            "source": "DrugBank",
+            "id": "DB01233",
+            "name": "Metoclopramide"
+          },
+          "in_graph": true,
+          "graph_targets_by_relation": {
+            "CONTRAINDICATION": 27,
+            "DRUG_DRUG": 20,
+            "DRUG_EFFECT": 57,
+            "DRUG_PROTEIN": 9,
+            "HAS_LABEL": 6,
+            "INDICATION": 3
+          }
+        },
+        {
+          "name": "Levodopa",
+          "mapping_status": "mapped",
+          "primekg": {
+            "source": "DrugBank",
+            "id": "DB01235",
+            "name": "Levodopa"
+          },
+          "in_graph": true,
+          "graph_targets_by_relation": {
+            "CONTRAINDICATION": 40,
+            "DRUG_DRUG": 10,
+            "DRUG_PROTEIN": 11,
+            "HAS_LABEL": 6,
+            "INDICATION": 10,
+            "OFF_LABEL_USE": 1
+          }
+        },
+        {
+          "name": "Levothyroxine",
+          "mapping_status": "mapped",
+          "primekg": {
+            "source": "DrugBank",
+            "id": "DB00451",
+            "name": "Levothyroxine"
+          },
+          "in_graph": true,
+          "graph_targets_by_relation": {
+            "CONTRAINDICATION": 50,
+            "DRUG_DRUG": 11,
+            "DRUG_EFFECT": 44,
+            "DRUG_PROTEIN": 18,
+            "HAS_LABEL": 6,
+            "INDICATION": 15
+          }
+        }
+      ],
+      "symptoms": [
+        {
+          "name": "Tremor",
+          "mapping_status": "mapped",
+          "primekg": {
+            "source": "HPO",
+            "id": "1337",
+            "name": "Tremor"
+          },
+          "in_graph": true
+        },
+        {
+          "name": "Bradykinesia",
+          "mapping_status": "mapped",
+          "primekg": {
+            "source": "HPO",
+            "id": "2067",
+            "name": "Bradykinesia"
+          },
+          "in_graph": true
+        },
+        {
+          "name": "Ankle swelling",
+          "mapping_status": "mapped",
+          "primekg": {
+            "source": "HPO",
+            "id": "1785",
+            "name": "Ankle swelling"
+          },
+          "in_graph": true
+        }
+      ],
+      "conditions": [
+        {
+          "name": "Hypertensive disorder",
+          "mapping_status": "mapped",
+          "primekg": {
+            "source": "MONDO",
+            "id": "5044",
+            "name": "hypertensive disorder"
+          },
+          "in_graph": true
+        },
+        {
+          "name": "Hypothyroidism",
+          "mapping_status": "mapped",
+          "primekg": {
+            "source": "MONDO_grouped",
+            "id": "5420_16412_15777",
+            "name": "hypothyroidism"
+          },
+          "in_graph": true
+        },
+        {
+          "name": "Gastroparesis",
+          "mapping_status": "mapped",
+          "primekg": {
+            "source": "MONDO",
+            "id": "6769",
+            "name": "gastroparesis (disease)"
+          },
+          "in_graph": true
+        },
+        {
+          "name": "Parkinson disease",
+          "mapping_status": "mapped",
+          "primekg": {
+            "source": "MONDO_grouped",
+            "id": "11764_11658_13625_8199_14604_11613_14233_11562_8200_14796_17279_5180_6966_828_10796_10360_11737_13167",
+            "name": "Parkinson disease"
+          },
+          "in_graph": true
+        }
+      ]
+    },
+    "text": [
+      {
+        "drug_name": "Amlodipine",
+        "drug_source": "DrugBank",
+        "drug_id": "DB00381",
+        "status": "indexed"
+      },
+      {
+        "drug_name": "Furosemide",
+        "drug_source": "DrugBank",
+        "drug_id": "DB00695",
+        "status": "indexed"
+      },
+      {
+        "drug_name": "Metoclopramide",
+        "drug_source": "DrugBank",
+        "drug_id": "DB01233",
+        "status": "indexed"
+      },
+      {
+        "drug_name": "Levodopa",
+        "drug_source": "DrugBank",
+        "drug_id": "DB01235",
+        "status": "indexed"
+      },
+      {
+        "drug_name": "Levothyroxine",
+        "drug_source": "DrugBank",
+        "drug_id": "DB00451",
+        "status": "indexed"
+      }
+    ]
+  }
+}

@@ -1,0 +1,4124 @@
+{
+  "patient_id": "DP003",
+  "arm": "combined",
+  "model": "gpt-6.2-sol",
+  "reasoning_effort": null,
+  "dataset": "dummy",
+  "generated_utc": "2026-12-04T18:47:01+00:00",
+  "budget_tokens": 3000,
+  "graph_share": 0.4,
+  "coverage": "Medications:\n- Warfarin: label text indexed; graph: contraindication 55, drug drug 19, drug effect 46, drug protein 10, indication 3, off label use 1\n- Clopidogrel: label text indexed; graph: contraindication 7, drug drug 14, drug effect 103, drug protein 12, indication 3\n- Amiodarone: label text indexed; graph: contraindication 27, drug drug 21, drug effect 112, drug protein 31, indication 1, off label use 1\n- Ibuprofen: label text indexed; graph: contraindication 81, drug drug 19, drug effect 144, drug protein 27, indication 9\n- Omeprazole: label text indexed; graph: contraindication 8, drug drug 15, drug effect 123, drug protein 14, indication 9\nPatient terms not mapped to PrimeKG (no graph lookup; label text was still searched by their wording): none\nEvidence budget: 49 items (2958 tokens) fit; 205 lower-ranked items were left out.",
+  "source_file": "C:\\Northeastern\\NLP\\analysis\\Polypharmacy-GraphRAG\\DummyPatientRecord\\patient_DP003.txt",
+  "include_notes": false,
+  "retrieval": {
+    "top_k": 5,
+    "guided_top_k": 3,
+    "links_per_fact": 2,
+    "graph_share": 0.4,
+    "fact_order": "risk facts, hierarchy hops, shared proteins, indications",
+    "mode": "demo_unreviewed",
+    "index_signature": "50cb0fd081779fd1c599717d28f107b839307e88296c589843959339a3e82c10",
+    "graph": {
+      "status": "complete",
+      "kg_file": "kg.csv",
+      "kg_sha256": "0a5a010fcd88dcec572a573d98c26c1c244a11567092b6161d3ded611cfb5c69",
+      "edges": 4112,
+      "nodes": 1217,
+      "loaded_utc": "2026-12-04T18:34:58.362686+00:00"
+    }
+  },
+  "prompt_sha256": {
+    "system": "fc38b87539f314227a86b1d1a2839ea76531e9b8d2f247b164129391e3e9426f",
+    "analysis": "8d5ffbc8ac55c9317fbe3814deb27d2bb135e74ac0563d1694062e6023e4b93e",
+    "recommendation": "4074f22a02dd1db0bbaa4529314a3940ecfe47168693502fca9d1baf33126d80"
+  },
+  "package": {
+    "items": [
+      "G1",
+      "G2",
+      "G3",
+      "G4",
+      "G5",
+      "G6",
+      "G7",
+      "G8",
+      "G9",
+      "G10",
+      "G12",
+      "G15",
+      "G16",
+      "G17",
+      "G18",
+      "G19",
+      "G20",
+      "G21",
+      "G22",
+      "G24",
+      "G25",
+      "G26",
+      "G23",
+      "G27",
+      "G28",
+      "G29",
+      "G30",
+      "G31",
+      "G32",
+      "G33",
+      "G34",
+      "G35",
+      "G36",
+      "G37",
+      "G38",
+      "G39",
+      "G40",
+      "T85",
+      "T69",
+      "T125",
+      "T105",
+      "T88",
+      "T30",
+      "T24",
+      "T103",
+      "T177",
+      "T178",
+      "T7",
+      "T93"
+    ],
+    "tokens": 2958,
+    "omitted": 205
+  },
+  "evidence": {
+    "G1": {
+      "id": "G1",
+      "template": "drug_interaction",
+      "match": "exact",
+      "statement": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Amiodarone and Clopidogrel.",
+      "drugs": [
+        {
+          "name": "Amiodarone",
+          "source": "DrugBank",
+          "id": "DB01118"
+        },
+        {
+          "name": "Clopidogrel",
+          "source": "DrugBank",
+          "id": "DB00758"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Amiodarone"
+        },
+        {
+          "category": "medication",
+          "name": "Clopidogrel"
+        }
+      ],
+      "graph_nodes": [],
+      "path": [
+        [
+          "Amiodarone",
+          "synergistic interaction",
+          "Clopidogrel"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 630585
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 1732738
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Amiodarone and Clopidogrel.",
+      "label_passages": [
+        {
+          "id": "T69",
+          "terms": [
+            "Clopidogrel"
+          ]
+        },
+        {
+          "id": "T85",
+          "terms": [
+            "Clopidogrel"
+          ]
+        },
+        {
+          "id": "T102",
+          "terms": [
+            "Clopidogrel"
+          ]
+        }
+      ],
+      "tokens": 27
+    },
+    "G2": {
+      "id": "G2",
+      "template": "drug_interaction",
+      "match": "exact",
+      "statement": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Amiodarone and Ibuprofen.",
+      "drugs": [
+        {
+          "name": "Amiodarone",
+          "source": "DrugBank",
+          "id": "DB01118"
+        },
+        {
+          "name": "Ibuprofen",
+          "source": "DrugBank",
+          "id": "DB01050"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Amiodarone"
+        },
+        {
+          "category": "medication",
+          "name": "Ibuprofen"
+        }
+      ],
+      "graph_nodes": [],
+      "path": [
+        [
+          "Amiodarone",
+          "synergistic interaction",
+          "Ibuprofen"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 1487092
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 1732902
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Amiodarone and Ibuprofen.",
+      "label_passages": [],
+      "tokens": 26
+    },
+    "G3": {
+      "id": "G3",
+      "template": "drug_interaction",
+      "match": "exact",
+      "statement": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Amiodarone and Omeprazole.",
+      "drugs": [
+        {
+          "name": "Amiodarone",
+          "source": "DrugBank",
+          "id": "DB01118"
+        },
+        {
+          "name": "Omeprazole",
+          "source": "DrugBank",
+          "id": "DB00338"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Amiodarone"
+        },
+        {
+          "category": "medication",
+          "name": "Omeprazole"
+        }
+      ],
+      "graph_nodes": [],
+      "path": [
+        [
+          "Amiodarone",
+          "synergistic interaction",
+          "Omeprazole"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 1379755
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 1732482
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Amiodarone and Omeprazole.",
+      "label_passages": [],
+      "tokens": 26
+    },
+    "G4": {
+      "id": "G4",
+      "template": "drug_interaction",
+      "match": "exact",
+      "statement": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Amiodarone and Warfarin.",
+      "drugs": [
+        {
+          "name": "Amiodarone",
+          "source": "DrugBank",
+          "id": "DB01118"
+        },
+        {
+          "name": "Warfarin",
+          "source": "DrugBank",
+          "id": "DB00682"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Amiodarone"
+        },
+        {
+          "category": "medication",
+          "name": "Warfarin"
+        }
+      ],
+      "graph_nodes": [],
+      "path": [
+        [
+          "Amiodarone",
+          "synergistic interaction",
+          "Warfarin"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 769208
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 1732686
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Amiodarone and Warfarin.",
+      "label_passages": [
+        {
+          "id": "T105",
+          "terms": [
+            "Amiodarone"
+          ]
+        },
+        {
+          "id": "T125",
+          "terms": [
+            "Warfarin"
+          ]
+        },
+        {
+          "id": "T185",
+          "terms": [
+            "Warfarin"
+          ]
+        },
+        {
+          "id": "T195",
+          "terms": [
+            "Amiodarone"
+          ]
+        }
+      ],
+      "tokens": 25
+    },
+    "G5": {
+      "id": "G5",
+      "template": "drug_interaction",
+      "match": "exact",
+      "statement": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Ibuprofen and Clopidogrel.",
+      "drugs": [
+        {
+          "name": "Ibuprofen",
+          "source": "DrugBank",
+          "id": "DB01050"
+        },
+        {
+          "name": "Clopidogrel",
+          "source": "DrugBank",
+          "id": "DB00758"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Ibuprofen"
+        },
+        {
+          "category": "medication",
+          "name": "Clopidogrel"
+        }
+      ],
+      "graph_nodes": [],
+      "path": [
+        [
+          "Ibuprofen",
+          "synergistic interaction",
+          "Clopidogrel"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 630551
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 1486879
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Ibuprofen and Clopidogrel.",
+      "label_passages": [],
+      "tokens": 28
+    },
+    "G6": {
+      "id": "G6",
+      "template": "drug_interaction",
+      "match": "exact",
+      "statement": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Ibuprofen and Omeprazole.",
+      "drugs": [
+        {
+          "name": "Ibuprofen",
+          "source": "DrugBank",
+          "id": "DB01050"
+        },
+        {
+          "name": "Omeprazole",
+          "source": "DrugBank",
+          "id": "DB00338"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Ibuprofen"
+        },
+        {
+          "category": "medication",
+          "name": "Omeprazole"
+        }
+      ],
+      "graph_nodes": [],
+      "path": [
+        [
+          "Ibuprofen",
+          "synergistic interaction",
+          "Omeprazole"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 1379725
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 1486634
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Ibuprofen and Omeprazole.",
+      "label_passages": [],
+      "tokens": 27
+    },
+    "G7": {
+      "id": "G7",
+      "template": "drug_interaction",
+      "match": "exact",
+      "statement": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Ibuprofen and Warfarin.",
+      "drugs": [
+        {
+          "name": "Ibuprofen",
+          "source": "DrugBank",
+          "id": "DB01050"
+        },
+        {
+          "name": "Warfarin",
+          "source": "DrugBank",
+          "id": "DB00682"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Ibuprofen"
+        },
+        {
+          "category": "medication",
+          "name": "Warfarin"
+        }
+      ],
+      "graph_nodes": [],
+      "path": [
+        [
+          "Ibuprofen",
+          "synergistic interaction",
+          "Warfarin"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 769165
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 1486831
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Ibuprofen and Warfarin.",
+      "label_passages": [
+        {
+          "id": "T23",
+          "terms": [
+            "Warfarin"
+          ]
+        },
+        {
+          "id": "T30",
+          "terms": [
+            "Ibuprofen"
+          ]
+        },
+        {
+          "id": "T88",
+          "terms": [
+            "Ibuprofen"
+          ]
+        },
+        {
+          "id": "T114",
+          "terms": [
+            "Warfarin"
+          ]
+        },
+        {
+          "id": "T119",
+          "terms": [
+            "Warfarin"
+          ]
+        },
+        {
+          "id": "T134",
+          "terms": [
+            "Warfarin"
+          ]
+        },
+        {
+          "id": "T149",
+          "terms": [
+            "Ibuprofen"
+          ]
+        }
+      ],
+      "tokens": 26
+    },
+    "G8": {
+      "id": "G8",
+      "template": "drug_interaction",
+      "match": "exact",
+      "statement": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Omeprazole and Clopidogrel.",
+      "drugs": [
+        {
+          "name": "Omeprazole",
+          "source": "DrugBank",
+          "id": "DB00338"
+        },
+        {
+          "name": "Clopidogrel",
+          "source": "DrugBank",
+          "id": "DB00758"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Omeprazole"
+        },
+        {
+          "category": "medication",
+          "name": "Clopidogrel"
+        }
+      ],
+      "graph_nodes": [],
+      "path": [
+        [
+          "Omeprazole",
+          "synergistic interaction",
+          "Clopidogrel"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 630240
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 1379629
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Omeprazole and Clopidogrel.",
+      "label_passages": [
+        {
+          "id": "T24",
+          "terms": [
+            "Clopidogrel"
+          ]
+        },
+        {
+          "id": "T34",
+          "terms": [
+            "Clopidogrel"
+          ]
+        },
+        {
+          "id": "T51",
+          "terms": [
+            "Omeprazole"
+          ]
+        },
+        {
+          "id": "T57",
+          "terms": [
+            "Omeprazole"
+          ]
+        },
+        {
+          "id": "T74",
+          "terms": [
+            "Omeprazole"
+          ]
+        },
+        {
+          "id": "T90",
+          "terms": [
+            "Omeprazole"
+          ]
+        },
+        {
+          "id": "T103",
+          "terms": [
+            "Omeprazole"
+          ]
+        }
+      ],
+      "tokens": 28
+    },
+    "G9": {
+      "id": "G9",
+      "template": "drug_interaction",
+      "match": "exact",
+      "statement": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Warfarin and Clopidogrel.",
+      "drugs": [
+        {
+          "name": "Warfarin",
+          "source": "DrugBank",
+          "id": "DB00682"
+        },
+        {
+          "name": "Clopidogrel",
+          "source": "DrugBank",
+          "id": "DB00758"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Warfarin"
+        },
+        {
+          "category": "medication",
+          "name": "Clopidogrel"
+        }
+      ],
+      "graph_nodes": [],
+      "path": [
+        [
+          "Warfarin",
+          "synergistic interaction",
+          "Clopidogrel"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 630391
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 768978
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Warfarin and Clopidogrel.",
+      "label_passages": [
+        {
+          "id": "T149",
+          "terms": [
+            "Clopidogrel"
+          ]
+        },
+        {
+          "id": "T177",
+          "terms": [
+            "Warfarin"
+          ]
+        },
+        {
+          "id": "T178",
+          "terms": [
+            "Warfarin"
+          ]
+        },
+        {
+          "id": "T180",
+          "terms": [
+            "Warfarin"
+          ]
+        },
+        {
+          "id": "T186",
+          "terms": [
+            "Warfarin"
+          ]
+        }
+      ],
+      "tokens": 27
+    },
+    "G10": {
+      "id": "G10",
+      "template": "drug_interaction",
+      "match": "exact",
+      "statement": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Warfarin and Omeprazole.",
+      "drugs": [
+        {
+          "name": "Warfarin",
+          "source": "DrugBank",
+          "id": "DB00682"
+        },
+        {
+          "name": "Omeprazole",
+          "source": "DrugBank",
+          "id": "DB00338"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Warfarin"
+        },
+        {
+          "category": "medication",
+          "name": "Omeprazole"
+        }
+      ],
+      "graph_nodes": [],
+      "path": [
+        [
+          "Warfarin",
+          "synergistic interaction",
+          "Omeprazole"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 768703
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 1379595
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Warfarin and Omeprazole.",
+      "label_passages": [
+        {
+          "id": "T7",
+          "terms": [
+            "Warfarin"
+          ]
+        },
+        {
+          "id": "T105",
+          "terms": [
+            "Omeprazole"
+          ]
+        },
+        {
+          "id": "T154",
+          "terms": [
+            "Warfarin"
+          ]
+        }
+      ],
+      "tokens": 26
+    },
+    "G12": {
+      "id": "G12",
+      "template": "drug_condition",
+      "match": "exact",
+      "statement": "PrimeKG lists Ibuprofen as contraindicated in coronary artery disease, which matches the patient's condition \"Coronary artery disease\".",
+      "drugs": [
+        {
+          "name": "Ibuprofen",
+          "source": "DrugBank",
+          "id": "DB01050"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "condition",
+          "name": "Coronary artery disease"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "coronary artery disease",
+          "source": "MONDO",
+          "id": "5010"
+        }
+      ],
+      "path": [
+        [
+          "Ibuprofen",
+          "contraindicated in",
+          "coronary artery disease"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 369282
+        }
+      ],
+      "relation": "contraindication",
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Ibuprofen as contraindicated in coronary artery disease, which matches the patient's condition \"Coronary artery disease\".",
+      "label_passages": [],
+      "tokens": 32
+    },
+    "G15": {
+      "id": "G15",
+      "template": "side_effect",
+      "match": "exact",
+      "statement": "PrimeKG lists Fatigue as a side effect of Amiodarone, which matches the patient's symptom \"Fatigue\".",
+      "drugs": [
+        {
+          "name": "Amiodarone",
+          "source": "DrugBank",
+          "id": "DB01118"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "symptom",
+          "name": "Fatigue"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "Fatigue",
+          "source": "HPO",
+          "id": "12378"
+        }
+      ],
+      "path": [
+        [
+          "Amiodarone",
+          "side effect",
+          "Fatigue"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3352874
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Fatigue as a side effect of Amiodarone, which matches the patient's symptom \"Fatigue\".",
+      "label_passages": [],
+      "tokens": 27
+    },
+    "G16": {
+      "id": "G16",
+      "template": "side_effect",
+      "match": "exact",
+      "statement": "PrimeKG lists Fatigue as a side effect of Clopidogrel, which matches the patient's symptom \"Fatigue\".",
+      "drugs": [
+        {
+          "name": "Clopidogrel",
+          "source": "DrugBank",
+          "id": "DB00758"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "symptom",
+          "name": "Fatigue"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "Fatigue",
+          "source": "HPO",
+          "id": "12378"
+        }
+      ],
+      "path": [
+        [
+          "Clopidogrel",
+          "side effect",
+          "Fatigue"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3359749
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Fatigue as a side effect of Clopidogrel, which matches the patient's symptom \"Fatigue\".",
+      "label_passages": [],
+      "tokens": 29
+    },
+    "G17": {
+      "id": "G17",
+      "template": "side_effect",
+      "match": "exact",
+      "statement": "PrimeKG lists Fatigue as a side effect of Ibuprofen, which matches the patient's symptom \"Fatigue\".",
+      "drugs": [
+        {
+          "name": "Ibuprofen",
+          "source": "DrugBank",
+          "id": "DB01050"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "symptom",
+          "name": "Fatigue"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "Fatigue",
+          "source": "HPO",
+          "id": "12378"
+        }
+      ],
+      "path": [
+        [
+          "Ibuprofen",
+          "side effect",
+          "Fatigue"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3368700
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Fatigue as a side effect of Ibuprofen, which matches the patient's symptom \"Fatigue\".",
+      "label_passages": [
+        {
+          "id": "T93",
+          "terms": [
+            "Fatigue"
+          ]
+        },
+        {
+          "id": "T160",
+          "terms": [
+            "Fatigue"
+          ]
+        }
+      ],
+      "tokens": 28
+    },
+    "G18": {
+      "id": "G18",
+      "template": "side_effect",
+      "match": "exact",
+      "statement": "PrimeKG lists Fatigue as a side effect of Omeprazole, which matches the patient's symptom \"Fatigue\".",
+      "drugs": [
+        {
+          "name": "Omeprazole",
+          "source": "DrugBank",
+          "id": "DB00338"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "symptom",
+          "name": "Fatigue"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "Fatigue",
+          "source": "HPO",
+          "id": "12378"
+        }
+      ],
+      "path": [
+        [
+          "Omeprazole",
+          "side effect",
+          "Fatigue"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3378202
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Fatigue as a side effect of Omeprazole, which matches the patient's symptom \"Fatigue\".",
+      "label_passages": [],
+      "tokens": 28
+    },
+    "G19": {
+      "id": "G19",
+      "template": "side_effect",
+      "match": "exact",
+      "statement": "PrimeKG lists Fatigue as a side effect of Warfarin, which matches the patient's symptom \"Fatigue\".",
+      "drugs": [
+        {
+          "name": "Warfarin",
+          "source": "DrugBank",
+          "id": "DB00682"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "symptom",
+          "name": "Fatigue"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "Fatigue",
+          "source": "HPO",
+          "id": "12378"
+        }
+      ],
+      "path": [
+        [
+          "Warfarin",
+          "side effect",
+          "Fatigue"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3408581
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Fatigue as a side effect of Warfarin, which matches the patient's symptom \"Fatigue\".",
+      "label_passages": [],
+      "tokens": 27
+    },
+    "G20": {
+      "id": "G20",
+      "template": "side_effect",
+      "match": "exact",
+      "statement": "PrimeKG lists Melena as a side effect of Ibuprofen, which matches the patient's symptom \"Melena\".",
+      "drugs": [
+        {
+          "name": "Ibuprofen",
+          "source": "DrugBank",
+          "id": "DB01050"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "symptom",
+          "name": "Melena"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "Melena",
+          "source": "HPO",
+          "id": "2249"
+        }
+      ],
+      "path": [
+        [
+          "Ibuprofen",
+          "side effect",
+          "Melena"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3368726
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Melena as a side effect of Ibuprofen, which matches the patient's symptom \"Melena\".",
+      "label_passages": [
+        {
+          "id": "T50",
+          "terms": [
+            "Melena"
+          ]
+        },
+        {
+          "id": "T79",
+          "terms": [
+            "Melena"
+          ]
+        },
+        {
+          "id": "T142",
+          "terms": [
+            "Melena"
+          ]
+        }
+      ],
+      "tokens": 30
+    },
+    "G21": {
+      "id": "G21",
+      "template": "side_effect",
+      "match": "exact",
+      "statement": "PrimeKG lists Melena as a side effect of Omeprazole, which matches the patient's symptom \"Melena\".",
+      "drugs": [
+        {
+          "name": "Omeprazole",
+          "source": "DrugBank",
+          "id": "DB00338"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "symptom",
+          "name": "Melena"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "Melena",
+          "source": "HPO",
+          "id": "2249"
+        }
+      ],
+      "path": [
+        [
+          "Omeprazole",
+          "side effect",
+          "Melena"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3378286
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Melena as a side effect of Omeprazole, which matches the patient's symptom \"Melena\".",
+      "label_passages": [],
+      "tokens": 30
+    },
+    "G22": {
+      "id": "G22",
+      "template": "side_effect",
+      "match": "exact",
+      "statement": "PrimeKG lists Melena as a side effect of Warfarin, which matches the patient's symptom \"Melena\".",
+      "drugs": [
+        {
+          "name": "Warfarin",
+          "source": "DrugBank",
+          "id": "DB00682"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "symptom",
+          "name": "Melena"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "Melena",
+          "source": "HPO",
+          "id": "2249"
+        }
+      ],
+      "path": [
+        [
+          "Warfarin",
+          "side effect",
+          "Melena"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3408593
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Melena as a side effect of Warfarin, which matches the patient's symptom \"Melena\".",
+      "label_passages": [
+        {
+          "id": "T59",
+          "terms": [
+            "Melena"
+          ]
+        },
+        {
+          "id": "T80",
+          "terms": [
+            "Melena"
+          ]
+        }
+      ],
+      "tokens": 29
+    },
+    "G24": {
+      "id": "G24",
+      "template": "prescribing_cascade",
+      "match": "pattern",
+      "statement": "Prescribing-cascade pattern: PrimeKG lists Arthritis as side effect of Clopidogrel; osteoarthritis has it as a feature, and Ibuprofen is indicated for osteoarthritis. Started: Clopidogrel 2025-06-12, Ibuprofen 2026-10-20.",
+      "drugs": [
+        {
+          "name": "Clopidogrel",
+          "source": "DrugBank",
+          "id": "DB00758"
+        },
+        {
+          "name": "Ibuprofen",
+          "source": "DrugBank",
+          "id": "DB01050"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Clopidogrel"
+        },
+        {
+          "category": "medication",
+          "name": "Ibuprofen"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "osteoarthritis",
+          "source": "MONDO_grouped",
+          "id": "5178_6629_5416_6630_6631_6632"
+        },
+        {
+          "id": "1369",
+          "name": "Arthritis",
+          "source": "HPO"
+        }
+      ],
+      "path": [
+        [
+          "Clopidogrel",
+          "side effect",
+          "Arthritis"
+        ],
+        [
+          "osteoarthritis",
+          "has feature",
+          "Arthritis"
+        ],
+        [
+          "Ibuprofen",
+          "indicated for",
+          "osteoarthritis"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 382034
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3359727
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 5949366
+        }
+      ],
+      "start_dates": {
+        "Clopidogrel": "2025-06-12",
+        "Ibuprofen": "2026-10-20"
+      },
+      "second_started_after_first": true,
+      "kind": "graph_fact",
+      "text": "Prescribing-cascade pattern: PrimeKG lists Arthritis as side effect of Clopidogrel; osteoarthritis has it as a feature, and Ibuprofen is indicated for osteoarthritis. Started: Clopidogrel 2025-06-12, Ibuprofen 2026-10-20.",
+      "label_passages": [
+        {
+          "id": "T19",
+          "terms": [
+            "osteoarthritis"
+          ]
+        },
+        {
+          "id": "T75",
+          "terms": [
+            "osteoarthritis"
+          ]
+        },
+        {
+          "id": "T91",
+          "terms": [
+            "osteoarthritis"
+          ]
+        },
+        {
+          "id": "T111",
+          "terms": [
+            "Arthritis"
+          ]
+        },
+        {
+          "id": "T155",
+          "terms": [
+            "osteoarthritis"
+          ]
+        }
+      ],
+      "tokens": 75
+    },
+    "G25": {
+      "id": "G25",
+      "template": "prescribing_cascade",
+      "match": "pattern",
+      "statement": "Prescribing-cascade pattern: PrimeKG lists Arthritis as side effect of Omeprazole; osteoarthritis has it as a feature, and Ibuprofen is indicated for osteoarthritis. Started: Omeprazole 2020-03-01, Ibuprofen 2026-10-20.",
+      "drugs": [
+        {
+          "name": "Omeprazole",
+          "source": "DrugBank",
+          "id": "DB00338"
+        },
+        {
+          "name": "Ibuprofen",
+          "source": "DrugBank",
+          "id": "DB01050"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Omeprazole"
+        },
+        {
+          "category": "medication",
+          "name": "Ibuprofen"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "osteoarthritis",
+          "source": "MONDO_grouped",
+          "id": "5178_6629_5416_6630_6631_6632"
+        },
+        {
+          "id": "1369",
+          "name": "Arthritis",
+          "source": "HPO"
+        }
+      ],
+      "path": [
+        [
+          "Omeprazole",
+          "side effect",
+          "Arthritis"
+        ],
+        [
+          "osteoarthritis",
+          "has feature",
+          "Arthritis"
+        ],
+        [
+          "Ibuprofen",
+          "indicated for",
+          "osteoarthritis"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 382034
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3378297
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 5949366
+        }
+      ],
+      "start_dates": {
+        "Omeprazole": "2020-03-01",
+        "Ibuprofen": "2026-10-20"
+      },
+      "second_started_after_first": true,
+      "kind": "graph_fact",
+      "text": "Prescribing-cascade pattern: PrimeKG lists Arthritis as side effect of Omeprazole; osteoarthritis has it as a feature, and Ibuprofen is indicated for osteoarthritis. Started: Omeprazole 2020-03-01, Ibuprofen 2026-10-20.",
+      "label_passages": [
+        {
+          "id": "T19",
+          "terms": [
+            "osteoarthritis"
+          ]
+        },
+        {
+          "id": "T75",
+          "terms": [
+            "osteoarthritis"
+          ]
+        },
+        {
+          "id": "T91",
+          "terms": [
+            "osteoarthritis"
+          ]
+        },
+        {
+          "id": "T155",
+          "terms": [
+            "osteoarthritis"
+          ]
+        }
+      ],
+      "tokens": 72
+    },
+    "G26": {
+      "id": "G26",
+      "template": "prescribing_cascade",
+      "match": "pattern",
+      "statement": "Prescribing-cascade pattern: PrimeKG lists Gastroesophageal reflux as side effect of Ibuprofen; gastroesophageal reflux disease has it as a feature, and Omeprazole is indicated for gastroesophageal reflux disease. Started: Ibuprofen 2026-10-20, Omeprazole 2020-03-01.",
+      "drugs": [
+        {
+          "name": "Ibuprofen",
+          "source": "DrugBank",
+          "id": "DB01050"
+        },
+        {
+          "name": "Omeprazole",
+          "source": "DrugBank",
+          "id": "DB00338"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Ibuprofen"
+        },
+        {
+          "category": "medication",
+          "name": "Omeprazole"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "gastroesophageal reflux disease",
+          "source": "MONDO",
+          "id": "7186"
+        },
+        {
+          "id": "2020",
+          "name": "Gastroesophageal reflux",
+          "source": "HPO"
+        }
+      ],
+      "path": [
+        [
+          "Ibuprofen",
+          "side effect",
+          "Gastroesophageal reflux"
+        ],
+        [
+          "gastroesophageal reflux disease",
+          "has feature",
+          "Gastroesophageal reflux"
+        ],
+        [
+          "Omeprazole",
+          "indicated for",
+          "gastroesophageal reflux disease"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 375389
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3094314
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3368701
+        }
+      ],
+      "start_dates": {
+        "Ibuprofen": "2026-10-20",
+        "Omeprazole": "2020-03-01"
+      },
+      "second_started_after_first": false,
+      "kind": "graph_fact",
+      "text": "Prescribing-cascade pattern: PrimeKG lists Gastroesophageal reflux as side effect of Ibuprofen; gastroesophageal reflux disease has it as a feature, and Omeprazole is indicated for gastroesophageal reflux disease. Started: Ibuprofen 2026-10-20, Omeprazole 2020-03-01.",
+      "label_passages": [],
+      "tokens": 88
+    },
+    "G23": {
+      "id": "G23",
+      "template": "side_effect",
+      "match": "hierarchy_1hop",
+      "statement": "PrimeKG lists Gastrointestinal hemorrhage as a side effect of Clopidogrel; Gastrointestinal hemorrhage is one hierarchy step from Melena, which the patient's symptom \"Melena\" maps to.",
+      "drugs": [
+        {
+          "name": "Clopidogrel",
+          "source": "DrugBank",
+          "id": "DB00758"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "symptom",
+          "name": "Melena"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "Gastrointestinal hemorrhage",
+          "source": "HPO",
+          "id": "2239"
+        },
+        {
+          "name": "Melena",
+          "source": "HPO",
+          "id": "2249"
+        }
+      ],
+      "path": [
+        [
+          "Clopidogrel",
+          "side effect",
+          "Gastrointestinal hemorrhage"
+        ],
+        [
+          "Gastrointestinal hemorrhage",
+          "parent-child",
+          "Melena"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3359753
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 5781225
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Gastrointestinal hemorrhage as a side effect of Clopidogrel; Gastrointestinal hemorrhage is one hierarchy step from Melena, which the patient's symptom \"Melena\" maps to.",
+      "label_passages": [
+        {
+          "id": "T147",
+          "terms": [
+            "Gastrointestinal hemorrhage"
+          ]
+        },
+        {
+          "id": "T166",
+          "terms": [
+            "Gastrointestinal hemorrhage"
+          ]
+        }
+      ],
+      "tokens": 54
+    },
+    "G27": {
+      "id": "G27",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists ABCB1 for both Amiodarone (transporter) and Clopidogrel (transporter).",
+      "drugs": [
+        {
+          "name": "Amiodarone",
+          "source": "DrugBank",
+          "id": "DB01118"
+        },
+        {
+          "name": "Clopidogrel",
+          "source": "DrugBank",
+          "id": "DB00758"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Amiodarone"
+        },
+        {
+          "category": "medication",
+          "name": "Clopidogrel"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "ABCB1",
+          "source": "NCBI",
+          "id": "5243"
+        }
+      ],
+      "path": [
+        [
+          "Amiodarone",
+          "transporter",
+          "ABCB1"
+        ],
+        [
+          "Clopidogrel",
+          "transporter",
+          "ABCB1"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 344485
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 344548
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists ABCB1 for both Amiodarone (transporter) and Clopidogrel (transporter).",
+      "label_passages": [
+        {
+          "id": "T69",
+          "terms": [
+            "Clopidogrel"
+          ]
+        },
+        {
+          "id": "T85",
+          "terms": [
+            "Clopidogrel"
+          ]
+        },
+        {
+          "id": "T102",
+          "terms": [
+            "Clopidogrel"
+          ]
+        }
+      ],
+      "tokens": 27
+    },
+    "G28": {
+      "id": "G28",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists ABCB1 for both Amiodarone (transporter) and Ibuprofen (transporter).",
+      "drugs": [
+        {
+          "name": "Amiodarone",
+          "source": "DrugBank",
+          "id": "DB01118"
+        },
+        {
+          "name": "Ibuprofen",
+          "source": "DrugBank",
+          "id": "DB01050"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Amiodarone"
+        },
+        {
+          "category": "medication",
+          "name": "Ibuprofen"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "ABCB1",
+          "source": "NCBI",
+          "id": "5243"
+        }
+      ],
+      "path": [
+        [
+          "Amiodarone",
+          "transporter",
+          "ABCB1"
+        ],
+        [
+          "Ibuprofen",
+          "transporter",
+          "ABCB1"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 344534
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 344548
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists ABCB1 for both Amiodarone (transporter) and Ibuprofen (transporter).",
+      "label_passages": [],
+      "tokens": 26
+    },
+    "G29": {
+      "id": "G29",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists ABCB1 for both Amiodarone (transporter) and Omeprazole (transporter).",
+      "drugs": [
+        {
+          "name": "Amiodarone",
+          "source": "DrugBank",
+          "id": "DB01118"
+        },
+        {
+          "name": "Omeprazole",
+          "source": "DrugBank",
+          "id": "DB00338"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Amiodarone"
+        },
+        {
+          "category": "medication",
+          "name": "Omeprazole"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "ABCB1",
+          "source": "NCBI",
+          "id": "5243"
+        }
+      ],
+      "path": [
+        [
+          "Amiodarone",
+          "transporter",
+          "ABCB1"
+        ],
+        [
+          "Omeprazole",
+          "transporter",
+          "ABCB1"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 344386
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 344548
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists ABCB1 for both Amiodarone (transporter) and Omeprazole (transporter).",
+      "label_passages": [],
+      "tokens": 26
+    },
+    "G30": {
+      "id": "G30",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists ABCB1 for both Ibuprofen (transporter) and Clopidogrel (transporter).",
+      "drugs": [
+        {
+          "name": "Ibuprofen",
+          "source": "DrugBank",
+          "id": "DB01050"
+        },
+        {
+          "name": "Clopidogrel",
+          "source": "DrugBank",
+          "id": "DB00758"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Ibuprofen"
+        },
+        {
+          "category": "medication",
+          "name": "Clopidogrel"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "ABCB1",
+          "source": "NCBI",
+          "id": "5243"
+        }
+      ],
+      "path": [
+        [
+          "Ibuprofen",
+          "transporter",
+          "ABCB1"
+        ],
+        [
+          "Clopidogrel",
+          "transporter",
+          "ABCB1"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 344485
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 344534
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists ABCB1 for both Ibuprofen (transporter) and Clopidogrel (transporter).",
+      "label_passages": [],
+      "tokens": 28
+    },
+    "G31": {
+      "id": "G31",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists ABCB1 for both Ibuprofen (transporter) and Omeprazole (transporter).",
+      "drugs": [
+        {
+          "name": "Ibuprofen",
+          "source": "DrugBank",
+          "id": "DB01050"
+        },
+        {
+          "name": "Omeprazole",
+          "source": "DrugBank",
+          "id": "DB00338"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Ibuprofen"
+        },
+        {
+          "category": "medication",
+          "name": "Omeprazole"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "ABCB1",
+          "source": "NCBI",
+          "id": "5243"
+        }
+      ],
+      "path": [
+        [
+          "Ibuprofen",
+          "transporter",
+          "ABCB1"
+        ],
+        [
+          "Omeprazole",
+          "transporter",
+          "ABCB1"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 344386
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 344534
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists ABCB1 for both Ibuprofen (transporter) and Omeprazole (transporter).",
+      "label_passages": [],
+      "tokens": 27
+    },
+    "G32": {
+      "id": "G32",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists ABCB1 for both Omeprazole (transporter) and Clopidogrel (transporter).",
+      "drugs": [
+        {
+          "name": "Omeprazole",
+          "source": "DrugBank",
+          "id": "DB00338"
+        },
+        {
+          "name": "Clopidogrel",
+          "source": "DrugBank",
+          "id": "DB00758"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Omeprazole"
+        },
+        {
+          "category": "medication",
+          "name": "Clopidogrel"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "ABCB1",
+          "source": "NCBI",
+          "id": "5243"
+        }
+      ],
+      "path": [
+        [
+          "Omeprazole",
+          "transporter",
+          "ABCB1"
+        ],
+        [
+          "Clopidogrel",
+          "transporter",
+          "ABCB1"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 344386
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 344485
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists ABCB1 for both Omeprazole (transporter) and Clopidogrel (transporter).",
+      "label_passages": [
+        {
+          "id": "T24",
+          "terms": [
+            "Clopidogrel"
+          ]
+        },
+        {
+          "id": "T34",
+          "terms": [
+            "Clopidogrel"
+          ]
+        },
+        {
+          "id": "T51",
+          "terms": [
+            "Omeprazole"
+          ]
+        },
+        {
+          "id": "T57",
+          "terms": [
+            "Omeprazole"
+          ]
+        },
+        {
+          "id": "T74",
+          "terms": [
+            "Omeprazole"
+          ]
+        },
+        {
+          "id": "T90",
+          "terms": [
+            "Omeprazole"
+          ]
+        },
+        {
+          "id": "T103",
+          "terms": [
+            "Omeprazole"
+          ]
+        }
+      ],
+      "tokens": 28
+    },
+    "G33": {
+      "id": "G33",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists ALB for both Amiodarone (carrier) and Ibuprofen (carrier).",
+      "drugs": [
+        {
+          "name": "Amiodarone",
+          "source": "DrugBank",
+          "id": "DB01118"
+        },
+        {
+          "name": "Ibuprofen",
+          "source": "DrugBank",
+          "id": "DB01050"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Amiodarone"
+        },
+        {
+          "category": "medication",
+          "name": "Ibuprofen"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "ALB",
+          "source": "NCBI",
+          "id": "213"
+        }
+      ],
+      "path": [
+        [
+          "Amiodarone",
+          "carrier",
+          "ALB"
+        ],
+        [
+          "Ibuprofen",
+          "carrier",
+          "ALB"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 321369
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 321384
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists ALB for both Amiodarone (carrier) and Ibuprofen (carrier).",
+      "label_passages": [],
+      "tokens": 23
+    },
+    "G34": {
+      "id": "G34",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists ALB for both Amiodarone (carrier) and Warfarin (carrier).",
+      "drugs": [
+        {
+          "name": "Amiodarone",
+          "source": "DrugBank",
+          "id": "DB01118"
+        },
+        {
+          "name": "Warfarin",
+          "source": "DrugBank",
+          "id": "DB00682"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Amiodarone"
+        },
+        {
+          "category": "medication",
+          "name": "Warfarin"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "ALB",
+          "source": "NCBI",
+          "id": "213"
+        }
+      ],
+      "path": [
+        [
+          "Amiodarone",
+          "carrier",
+          "ALB"
+        ],
+        [
+          "Warfarin",
+          "carrier",
+          "ALB"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 321294
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 321384
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists ALB for both Amiodarone (carrier) and Warfarin (carrier).",
+      "label_passages": [
+        {
+          "id": "T105",
+          "terms": [
+            "Amiodarone"
+          ]
+        },
+        {
+          "id": "T125",
+          "terms": [
+            "Warfarin"
+          ]
+        },
+        {
+          "id": "T185",
+          "terms": [
+            "Warfarin"
+          ]
+        },
+        {
+          "id": "T195",
+          "terms": [
+            "Amiodarone"
+          ]
+        }
+      ],
+      "tokens": 22
+    },
+    "G35": {
+      "id": "G35",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists ALB for both Ibuprofen (carrier) and Warfarin (carrier).",
+      "drugs": [
+        {
+          "name": "Ibuprofen",
+          "source": "DrugBank",
+          "id": "DB01050"
+        },
+        {
+          "name": "Warfarin",
+          "source": "DrugBank",
+          "id": "DB00682"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Ibuprofen"
+        },
+        {
+          "category": "medication",
+          "name": "Warfarin"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "ALB",
+          "source": "NCBI",
+          "id": "213"
+        }
+      ],
+      "path": [
+        [
+          "Ibuprofen",
+          "carrier",
+          "ALB"
+        ],
+        [
+          "Warfarin",
+          "carrier",
+          "ALB"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 321294
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 321369
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists ALB for both Ibuprofen (carrier) and Warfarin (carrier).",
+      "label_passages": [
+        {
+          "id": "T23",
+          "terms": [
+            "Warfarin"
+          ]
+        },
+        {
+          "id": "T30",
+          "terms": [
+            "Ibuprofen"
+          ]
+        },
+        {
+          "id": "T88",
+          "terms": [
+            "Ibuprofen"
+          ]
+        },
+        {
+          "id": "T114",
+          "terms": [
+            "Warfarin"
+          ]
+        },
+        {
+          "id": "T119",
+          "terms": [
+            "Warfarin"
+          ]
+        },
+        {
+          "id": "T134",
+          "terms": [
+            "Warfarin"
+          ]
+        },
+        {
+          "id": "T149",
+          "terms": [
+            "Ibuprofen"
+          ]
+        }
+      ],
+      "tokens": 23
+    },
+    "G36": {
+      "id": "G36",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists CYP1A1 for both Amiodarone (enzyme) and Omeprazole (enzyme).",
+      "drugs": [
+        {
+          "name": "Amiodarone",
+          "source": "DrugBank",
+          "id": "DB01118"
+        },
+        {
+          "name": "Omeprazole",
+          "source": "DrugBank",
+          "id": "DB00338"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Amiodarone"
+        },
+        {
+          "category": "medication",
+          "name": "Omeprazole"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "CYP1A1",
+          "source": "NCBI",
+          "id": "1543"
+        }
+      ],
+      "path": [
+        [
+          "Amiodarone",
+          "enzyme",
+          "CYP1A1"
+        ],
+        [
+          "Omeprazole",
+          "enzyme",
+          "CYP1A1"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 326166
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 326215
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists CYP1A1 for both Amiodarone (enzyme) and Omeprazole (enzyme).",
+      "label_passages": [],
+      "tokens": 25
+    },
+    "G37": {
+      "id": "G37",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists CYP1A2 for both Amiodarone (enzyme) and Clopidogrel (enzyme).",
+      "drugs": [
+        {
+          "name": "Amiodarone",
+          "source": "DrugBank",
+          "id": "DB01118"
+        },
+        {
+          "name": "Clopidogrel",
+          "source": "DrugBank",
+          "id": "DB00758"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Amiodarone"
+        },
+        {
+          "category": "medication",
+          "name": "Clopidogrel"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "CYP1A2",
+          "source": "NCBI",
+          "id": "1544"
+        }
+      ],
+      "path": [
+        [
+          "Amiodarone",
+          "enzyme",
+          "CYP1A2"
+        ],
+        [
+          "Clopidogrel",
+          "enzyme",
+          "CYP1A2"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 323551
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 323600
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists CYP1A2 for both Amiodarone (enzyme) and Clopidogrel (enzyme).",
+      "label_passages": [
+        {
+          "id": "T69",
+          "terms": [
+            "Clopidogrel"
+          ]
+        },
+        {
+          "id": "T85",
+          "terms": [
+            "Clopidogrel"
+          ]
+        },
+        {
+          "id": "T102",
+          "terms": [
+            "Clopidogrel"
+          ]
+        },
+        {
+          "id": "T165",
+          "terms": [
+            "CYP1A2"
+          ]
+        },
+        {
+          "id": "T194",
+          "terms": [
+            "CYP1A2"
+          ]
+        }
+      ],
+      "tokens": 27
+    },
+    "G38": {
+      "id": "G38",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists CYP1A2 for both Amiodarone (enzyme) and Omeprazole (enzyme).",
+      "drugs": [
+        {
+          "name": "Amiodarone",
+          "source": "DrugBank",
+          "id": "DB01118"
+        },
+        {
+          "name": "Omeprazole",
+          "source": "DrugBank",
+          "id": "DB00338"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Amiodarone"
+        },
+        {
+          "category": "medication",
+          "name": "Omeprazole"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "CYP1A2",
+          "source": "NCBI",
+          "id": "1544"
+        }
+      ],
+      "path": [
+        [
+          "Amiodarone",
+          "enzyme",
+          "CYP1A2"
+        ],
+        [
+          "Omeprazole",
+          "enzyme",
+          "CYP1A2"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 323484
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 323600
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists CYP1A2 for both Amiodarone (enzyme) and Omeprazole (enzyme).",
+      "label_passages": [
+        {
+          "id": "T165",
+          "terms": [
+            "CYP1A2"
+          ]
+        },
+        {
+          "id": "T194",
+          "terms": [
+            "CYP1A2"
+          ]
+        }
+      ],
+      "tokens": 26
+    },
+    "G39": {
+      "id": "G39",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists CYP1A2 for both Amiodarone (enzyme) and Warfarin (enzyme).",
+      "drugs": [
+        {
+          "name": "Amiodarone",
+          "source": "DrugBank",
+          "id": "DB01118"
+        },
+        {
+          "name": "Warfarin",
+          "source": "DrugBank",
+          "id": "DB00682"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Amiodarone"
+        },
+        {
+          "category": "medication",
+          "name": "Warfarin"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "CYP1A2",
+          "source": "NCBI",
+          "id": "1544"
+        }
+      ],
+      "path": [
+        [
+          "Amiodarone",
+          "enzyme",
+          "CYP1A2"
+        ],
+        [
+          "Warfarin",
+          "enzyme",
+          "CYP1A2"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 323541
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 323600
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists CYP1A2 for both Amiodarone (enzyme) and Warfarin (enzyme).",
+      "label_passages": [
+        {
+          "id": "T71",
+          "terms": [
+            "CYP1A2"
+          ]
+        },
+        {
+          "id": "T105",
+          "terms": [
+            "Amiodarone"
+          ]
+        },
+        {
+          "id": "T125",
+          "terms": [
+            "Warfarin"
+          ]
+        },
+        {
+          "id": "T165",
+          "terms": [
+            "CYP1A2"
+          ]
+        },
+        {
+          "id": "T167",
+          "terms": [
+            "CYP1A2"
+          ]
+        },
+        {
+          "id": "T168",
+          "terms": [
+            "CYP1A2"
+          ]
+        },
+        {
+          "id": "T185",
+          "terms": [
+            "Warfarin"
+          ]
+        },
+        {
+          "id": "T194",
+          "terms": [
+            "CYP1A2"
+          ]
+        },
+        {
+          "id": "T195",
+          "terms": [
+            "Amiodarone"
+          ]
+        }
+      ],
+      "tokens": 25
+    },
+    "G40": {
+      "id": "G40",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists CYP1A2 for both Omeprazole (enzyme) and Clopidogrel (enzyme).",
+      "drugs": [
+        {
+          "name": "Omeprazole",
+          "source": "DrugBank",
+          "id": "DB00338"
+        },
+        {
+          "name": "Clopidogrel",
+          "source": "DrugBank",
+          "id": "DB00758"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Omeprazole"
+        },
+        {
+          "category": "medication",
+          "name": "Clopidogrel"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "CYP1A2",
+          "source": "NCBI",
+          "id": "1544"
+        }
+      ],
+      "path": [
+        [
+          "Omeprazole",
+          "enzyme",
+          "CYP1A2"
+        ],
+        [
+          "Clopidogrel",
+          "enzyme",
+          "CYP1A2"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 323484
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 323551
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists CYP1A2 for both Omeprazole (enzyme) and Clopidogrel (enzyme).",
+      "label_passages": [
+        {
+          "id": "T24",
+          "terms": [
+            "Clopidogrel"
+          ]
+        },
+        {
+          "id": "T34",
+          "terms": [
+            "Clopidogrel"
+          ]
+        },
+        {
+          "id": "T51",
+          "terms": [
+            "Omeprazole"
+          ]
+        },
+        {
+          "id": "T57",
+          "terms": [
+            "Omeprazole"
+          ]
+        },
+        {
+          "id": "T74",
+          "terms": [
+            "Omeprazole"
+          ]
+        },
+        {
+          "id": "T90",
+          "terms": [
+            "Omeprazole"
+          ]
+        },
+        {
+          "id": "T103",
+          "terms": [
+            "Omeprazole"
+          ]
+        }
+      ],
+      "tokens": 28
+    },
+    "T85": {
+      "kind": "label_passage",
+      "chunk_id": "3605764ce367a54835842c08235823dd7520323ed2bf9316c208fb2b66f1fc16",
+      "text": "including CYP3A to an active metabolite. The metabolism of cyclophosphamide may be inhibited by amiodarone. Clopidogrel , an inactive thienopyridine prodrug, is metabolized in the liver by CYP3A to an active metabolite. A potential interaction between clopidogrel and amiodarone resulting in ineffective inhibition of platelet aggregation has been reported.",
+      "drug": {
+        "name": "Amiodarone",
+        "source": "DrugBank",
+        "id": "DB01118"
+      },
+      "section": "drug_interactions",
+      "best_score": 0.7638332843780518,
+      "rrf": 0.016129,
+      "labels": [
+        {
+          "api": "dailymed",
+          "set_id": "0a28ae25-7cc4-4ac0-a2ba-7820fb93e25c",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0a28ae25-7cc4-4ac0-a2ba-7820fb93e25c",
+          "review_required": true
+        },
+        {
+          "api": "dailymed",
+          "set_id": "3a53668c-adda-44c2-a743-e79e467437e3",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3a53668c-adda-44c2-a743-e79e467437e3",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q39",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.6752755641937256
+        },
+        {
+          "query": "Q66",
+          "origin": "graph_guided",
+          "rank": 1,
+          "score": 0.7638332843780518
+        }
+      ],
+      "graph_facts": [
+        {
+          "id": "G1",
+          "terms": [
+            "Clopidogrel"
+          ]
+        },
+        {
+          "id": "G27",
+          "terms": [
+            "Clopidogrel"
+          ]
+        },
+        {
+          "id": "G37",
+          "terms": [
+            "Clopidogrel"
+          ]
+        },
+        {
+          "id": "G44",
+          "terms": [
+            "Clopidogrel"
+          ]
+        },
+        {
+          "id": "G54",
+          "terms": [
+            "Clopidogrel"
+          ]
+        },
+        {
+          "id": "G64",
+          "terms": [
+            "Clopidogrel"
+          ]
+        },
+        {
+          "id": "G75",
+          "terms": [
+            "Clopidogrel"
+          ]
+        },
+        {
+          "id": "G87",
+          "terms": [
+            "Clopidogrel"
+          ]
+        }
+      ],
+      "tokens": 92
+    },
+    "T69": {
+      "kind": "label_passage",
+      "chunk_id": "90594b169bcb80dc8d8f2f13e9a738934155428e0c64699011a580ec77f5cfa6",
+      "text": "days, reduce the dose of the anticoagulant by one-third to one-half, and monitor prothrombin times closely. Clopidogrel, an inactive thienopyridine prodrug, is metabolized in the liver by CYP3A to an active metabolite. A potential interaction between clopidogrel and amiodarone resulting in ineffective inhibition of platelet aggregation has been reported. Some drugs/substances are known to accelerate the metabolism of amiodarone by stimulating the synthesis of CYP3A (enzyme induction). This may lead to low amiodarone serum levels and potential decrease in efficacy. Reported examples of this interaction include the following: Antibiotics: Rifampin is a potent inducer of CYP3A.",
+      "drug": {
+        "name": "Amiodarone",
+        "source": "DrugBank",
+        "id": "DB01118"
+      },
+      "section": "drug_interactions",
+      "best_score": 0.7604979872703552,
+      "rrf": 0.016393,
+      "labels": [
+        {
+          "api": "openfda",
+          "set_id": "0c9ee15a-5741-4aaa-8d80-c7bd2e45822e",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0c9ee15a-5741-4aaa-8d80-c7bd2e45822e",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q39",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.6811296939849854
+        },
+        {
+          "query": "Q66",
+          "origin": "graph_guided",
+          "rank": 2,
+          "score": 0.7604979872703552
+        }
+      ],
+      "graph_facts": [
+        {
+          "id": "G1",
+          "terms": [
+            "Clopidogrel"
+          ]
+        },
+        {
+          "id": "G27",
+          "terms": [
+            "Clopidogrel"
+          ]
+        },
+        {
+          "id": "G37",
+          "terms": [
+            "Clopidogrel"
+          ]
+        },
+        {
+          "id": "G44",
+          "terms": [
+            "Clopidogrel"
+          ]
+        },
+        {
+          "id": "G54",
+          "terms": [
+            "Clopidogrel"
+          ]
+        },
+        {
+          "id": "G64",
+          "terms": [
+            "Clopidogrel"
+          ]
+        },
+        {
+          "id": "G75",
+          "terms": [
+            "Clopidogrel"
+          ]
+        },
+        {
+          "id": "G87",
+          "terms": [
+            "Clopidogrel"
+          ]
+        }
+      ],
+      "tokens": 162
+    },
+    "T125": {
+      "kind": "label_passage",
+      "chunk_id": "a89487863887bb108f76f013750d42d84bb2b302336194fb7ed7823ed7311ae2",
+      "text": "4 substrates (e.g., atorvastatin) may be required as amiodarone may increase the plasma concentration of these drugs. Anticoagulants Potentiation of warfarin -type (CYP2C9 and CYP3A substrate) anticoagulant response is almost always seen in patients receiving amiodarone and can result in serious or fatal bleeding. Since the concomitant administration of warfarin with amiodarone increases INR by 100% after 3 to 4 days, reduce the dose of the anticoagulant by one-third to one-half, and monitor INR closely.",
+      "drug": {
+        "name": "Amiodarone",
+        "source": "DrugBank",
+        "id": "DB01118"
+      },
+      "section": "drug_interactions",
+      "best_score": 0.7397025227546692,
+      "rrf": 0.015625,
+      "labels": [
+        {
+          "api": "openfda",
+          "set_id": "0a28ae25-7cc4-4ac0-a2ba-7820fb93e25c",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0a28ae25-7cc4-4ac0-a2ba-7820fb93e25c",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q39",
+          "origin": "patient_query",
+          "rank": 4,
+          "score": 0.6532681584358215
+        },
+        {
+          "query": "Q72",
+          "origin": "graph_guided",
+          "rank": 1,
+          "score": 0.7397025227546692
+        }
+      ],
+      "graph_facts": [
+        {
+          "id": "G4",
+          "terms": [
+            "Warfarin"
+          ]
+        },
+        {
+          "id": "G34",
+          "terms": [
+            "Warfarin"
+          ]
+        },
+        {
+          "id": "G39",
+          "terms": [
+            "Warfarin"
+          ]
+        },
+        {
+          "id": "G47",
+          "terms": [
+            "Warfarin"
+          ]
+        },
+        {
+          "id": "G57",
+          "terms": [
+            "Warfarin"
+          ]
+        },
+        {
+          "id": "G64",
+          "terms": [
+            "CYP2C9"
+          ]
+        },
+        {
+          "id": "G65",
+          "terms": [
+            "CYP2C9"
+          ]
+        },
+        {
+          "id": "G66",
+          "terms": [
+            "CYP2C9"
+          ]
+        },
+        {
+          "id": "G67",
+          "terms": [
+            "CYP2C9",
+            "Warfarin"
+          ]
+        },
+        {
+          "id": "G78",
+          "terms": [
+            "Warfarin"
+          ]
+        }
+      ],
+      "tokens": 133
+    },
+    "T105": {
+      "kind": "label_passage",
+      "chunk_id": "1bf32c212345b0b641d291724dfc4e98bdd878279df93699ad97e10fcaf7fe78",
+      "text": "ne, propranolol, terbinafine, thiabendazole, ticlopidine, verapamil, zileuton montelukast, moricizine, omeprazole, phenobarbital, phenytoin, cigarette smoking CYP3A4 alprazolam, amiodarone, amlodipine, amprenavir, aprepitant, atorvastatin, atazanavir, bicalutamide, cilostazol, cimetidine, ciprofloxacin, clarithromycin, conivaptan, cyclosporine, darunavir/ritonavir, diltiazem, erythromycin, fluconazo",
+      "drug": {
+        "name": "Warfarin",
+        "source": "DrugBank",
+        "id": "DB00682"
+      },
+      "section": "drug_interactions",
+      "best_score": 0.7323358654975891,
+      "rrf": 0.015873,
+      "labels": [
+        {
+          "api": "openfda",
+          "set_id": "0cbce382-9c88-4f58-ae0f-532a841e8f95",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0cbce382-9c88-4f58-ae0f-532a841e8f95",
+          "review_required": true
+        },
+        {
+          "api": "openfda",
+          "set_id": "1244c338-9140-425a-bf2a-9da6b4ac0287",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1244c338-9140-425a-bf2a-9da6b4ac0287",
+          "review_required": true
+        },
+        {
+          "api": "openfda",
+          "set_id": "19a69a72-ac5d-45d5-a94d-a5aaecbe4730",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=19a69a72-ac5d-45d5-a94d-a5aaecbe4730",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q13",
+          "origin": "patient_query",
+          "rank": 3,
+          "score": 0.7323358654975891
+        },
+        {
+          "query": "Q73",
+          "origin": "graph_guided",
+          "rank": 3,
+          "score": 0.6126410365104675
+        },
+        {
+          "query": "Q84",
+          "origin": "graph_guided",
+          "rank": 2,
+          "score": 0.6371319890022278
+        }
+      ],
+      "graph_facts": [
+        {
+          "id": "G4",
+          "terms": [
+            "Amiodarone"
+          ]
+        },
+        {
+          "id": "G10",
+          "terms": [
+            "Omeprazole"
+          ]
+        },
+        {
+          "id": "G34",
+          "terms": [
+            "Amiodarone"
+          ]
+        },
+        {
+          "id": "G39",
+          "terms": [
+            "Amiodarone"
+          ]
+        },
+        {
+          "id": "G42",
+          "terms": [
+            "Omeprazole"
+          ]
+        },
+        {
+          "id": "G43",
+          "terms": [
+            "Omeprazole"
+          ]
+        },
+        {
+          "id": "G47",
+          "terms": [
+            "Amiodarone"
+          ]
+        },
+        {
+          "id": "G53",
+          "terms": [
+            "Omeprazole"
+          ]
+        },
+        {
+          "id": "G57",
+          "terms": [
+            "Amiodarone"
+          ]
+        },
+        {
+          "id": "G63",
+          "terms": [
+            "Omeprazole"
+          ]
+        },
+        {
+          "id": "G67",
+          "terms": [
+            "Amiodarone"
+          ]
+        },
+        {
+          "id": "G73",
+          "terms": [
+            "Omeprazole"
+          ]
+        },
+        {
+          "id": "G78",
+          "terms": [
+            "Amiodarone",
+            "CYP3A4"
+          ]
+        },
+        {
+          "id": "G81",
+          "terms": [
+            "CYP3A4"
+          ]
+        },
+        {
+          "id": "G83",
+          "terms": [
+            "CYP3A4"
+          ]
+        },
+        {
+          "id": "G84",
+          "terms": [
+            "CYP3A4",
+            "Omeprazole"
+          ]
+        }
+      ],
+      "tokens": 165
+    },
+    "T88": {
+      "kind": "label_passage",
+      "chunk_id": "6b715b0f7c063f9f5df5620ead3448307f99fe0a8af6058087845ad6c4936e41",
+      "text": "diflunisal, fenoprofen, ibuprofen, indomethacin, ketoprofen, ketorolac, mefenamic acid, naproxen, oxaprozin, piroxicam, sulindac Serotonin Reuptake Inhibitors citalopram, desvenlafaxine, duloxetine, escitalopram, fluoxetine, fluvoxamine, milnacipran, paroxetine, sertraline, venlafaxine, vilazodone 7.4 Antibiotics and Antifungals There have been reports of changes in INR in patients taking warfarin and antibiotics or antifungals, but clinical pharmacokinetic studies have not shown consistent effects of",
+      "drug": {
+        "name": "Warfarin",
+        "source": "DrugBank",
+        "id": "DB00682"
+      },
+      "section": "drug_interactions",
+      "best_score": 0.7421844601631165,
+      "rrf": 0.016129,
+      "labels": [
+        {
+          "api": "openfda",
+          "set_id": "19a69a72-ac5d-45d5-a94d-a5aaecbe4730",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=19a69a72-ac5d-45d5-a94d-a5aaecbe4730",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q13",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.7328042984008789
+        },
+        {
+          "query": "Q73",
+          "origin": "graph_guided",
+          "rank": 2,
+          "score": 0.6376992464065552
+        },
+        {
+          "query": "Q79",
+          "origin": "graph_guided",
+          "rank": 1,
+          "score": 0.7421844601631165
+        },
+        {
+          "query": "Q82",
+          "origin": "graph_guided",
+          "rank": 2,
+          "score": 0.6676958799362183
+        }
+      ],
+      "graph_facts": [
+        {
+          "id": "G7",
+          "terms": [
+            "Ibuprofen"
+          ]
+        },
+        {
+          "id": "G35",
+          "terms": [
+            "Ibuprofen"
+          ]
+        },
+        {
+          "id": "G50",
+          "terms": [
+            "Ibuprofen"
+          ]
+        },
+        {
+          "id": "G60",
+          "terms": [
+            "Ibuprofen"
+          ]
+        },
+        {
+          "id": "G70",
+          "terms": [
+            "Ibuprofen"
+          ]
+        },
+        {
+          "id": "G81",
+          "terms": [
+            "Ibuprofen"
+          ]
+        }
+      ],
+      "tokens": 165
+    },
+    "T30": {
+      "kind": "label_passage",
+      "chunk_id": "91af6ee7cd5bb682dd0d28a0590aaba6fc1c62849af343ae31d1a3f20a3d3d22",
+      "text": ", diflunisal, fenoprofen, ibuprofen, indomethacin, ketoprofen, ketorolac, mefenamic acid, naproxen, oxaprozin, piroxicam, sulindac Serotonin Reuptake Inhibitors citalopram, desvenlafaxine, duloxetine, escitalopram, fluoxetine, fluvoxamine, milnacipran, paroxetine, sertraline, venlafaxine, vilazodone 7.4 Antibiotics and Antifungals There have been reports of changes in INR in patients taking warfarin and antibiotics or antifungals, but clinical pharmacokinetic studies have not shown consistent effects",
+      "drug": {
+        "name": "Warfarin",
+        "source": "DrugBank",
+        "id": "DB00682"
+      },
+      "section": "drug_interactions",
+      "best_score": 0.7348849177360535,
+      "rrf": 0.046394,
+      "labels": [
+        {
+          "api": "openfda",
+          "set_id": "0cbce382-9c88-4f58-ae0f-532a841e8f95",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0cbce382-9c88-4f58-ae0f-532a841e8f95",
+          "review_required": true
+        },
+        {
+          "api": "openfda",
+          "set_id": "1244c338-9140-425a-bf2a-9da6b4ac0287",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1244c338-9140-425a-bf2a-9da6b4ac0287",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q7",
+          "origin": "patient_query",
+          "rank": 5,
+          "score": 0.5933603644371033
+        },
+        {
+          "query": "Q8",
+          "origin": "patient_query",
+          "rank": 5,
+          "score": 0.7234768271446228
+        },
+        {
+          "query": "Q13",
+          "origin": "patient_query",
+          "rank": 4,
+          "score": 0.7296234965324402
+        },
+        {
+          "query": "Q73",
+          "origin": "graph_guided",
+          "rank": 1,
+          "score": 0.6408267021179199
+        },
+        {
+          "query": "Q79",
+          "origin": "graph_guided",
+          "rank": 2,
+          "score": 0.7348849177360535
+        },
+        {
+          "query": "Q82",
+          "origin": "graph_guided",
+          "rank": 1,
+          "score": 0.6690189838409424
+        }
+      ],
+      "graph_facts": [
+        {
+          "id": "G7",
+          "terms": [
+            "Ibuprofen"
+          ]
+        },
+        {
+          "id": "G35",
+          "terms": [
+            "Ibuprofen"
+          ]
+        },
+        {
+          "id": "G50",
+          "terms": [
+            "Ibuprofen"
+          ]
+        },
+        {
+          "id": "G60",
+          "terms": [
+            "Ibuprofen"
+          ]
+        },
+        {
+          "id": "G70",
+          "terms": [
+            "Ibuprofen"
+          ]
+        },
+        {
+          "id": "G81",
+          "terms": [
+            "Ibuprofen"
+          ]
+        }
+      ],
+      "tokens": 165
+    },
+    "T24": {
+      "kind": "label_passage",
+      "chunk_id": "4389933693e43f677ce626abc62624fce1b539abc7be3b1cd92d3f1d668cad70",
+      "text": "drug interaction studies of high-dose methotrexate with PPIs have been conducted [see Warnings and Precautions (5.12) ]. Intervention: A temporary withdrawal of omeprazole may be considered in some patients receiving high-dose methotrexate. CYP2C19 Substrates (e.g., clopidogrel, citalopram, cilostazol, phenytoin, diazepam) Clopidogrel Clinical Impact: Concomitant use of omeprazole 80 mg results in reduced plasma concentrations of the active metabolite of clopidogrel and a reduction in platelet inhibition [see Clinical Pharmacology (12.3) ].",
+      "drug": {
+        "name": "Omeprazole",
+        "source": "DrugBank",
+        "id": "DB00338"
+      },
+      "section": "drug_interactions",
+      "best_score": 0.7635778784751892,
+      "rrf": 0.048131,
+      "labels": [
+        {
+          "api": "dailymed",
+          "set_id": "205652e1-7fbc-4b6a-bbd6-2fd346d812df",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=205652e1-7fbc-4b6a-bbd6-2fd346d812df",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q63",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.6867038607597351
+        },
+        {
+          "query": "Q64",
+          "origin": "patient_query",
+          "rank": 3,
+          "score": 0.563635528087616
+        },
+        {
+          "query": "Q65",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.6548791527748108
+        },
+        {
+          "query": "Q80",
+          "origin": "graph_guided",
+          "rank": 1,
+          "score": 0.7635778784751892
+        },
+        {
+          "query": "Q107",
+          "origin": "graph_guided",
+          "rank": 3,
+          "score": 0.6615191102027893
+        },
+        {
+          "query": "Q110",
+          "origin": "graph_guided",
+          "rank": 3,
+          "score": 0.7053065299987793
+        },
+        {
+          "query": "Q113",
+          "origin": "graph_guided",
+          "rank": 3,
+          "score": 0.7163568735122681
+        },
+        {
+          "query": "Q117",
+          "origin": "graph_guided",
+          "rank": 3,
+          "score": 0.7098140120506287
+        },
+        {
+          "query": "Q122",
+          "origin": "graph_guided",
+          "rank": 3,
+          "score": 0.6858809590339661
+        },
+        {
+          "query": "Q127",
+          "origin": "graph_guided",
+          "rank": 3,
+          "score": 0.6712256073951721
+        },
+        {
+          "query": "Q130",
+          "origin": "graph_guided",
+          "rank": 2,
+          "score": 0.6799325346946716
+        }
+      ],
+      "graph_facts": [
+        {
+          "id": "G8",
+          "terms": [
+            "Clopidogrel"
+          ]
+        },
+        {
+          "id": "G32",
+          "terms": [
+            "Clopidogrel"
+          ]
+        },
+        {
+          "id": "G40",
+          "terms": [
+            "Clopidogrel"
+          ]
+        },
+        {
+          "id": "G46",
+          "terms": [
+            "CYP2C19"
+          ]
+        },
+        {
+          "id": "G49",
+          "terms": [
+            "CYP2C19"
+          ]
+        },
+        {
+          "id": "G51",
+          "terms": [
+            "CYP2C19",
+            "Clopidogrel"
+          ]
+        },
+        {
+          "id": "G53",
+          "terms": [
+            "CYP2C19"
+          ]
+        },
+        {
+          "id": "G61",
+          "terms": [
+            "Clopidogrel"
+          ]
+        },
+        {
+          "id": "G71",
+          "terms": [
+            "Clopidogrel"
+          ]
+        },
+        {
+          "id": "G82",
+          "terms": [
+            "Clopidogrel"
+          ]
+        }
+      ],
+      "tokens": 152
+    },
+    "T103": {
+      "kind": "label_passage",
+      "chunk_id": "10711701e6bc2a776c5255956cf72d83ee7dd086f22a5a4dac8c054d67a182ee",
+      "text": "eprazole was shown to reduce significantly the antiplatelet activity of clopidogrel when given concomitantly or 12 hours apart. A similar reduction in antiplatelet activity was observed with esomeprazole when given concomitantly with clopidogrel. Dexlansoprazole, lansoprazole, and pantoprazole had less effect on the antiplatelet activity of clopidogrel than did omeprazole or esomeprazole [ see Warnings and Precautions ( 5.1 ) and Clinical Pharmacology ( 12.3 ) ].",
+      "drug": {
+        "name": "Clopidogrel",
+        "source": "DrugBank",
+        "id": "DB00758"
+      },
+      "section": "drug_interactions",
+      "best_score": 0.7389264106750488,
+      "rrf": 0.015873,
+      "labels": [
+        {
+          "api": "openfda",
+          "set_id": "02f0eaf8-0fc2-425d-8259-cef00156e25d",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=02f0eaf8-0fc2-425d-8259-cef00156e25d",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q26",
+          "origin": "patient_query",
+          "rank": 3,
+          "score": 0.718874454498291
+        },
+        {
+          "query": "Q81",
+          "origin": "graph_guided",
+          "rank": 1,
+          "score": 0.7389264106750488
+        }
+      ],
+      "graph_facts": [
+        {
+          "id": "G8",
+          "terms": [
+            "Omeprazole"
+          ]
+        },
+        {
+          "id": "G32",
+          "terms": [
+            "Omeprazole"
+          ]
+        },
+        {
+          "id": "G40",
+          "terms": [
+            "Omeprazole"
+          ]
+        },
+        {
+          "id": "G51",
+          "terms": [
+            "Omeprazole"
+          ]
+        },
+        {
+          "id": "G61",
+          "terms": [
+            "Omeprazole"
+          ]
+        },
+        {
+          "id": "G71",
+          "terms": [
+            "Omeprazole"
+          ]
+        },
+        {
+          "id": "G82",
+          "terms": [
+            "Omeprazole"
+          ]
+        }
+      ],
+      "tokens": 125
+    },
+    "T177": {
+      "kind": "label_passage",
+      "chunk_id": "ddcf6e632c96bed753018775aec30d3f6fbcb60caf8406689bdc0377053b296a",
+      "text": "Drugs (NSAIDs) Coadministration of clopidogrel tablets and NSAIDs increases the risk of gastrointestinal bleeding. 7.5 Warfarin (CYP2C9 Substrates) Although the administration of clopidogrel 75 mg per day did not modify the pharmacokinetics of S-warfarin (a CYP2C9 substrate) or INR in patients receiving long-term warfarin therapy, coadministration of clopidogrel tablets with warfarin increases the risk of bleeding because of independent effects on hemostasis. However, at high concentrations in vitr o, clopidogrel inhibits CYP2C9.",
+      "drug": {
+        "name": "Clopidogrel",
+        "source": "DrugBank",
+        "id": "DB00758"
+      },
+      "section": "drug_interactions",
+      "best_score": 0.7488075494766235,
+      "rrf": 0.0,
+      "labels": [
+        {
+          "api": "openfda",
+          "set_id": "03bec9ad-cd22-44d3-9b82-2796157de1d1",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=03bec9ad-cd22-44d3-9b82-2796157de1d1",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q83",
+          "origin": "graph_guided",
+          "rank": 1,
+          "score": 0.7488075494766235
+        }
+      ],
+      "graph_facts": [
+        {
+          "id": "G9",
+          "terms": [
+            "Warfarin"
+          ]
+        },
+        {
+          "id": "G41",
+          "terms": [
+            "Warfarin"
+          ]
+        },
+        {
+          "id": "G52",
+          "terms": [
+            "Warfarin"
+          ]
+        },
+        {
+          "id": "G62",
+          "terms": [
+            "Warfarin"
+          ]
+        },
+        {
+          "id": "G64",
+          "terms": [
+            "CYP2C9"
+          ]
+        },
+        {
+          "id": "G68",
+          "terms": [
+            "CYP2C9"
+          ]
+        },
+        {
+          "id": "G71",
+          "terms": [
+            "CYP2C9"
+          ]
+        },
+        {
+          "id": "G72",
+          "terms": [
+            "CYP2C9",
+            "Warfarin"
+          ]
+        },
+        {
+          "id": "G83",
+          "terms": [
+            "Warfarin"
+          ]
+        }
+      ],
+      "tokens": 149
+    },
+    "T178": {
+      "kind": "label_passage",
+      "chunk_id": "ff76f011bfcec28c6059b6961c874657c326d4b7aaadbd3d4460ff266c04d6f3",
+      "text": "parenteral antiplatelet agent in acute coronary syndrome patients requiring coadministration of morphine or other opioid agonists. 7.4 Nonsteroidal Anti-inflammatory Drugs (NSAIDs) Coadministration of clopidogrel and NSAIDs increases the risk of gastrointestinal bleeding. 7.5 Warfarin (CYP2C9 Substrates) Although the administration of clopidogrel 75 mg per day did not modify the pharmacokinetics of S-warfarin (a CYP2C9 substrate) or INR in patients receiving long-term warfarin therapy, coadministration of clopidogrel with warfarin increases the risk of bleeding because of independent effects on hemostasis",
+      "drug": {
+        "name": "Clopidogrel",
+        "source": "DrugBank",
+        "id": "DB00758"
+      },
+      "section": "drug_interactions",
+      "best_score": 0.7454466223716736,
+      "rrf": 0.0,
+      "labels": [
+        {
+          "api": "openfda",
+          "set_id": "02f0eaf8-0fc2-425d-8259-cef00156e25d",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=02f0eaf8-0fc2-425d-8259-cef00156e25d",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q83",
+          "origin": "graph_guided",
+          "rank": 2,
+          "score": 0.7454466223716736
+        }
+      ],
+      "graph_facts": [
+        {
+          "id": "G9",
+          "terms": [
+            "Warfarin"
+          ]
+        },
+        {
+          "id": "G41",
+          "terms": [
+            "Warfarin"
+          ]
+        },
+        {
+          "id": "G52",
+          "terms": [
+            "Warfarin"
+          ]
+        },
+        {
+          "id": "G62",
+          "terms": [
+            "Warfarin"
+          ]
+        },
+        {
+          "id": "G64",
+          "terms": [
+            "CYP2C9"
+          ]
+        },
+        {
+          "id": "G68",
+          "terms": [
+            "CYP2C9"
+          ]
+        },
+        {
+          "id": "G71",
+          "terms": [
+            "CYP2C9"
+          ]
+        },
+        {
+          "id": "G72",
+          "terms": [
+            "CYP2C9",
+            "Warfarin"
+          ]
+        },
+        {
+          "id": "G83",
+          "terms": [
+            "Warfarin"
+          ]
+        }
+      ],
+      "tokens": 163
+    },
+    "T7": {
+      "kind": "label_passage",
+      "chunk_id": "0dc49465dc69b7c49a02e32b5509b893369a5a7b11a25a3c5c62ec87241be2aa",
+      "text": "ole, and warfarin concomitantly. Increases in INR and prothrombin time may lead to abnormal bleeding and even death. Intervention: Monitor INR and prothrombin time and adjust the dose of warfarin, if needed, to maintain target INR range. Methotrexate Clinical Impact: Concomitant use of omeprazole with methotrexate (primarily at high dose) may elevate and prolong serum concentrations of methotrexate and/or its metabolite hydroxymethotrexate, possibly leading to methotrexate toxicities. No formal drug interaction studies of high-dose methotrexate with PPIs have been conducted [see Warnings and Precautions (5.12) ].",
+      "drug": {
+        "name": "Omeprazole",
+        "source": "DrugBank",
+        "id": "DB00338"
+      },
+      "section": "drug_interactions",
+      "best_score": 0.7390562891960144,
+      "rrf": 0.111912,
+      "labels": [
+        {
+          "api": "dailymed",
+          "set_id": "205652e1-7fbc-4b6a-bbd6-2fd346d812df",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=205652e1-7fbc-4b6a-bbd6-2fd346d812df",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q56",
+          "origin": "patient_query",
+          "rank": 3,
+          "score": 0.6677852272987366
+        },
+        {
+          "query": "Q60",
+          "origin": "patient_query",
+          "rank": 4,
+          "score": 0.6304121017456055
+        },
+        {
+          "query": "Q61",
+          "origin": "patient_query",
+          "rank": 3,
+          "score": 0.6480523943901062
+        },
+        {
+          "query": "Q62",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.6698315739631653
+        },
+        {
+          "query": "Q63",
+          "origin": "patient_query",
+          "rank": 4,
+          "score": 0.6175925731658936
+        },
+        {
+          "query": "Q64",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.5704178214073181
+        },
+        {
+          "query": "Q65",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.6687951683998108
+        },
+        {
+          "query": "Q85",
+          "origin": "graph_guided",
+          "rank": 1,
+          "score": 0.7390562891960144
+        }
+      ],
+      "graph_facts": [
+        {
+          "id": "G10",
+          "terms": [
+            "Warfarin"
+          ]
+        },
+        {
+          "id": "G42",
+          "terms": [
+            "Warfarin"
+          ]
+        },
+        {
+          "id": "G43",
+          "terms": [
+            "Warfarin"
+          ]
+        },
+        {
+          "id": "G53",
+          "terms": [
+            "Warfarin"
+          ]
+        },
+        {
+          "id": "G63",
+          "terms": [
+            "Warfarin"
+          ]
+        },
+        {
+          "id": "G73",
+          "terms": [
+            "Warfarin"
+          ]
+        },
+        {
+          "id": "G84",
+          "terms": [
+            "Warfarin"
+          ]
+        }
+      ],
+      "tokens": 163
+    },
+    "T93": {
+      "kind": "label_passage",
+      "chunk_id": "681c2c7913fa5e3d076abe3e89baf596dca35bd1bc6d4d753b7d2555f8776e1e",
+      "text": "ness of breath, unexplained weight gain, or edema and to contact their healthcare provider if such symptoms occur [ see Warnings ] . Patients should be informed of the warning signs and symptoms of hepatotoxicity (e.g., nausea, fatigue, lethargy, pruritus, jaundice, right upper quadrant tenderness and \"flu-like\" symptoms). If these occur, patients should be instructed to stop therapy and seek immediate medical therapy. Patients should be informed of the signs of an anaphylactoid reaction (e.g. difficulty breathing, swelling of the face or throat). If these occur, patients should be instructed to seek immediate emergency help (see WARNINGS ).",
+      "drug": {
+        "name": "Ibuprofen",
+        "source": "DrugBank",
+        "id": "DB01050"
+      },
+      "section": "precautions",
+      "best_score": 0.6387803554534912,
+      "rrf": 0.016129,
+      "labels": [
+        {
+          "api": "openfda",
+          "set_id": "00872852-680a-41b3-901b-b991b12a176d",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00872852-680a-41b3-901b-b991b12a176d",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q42",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.6387803554534912
+        },
+        {
+          "query": "Q89",
+          "origin": "graph_guided",
+          "rank": 2,
+          "score": 0.6387803554534912
+        }
+      ],
+      "graph_facts": [
+        {
+          "id": "G17",
+          "terms": [
+            "Fatigue"
+          ]
+        }
+      ],
+      "tokens": 148
+    }
+  },
+  "analysis": {
+    "summary": "Melena, a 3.1 g/dL hemoglobin fall, and INR 4.6 indicate suspected clinically significant gastrointestinal bleeding that warrants immediate emergency evaluation. Ibuprofen was added to warfarin and clopidogrel shortly before symptoms began, and amiodarone is the strongest medication explanation for the excessive anticoagulation. Separately, omeprazole may reduce clopidogrel’s antiplatelet effect; the ongoing need for clopidogrel about 17 months after stenting is relevant to both bleeding and ischemic risk.",
+    "conflicts": [
+      {
+        "conflict_id": "C1",
+        "title": "Ibuprofen added to warfarin and clopidogrel: suspected GI bleeding",
+        "category": "drug_drug_interaction",
+        "drugs": [
+          "ibuprofen",
+          "warfarin",
+          "clopidogrel"
+        ],
+        "patient_findings": [
+          "Age 81; ibuprofen 400 mg three times daily started 2026-10-20 while taking warfarin and clopidogrel",
+          "Ecchymoses began 2026-10-30, fatigue 2026-11-01, and melena 2026-11-04",
+          "Hemoglobin 9.8 g/dL on 2026-11-05, down from 12.9 g/dL on 2026-07-14 (usual adult female range about 12–16 g/dL)",
+          "INR 4.6 on 2026-11-05 (usual warfarin target for atrial fibrillation 2.0–3.0); platelet count 214 × 10^9/L"
+        ],
+        "pathway": "New ibuprofen can injure GI mucosa and impair platelet function. Clopidogrel further inhibits platelets, and warfarin impairs clot formation. Together these effects plausibly account for melena, falling hemoglobin, fatigue, and bruising. This interaction increases bleeding risk even without raising INR.",
+        "severity": "high",
+        "severity_rationale": "Several days of melena, a 3.1 g/dL hemoglobin fall, and excessive anticoagulation warrant immediate emergency evaluation. The acute medication review should include whether clopidogrel is still needed about 17 months after stenting; that depends on the coronary history and ischemic risk.",
+        "evidence_ids": [
+          "T177",
+          "G5",
+          "G7",
+          "G9",
+          "G20",
+          "G22"
+        ],
+        "evidence_support": "supported",
+        "support_explanation": "T177 explicitly states that combining an NSAID with clopidogrel increases GI bleeding and that combining warfarin with clopidogrel increases bleeding through independent effects on hemostasis, without an observed INR increase. The graph lists the pairwise interactions and associates ibuprofen and warfarin with melena; the mucosal injury mechanism and the inference of combined effects in this patient come from general pharmacology."
+      },
+      {
+        "conflict_id": "C2",
+        "title": "Amiodarone potentiation of warfarin: INR 4.6",
+        "category": "drug_drug_interaction",
+        "drugs": [
+          "amiodarone",
+          "warfarin",
+          "omeprazole"
+        ],
+        "patient_findings": [
+          "Amiodarone 200 mg daily started 2026-09-15; warfarin is listed at 5 mg daily with no documented dose adjustment",
+          "INR 4.6 on 2026-11-05 (usual atrial fibrillation target 2.0–3.0)",
+          "Melena, ecchymoses, and hemoglobin 9.8 g/dL, down from 12.9 g/dL",
+          "Omeprazole 20 mg daily has been listed since 2020-03-01, with no recent change documented"
+        ],
+        "pathway": "Amiodarone inhibits warfarin metabolism, increasing anticoagulation and worsening bleeding from any lesion. Omeprazole is another possible contributor to the high INR, but its unchanged long-term use makes it a weaker explanation for the timing.",
+        "severity": "high",
+        "severity_rationale": "INR 4.6 in the setting of suspected active GI bleeding requires immediate clinician assessment of the anticoagulation and need for reversal. The INR trend before and after amiodarone initiation is unavailable.",
+        "evidence_ids": [
+          "T125",
+          "G4",
+          "T7",
+          "G10"
+        ],
+        "evidence_support": "supported",
+        "support_explanation": "T125 explicitly describes potentiation of warfarin, an INR rise, and serious bleeding risk with amiodarone. T7 warns of INR and prothrombin time increases with concomitant omeprazole and warfarin. The metabolic explanation is general pharmacology, and the timeline favors amiodarone without establishing how much either drug contributed."
+      },
+      {
+        "conflict_id": "C3",
+        "title": "Omeprazole may reduce clopidogrel activation",
+        "category": "drug_drug_interaction",
+        "drugs": [
+          "omeprazole",
+          "clopidogrel"
+        ],
+        "patient_findings": [
+          "Coronary artery disease with a stent placed in June 2025",
+          "Omeprazole 20 mg daily and clopidogrel 75 mg daily; no ischemic event documented"
+        ],
+        "pathway": "Omeprazole inhibits CYP2C19, which can reduce formation of clopidogrel’s active metabolite and weaken platelet inhibition. This may matter if clopidogrel remains indicated; it does not explain the elevated INR or the current bleeding.",
+        "severity": "moderate",
+        "severity_rationale": "This is a clinically relevant efficacy interaction, but no loss of protection is documented. If clopidogrel remains indicated after the acute review, the choice of acid suppression merits reassessment.",
+        "evidence_ids": [
+          "T24",
+          "T103",
+          "G8"
+        ],
+        "evidence_support": "supported",
+        "support_explanation": "T24 documents reduced active metabolite and platelet inhibition with omeprazole 80 mg, not this patient’s 20 mg dose. T103 reports reduced clopidogrel activity even with doses separated by 12 hours and less effect with pantoprazole. CYP2C19 inhibition is the general pharmacologic explanation; the magnitude at this patient’s dose and the clinical impact are not established."
+      },
+      {
+        "conflict_id": "C4",
+        "title": "Oral ibuprofen in coronary artery disease with reduced renal reserve",
+        "category": "drug_condition",
+        "drugs": [
+          "ibuprofen"
+        ],
+        "patient_findings": [
+          "Age 81, weight 58 kg, established coronary artery disease with prior stent",
+          "Ibuprofen 400 mg three times daily since 2026-10-20",
+          "Creatinine 1.0 mg/dL on 2026-11-05; estimated eGFR about 57 mL/min/1.73 m² and Cockcroft–Gault clearance about 40 mL/min"
+        ],
+        "pathway": "Systemic ibuprofen can increase cardiovascular thrombotic risk in established coronary disease and reduce renal perfusion, particularly if bleeding causes volume depletion. These are risks separate from the bleeding interaction in C1.",
+        "severity": "moderate",
+        "severity_rationale": "The cardiovascular history, age, and estimated renal function make ongoing systemic ibuprofen unfavorable. No acute ischemic event or creatinine rise is documented, and a single eGFR below 60 does not establish chronic kidney disease.",
+        "evidence_ids": [
+          "G12"
+        ],
+        "evidence_support": "partially_supported",
+        "support_explanation": "G12 flags ibuprofen in coronary artery disease, but the retrieved passages do not establish stable coronary disease as a blanket contraindication. The cardiovascular and renal cautions come from general pharmacology; the renal estimates are calculated from the record."
+      }
+    ],
+    "not_conflicts": [
+      "Warfarin for atrial fibrillation stroke prevention, amiodarone for rhythm control, clopidogrel for the prior stent, omeprazole for reflux, and ibuprofen for osteoarthritis each have a documented indication. Warfarin and clopidogrel are not duplicate therapy; their additive bleeding risk is captured in C1.",
+      "No prescribing cascade is supported: osteoarthritis predates clopidogrel and omeprazole, and reflux and omeprazole use predate ibuprofen (G24, G25, G26).",
+      "No separate direct drug-fatigue reaction is established. Fatigue is better explained by the hemoglobin fall and suspected bleeding; T93 discusses fatigue as a possible sign of hepatotoxicity, which is not otherwise documented.",
+      "The reported amiodarone–clopidogrel interaction could weaken platelet inhibition (T85), but no ischemic event or other evidence of reduced response is documented. It does not explain the current bleeding. Shared proteins and other graph-only pairings do not establish additional clinically meaningful conflicts."
+    ],
+    "evidence_gaps": [
+      "All five drugs had indexed label text and graph data, and all patient terms mapped. Only 49 items fit the budget; 205 lower-ranked items were not reviewed. The retrieved passages do not directly cover ibuprofen’s cardiovascular or renal warnings.",
+      "No pre-amiodarone or serial INR values, intervening warfarin dosing history, repeat hemoglobin, vital signs, or GI source evaluation are provided. The bleeding source, current hemodynamic severity, and each drug’s contribution cannot be determined.",
+      "No baseline creatinine or repeat renal measurement is available. The indication for the original stent, procedural complexity, and intended antiplatelet duration are also unknown."
+    ]
+  },
+  "recommendations": {
+    "recommendations": [
+      {
+        "conflict_id": "C1",
+        "action": "discontinue",
+        "recommendation": "Stop ibuprofen 400 mg three times daily and arrange emergency assessment now: at age 81, three days of melena, a hemoglobin fall from 12.9 to 9.8 g/dL (usual adult female range about 12–16), and INR 4.6 suggest clinically significant GI bleeding. Involve cardiology today in any interruption of clopidogrel 75 mg daily; about 17 months after stenting, anticoagulation alone may be appropriate long term if coronary disease is stable and there is no prior stent thrombosis or other high-risk feature, but if clopidogrel is still needed for stent protection, agree on when to resume it after hemostasis.",
+        "alternatives": [
+          {
+            "option": "Physical therapy–guided knee strengthening and a walking aid if needed, after stabilization",
+            "rationale": "Addresses knee osteoarthritis without adding bleeding, renal, cardiovascular, or drug-interaction risk.",
+            "cautions": "Defer exercise until symptomatic anemia and hemodynamic status are assessed; fit any walking aid to reduce fall risk."
+          }
+        ],
+        "monitoring": [
+          "Check hemodynamics, repeat CBC and INR, obtain a type and screen, and assess the bleeding source today; follow serial hemoglobin and signs of ongoing bleeding.",
+          "Arrange GI evaluation for endoscopy, generally within 24 hours of presentation after stabilization."
+        ],
+        "urgency": "urgent",
+        "evidence_ids": [
+          "T177",
+          "G7",
+          "G20"
+        ],
+        "basis": "both"
+      },
+      {
+        "conflict_id": "C2",
+        "action": "reduce_dose",
+        "recommendation": "Temporarily hold warfarin 5 mg today during emergency evaluation rather than simply giving a smaller dose; if bleeding is life-threatening or uncontrolled, assess for rapid reversal with four-factor prothrombin complex concentrate and IV vitamin K per hospital protocol. Interruption leaves her without adequate AF stroke protection, so agree on a restart plan once hemostasis is secure; if amiodarone 200 mg daily continues, restart warfarin at a lower INR-guided dose rather than automatically resuming 5 mg daily.",
+        "alternatives": [],
+        "monitoring": [
+          "Repeat INR now and follow it during the bleed and after any reversal; the usual AF therapeutic target is 2.0–3.0.",
+          "Review INR and warfarin dose history since amiodarone began on September 15; recheck INR within a few days of restarting warfarin and frequently until stable, including after any change to amiodarone or acid suppression."
+        ],
+        "urgency": "urgent",
+        "evidence_ids": [
+          "T125",
+          "T7"
+        ],
+        "basis": "both"
+      },
+      {
+        "conflict_id": "C3",
+        "action": "substitute",
+        "recommendation": "If clopidogrel 75 mg daily remains indicated, replace omeprazole 20 mg daily with pantoprazole for ongoing acid suppression once the acute GI regimen is determined; separating the doses is not a reliable fix. If clopidogrel is discontinued, this interaction no longer requires a switch, but the bleeding source and reflux history should guide whether acid suppression continues.",
+        "alternatives": [
+          {
+            "option": "Pantoprazole 40 mg orally once daily for maintenance if appropriate after GI evaluation",
+            "rationale": "Provides acid suppression with less effect on clopidogrel activity than omeprazole and generally does not require renal dose adjustment at her estimated creatinine clearance of about 40 mL/min.",
+            "cautions": "The endoscopic findings may call for a different short-term regimen; recheck INR after the switch if warfarin has resumed."
+          }
+        ],
+        "monitoring": [
+          "Reassess the acid-suppression regimen after endoscopy and the cardiology decision, before discharge if admitted.",
+          "If warfarin is active, check INR within a few days of the switch; if it is still held, include the PPI change in the restart monitoring plan."
+        ],
+        "urgency": "soon",
+        "evidence_ids": [
+          "T24",
+          "T103"
+        ],
+        "basis": "both"
+      },
+      {
+        "conflict_id": "C4",
+        "action": "no_change",
+        "recommendation": "No separate medication change is needed: stopping oral ibuprofen under C1 also addresses its cardiovascular and renal risks in this 81-year-old with coronary disease, estimated eGFR about 57 mL/min/1.73 m², and estimated Cockcroft–Gault clearance about 40 mL/min. Avoid restarting it or replacing it with another systemic NSAID.",
+        "alternatives": [],
+        "monitoring": [
+          "Repeat creatinine and electrolytes during today's bleed evaluation and again within 24–48 hours if bleeding, volume depletion, or renal dysfunction persists."
+        ],
+        "urgency": "urgent",
+        "evidence_ids": [
+          "G12"
+        ],
+        "basis": "both"
+      }
+    ],
+    "overall_plan": "Today, prioritize emergency evaluation and bleeding control: stop ibuprofen (resolving C1 and C4), temporarily hold warfarin while assessing reversal, and coordinate the clopidogrel decision with cardiology. Once hemostasis is secure, document when and at what dose to resume anticoagulation for AF stroke prevention; if clopidogrel remains necessary, use pantoprazole rather than omeprazole for ongoing acid suppression. The retrieved labels support the drug interactions; emergency management, antithrombotic resumption, and ibuprofen's cardiovascular and renal cautions rely on general clinical knowledge and this patient's findings.",
+    "questions_for_clinician": [
+      "Is she hemodynamically stable, is bleeding ongoing, and what do the repeat hemoglobin, INR, and GI evaluation show?",
+      "Was the June 2025 stent placed for an acute coronary syndrome or stable disease? Was PCI complex, has she had stent thrombosis or recurrent ischemia, and what antiplatelet duration did cardiology intend?",
+      "What were the INR trend and actual warfarin doses before and after amiodarone was started, and is amiodarone still needed for rhythm control?",
+      "When can anticoagulation safely resume after hemostasis, and who will manage the restart dose and early INR checks?",
+      "What is her baseline renal function, and what acid-suppression regimen is indicated by the bleeding source and reflux history?"
+    ]
+  },
+  "citation_check": {
+    "citations": 22,
+    "valid": 22,
+    "unknown_handles": [],
+    "conflicts_without_evidence": []
+  },
+  "usage": {
+    "analysis": {
+      "input_tokens": 7936,
+      "output_tokens": 2455,
+      "total_tokens": 10391,
+      "input_token_details": {
+        "audio": 0,
+        "cache_read": 0,
+        "cache_creation": 7933
+      },
+      "output_token_details": {
+        "audio": 0,
+        "reasoning": 328
+      }
+    },
+    "recommendations": {
+      "input_tokens": 9526,
+      "output_tokens": 1655,
+      "total_tokens": 11181,
+      "input_token_details": {
+        "audio": 0,
+        "cache_read": 0,
+        "cache_creation": 9523
+      },
+      "output_token_details": {
+        "audio": 0,
+        "reasoning": 220
+      }
+    }
+  }
+}

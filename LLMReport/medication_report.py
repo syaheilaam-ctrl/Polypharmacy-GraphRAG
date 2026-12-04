@@ -1,3 +1,6 @@
+# Group: Syaheila Abd Majid, Sayan Pramanik, Muchen Qi, Kamya Kanara.
+# Pipeline role: Final stage and orchestrator: `prepare` builds everything the pipeline needs; `report` turns retrieved evidence into a cited medication-conflict report with two LLM calls.
+# Output: LLMReport/work/ (prepared data) and LLMReport/reports/<ID>_<arm>_<time>.txt and .json.
 """Medication conflict reports: patient record -> Neo4j GraphRAG evidence -> OpenAI -> report.
 
 Two commands, run from the repository root:

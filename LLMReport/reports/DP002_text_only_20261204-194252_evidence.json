@@ -1,0 +1,1973 @@
+{
+  "package": {
+    "items": [
+      "T1",
+      "T2",
+      "T3",
+      "T4",
+      "T5",
+      "T6",
+      "T7",
+      "T8",
+      "T9",
+      "T10",
+      "T11",
+      "T12",
+      "T13",
+      "T14",
+      "T15",
+      "T16",
+      "T17",
+      "T18",
+      "T19",
+      "T20",
+      "T21",
+      "T22",
+      "T23",
+      "T24"
+    ],
+    "tokens": 2911,
+    "omitted": 185
+  },
+  "evidence": {
+    "T1": {
+      "kind": "label_passage",
+      "chunk_id": "32bff3cf39917509ca4ef7d6b36e4badd7803503ff43db51dc311f12afb11b67",
+      "text": "The following clinically significant adverse reactions are described elsewhere in the labeling: • Hyperkalemia [see Warnings and Precautions (5.1) ] • Hypotension and Worsening Renal Function [see Warnings and Precautions (5.2) ] • Electrolyte and Metabolic Abnormalities [see Warnings and Precautions (5.3) ] • Gynecomastia [see Warnings and Precautions (5.4 ] • Impaired neurological function/ coma in patients with hepatic impairment, cirrhosis and ascites [see Use in Specific Populations (8.7) ] The following adverse reactions associated with the use of spironolactone were identified in clinical trials or postmarketing reports.",
+      "drug": {
+        "name": "Spironolactone",
+        "source": "DrugBank",
+        "id": "DB00421"
+      },
+      "section": "adverse_reactions",
+      "best_score": 0.7666043043136597,
+      "rrf": 0.176725,
+      "labels": [
+        {
+          "api": "dailymed",
+          "set_id": "0fed2822-3a03-4b64-9857-c682fcd462bc",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0fed2822-3a03-4b64-9857-c682fcd462bc",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q15",
+          "origin": "patient_query",
+          "rank": 3,
+          "score": 0.688513457775116
+        },
+        {
+          "query": "Q16",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.7270554304122925
+        },
+        {
+          "query": "Q17",
+          "origin": "patient_query",
+          "rank": 3,
+          "score": 0.7666043043136597
+        },
+        {
+          "query": "Q19",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.6879238486289978
+        },
+        {
+          "query": "Q21",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.7517844438552856
+        },
+        {
+          "query": "Q22",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.6549276113510132
+        },
+        {
+          "query": "Q23",
+          "origin": "patient_query",
+          "rank": 3,
+          "score": 0.7307855486869812
+        },
+        {
+          "query": "Q24",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.6713505387306213
+        },
+        {
+          "query": "Q25",
+          "origin": "patient_query",
+          "rank": 4,
+          "score": 0.6449861526489258
+        },
+        {
+          "query": "Q27",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.7259131073951721
+        },
+        {
+          "query": "Q28",
+          "origin": "patient_query",
+          "rank": 5,
+          "score": 0.6772185564041138
+        },
+        {
+          "query": "Q132",
+          "origin": "graph_guided",
+          "rank": 3,
+          "score": 0.7666043043136597
+        }
+      ],
+      "graph_facts": [],
+      "tokens": 144
+    },
+    "T2": {
+      "kind": "label_passage",
+      "chunk_id": "abfe588a19508f8e1a4d3d13fb77e25a5adbf9a8b23e22232f74ff7d73bf012b",
+      "text": "The following adverse reactions have been identified with use of oral potassium salts. Because these reactions are reported voluntarily from a population of uncertain size, it is not always possible to reliably estimate their frequency or establish a causal relationship to drug exposure. The most common adverse reactions to oral potassium salts are nausea, vomiting, flatulence, abdominal pain/discomfort, and diarrhea. There have been reports hyperkalemia and of upper and lower gastrointestinal condition including obstruction, bleeding, ulceration, perforation. Skin rash has been reported rarely.",
+      "drug": {
+        "name": "Potassium chloride",
+        "source": "DrugBank",
+        "id": "DB00761"
+      },
+      "section": "adverse_reactions",
+      "best_score": 0.8494409918785095,
+      "rrf": 0.159522,
+      "labels": [
+        {
+          "api": "dailymed",
+          "set_id": "a9d68a40-75e3-4c5c-b5d7-1d6160527fa7",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a9d68a40-75e3-4c5c-b5d7-1d6160527fa7",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q29",
+          "origin": "patient_query",
+          "rank": 4,
+          "score": 0.6604071259498596
+        },
+        {
+          "query": "Q30",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.7063606977462769
+        },
+        {
+          "query": "Q31",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.8494409918785095
+        },
+        {
+          "query": "Q32",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.7348966598510742
+        },
+        {
+          "query": "Q33",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.6798427104949951
+        },
+        {
+          "query": "Q34",
+          "origin": "patient_query",
+          "rank": 4,
+          "score": 0.7203998565673828
+        },
+        {
+          "query": "Q36",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.6986985206604004
+        },
+        {
+          "query": "Q37",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.7738606929779053
+        },
+        {
+          "query": "Q41",
+          "origin": "patient_query",
+          "rank": 3,
+          "score": 0.6509339213371277
+        },
+        {
+          "query": "Q42",
+          "origin": "patient_query",
+          "rank": 4,
+          "score": 0.6419421434402466
+        }
+      ],
+      "graph_facts": [],
+      "tokens": 113
+    },
+    "T3": {
+      "kind": "label_passage",
+      "chunk_id": "57aed3615f70932b65fdd19d2de9a7cf672da5d4d83dcb4e00e690fcd9ca5833",
+      "text": "The following clinically significant adverse reactions are described elsewhere in the labeling: Hyperkalemia [see Warnings and Precautions (5.1) ] Hypotension and Worsening Renal Function [see Warnings and Precautions (5.2) ] Electrolyte and Metabolic Abnormalities [see Warnings and Precautions (5.3) ] Gynecomastia [see Warnings and Precautions (5.4) ] Impaired neurological function/ coma in patients with hepatic impairment, cirrhosis and ascites [see Use in Specific Populations (8.7) ] The following adverse reactions associated with the use of spironolactone were identified in clinical trials or postmarketing reports.",
+      "drug": {
+        "name": "Spironolactone",
+        "source": "DrugBank",
+        "id": "DB00421"
+      },
+      "section": "adverse_reactions",
+      "best_score": 0.7641531229019165,
+      "rrf": 0.157521,
+      "labels": [
+        {
+          "api": "dailymed",
+          "set_id": "8f0291a9-c8a6-4298-a540-23abc01fae09",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8f0291a9-c8a6-4298-a540-23abc01fae09",
+          "review_required": true
+        },
+        {
+          "api": "dailymed",
+          "set_id": "ae0dcb4e-63df-459c-8e60-0caa817b8135",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ae0dcb4e-63df-459c-8e60-0caa817b8135",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q15",
+          "origin": "patient_query",
+          "rank": 5,
+          "score": 0.6858548521995544
+        },
+        {
+          "query": "Q16",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.7253183722496033
+        },
+        {
+          "query": "Q17",
+          "origin": "patient_query",
+          "rank": 4,
+          "score": 0.7641531229019165
+        },
+        {
+          "query": "Q19",
+          "origin": "patient_query",
+          "rank": 3,
+          "score": 0.6858778595924377
+        },
+        {
+          "query": "Q21",
+          "origin": "patient_query",
+          "rank": 3,
+          "score": 0.7374528050422668
+        },
+        {
+          "query": "Q22",
+          "origin": "patient_query",
+          "rank": 4,
+          "score": 0.6466999650001526
+        },
+        {
+          "query": "Q23",
+          "origin": "patient_query",
+          "rank": 4,
+          "score": 0.7300710678100586
+        },
+        {
+          "query": "Q24",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.664482831954956
+        },
+        {
+          "query": "Q25",
+          "origin": "patient_query",
+          "rank": 5,
+          "score": 0.6379194855690002
+        },
+        {
+          "query": "Q27",
+          "origin": "patient_query",
+          "rank": 3,
+          "score": 0.7190521359443665
+        }
+      ],
+      "graph_facts": [],
+      "tokens": 140
+    },
+    "T4": {
+      "kind": "label_passage",
+      "chunk_id": "133f254f589efe68c6671cf23d9829e2c6bb8336106d966a324917ec8272a5ee",
+      "text": "The following serious adverse reactions are described below or elsewhere in the prescribing information: Pancreatitis [see Warnings and Precautions (5.2) ] Heart Failure [see Warnings and Precautions (5.3) ] Hypersensitivity Reactions [see Warnings and Precautions (5.4) ] Hepatic Effects [see Warnings and Precautions (5.5) ] Severe and Disabling Arthralgia [see Warnings and Precautions (5.8) ] Bullous Pemphigoid [see Warnings and Precautions (5.9) ]",
+      "drug": {
+        "name": "Metformin",
+        "source": "DrugBank",
+        "id": "DB00331"
+      },
+      "section": "adverse_reactions",
+      "best_score": 0.8071666955947876,
+      "rrf": 0.145491,
+      "labels": [
+        {
+          "api": "dailymed",
+          "set_id": "14d98490-4f8f-4d2f-a4e9-7a3d7a0199ba",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=14d98490-4f8f-4d2f-a4e9-7a3d7a0199ba",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q43",
+          "origin": "patient_query",
+          "rank": 3,
+          "score": 0.6953480243682861
+        },
+        {
+          "query": "Q44",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.7172558903694153
+        },
+        {
+          "query": "Q45",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.8071666955947876
+        },
+        {
+          "query": "Q46",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.7524914145469666
+        },
+        {
+          "query": "Q48",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.7690500020980835
+        },
+        {
+          "query": "Q50",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.703974723815918
+        },
+        {
+          "query": "Q51",
+          "origin": "patient_query",
+          "rank": 3,
+          "score": 0.6808282136917114
+        },
+        {
+          "query": "Q52",
+          "origin": "patient_query",
+          "rank": 5,
+          "score": 0.6699974536895752
+        },
+        {
+          "query": "Q55",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.7057498693466187
+        },
+        {
+          "query": "Q130",
+          "origin": "graph_guided",
+          "rank": 1,
+          "score": 0.8071666955947876
+        },
+        {
+          "query": "Q135",
+          "origin": "graph_guided",
+          "rank": 1,
+          "score": 0.7172558903694153
+        }
+      ],
+      "graph_facts": [],
+      "tokens": 115
+    },
+    "T5": {
+      "kind": "label_passage",
+      "chunk_id": "6ebcab36157fd689b576f75e7c3f66ee72256bcb49f144977f1baaff77a0890f",
+      "text": ": worsening renal function, including acute renal failure (sometimes requiring dialysis) and tubulointerstitial nephritis; Musculoskeletal and connective tissue disorders: severe and disabling arthralgia; myalgia; pain in extremity; back pain; pruritus; rhabdomyolysis; Nervous system disorders : headache.",
+      "drug": {
+        "name": "Metformin",
+        "source": "DrugBank",
+        "id": "DB00331"
+      },
+      "section": "adverse_reactions",
+      "best_score": 0.794054388999939,
+      "rrf": 0.143689,
+      "labels": [
+        {
+          "api": "openfda",
+          "set_id": "0098dec4-f0e5-45d5-8aa4-5d0faf9ab142",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0098dec4-f0e5-45d5-8aa4-5d0faf9ab142",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q43",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.76918625831604
+        },
+        {
+          "query": "Q44",
+          "origin": "patient_query",
+          "rank": 3,
+          "score": 0.6914746165275574
+        },
+        {
+          "query": "Q46",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.7506477236747742
+        },
+        {
+          "query": "Q48",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.7460126876831055
+        },
+        {
+          "query": "Q49",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.794054388999939
+        },
+        {
+          "query": "Q50",
+          "origin": "patient_query",
+          "rank": 3,
+          "score": 0.6479092836380005
+        },
+        {
+          "query": "Q52",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.6770652532577515
+        },
+        {
+          "query": "Q53",
+          "origin": "patient_query",
+          "rank": 5,
+          "score": 0.6369986534118652
+        },
+        {
+          "query": "Q55",
+          "origin": "patient_query",
+          "rank": 5,
+          "score": 0.6613293886184692
+        },
+        {
+          "query": "Q135",
+          "origin": "graph_guided",
+          "rank": 3,
+          "score": 0.6914746165275574
+        }
+      ],
+      "graph_facts": [],
+      "tokens": 79
+    },
+    "T6": {
+      "kind": "label_passage",
+      "chunk_id": "a28b63b57d933e2799e88f10b1fef3d348767a94962677d0a3f9aa60c6d0413c",
+      "text": "The following adverse reactions are also discussed elsewhere in the labeling: Lactic Acidosis [ see Boxed Warning and Warnings and Precautions (5.1) ] Vitamin B 12 Deficiency [ see Warnings and Precautions (5.2) ] Hypoglycemia [ see Warnings and Precautions (5.3) ]",
+      "drug": {
+        "name": "Metformin",
+        "source": "DrugBank",
+        "id": "DB00331"
+      },
+      "section": "adverse_reactions",
+      "best_score": 0.7657523155212402,
+      "rrf": 0.143658,
+      "labels": [
+        {
+          "api": "dailymed",
+          "set_id": "32d6c5f4-0116-4e38-b179-e1967ae63e66",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=32d6c5f4-0116-4e38-b179-e1967ae63e66",
+          "review_required": true
+        },
+        {
+          "api": "dailymed",
+          "set_id": "4670d280-53c3-4c51-b3c5-26d71e47bddc",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4670d280-53c3-4c51-b3c5-26d71e47bddc",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q43",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.7011571526527405
+        },
+        {
+          "query": "Q44",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.7051409482955933
+        },
+        {
+          "query": "Q45",
+          "origin": "patient_query",
+          "rank": 4,
+          "score": 0.7657523155212402
+        },
+        {
+          "query": "Q46",
+          "origin": "patient_query",
+          "rank": 4,
+          "score": 0.7093924880027771
+        },
+        {
+          "query": "Q48",
+          "origin": "patient_query",
+          "rank": 3,
+          "score": 0.7346298098564148
+        },
+        {
+          "query": "Q50",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.6713657975196838
+        },
+        {
+          "query": "Q51",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.6940284967422485
+        },
+        {
+          "query": "Q52",
+          "origin": "patient_query",
+          "rank": 4,
+          "score": 0.6712111830711365
+        },
+        {
+          "query": "Q55",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.6942500472068787
+        },
+        {
+          "query": "Q135",
+          "origin": "graph_guided",
+          "rank": 2,
+          "score": 0.7051409482955933
+        }
+      ],
+      "graph_facts": [],
+      "tokens": 62
+    },
+    "T7": {
+      "kind": "label_passage",
+      "chunk_id": "c8d93a079f7a139c0878e8c593e3c701e0aeb2f0d4ddbf28ff7aa1b274ce886c",
+      "text": "6 ADVERSE REACTIONS The following clinically significant adverse reactions are described elsewhere in the labeling: • Hyperkalemia [see Warnings and Precautions ( 5.1 )] • Hypotension and Worsening Renal Function [see Warnings and Precautions ( 5.2 )] • Electrolyte and Metabolic Abnormalities [see Warnings and Precautions ( 5.3 )] • Gynecomastia [see Warnings and Precautions ( 5.4 )] • Impaired neurological function/ coma in patients with hepatic impairment, cirrhosis and ascites [see Use in Specific Populations ( 8.7 )] The following adverse reactions associated with the use of spironolactone were identified in clinical trials or postmarketing reports.",
+      "drug": {
+        "name": "Spironolactone",
+        "source": "DrugBank",
+        "id": "DB00421"
+      },
+      "section": "adverse_reactions",
+      "best_score": 0.7736107707023621,
+      "rrf": 0.142912,
+      "labels": [
+        {
+          "api": "openfda",
+          "set_id": "0c45d793-6f2f-4622-b5ed-6875acfbc02b",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0c45d793-6f2f-4622-b5ed-6875acfbc02b",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q15",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.6893197894096375
+        },
+        {
+          "query": "Q16",
+          "origin": "patient_query",
+          "rank": 3,
+          "score": 0.7238123416900635
+        },
+        {
+          "query": "Q17",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.7736107707023621
+        },
+        {
+          "query": "Q19",
+          "origin": "patient_query",
+          "rank": 4,
+          "score": 0.6840943694114685
+        },
+        {
+          "query": "Q21",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.7451476454734802
+        },
+        {
+          "query": "Q22",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.6536287069320679
+        },
+        {
+          "query": "Q23",
+          "origin": "patient_query",
+          "rank": 5,
+          "score": 0.7295638918876648
+        },
+        {
+          "query": "Q24",
+          "origin": "patient_query",
+          "rank": 5,
+          "score": 0.6608455181121826
+        },
+        {
+          "query": "Q27",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.7210270762443542
+        },
+        {
+          "query": "Q132",
+          "origin": "graph_guided",
+          "rank": 2,
+          "score": 0.7736107707023621
+        }
+      ],
+      "graph_facts": [],
+      "tokens": 148
+    },
+    "T8": {
+      "kind": "label_passage",
+      "chunk_id": "ca91434cb8e57166d5d617616329c93472d39e727979dc7f9a381ecc4998f8c0",
+      "text": "reported voluntarily from a population of uncertain size, it is not always possible to reliably estimate their frequency or establish a causal relationship to drug exposure. The following are additional adverse experiences reported in <1% of patients taking naproxen during clinical trials and through postmarketing reports. Those adverse reactions observed through postmarketing reports are italicized. Body as a Whole: anaphylactoid reactions, angioneurotic edema, menstrual disorders, pyrexia (chills and fever) Cardiovascular: congestive heart failure, vasculitis, hypertension, pulmonary edema Gastrointestinal: inflammation, bleeding (sometimes fatal, particularly in the elderly), ulceration, perforation and obstruction of the upper or lower gastrointestinal tract.",
+      "drug": {
+        "name": "Naproxen",
+        "source": "DrugBank",
+        "id": "DB00788"
+      },
+      "section": "adverse_reactions",
+      "best_score": 0.7820915579795837,
+      "rrf": 0.141896,
+      "labels": [
+        {
+          "api": "openfda",
+          "set_id": "000155a8-709c-44e5-a75f-cd890f3a7caf",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=000155a8-709c-44e5-a75f-cd890f3a7caf",
+          "review_required": true
+        },
+        {
+          "api": "openfda",
+          "set_id": "0041b483-34db-49a6-8665-f87e286cd0b8",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0041b483-34db-49a6-8665-f87e286cd0b8",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q57",
+          "origin": "patient_query",
+          "rank": 3,
+          "score": 0.6545056104660034
+        },
+        {
+          "query": "Q58",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.6893855333328247
+        },
+        {
+          "query": "Q59",
+          "origin": "patient_query",
+          "rank": 4,
+          "score": 0.7820915579795837
+        },
+        {
+          "query": "Q60",
+          "origin": "patient_query",
+          "rank": 3,
+          "score": 0.7046529054641724
+        },
+        {
+          "query": "Q61",
+          "origin": "patient_query",
+          "rank": 5,
+          "score": 0.6612948179244995
+        },
+        {
+          "query": "Q64",
+          "origin": "patient_query",
+          "rank": 4,
+          "score": 0.6546043157577515
+        },
+        {
+          "query": "Q65",
+          "origin": "patient_query",
+          "rank": 5,
+          "score": 0.6590245962142944
+        },
+        {
+          "query": "Q69",
+          "origin": "patient_query",
+          "rank": 3,
+          "score": 0.6579717397689819
+        },
+        {
+          "query": "Q70",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.6450305581092834
+        },
+        {
+          "query": "Q127",
+          "origin": "graph_guided",
+          "rank": 3,
+          "score": 0.6545056104660034
+        },
+        {
+          "query": "Q136",
+          "origin": "graph_guided",
+          "rank": 2,
+          "score": 0.6893855333328247
+        }
+      ],
+      "graph_facts": [
+        {
+          "id": "G25",
+          "terms": [
+            "congestive heart failure"
+          ]
+        }
+      ],
+      "tokens": 163
+    },
+    "T9": {
+      "kind": "label_passage",
+      "chunk_id": "0e91b0329a41bbe99182b40cb3bc3c535dd844287da9372b6616f740e3e34305",
+      "text": "5 WARNINGS AND PRECAUTIONS Gastrointestinal Irritation: Take with meals (5.1) 5.1 Gastrointestinal Adverse Reactions Solid oral dosage forms of potassium chloride can produce ulcerative and/or stenotic lesions of the gastrointestinal tract, particularly if the drug maintains contact with the gastrointestinal mucosa for prolonged periods. Consider the use of liquid potassium in patients with dysphagia, swallowing disorders, or severe gastrointestinal motility disorders. If severe vomiting, abdominal pain, distention, or gastrointestinal bleeding occurs, discontinue potassium chloride extended-release tablets and consider possibility of ulceration, obstruction or perforation.",
+      "drug": {
+        "name": "Potassium chloride",
+        "source": "DrugBank",
+        "id": "DB00761"
+      },
+      "section": "warnings_and_cautions",
+      "best_score": 0.8042348623275757,
+      "rrf": 0.130883,
+      "labels": [
+        {
+          "api": "openfda",
+          "set_id": "00615fad-ad3b-46e8-a89d-48290d937ae2",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00615fad-ad3b-46e8-a89d-48290d937ae2",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q29",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.6703916788101196
+        },
+        {
+          "query": "Q30",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.7144211530685425
+        },
+        {
+          "query": "Q32",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.7414333820343018
+        },
+        {
+          "query": "Q33",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.6954712271690369
+        },
+        {
+          "query": "Q34",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.7466812133789062
+        },
+        {
+          "query": "Q36",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.7099409699440002
+        },
+        {
+          "query": "Q37",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.8042348623275757
+        },
+        {
+          "query": "Q41",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.67613685131073
+        },
+        {
+          "query": "Q92",
+          "origin": "graph_guided",
+          "rank": 2,
+          "score": 0.5934256911277771
+        },
+        {
+          "query": "Q100",
+          "origin": "graph_guided",
+          "rank": 2,
+          "score": 0.5676148533821106
+        },
+        {
+          "query": "Q103",
+          "origin": "graph_guided",
+          "rank": 2,
+          "score": 0.6728582978248596
+        }
+      ],
+      "graph_facts": [],
+      "tokens": 144
+    },
+    "T10": {
+      "kind": "label_passage",
+      "chunk_id": "837da33798a637b1606ec6c0513a0556ea6dd39546a6e9a4aa8f7200ddfa62c5",
+      "text": "The following important adverse reactions are described below and elsewhere in the labeling: Myopathy and Rhabdomyolysis [see Warnings and Precautions (5.1) ] Immune-Mediated Necrotizing Myopathy [see Warnings and Precautions (5.2) ] Hepatic Dysfunction [see Warnings and Precautions (5.3) ] Increases in HbA1c and Fasting Serum Glucose Levels [see Warnings and Precautions (5.4) ]",
+      "drug": {
+        "name": "Atorvastatin",
+        "source": "DrugBank",
+        "id": "DB01076"
+      },
+      "section": "adverse_reactions",
+      "best_score": 0.7688672542572021,
+      "rrf": 0.127561,
+      "labels": [
+        {
+          "api": "dailymed",
+          "set_id": "342a97ab-fb8f-404f-9e77-b868a368f6cb",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=342a97ab-fb8f-404f-9e77-b868a368f6cb",
+          "review_required": true
+        },
+        {
+          "api": "dailymed",
+          "set_id": "9786388d-ac8d-4646-9fe4-b33e8fda86b2",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9786388d-ac8d-4646-9fe4-b33e8fda86b2",
+          "review_required": true
+        },
+        {
+          "api": "dailymed",
+          "set_id": "9e162d9a-9dc2-4808-99e4-594d8e4f6a54",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9e162d9a-9dc2-4808-99e4-594d8e4f6a54",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q71",
+          "origin": "patient_query",
+          "rank": 3,
+          "score": 0.71872478723526
+        },
+        {
+          "query": "Q72",
+          "origin": "patient_query",
+          "rank": 4,
+          "score": 0.6924285888671875
+        },
+        {
+          "query": "Q73",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.7688672542572021
+        },
+        {
+          "query": "Q74",
+          "origin": "patient_query",
+          "rank": 5,
+          "score": 0.7357298135757446
+        },
+        {
+          "query": "Q75",
+          "origin": "patient_query",
+          "rank": 4,
+          "score": 0.7129160165786743
+        },
+        {
+          "query": "Q76",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.7420352697372437
+        },
+        {
+          "query": "Q77",
+          "origin": "patient_query",
+          "rank": 3,
+          "score": 0.6954788565635681
+        },
+        {
+          "query": "Q80",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.622326135635376
+        },
+        {
+          "query": "Q126",
+          "origin": "graph_guided",
+          "rank": 3,
+          "score": 0.71872478723526
+        },
+        {
+          "query": "Q128",
+          "origin": "graph_guided",
+          "rank": 1,
+          "score": 0.7688672542572021
+        }
+      ],
+      "graph_facts": [],
+      "tokens": 92
+    },
+    "T11": {
+      "kind": "label_passage",
+      "chunk_id": "83ee4dacb203a5e5a87f368164563048f726e9fcbcfeacd2a4cb9d37f7d98c1c",
+      "text": "In clinical trials adverse reactions which occurred with lisinopril were also seen with lisinopril and hydrochlorothiazide tablets. In addition, and since lisinopril has been marketed, the following adverse reactions have been reported with lisinopril and should be considered potential adverse reactions for lisinopril and hydrochlorothiazide tablets: Body as a Whole: Anaphylactoid reactions (see WARNINGS, Anaphylactoid and Possibly Related Reactions ), malaise, edema, facial edema, pain, pelvic pain, flank pain, chills; Cardiovascular: Cardiac arrest, myocardial infarction or cerebrovascular accident, possibly secondary to excessive hypotension in high-risk patients (see WARNINGS, H",
+      "drug": {
+        "name": "Lisinopril",
+        "source": "DrugBank",
+        "id": "DB00722"
+      },
+      "section": "adverse_reactions",
+      "best_score": 0.7985915541648865,
+      "rrf": 0.111704,
+      "labels": [
+        {
+          "api": "openfda",
+          "set_id": "00b266d9-ac4a-e931-e063-6294a90a6a0b",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00b266d9-ac4a-e931-e063-6294a90a6a0b",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q1",
+          "origin": "patient_query",
+          "rank": 5,
+          "score": 0.704153835773468
+        },
+        {
+          "query": "Q2",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.7496089935302734
+        },
+        {
+          "query": "Q3",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.7720751762390137
+        },
+        {
+          "query": "Q4",
+          "origin": "patient_query",
+          "rank": 5,
+          "score": 0.7738670110702515
+        },
+        {
+          "query": "Q6",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.7985915541648865
+        },
+        {
+          "query": "Q8",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.6402177810668945
+        },
+        {
+          "query": "Q13",
+          "origin": "patient_query",
+          "rank": 4,
+          "score": 0.6621114015579224
+        },
+        {
+          "query": "Q129",
+          "origin": "graph_guided",
+          "rank": 1,
+          "score": 0.7720751762390137
+        },
+        {
+          "query": "Q134",
+          "origin": "graph_guided",
+          "rank": 1,
+          "score": 0.7496089935302734
+        }
+      ],
+      "graph_facts": [],
+      "tokens": 164
+    },
+    "T12": {
+      "kind": "label_passage",
+      "chunk_id": "c2f0305371c49d6dc63e3479846a4276f6c82c9b74a04d0e0a6951672de564df",
+      "text": ", and premature ventricular contractions), angina pectoris, transient ischemic attacks, paroxysmal nocturnal dyspnea, decreased blood pressure, peripheral edema, vasculitis; Digestive: Pancreatitis, hepatitis (hepatocellular or cholestatic jaundice) (see WARNINGS, Hepatic Failure) , gastritis, anorexia, flatulence, increased salivation; Endocrine : Diabetes mellitus, inappropriate antidiuretic hormone secretion.",
+      "drug": {
+        "name": "Lisinopril",
+        "source": "DrugBank",
+        "id": "DB00722"
+      },
+      "section": "adverse_reactions",
+      "best_score": 0.7850590944290161,
+      "rrf": 0.095775,
+      "labels": [
+        {
+          "api": "openfda",
+          "set_id": "00f67e1a-6999-4295-9c9f-fcb1ce9711b8",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00f67e1a-6999-4295-9c9f-fcb1ce9711b8",
+          "review_required": true
+        },
+        {
+          "api": "openfda",
+          "set_id": "019ac336-0dc3-ec89-3e0a-09110e0fc30b",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=019ac336-0dc3-ec89-3e0a-09110e0fc30b",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q2",
+          "origin": "patient_query",
+          "rank": 4,
+          "score": 0.7182485461235046
+        },
+        {
+          "query": "Q5",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.7412234544754028
+        },
+        {
+          "query": "Q6",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.7850590944290161
+        },
+        {
+          "query": "Q8",
+          "origin": "patient_query",
+          "rank": 3,
+          "score": 0.6361539959907532
+        },
+        {
+          "query": "Q13",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.66880863904953
+        },
+        {
+          "query": "Q14",
+          "origin": "patient_query",
+          "rank": 4,
+          "score": 0.6379507780075073
+        }
+      ],
+      "graph_facts": [
+        {
+          "id": "G22",
+          "terms": [
+            "diabetes mellitus (disease)"
+          ]
+        }
+      ],
+      "tokens": 112
+    },
+    "T13": {
+      "kind": "label_passage",
+      "chunk_id": "e5a32a25735b97c2f577edd7e7d4f5cfa6abe9a89bcf7c8cd13e5ee7be8fb940",
+      "text": "accompanied only by nonspecific symptoms such as malaise, myalgias, respiratory distress, somnolence, and abdominal pain. Metformin-associated lactic acidosis was characterized by elevated blood lactate levels (>5 mmol/Liter), anion gap acidosis (without evidence of ketonuria or ketonemia), an increased lactate/pyruvate ratio, and metformin plasma levels generally >5 mcg/mL [see Warnings and Precautions ( 5.1 )] .",
+      "drug": {
+        "name": "Metformin",
+        "source": "DrugBank",
+        "id": "DB00331"
+      },
+      "section": "boxed_warning",
+      "best_score": 0.6907854676246643,
+      "rrf": 0.095014,
+      "labels": [
+        {
+          "api": "openfda",
+          "set_id": "0098dec4-f0e5-45d5-8aa4-5d0faf9ab142",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0098dec4-f0e5-45d5-8aa4-5d0faf9ab142",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q43",
+          "origin": "patient_query",
+          "rank": 4,
+          "score": 0.6825751662254333
+        },
+        {
+          "query": "Q44",
+          "origin": "patient_query",
+          "rank": 5,
+          "score": 0.6688664555549622
+        },
+        {
+          "query": "Q51",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.6907854676246643
+        },
+        {
+          "query": "Q52",
+          "origin": "patient_query",
+          "rank": 3,
+          "score": 0.6766819357872009
+        },
+        {
+          "query": "Q53",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.6605069637298584
+        },
+        {
+          "query": "Q55",
+          "origin": "patient_query",
+          "rank": 3,
+          "score": 0.6758931875228882
+        }
+      ],
+      "graph_facts": [],
+      "tokens": 110
+    },
+    "T14": {
+      "kind": "label_passage",
+      "chunk_id": "6fec5f20ed3d021eb3e443beaf901724c3b42d11f583eedeecb1cfb106521588",
+      "text": "conducted under widely varying conditions, the adverse reaction rates observed in the clinical trials of a drug cannot be directly compared to rates in the clinical trials of another drug and may not reflect the rates observed in practice. Amlodipine and Atorvastatin Amlodipine and atorvastatin has been evaluated for safety in 1,092 patients in double-blind placebo-controlled studies treated for co-morbid hypertension and dyslipidemia. In general, treatment with amlodipine and atorvastatin was well tolerated. For the most part, adverse reactions have been mild or moderate in severity. In clinical trials with amlodipine and atorvastatin, no adverse reactions peculiar to this combination have been observed.",
+      "drug": {
+        "name": "Atorvastatin",
+        "source": "DrugBank",
+        "id": "DB01076"
+      },
+      "section": "adverse_reactions",
+      "best_score": 0.7900893688201904,
+      "rrf": 0.079165,
+      "labels": [
+        {
+          "api": "openfda",
+          "set_id": "043c4742-081d-4bc4-bf27-dad92bb2dfbc",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=043c4742-081d-4bc4-bf27-dad92bb2dfbc",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q72",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.7072896361351013
+        },
+        {
+          "query": "Q74",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.7900893688201904
+        },
+        {
+          "query": "Q76",
+          "origin": "patient_query",
+          "rank": 3,
+          "score": 0.7182503342628479
+        },
+        {
+          "query": "Q79",
+          "origin": "patient_query",
+          "rank": 5,
+          "score": 0.6759827136993408
+        },
+        {
+          "query": "Q84",
+          "origin": "patient_query",
+          "rank": 5,
+          "score": 0.6278506517410278
+        },
+        {
+          "query": "Q133",
+          "origin": "graph_guided",
+          "rank": 1,
+          "score": 0.7072896361351013
+        }
+      ],
+      "graph_facts": [],
+      "tokens": 156
+    },
+    "T15": {
+      "kind": "label_passage",
+      "chunk_id": "02bf066be825d86f999792d081eb461b7badf85d2925f65d1c1816b39218f6a3",
+      "text": "exposure. The most common adverse reactions to oral potassium salts are nausea, vomiting, flatulence, abdominal pain/discomfort, and diarrhea. There have been reports hyperkalemia and of upper and lower gastrointestinal condition including obstruction, bleeding, ulceration, perforation. Skin rash has been reported rarely.",
+      "drug": {
+        "name": "Potassium chloride",
+        "source": "DrugBank",
+        "id": "DB00761"
+      },
+      "section": "adverse_reactions",
+      "best_score": 0.8453512191772461,
+      "rrf": 0.07814,
+      "labels": [
+        {
+          "api": "openfda",
+          "set_id": "00615fad-ad3b-46e8-a89d-48290d937ae2",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00615fad-ad3b-46e8-a89d-48290d937ae2",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q30",
+          "origin": "patient_query",
+          "rank": 5,
+          "score": 0.6781198978424072
+        },
+        {
+          "query": "Q31",
+          "origin": "patient_query",
+          "rank": 3,
+          "score": 0.8453512191772461
+        },
+        {
+          "query": "Q33",
+          "origin": "patient_query",
+          "rank": 5,
+          "score": 0.6520466208457947
+        },
+        {
+          "query": "Q36",
+          "origin": "patient_query",
+          "rank": 3,
+          "score": 0.6733542680740356
+        },
+        {
+          "query": "Q37",
+          "origin": "patient_query",
+          "rank": 4,
+          "score": 0.7366312146186829
+        }
+      ],
+      "graph_facts": [],
+      "tokens": 67
+    },
+    "T16": {
+      "kind": "label_passage",
+      "chunk_id": "84eb0fd442f2f00c1dfc3e77c656531ffdc08fc57e4a1547f3483a2232ed70ad",
+      "text": ", serum glucose, total TG, TC, HDL-C, uric acid, blood urea nitrogen, or creatinine. Atorvastatin In the atorvastatin placebo-controlled clinical trial database of 16,066 patients (8,755 atorvastatin vs. 7,311 placebo; age range 10 to 93 years, 39% female, 91% White, 3% Black or African American, 2% Asian, 4% other) with a median treatment duration of 53 weeks, the most common adverse reactions in patients treated with atorvastatin that led to treatment discontinuation and occurred at a rate greater than placebo were: myalgia (0.7%), diarrhea (0.5%",
+      "drug": {
+        "name": "Atorvastatin",
+        "source": "DrugBank",
+        "id": "DB01076"
+      },
+      "section": "adverse_reactions",
+      "best_score": 0.6989338397979736,
+      "rrf": 0.064525,
+      "labels": [
+        {
+          "api": "openfda",
+          "set_id": "043c4742-081d-4bc4-bf27-dad92bb2dfbc",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=043c4742-081d-4bc4-bf27-dad92bb2dfbc",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q77",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.6989338397979736
+        },
+        {
+          "query": "Q78",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.6800148487091064
+        },
+        {
+          "query": "Q80",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.6198389530181885
+        },
+        {
+          "query": "Q81",
+          "origin": "patient_query",
+          "rank": 3,
+          "score": 0.6019692420959473
+        }
+      ],
+      "graph_facts": [],
+      "tokens": 163
+    },
+    "T17": {
+      "kind": "label_passage",
+      "chunk_id": "f74e6fad5fd2a855bcc160b0446dfc0cef2e3389bc7ad2e6862fa3125291de56",
+      "text": "to 400 mg in preparation for surgery. In patients unsuitable for surgery use the lowest effective dosage determined for the individual patient ( 2.5 ). 2.1 General Considerations Spironolactone can be taken with or without food, but should be taken consistently with respect to food [see Clinical Pharmacology (12.3) ] . 2.2 Treatment of Heart Failure In patients with serum potassium ≤5.0 mEq/L and eGFR >50 mL/min/1.73 m², initiate treatment at 25 mg once daily. Patients who tolerate 25 mg once daily may have their dosage increased to 50 mg once daily as clinically indicated.",
+      "drug": {
+        "name": "Spironolactone",
+        "source": "DrugBank",
+        "id": "DB00421"
+      },
+      "section": "dosage_and_administration",
+      "best_score": 0.7474238872528076,
+      "rrf": 0.064285,
+      "labels": [
+        {
+          "api": "openfda",
+          "set_id": "08738ad4-1607-4d55-af71-6790477353bd",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=08738ad4-1607-4d55-af71-6790477353bd",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q23",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.7474238872528076
+        },
+        {
+          "query": "Q24",
+          "origin": "patient_query",
+          "rank": 3,
+          "score": 0.6639319658279419
+        },
+        {
+          "query": "Q25",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.6543692350387573
+        },
+        {
+          "query": "Q26",
+          "origin": "patient_query",
+          "rank": 4,
+          "score": 0.6708976030349731
+        }
+      ],
+      "graph_facts": [],
+      "tokens": 138
+    },
+    "T18": {
+      "kind": "label_passage",
+      "chunk_id": "80a8b06490d4107d8f8ee127f8406489b96e8f57815b2ba1fee55292c9294016",
+      "text": "should be taken in dose selection, and it may be useful to monitor renal function [ see Clinical Pharmacology ( 12.3 ) ]. Geriatric patients may be at a greater risk for the development of a form of renal toxicity precipitated by reduced prostaglandin formation during administration of nonsteroidal anti-inflammatory drugs [ see Warnings and Precautions ( 5.6 ) ]. 8.6 Hepatic Impairment Caution is advised when high doses are required and some adjustment of dosage may be required in these patients. It is prudent to use the lowest effective dose [ see Clinical Pharmacology ( 12.3 ) ].",
+      "drug": {
+        "name": "Naproxen",
+        "source": "DrugBank",
+        "id": "DB00788"
+      },
+      "section": "use_in_specific_populations",
+      "best_score": 0.6682440042495728,
+      "rrf": 0.063772,
+      "labels": [
+        {
+          "api": "openfda",
+          "set_id": "000155a8-709c-44e5-a75f-cd890f3a7caf",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=000155a8-709c-44e5-a75f-cd890f3a7caf",
+          "review_required": true
+        },
+        {
+          "api": "openfda",
+          "set_id": "0041b483-34db-49a6-8665-f87e286cd0b8",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0041b483-34db-49a6-8665-f87e286cd0b8",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q66",
+          "origin": "patient_query",
+          "rank": 4,
+          "score": 0.6223193407058716
+        },
+        {
+          "query": "Q67",
+          "origin": "patient_query",
+          "rank": 4,
+          "score": 0.6243726015090942
+        },
+        {
+          "query": "Q68",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.5825185775756836
+        },
+        {
+          "query": "Q69",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.6682440042495728
+        }
+      ],
+      "graph_facts": [],
+      "tokens": 137
+    },
+    "T19": {
+      "kind": "label_passage",
+      "chunk_id": "a84be60cae598918c3c9d4ec738cc554c79f72b89aa2d079f649be704e66ab3b",
+      "text": "sneezing, and injection site infection. Metabolism and Nutrition Disorders : Hyperkalemia, hyponatremia, and hypervolemia. Nervous System Disorders : Hyponatremic encephalopathy. Common adverse reactions include infusion site reactions and symptoms of hypersensitivity reactions (e.g., pruritus, dyspnea, urticaria, rash, cough). ( 6 ) To report SUSPECTED ADVERSE REACTIONS, contact B. Braun Medical Inc. at 1-833-425-1464 or FDA at 1-800-FDA-1088 or www.fda.gov/medwatch .",
+      "drug": {
+        "name": "Potassium chloride",
+        "source": "DrugBank",
+        "id": "DB00761"
+      },
+      "section": "adverse_reactions",
+      "best_score": 0.7313682436943054,
+      "rrf": 0.063764,
+      "labels": [
+        {
+          "api": "openfda",
+          "set_id": "01721071-af03-4894-95c1-10b8bc64b888",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=01721071-af03-4894-95c1-10b8bc64b888",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q29",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.6710028052330017
+        },
+        {
+          "query": "Q30",
+          "origin": "patient_query",
+          "rank": 4,
+          "score": 0.6812480092048645
+        },
+        {
+          "query": "Q32",
+          "origin": "patient_query",
+          "rank": 3,
+          "score": 0.7313682436943054
+        },
+        {
+          "query": "Q33",
+          "origin": "patient_query",
+          "rank": 3,
+          "score": 0.659995973110199
+        }
+      ],
+      "graph_facts": [],
+      "tokens": 132
+    },
+    "T20": {
+      "kind": "label_passage",
+      "chunk_id": "f9e8af4ab37f9c20b2eca4ab0a43f80b7e72a79fe034122f04b2db43f1b8ae72",
+      "text": "moderate in severity. In clinical trials with amlodipine and atorvastatin, no adverse reactions peculiar to this combination have been observed. Adverse reactions are similar in terms of nature, severity, and frequency to those reported previously with amlodipine and atorvastatin. The following information is based on the clinical experience with amlodipine and atorvastatin. Amlodipine Amlodipine has been evaluated for safety in more than 11,000 patients in U.S. and foreign clinical trials. In general, treatment with amlodipine was well tolerated at doses up to 10 mg daily. Most adverse reactions reported during therapy with amlodipine were of mild or moderate severity.",
+      "drug": {
+        "name": "Atorvastatin",
+        "source": "DrugBank",
+        "id": "DB01076"
+      },
+      "section": "adverse_reactions",
+      "best_score": 0.7009483575820923,
+      "rrf": 0.063764,
+      "labels": [
+        {
+          "api": "openfda",
+          "set_id": "043c4742-081d-4bc4-bf27-dad92bb2dfbc",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=043c4742-081d-4bc4-bf27-dad92bb2dfbc",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q72",
+          "origin": "patient_query",
+          "rank": 3,
+          "score": 0.7009483575820923
+        },
+        {
+          "query": "Q79",
+          "origin": "patient_query",
+          "rank": 3,
+          "score": 0.6852095127105713
+        },
+        {
+          "query": "Q83",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.6741816997528076
+        },
+        {
+          "query": "Q84",
+          "origin": "patient_query",
+          "rank": 4,
+          "score": 0.6332905292510986
+        },
+        {
+          "query": "Q133",
+          "origin": "graph_guided",
+          "rank": 3,
+          "score": 0.7009483575820923
+        }
+      ],
+      "graph_facts": [],
+      "tokens": 148
+    },
+    "T21": {
+      "kind": "label_passage",
+      "chunk_id": "ad34de6b1202eb419ec6292cc280ca7ad2fbd2e227f3029ad9bfe1586b62f650",
+      "text": "to 400 mg in preparation for surgery. In patients unsuitable for surgery use the lowest effective dosage determined for the individual patient ( 2.5 ). 2.1 General Considerations Spironolactone can be taken with or without food, but should be taken consistently with respect to food [see Clinical Pharmacology ( 12.3 )] . 2.2 Treatment of Heart Failure In patients with serum potassium ≤5.0 mEq/L and eGFR >50 mL/min/1.73 m 2 , initiate treatment at 25 mg once daily. Patients who tolerate 25 mg once daily may have their dosage increased to 50 mg once daily as clinically indicated.",
+      "drug": {
+        "name": "Spironolactone",
+        "source": "DrugBank",
+        "id": "DB00421"
+      },
+      "section": "dosage_and_administration",
+      "best_score": 0.7446463704109192,
+      "rrf": 0.063756,
+      "labels": [
+        {
+          "api": "openfda",
+          "set_id": "0c45d793-6f2f-4622-b5ed-6875acfbc02b",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0c45d793-6f2f-4622-b5ed-6875acfbc02b",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q23",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.7446463704109192
+        },
+        {
+          "query": "Q24",
+          "origin": "patient_query",
+          "rank": 4,
+          "score": 0.6635817289352417
+        },
+        {
+          "query": "Q25",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.6543075442314148
+        },
+        {
+          "query": "Q26",
+          "origin": "patient_query",
+          "rank": 3,
+          "score": 0.6743682026863098
+        }
+      ],
+      "graph_facts": [],
+      "tokens": 139
+    },
+    "T22": {
+      "kind": "label_passage",
+      "chunk_id": "49c86cdc0c3ce802cbd34057d29280777170243dad79422820336d41a93cf353",
+      "text": "8.7 Renal Impairment Patients with renal impairment have reduced urinary excretion of potassium and are at substantially increased risk of hyperkalemia. Patients with impaired renal function, particularly if the patient is on ACE inhibitors, ARBs, or nonsteroidal anti-inflammatory drugs should usually be started at the low end of the dosing range because of the potential for development of hyperkalemia. The serum potassium level should be monitored frequently. Renal function should be assessed periodically.",
+      "drug": {
+        "name": "Potassium chloride",
+        "source": "DrugBank",
+        "id": "DB00761"
+      },
+      "section": "use_in_specific_populations",
+      "best_score": 0.7983098030090332,
+      "rrf": 0.063268,
+      "labels": [
+        {
+          "api": "openfda",
+          "set_id": "0128a879-7185-4b70-b0bb-d108ff1c9542",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0128a879-7185-4b70-b0bb-d108ff1c9542",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q32",
+          "origin": "patient_query",
+          "rank": 4,
+          "score": 0.7250844836235046
+        },
+        {
+          "query": "Q35",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.7983098030090332
+        },
+        {
+          "query": "Q38",
+          "origin": "patient_query",
+          "rank": 4,
+          "score": 0.6047483682632446
+        },
+        {
+          "query": "Q39",
+          "origin": "patient_query",
+          "rank": 4,
+          "score": 0.6077008247375488
+        }
+      ],
+      "graph_facts": [],
+      "tokens": 97
+    },
+    "T23": {
+      "kind": "label_passage",
+      "chunk_id": "d852a0c941259627fadd873f8a319bde3703465d39df0718c88809133858b8ce",
+      "text": "The most common adverse reactions to oral potassium salts are nausea, vomiting, flatulence, abdominal pain/discomfort, and diarrhea.",
+      "drug": {
+        "name": "Potassium chloride",
+        "source": "DrugBank",
+        "id": "DB00761"
+      },
+      "section": "adverse_reactions",
+      "best_score": 0.8552409410476685,
+      "rrf": 0.062788,
+      "labels": [
+        {
+          "api": "dailymed",
+          "set_id": "17fa41e8-1918-1b88-e063-6394a90ade3f",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=17fa41e8-1918-1b88-e063-6394a90ade3f",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q31",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.8552409410476685
+        },
+        {
+          "query": "Q33",
+          "origin": "patient_query",
+          "rank": 4,
+          "score": 0.6526671648025513
+        },
+        {
+          "query": "Q36",
+          "origin": "patient_query",
+          "rank": 5,
+          "score": 0.666168212890625
+        },
+        {
+          "query": "Q37",
+          "origin": "patient_query",
+          "rank": 5,
+          "score": 0.7361801266670227
+        }
+      ],
+      "graph_facts": [],
+      "tokens": 28
+    },
+    "T24": {
+      "kind": "label_passage",
+      "chunk_id": "a8c7860b4c2aee3554e3d352aff7741c0b81cd2fd36cebf61ac11655308c371b",
+      "text": "6 ADVERSE REACTIONS The following serious adverse reactions are discussed in greater detail in other sections of the label: Myopathy and Rhabdomyolysis [ see Warnings and Precautions (5.1) ] Liver enzyme abnormalities [ see Warnings and Precautions (5.3) ] Most common adverse reactions (incidence ≥ 2%) in patients treated with atorvastatin calcium in placebo-controlled trials regardless of causality were: nasopharyngitis, arthralgia, diarrhea, pain in extremity, and urinary tract infection ( 6.1 ).",
+      "drug": {
+        "name": "Atorvastatin",
+        "source": "DrugBank",
+        "id": "DB01076"
+      },
+      "section": "adverse_reactions",
+      "best_score": 0.7555651664733887,
+      "rrf": 0.062523,
+      "labels": [
+        {
+          "api": "openfda",
+          "set_id": "01eadde8-37f3-4474-995f-22c1a65adf12",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=01eadde8-37f3-4474-995f-22c1a65adf12",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q71",
+          "origin": "patient_query",
+          "rank": 4,
+          "score": 0.7156339287757874
+        },
+        {
+          "query": "Q73",
+          "origin": "patient_query",
+          "rank": 5,
+          "score": 0.7555651664733887
+        },
+        {
+          "query": "Q77",
+          "origin": "patient_query",
+          "rank": 5,
+          "score": 0.693431556224823
+        },
+        {
+          "query": "Q78",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.6613152623176575
+        }
+      ],
+      "graph_facts": [],
+      "tokens": 120
+    }
+  },
+  "coverage": {
+    "graph": {
+      "medications": [
+        {
+          "name": "Lisinopril",
+          "mapping_status": "mapped",
+          "primekg": {
+            "source": "DrugBank",
+            "id": "DB00722",
+            "name": "Lisinopril"
+          },
+          "in_graph": true,
+          "graph_targets_by_relation": {
+            "CONTRAINDICATION": 43,
+            "DRUG_DRUG": 13,
+            "DRUG_EFFECT": 125,
+            "DRUG_PROTEIN": 4,
+            "HAS_LABEL": 6,
+            "INDICATION": 6,
+            "OFF_LABEL_USE": 10
+          }
+        },
+        {
+          "name": "Spironolactone",
+          "mapping_status": "mapped",
+          "primekg": {
+            "source": "DrugBank",
+            "id": "DB00421",
+            "name": "Spironolactone"
+          },
+          "in_graph": true,
+          "graph_targets_by_relation": {
+            "CONTRAINDICATION": 19,
+            "DRUG_DRUG": 17,
+            "DRUG_EFFECT": 26,
+            "DRUG_PROTEIN": 46,
+            "HAS_LABEL": 6,
+            "INDICATION": 7,
+            "OFF_LABEL_USE": 1
+          }
+        },
+        {
+          "name": "Potassium chloride",
+          "mapping_status": "mapped",
+          "primekg": {
+            "source": "DrugBank",
+            "id": "DB00761",
+            "name": "Potassium chloride"
+          },
+          "in_graph": true,
+          "graph_targets_by_relation": {
+            "CONTRAINDICATION": 100,
+            "DRUG_DRUG": 12,
+            "DRUG_EFFECT": 22,
+            "DRUG_PROTEIN": 6,
+            "HAS_LABEL": 6,
+            "INDICATION": 2
+          }
+        },
+        {
+          "name": "Metformin",
+          "mapping_status": "mapped",
+          "primekg": {
+            "source": "DrugBank",
+            "id": "DB00331",
+            "name": "Metformin"
+          },
+          "in_graph": true,
+          "graph_targets_by_relation": {
+            "CONTRAINDICATION": 78,
+            "DRUG_DRUG": 17,
+            "DRUG_EFFECT": 58,
+            "DRUG_PROTEIN": 9,
+            "HAS_LABEL": 6,
+            "INDICATION": 2,
+            "OFF_LABEL_USE": 2
+          }
+        },
+        {
+          "name": "Naproxen",
+          "mapping_status": "mapped",
+          "primekg": {
+            "source": "DrugBank",
+            "id": "DB00788",
+            "name": "Naproxen"
+          },
+          "in_graph": true,
+          "graph_targets_by_relation": {
+            "CONTRAINDICATION": 54,
+            "DRUG_DRUG": 20,
+            "DRUG_EFFECT": 170,
+            "DRUG_PROTEIN": 18,
+            "HAS_LABEL": 6,
+            "INDICATION": 20
+          }
+        },
+        {
+          "name": "Atorvastatin",
+          "mapping_status": "mapped",
+          "primekg": {
+            "source": "DrugBank",
+            "id": "DB01076",
+            "name": "Atorvastatin"
+          },
+          "in_graph": true,
+          "graph_targets_by_relation": {
+            "CONTRAINDICATION": 17,
+            "DRUG_DRUG": 13,
+            "DRUG_EFFECT": 112,
+            "DRUG_PROTEIN": 26,
+            "HAS_LABEL": 6,
+            "INDICATION": 12
+          }
+        }
+      ],
+      "symptoms": [
+        {
+          "name": "Muscle weakness",
+          "mapping_status": "mapped",
+          "primekg": {
+            "source": "HPO",
+            "id": "1324",
+            "name": "Muscle weakness"
+          },
+          "in_graph": true
+        },
+        {
+          "name": "Palpitations",
+          "mapping_status": "mapped",
+          "primekg": {
+            "source": "HPO",
+            "id": "1962",
+            "name": "Palpitations"
+          },
+          "in_graph": true
+        },
+        {
+          "name": "Nausea",
+          "mapping_status": "mapped",
+          "primekg": {
+            "source": "HPO",
+            "id": "2018",
+            "name": "Nausea"
+          },
+          "in_graph": true
+        }
+      ],
+      "conditions": [
+        {
+          "name": "Hypertensive disorder",
+          "mapping_status": "mapped",
+          "primekg": {
+            "source": "MONDO",
+            "id": "5044",
+            "name": "hypertensive disorder"
+          },
+          "in_graph": true
+        },
+        {
+          "name": "Type 2 diabetes mellitus",
+          "mapping_status": "mapped",
+          "primekg": {
+            "source": "MONDO",
+            "id": "5148",
+            "name": "type 2 diabetes mellitus"
+          },
+          "in_graph": true
+        },
+        {
+          "name": "Heart failure",
+          "mapping_status": "mapped",
+          "primekg": {
+            "source": "MONDO",
+            "id": "5252",
+            "name": "heart failure"
+          },
+          "in_graph": true
+        },
+        {
+          "name": "Chronic kidney disease, stage 3",
+          "mapping_status": "mapped",
+          "primekg": {
+            "source": "HPO",
+            "id": "12625",
+            "name": "Stage 3 chronic kidney disease"
+          },
+          "in_graph": true
+        },
+        {
+          "name": "Gout",
+          "mapping_status": "mapped",
+          "primekg": {
+            "source": "MONDO",
+            "id": "5393",
+            "name": "gout"
+          },
+          "in_graph": true
+        }
+      ]
+    },
+    "text": [
+      {
+        "drug_name": "Lisinopril",
+        "drug_source": "DrugBank",
+        "drug_id": "DB00722",
+        "status": "indexed"
+      },
+      {
+        "drug_name": "Spironolactone",
+        "drug_source": "DrugBank",
+        "drug_id": "DB00421",
+        "status": "indexed"
+      },
+      {
+        "drug_name": "Potassium chloride",
+        "drug_source": "DrugBank",
+        "drug_id": "DB00761",
+        "status": "indexed"
+      },
+      {
+        "drug_name": "Metformin",
+        "drug_source": "DrugBank",
+        "drug_id": "DB00331",
+        "status": "indexed"
+      },
+      {
+        "drug_name": "Naproxen",
+        "drug_source": "DrugBank",
+        "drug_id": "DB00788",
+        "status": "indexed"
+      },
+      {
+        "drug_name": "Atorvastatin",
+        "drug_source": "DrugBank",
+        "drug_id": "DB01076",
+        "status": "indexed"
+      }
+    ]
+  }
+}

@@ -1,0 +1,3854 @@
+{
+  "package": {
+    "items": [
+      "G1",
+      "G2",
+      "G3",
+      "G4",
+      "G5",
+      "G6",
+      "G7",
+      "G8",
+      "G9",
+      "G10",
+      "G11",
+      "G12",
+      "G13",
+      "G14",
+      "G17",
+      "G19",
+      "G20",
+      "G34",
+      "G35",
+      "G36",
+      "G37",
+      "G38",
+      "G39",
+      "G40",
+      "G41",
+      "G42",
+      "G43",
+      "G44",
+      "G22",
+      "G23",
+      "G24",
+      "G25",
+      "G26",
+      "G27",
+      "G28",
+      "G29",
+      "G30",
+      "G31",
+      "G32",
+      "G45",
+      "G46",
+      "G47",
+      "G48",
+      "G49",
+      "G50",
+      "G51",
+      "G52",
+      "G53",
+      "G54",
+      "G55",
+      "G56",
+      "G57",
+      "G58",
+      "G59",
+      "G60",
+      "G61",
+      "G62",
+      "G15",
+      "G16",
+      "G18",
+      "G21",
+      "G33"
+    ],
+    "tokens": 2046,
+    "omitted": 0
+  },
+  "evidence": {
+    "G1": {
+      "id": "G1",
+      "template": "drug_interaction",
+      "match": "exact",
+      "statement": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Metformin and Atorvastatin.",
+      "drugs": [
+        {
+          "name": "Metformin",
+          "source": "DrugBank",
+          "id": "DB00331"
+        },
+        {
+          "name": "Atorvastatin",
+          "source": "DrugBank",
+          "id": "DB01076"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Metformin"
+        },
+        {
+          "category": "medication",
+          "name": "Atorvastatin"
+        }
+      ],
+      "graph_nodes": [],
+      "path": [
+        [
+          "Metformin",
+          "synergistic interaction",
+          "Atorvastatin"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 1805635
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 2407134
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Metformin and Atorvastatin.",
+      "label_passages": [],
+      "tokens": 27
+    },
+    "G2": {
+      "id": "G2",
+      "template": "drug_interaction",
+      "match": "exact",
+      "statement": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Metformin and Lisinopril.",
+      "drugs": [
+        {
+          "name": "Metformin",
+          "source": "DrugBank",
+          "id": "DB00331"
+        },
+        {
+          "name": "Lisinopril",
+          "source": "DrugBank",
+          "id": "DB00722"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Metformin"
+        },
+        {
+          "category": "medication",
+          "name": "Lisinopril"
+        }
+      ],
+      "graph_nodes": [],
+      "path": [
+        [
+          "Metformin",
+          "synergistic interaction",
+          "Lisinopril"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 2160006
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 2406978
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Metformin and Lisinopril.",
+      "label_passages": [],
+      "tokens": 26
+    },
+    "G3": {
+      "id": "G3",
+      "template": "drug_interaction",
+      "match": "exact",
+      "statement": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Metformin and Naproxen.",
+      "drugs": [
+        {
+          "name": "Metformin",
+          "source": "DrugBank",
+          "id": "DB00331"
+        },
+        {
+          "name": "Naproxen",
+          "source": "DrugBank",
+          "id": "DB00788"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Metformin"
+        },
+        {
+          "category": "medication",
+          "name": "Naproxen"
+        }
+      ],
+      "graph_nodes": [],
+      "path": [
+        [
+          "Metformin",
+          "synergistic interaction",
+          "Naproxen"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 472421
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 2407005
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Metformin and Naproxen.",
+      "label_passages": [],
+      "tokens": 26
+    },
+    "G4": {
+      "id": "G4",
+      "template": "drug_interaction",
+      "match": "exact",
+      "statement": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Metformin and Potassium chloride.",
+      "drugs": [
+        {
+          "name": "Metformin",
+          "source": "DrugBank",
+          "id": "DB00331"
+        },
+        {
+          "name": "Potassium chloride",
+          "source": "DrugBank",
+          "id": "DB00761"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Metformin"
+        },
+        {
+          "category": "medication",
+          "name": "Potassium chloride"
+        }
+      ],
+      "graph_nodes": [],
+      "path": [
+        [
+          "Metformin",
+          "synergistic interaction",
+          "Potassium chloride"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 2163927
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 2406994
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Metformin and Potassium chloride.",
+      "label_passages": [],
+      "tokens": 24
+    },
+    "G5": {
+      "id": "G5",
+      "template": "drug_interaction",
+      "match": "exact",
+      "statement": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Metformin and Spironolactone.",
+      "drugs": [
+        {
+          "name": "Metformin",
+          "source": "DrugBank",
+          "id": "DB00331"
+        },
+        {
+          "name": "Spironolactone",
+          "source": "DrugBank",
+          "id": "DB00421"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Metformin"
+        },
+        {
+          "category": "medication",
+          "name": "Spironolactone"
+        }
+      ],
+      "graph_nodes": [],
+      "path": [
+        [
+          "Metformin",
+          "synergistic interaction",
+          "Spironolactone"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 2357492
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 2406836
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Metformin and Spironolactone.",
+      "label_passages": [],
+      "tokens": 28
+    },
+    "G6": {
+      "id": "G6",
+      "template": "drug_interaction",
+      "match": "exact",
+      "statement": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Naproxen and Atorvastatin.",
+      "drugs": [
+        {
+          "name": "Naproxen",
+          "source": "DrugBank",
+          "id": "DB00788"
+        },
+        {
+          "name": "Atorvastatin",
+          "source": "DrugBank",
+          "id": "DB01076"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Naproxen"
+        },
+        {
+          "category": "medication",
+          "name": "Atorvastatin"
+        }
+      ],
+      "graph_nodes": [],
+      "path": [
+        [
+          "Naproxen",
+          "synergistic interaction",
+          "Atorvastatin"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 472876
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 1805785
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Naproxen and Atorvastatin.",
+      "label_passages": [],
+      "tokens": 28
+    },
+    "G7": {
+      "id": "G7",
+      "template": "drug_interaction",
+      "match": "exact",
+      "statement": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Naproxen and Lisinopril.",
+      "drugs": [
+        {
+          "name": "Naproxen",
+          "source": "DrugBank",
+          "id": "DB00788"
+        },
+        {
+          "name": "Lisinopril",
+          "source": "DrugBank",
+          "id": "DB00722"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Naproxen"
+        },
+        {
+          "category": "medication",
+          "name": "Lisinopril"
+        }
+      ],
+      "graph_nodes": [],
+      "path": [
+        [
+          "Naproxen",
+          "synergistic interaction",
+          "Lisinopril"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 472663
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 2160213
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Naproxen and Lisinopril.",
+      "label_passages": [],
+      "tokens": 27
+    },
+    "G8": {
+      "id": "G8",
+      "template": "drug_interaction",
+      "match": "exact",
+      "statement": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Naproxen and Potassium chloride.",
+      "drugs": [
+        {
+          "name": "Naproxen",
+          "source": "DrugBank",
+          "id": "DB00788"
+        },
+        {
+          "name": "Potassium chloride",
+          "source": "DrugBank",
+          "id": "DB00761"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Naproxen"
+        },
+        {
+          "category": "medication",
+          "name": "Potassium chloride"
+        }
+      ],
+      "graph_nodes": [],
+      "path": [
+        [
+          "Naproxen",
+          "synergistic interaction",
+          "Potassium chloride"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 472685
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 2164112
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Naproxen and Potassium chloride.",
+      "label_passages": [],
+      "tokens": 25
+    },
+    "G9": {
+      "id": "G9",
+      "template": "drug_interaction",
+      "match": "exact",
+      "statement": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Naproxen and Spironolactone.",
+      "drugs": [
+        {
+          "name": "Naproxen",
+          "source": "DrugBank",
+          "id": "DB00788"
+        },
+        {
+          "name": "Spironolactone",
+          "source": "DrugBank",
+          "id": "DB00421"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Naproxen"
+        },
+        {
+          "category": "medication",
+          "name": "Spironolactone"
+        }
+      ],
+      "graph_nodes": [],
+      "path": [
+        [
+          "Naproxen",
+          "synergistic interaction",
+          "Spironolactone"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 472475
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 2357709
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Naproxen and Spironolactone.",
+      "label_passages": [],
+      "tokens": 29
+    },
+    "G10": {
+      "id": "G10",
+      "template": "drug_interaction",
+      "match": "exact",
+      "statement": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Potassium chloride and Lisinopril.",
+      "drugs": [
+        {
+          "name": "Potassium chloride",
+          "source": "DrugBank",
+          "id": "DB00761"
+        },
+        {
+          "name": "Lisinopril",
+          "source": "DrugBank",
+          "id": "DB00722"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Potassium chloride"
+        },
+        {
+          "category": "medication",
+          "name": "Lisinopril"
+        }
+      ],
+      "graph_nodes": [],
+      "path": [
+        [
+          "Potassium chloride",
+          "synergistic interaction",
+          "Lisinopril"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 2160201
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 2164088
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Potassium chloride and Lisinopril.",
+      "label_passages": [],
+      "tokens": 25
+    },
+    "G11": {
+      "id": "G11",
+      "template": "drug_interaction",
+      "match": "exact",
+      "statement": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Potassium chloride and Spironolactone.",
+      "drugs": [
+        {
+          "name": "Potassium chloride",
+          "source": "DrugBank",
+          "id": "DB00761"
+        },
+        {
+          "name": "Spironolactone",
+          "source": "DrugBank",
+          "id": "DB00421"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Potassium chloride"
+        },
+        {
+          "category": "medication",
+          "name": "Spironolactone"
+        }
+      ],
+      "graph_nodes": [],
+      "path": [
+        [
+          "Potassium chloride",
+          "synergistic interaction",
+          "Spironolactone"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 2163970
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 2357698
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Potassium chloride and Spironolactone.",
+      "label_passages": [
+        {
+          "id": "T94",
+          "terms": [
+            "Spironolactone"
+          ]
+        },
+        {
+          "id": "T191",
+          "terms": [
+            "Spironolactone"
+          ]
+        },
+        {
+          "id": "T223",
+          "terms": [
+            "Spironolactone"
+          ]
+        }
+      ],
+      "tokens": 27
+    },
+    "G12": {
+      "id": "G12",
+      "template": "drug_interaction",
+      "match": "exact",
+      "statement": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Spironolactone and Atorvastatin.",
+      "drugs": [
+        {
+          "name": "Spironolactone",
+          "source": "DrugBank",
+          "id": "DB00421"
+        },
+        {
+          "name": "Atorvastatin",
+          "source": "DrugBank",
+          "id": "DB01076"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Spironolactone"
+        },
+        {
+          "category": "medication",
+          "name": "Atorvastatin"
+        }
+      ],
+      "graph_nodes": [],
+      "path": [
+        [
+          "Spironolactone",
+          "synergistic interaction",
+          "Atorvastatin"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 1805662
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 2357847
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Spironolactone and Atorvastatin.",
+      "label_passages": [],
+      "tokens": 30
+    },
+    "G13": {
+      "id": "G13",
+      "template": "drug_interaction",
+      "match": "exact",
+      "statement": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Spironolactone and Lisinopril.",
+      "drugs": [
+        {
+          "name": "Spironolactone",
+          "source": "DrugBank",
+          "id": "DB00421"
+        },
+        {
+          "name": "Lisinopril",
+          "source": "DrugBank",
+          "id": "DB00722"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Spironolactone"
+        },
+        {
+          "category": "medication",
+          "name": "Lisinopril"
+        }
+      ],
+      "graph_nodes": [],
+      "path": [
+        [
+          "Spironolactone",
+          "synergistic interaction",
+          "Lisinopril"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 2160049
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 2357680
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Spironolactone and Lisinopril.",
+      "label_passages": [
+        {
+          "id": "T55",
+          "terms": [
+            "Spironolactone"
+          ]
+        },
+        {
+          "id": "T86",
+          "terms": [
+            "Spironolactone"
+          ]
+        },
+        {
+          "id": "T111",
+          "terms": [
+            "Spironolactone"
+          ]
+        }
+      ],
+      "tokens": 29
+    },
+    "G14": {
+      "id": "G14",
+      "template": "drug_condition",
+      "match": "exact",
+      "statement": "PrimeKG lists Lisinopril as contraindicated in gout, which matches the patient's condition \"Gout\".",
+      "drugs": [
+        {
+          "name": "Lisinopril",
+          "source": "DrugBank",
+          "id": "DB00722"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "condition",
+          "name": "Gout"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "gout",
+          "source": "MONDO",
+          "id": "5393"
+        }
+      ],
+      "path": [
+        [
+          "Lisinopril",
+          "contraindicated in",
+          "gout"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 361269
+        }
+      ],
+      "relation": "contraindication",
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Lisinopril as contraindicated in gout, which matches the patient's condition \"Gout\".",
+      "label_passages": [
+        {
+          "id": "T96",
+          "terms": [
+            "Gout",
+            "gout"
+          ]
+        },
+        {
+          "id": "T176",
+          "terms": [
+            "Gout",
+            "gout"
+          ]
+        }
+      ],
+      "tokens": 28
+    },
+    "G17": {
+      "id": "G17",
+      "template": "drug_condition",
+      "match": "exact",
+      "statement": "PrimeKG lists Naproxen as contraindicated in hypertensive disorder, which matches the patient's condition \"Hypertensive disorder\".",
+      "drugs": [
+        {
+          "name": "Naproxen",
+          "source": "DrugBank",
+          "id": "DB00788"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "condition",
+          "name": "Hypertensive disorder"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "hypertensive disorder",
+          "source": "MONDO",
+          "id": "5044"
+        }
+      ],
+      "path": [
+        [
+          "Naproxen",
+          "contraindicated in",
+          "hypertensive disorder"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 347336
+        }
+      ],
+      "relation": "contraindication",
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Naproxen as contraindicated in hypertensive disorder, which matches the patient's condition \"Hypertensive disorder\".",
+      "label_passages": [],
+      "tokens": 32
+    },
+    "G19": {
+      "id": "G19",
+      "template": "drug_condition",
+      "match": "exact",
+      "statement": "PrimeKG lists Potassium chloride as contraindicated in hypertensive disorder, which matches the patient's condition \"Hypertensive disorder\".",
+      "drugs": [
+        {
+          "name": "Potassium chloride",
+          "source": "DrugBank",
+          "id": "DB00761"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "condition",
+          "name": "Hypertensive disorder"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "hypertensive disorder",
+          "source": "MONDO",
+          "id": "5044"
+        }
+      ],
+      "path": [
+        [
+          "Potassium chloride",
+          "contraindicated in",
+          "hypertensive disorder"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 346890
+        }
+      ],
+      "relation": "contraindication",
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Potassium chloride as contraindicated in hypertensive disorder, which matches the patient's condition \"Hypertensive disorder\".",
+      "label_passages": [],
+      "tokens": 30
+    },
+    "G20": {
+      "id": "G20",
+      "template": "drug_condition",
+      "match": "exact",
+      "statement": "PrimeKG lists Spironolactone as contraindicated in gout, which matches the patient's condition \"Gout\".",
+      "drugs": [
+        {
+          "name": "Spironolactone",
+          "source": "DrugBank",
+          "id": "DB00421"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "condition",
+          "name": "Gout"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "gout",
+          "source": "MONDO",
+          "id": "5393"
+        }
+      ],
+      "path": [
+        [
+          "Spironolactone",
+          "contraindicated in",
+          "gout"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 361305
+        }
+      ],
+      "relation": "contraindication",
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Spironolactone as contraindicated in gout, which matches the patient's condition \"Gout\".",
+      "label_passages": [],
+      "tokens": 30
+    },
+    "G34": {
+      "id": "G34",
+      "template": "side_effect",
+      "match": "exact",
+      "statement": "PrimeKG lists Muscle weakness as a side effect of Atorvastatin, which matches the patient's symptom \"Muscle weakness\".",
+      "drugs": [
+        {
+          "name": "Atorvastatin",
+          "source": "DrugBank",
+          "id": "DB01076"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "symptom",
+          "name": "Muscle weakness"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "Muscle weakness",
+          "source": "HPO",
+          "id": "1324"
+        }
+      ],
+      "path": [
+        [
+          "Atorvastatin",
+          "side effect",
+          "Muscle weakness"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3353900
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Muscle weakness as a side effect of Atorvastatin, which matches the patient's symptom \"Muscle weakness\".",
+      "label_passages": [],
+      "tokens": 31
+    },
+    "G35": {
+      "id": "G35",
+      "template": "side_effect",
+      "match": "exact",
+      "statement": "PrimeKG lists Muscle weakness as a side effect of Naproxen, which matches the patient's symptom \"Muscle weakness\".",
+      "drugs": [
+        {
+          "name": "Naproxen",
+          "source": "DrugBank",
+          "id": "DB00788"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "symptom",
+          "name": "Muscle weakness"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "Muscle weakness",
+          "source": "HPO",
+          "id": "1324"
+        }
+      ],
+      "path": [
+        [
+          "Naproxen",
+          "side effect",
+          "Muscle weakness"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3350841
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Muscle weakness as a side effect of Naproxen, which matches the patient's symptom \"Muscle weakness\".",
+      "label_passages": [],
+      "tokens": 30
+    },
+    "G36": {
+      "id": "G36",
+      "template": "side_effect",
+      "match": "exact",
+      "statement": "PrimeKG lists Nausea as a side effect of Atorvastatin, which matches the patient's symptom \"Nausea\".",
+      "drugs": [
+        {
+          "name": "Atorvastatin",
+          "source": "DrugBank",
+          "id": "DB01076"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "symptom",
+          "name": "Nausea"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "Nausea",
+          "source": "HPO",
+          "id": "2018"
+        }
+      ],
+      "path": [
+        [
+          "Atorvastatin",
+          "side effect",
+          "Nausea"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3353861
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Nausea as a side effect of Atorvastatin, which matches the patient's symptom \"Nausea\".",
+      "label_passages": [
+        {
+          "id": "T60",
+          "terms": [
+            "Nausea"
+          ]
+        },
+        {
+          "id": "T88",
+          "terms": [
+            "Nausea"
+          ]
+        },
+        {
+          "id": "T108",
+          "terms": [
+            "Nausea"
+          ]
+        },
+        {
+          "id": "T190",
+          "terms": [
+            "Nausea"
+          ]
+        }
+      ],
+      "tokens": 29
+    },
+    "G37": {
+      "id": "G37",
+      "template": "side_effect",
+      "match": "exact",
+      "statement": "PrimeKG lists Nausea as a side effect of Lisinopril, which matches the patient's symptom \"Nausea\".",
+      "drugs": [
+        {
+          "name": "Lisinopril",
+          "source": "DrugBank",
+          "id": "DB00722"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "symptom",
+          "name": "Nausea"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "Nausea",
+          "source": "HPO",
+          "id": "2018"
+        }
+      ],
+      "path": [
+        [
+          "Lisinopril",
+          "side effect",
+          "Nausea"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3372111
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Nausea as a side effect of Lisinopril, which matches the patient's symptom \"Nausea\".",
+      "label_passages": [
+        {
+          "id": "T136",
+          "terms": [
+            "Nausea"
+          ]
+        }
+      ],
+      "tokens": 28
+    },
+    "G38": {
+      "id": "G38",
+      "template": "side_effect",
+      "match": "exact",
+      "statement": "PrimeKG lists Nausea as a side effect of Metformin, which matches the patient's symptom \"Nausea\".",
+      "drugs": [
+        {
+          "name": "Metformin",
+          "source": "DrugBank",
+          "id": "DB00331"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "symptom",
+          "name": "Nausea"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "Nausea",
+          "source": "HPO",
+          "id": "2018"
+        }
+      ],
+      "path": [
+        [
+          "Metformin",
+          "side effect",
+          "Nausea"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3373700
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Nausea as a side effect of Metformin, which matches the patient's symptom \"Nausea\".",
+      "label_passages": [
+        {
+          "id": "T59",
+          "terms": [
+            "Nausea"
+          ]
+        },
+        {
+          "id": "T127",
+          "terms": [
+            "Nausea"
+          ]
+        },
+        {
+          "id": "T187",
+          "terms": [
+            "Nausea"
+          ]
+        }
+      ],
+      "tokens": 27
+    },
+    "G39": {
+      "id": "G39",
+      "template": "side_effect",
+      "match": "exact",
+      "statement": "PrimeKG lists Nausea as a side effect of Naproxen, which matches the patient's symptom \"Nausea\".",
+      "drugs": [
+        {
+          "name": "Naproxen",
+          "source": "DrugBank",
+          "id": "DB00788"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "symptom",
+          "name": "Nausea"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "Nausea",
+          "source": "HPO",
+          "id": "2018"
+        }
+      ],
+      "path": [
+        [
+          "Naproxen",
+          "side effect",
+          "Nausea"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3350780
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Nausea as a side effect of Naproxen, which matches the patient's symptom \"Nausea\".",
+      "label_passages": [
+        {
+          "id": "T27",
+          "terms": [
+            "Nausea"
+          ]
+        },
+        {
+          "id": "T52",
+          "terms": [
+            "Nausea"
+          ]
+        }
+      ],
+      "tokens": 28
+    },
+    "G40": {
+      "id": "G40",
+      "template": "side_effect",
+      "match": "exact",
+      "statement": "PrimeKG lists Nausea as a side effect of Spironolactone, which matches the patient's symptom \"Nausea\".",
+      "drugs": [
+        {
+          "name": "Spironolactone",
+          "source": "DrugBank",
+          "id": "DB00421"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "symptom",
+          "name": "Nausea"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "Nausea",
+          "source": "HPO",
+          "id": "2018"
+        }
+      ],
+      "path": [
+        [
+          "Spironolactone",
+          "side effect",
+          "Nausea"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3385980
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Nausea as a side effect of Spironolactone, which matches the patient's symptom \"Nausea\".",
+      "label_passages": [
+        {
+          "id": "T30",
+          "terms": [
+            "Nausea"
+          ]
+        },
+        {
+          "id": "T77",
+          "terms": [
+            "Nausea"
+          ]
+        }
+      ],
+      "tokens": 30
+    },
+    "G41": {
+      "id": "G41",
+      "template": "side_effect",
+      "match": "exact",
+      "statement": "PrimeKG lists Palpitations as a side effect of Atorvastatin, which matches the patient's symptom \"Palpitations\".",
+      "drugs": [
+        {
+          "name": "Atorvastatin",
+          "source": "DrugBank",
+          "id": "DB01076"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "symptom",
+          "name": "Palpitations"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "Palpitations",
+          "source": "HPO",
+          "id": "1962"
+        }
+      ],
+      "path": [
+        [
+          "Atorvastatin",
+          "side effect",
+          "Palpitations"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3353866
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Palpitations as a side effect of Atorvastatin, which matches the patient's symptom \"Palpitations\".",
+      "label_passages": [
+        {
+          "id": "T60",
+          "terms": [
+            "Palpitations"
+          ]
+        }
+      ],
+      "tokens": 33
+    },
+    "G42": {
+      "id": "G42",
+      "template": "side_effect",
+      "match": "exact",
+      "statement": "PrimeKG lists Palpitations as a side effect of Lisinopril, which matches the patient's symptom \"Palpitations\".",
+      "drugs": [
+        {
+          "name": "Lisinopril",
+          "source": "DrugBank",
+          "id": "DB00722"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "symptom",
+          "name": "Palpitations"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "Palpitations",
+          "source": "HPO",
+          "id": "1962"
+        }
+      ],
+      "path": [
+        [
+          "Lisinopril",
+          "side effect",
+          "Palpitations"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3372115
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Palpitations as a side effect of Lisinopril, which matches the patient's symptom \"Palpitations\".",
+      "label_passages": [],
+      "tokens": 32
+    },
+    "G43": {
+      "id": "G43",
+      "template": "side_effect",
+      "match": "exact",
+      "statement": "PrimeKG lists Palpitations as a side effect of Metformin, which matches the patient's symptom \"Palpitations\".",
+      "drugs": [
+        {
+          "name": "Metformin",
+          "source": "DrugBank",
+          "id": "DB00331"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "symptom",
+          "name": "Palpitations"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "Palpitations",
+          "source": "HPO",
+          "id": "1962"
+        }
+      ],
+      "path": [
+        [
+          "Metformin",
+          "side effect",
+          "Palpitations"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3373702
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Palpitations as a side effect of Metformin, which matches the patient's symptom \"Palpitations\".",
+      "label_passages": [],
+      "tokens": 31
+    },
+    "G44": {
+      "id": "G44",
+      "template": "side_effect",
+      "match": "exact",
+      "statement": "PrimeKG lists Palpitations as a side effect of Naproxen, which matches the patient's symptom \"Palpitations\".",
+      "drugs": [
+        {
+          "name": "Naproxen",
+          "source": "DrugBank",
+          "id": "DB00788"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "symptom",
+          "name": "Palpitations"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "Palpitations",
+          "source": "HPO",
+          "id": "1962"
+        }
+      ],
+      "path": [
+        [
+          "Naproxen",
+          "side effect",
+          "Palpitations"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3350793
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Palpitations as a side effect of Naproxen, which matches the patient's symptom \"Palpitations\".",
+      "label_passages": [],
+      "tokens": 32
+    },
+    "G22": {
+      "id": "G22",
+      "template": "drug_condition",
+      "match": "hierarchy_1hop",
+      "statement": "PrimeKG lists Lisinopril as contraindicated in diabetes mellitus (disease); diabetes mellitus (disease) is one hierarchy step from type 2 diabetes mellitus, which the patient's condition \"Type 2 diabetes mellitus\" maps to.",
+      "drugs": [
+        {
+          "name": "Lisinopril",
+          "source": "DrugBank",
+          "id": "DB00722"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "condition",
+          "name": "Type 2 diabetes mellitus"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "diabetes mellitus (disease)",
+          "source": "MONDO",
+          "id": "5015"
+        },
+        {
+          "name": "type 2 diabetes mellitus",
+          "source": "MONDO",
+          "id": "5148"
+        }
+      ],
+      "path": [
+        [
+          "Lisinopril",
+          "contraindicated in",
+          "diabetes mellitus (disease)"
+        ],
+        [
+          "diabetes mellitus (disease)",
+          "parent-child",
+          "type 2 diabetes mellitus"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 358827
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 6036934
+        }
+      ],
+      "relation": "contraindication",
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Lisinopril as contraindicated in diabetes mellitus (disease); diabetes mellitus (disease) is one hierarchy step from type 2 diabetes mellitus, which the patient's condition \"Type 2 diabetes mellitus\" maps to.",
+      "label_passages": [
+        {
+          "id": "T12",
+          "terms": [
+            "diabetes mellitus (disease)"
+          ]
+        },
+        {
+          "id": "T96",
+          "terms": [
+            "diabetes mellitus (disease)"
+          ]
+        },
+        {
+          "id": "T176",
+          "terms": [
+            "diabetes mellitus (disease)"
+          ]
+        },
+        {
+          "id": "T195",
+          "terms": [
+            "diabetes mellitus (disease)"
+          ]
+        }
+      ],
+      "tokens": 57
+    },
+    "G23": {
+      "id": "G23",
+      "template": "drug_condition",
+      "match": "hierarchy_1hop",
+      "statement": "PrimeKG lists Lisinopril as contraindicated in diabetic ketoacidosis; diabetic ketoacidosis is one hierarchy step from type 2 diabetes mellitus, which the patient's condition \"Type 2 diabetes mellitus\" maps to.",
+      "drugs": [
+        {
+          "name": "Lisinopril",
+          "source": "DrugBank",
+          "id": "DB00722"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "condition",
+          "name": "Type 2 diabetes mellitus"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "diabetic ketoacidosis",
+          "source": "MONDO",
+          "id": "12819"
+        },
+        {
+          "name": "type 2 diabetes mellitus",
+          "source": "MONDO",
+          "id": "5148"
+        }
+      ],
+      "path": [
+        [
+          "Lisinopril",
+          "contraindicated in",
+          "diabetic ketoacidosis"
+        ],
+        [
+          "diabetic ketoacidosis",
+          "parent-child",
+          "type 2 diabetes mellitus"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 358828
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3334240
+        }
+      ],
+      "relation": "contraindication",
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Lisinopril as contraindicated in diabetic ketoacidosis; diabetic ketoacidosis is one hierarchy step from type 2 diabetes mellitus, which the patient's condition \"Type 2 diabetes mellitus\" maps to.",
+      "label_passages": [],
+      "tokens": 59
+    },
+    "G24": {
+      "id": "G24",
+      "template": "drug_condition",
+      "match": "hierarchy_1hop",
+      "statement": "PrimeKG lists Metformin as contraindicated in congestive heart failure; congestive heart failure is one hierarchy step from heart failure, which the patient's condition \"Heart failure\" maps to.",
+      "drugs": [
+        {
+          "name": "Metformin",
+          "source": "DrugBank",
+          "id": "DB00331"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "condition",
+          "name": "Heart failure"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "congestive heart failure",
+          "source": "MONDO",
+          "id": "5009"
+        },
+        {
+          "name": "heart failure",
+          "source": "MONDO",
+          "id": "5252"
+        }
+      ],
+      "path": [
+        [
+          "Metformin",
+          "contraindicated in",
+          "congestive heart failure"
+        ],
+        [
+          "congestive heart failure",
+          "parent-child",
+          "heart failure"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 353609
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3322621
+        }
+      ],
+      "relation": "contraindication",
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Metformin as contraindicated in congestive heart failure; congestive heart failure is one hierarchy step from heart failure, which the patient's condition \"Heart failure\" maps to.",
+      "label_passages": [
+        {
+          "id": "T160",
+          "terms": [
+            "congestive heart failure"
+          ]
+        }
+      ],
+      "tokens": 44
+    },
+    "G25": {
+      "id": "G25",
+      "template": "drug_condition",
+      "match": "hierarchy_1hop",
+      "statement": "PrimeKG lists Naproxen as contraindicated in congestive heart failure; congestive heart failure is one hierarchy step from heart failure, which the patient's condition \"Heart failure\" maps to.",
+      "drugs": [
+        {
+          "name": "Naproxen",
+          "source": "DrugBank",
+          "id": "DB00788"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "condition",
+          "name": "Heart failure"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "congestive heart failure",
+          "source": "MONDO",
+          "id": "5009"
+        },
+        {
+          "name": "heart failure",
+          "source": "MONDO",
+          "id": "5252"
+        }
+      ],
+      "path": [
+        [
+          "Naproxen",
+          "contraindicated in",
+          "congestive heart failure"
+        ],
+        [
+          "congestive heart failure",
+          "parent-child",
+          "heart failure"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 353660
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3322621
+        }
+      ],
+      "relation": "contraindication",
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Naproxen as contraindicated in congestive heart failure; congestive heart failure is one hierarchy step from heart failure, which the patient's condition \"Heart failure\" maps to.",
+      "label_passages": [
+        {
+          "id": "T8",
+          "terms": [
+            "congestive heart failure"
+          ]
+        }
+      ],
+      "tokens": 45
+    },
+    "G26": {
+      "id": "G26",
+      "template": "drug_condition",
+      "match": "hierarchy_1hop",
+      "statement": "PrimeKG lists Naproxen as contraindicated in diabetes mellitus (disease); diabetes mellitus (disease) is one hierarchy step from type 2 diabetes mellitus, which the patient's condition \"Type 2 diabetes mellitus\" maps to.",
+      "drugs": [
+        {
+          "name": "Naproxen",
+          "source": "DrugBank",
+          "id": "DB00788"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "condition",
+          "name": "Type 2 diabetes mellitus"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "diabetes mellitus (disease)",
+          "source": "MONDO",
+          "id": "5015"
+        },
+        {
+          "name": "type 2 diabetes mellitus",
+          "source": "MONDO",
+          "id": "5148"
+        }
+      ],
+      "path": [
+        [
+          "Naproxen",
+          "contraindicated in",
+          "diabetes mellitus (disease)"
+        ],
+        [
+          "diabetes mellitus (disease)",
+          "parent-child",
+          "type 2 diabetes mellitus"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 359189
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 6036934
+        }
+      ],
+      "relation": "contraindication",
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Naproxen as contraindicated in diabetes mellitus (disease); diabetes mellitus (disease) is one hierarchy step from type 2 diabetes mellitus, which the patient's condition \"Type 2 diabetes mellitus\" maps to.",
+      "label_passages": [],
+      "tokens": 57
+    },
+    "G27": {
+      "id": "G27",
+      "template": "drug_condition",
+      "match": "hierarchy_1hop",
+      "statement": "PrimeKG lists Naproxen as contraindicated in diabetic ketoacidosis; diabetic ketoacidosis is one hierarchy step from type 2 diabetes mellitus, which the patient's condition \"Type 2 diabetes mellitus\" maps to.",
+      "drugs": [
+        {
+          "name": "Naproxen",
+          "source": "DrugBank",
+          "id": "DB00788"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "condition",
+          "name": "Type 2 diabetes mellitus"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "diabetic ketoacidosis",
+          "source": "MONDO",
+          "id": "12819"
+        },
+        {
+          "name": "type 2 diabetes mellitus",
+          "source": "MONDO",
+          "id": "5148"
+        }
+      ],
+      "path": [
+        [
+          "Naproxen",
+          "contraindicated in",
+          "diabetic ketoacidosis"
+        ],
+        [
+          "diabetic ketoacidosis",
+          "parent-child",
+          "type 2 diabetes mellitus"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 359190
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3334240
+        }
+      ],
+      "relation": "contraindication",
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Naproxen as contraindicated in diabetic ketoacidosis; diabetic ketoacidosis is one hierarchy step from type 2 diabetes mellitus, which the patient's condition \"Type 2 diabetes mellitus\" maps to.",
+      "label_passages": [],
+      "tokens": 59
+    },
+    "G28": {
+      "id": "G28",
+      "template": "drug_condition",
+      "match": "hierarchy_1hop",
+      "statement": "PrimeKG lists Naproxen as contraindicated in heart disease; heart disease is one hierarchy step from heart failure, which the patient's condition \"Heart failure\" maps to.",
+      "drugs": [
+        {
+          "name": "Naproxen",
+          "source": "DrugBank",
+          "id": "DB00788"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "condition",
+          "name": "Heart failure"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "heart disease",
+          "source": "MONDO",
+          "id": "5267"
+        },
+        {
+          "name": "heart failure",
+          "source": "MONDO",
+          "id": "5252"
+        }
+      ],
+      "path": [
+        [
+          "Naproxen",
+          "contraindicated in",
+          "heart disease"
+        ],
+        [
+          "heart disease",
+          "parent-child",
+          "heart failure"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 372452
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 6037063
+        }
+      ],
+      "relation": "contraindication",
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Naproxen as contraindicated in heart disease; heart disease is one hierarchy step from heart failure, which the patient's condition \"Heart failure\" maps to.",
+      "label_passages": [
+        {
+          "id": "T139",
+          "terms": [
+            "heart disease"
+          ]
+        },
+        {
+          "id": "T169",
+          "terms": [
+            "heart disease"
+          ]
+        },
+        {
+          "id": "T198",
+          "terms": [
+            "heart disease"
+          ]
+        }
+      ],
+      "tokens": 39
+    },
+    "G29": {
+      "id": "G29",
+      "template": "drug_condition",
+      "match": "hierarchy_1hop",
+      "statement": "PrimeKG lists Potassium chloride as contraindicated in congestive heart failure; congestive heart failure is one hierarchy step from heart failure, which the patient's condition \"Heart failure\" maps to.",
+      "drugs": [
+        {
+          "name": "Potassium chloride",
+          "source": "DrugBank",
+          "id": "DB00761"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "condition",
+          "name": "Heart failure"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "congestive heart failure",
+          "source": "MONDO",
+          "id": "5009"
+        },
+        {
+          "name": "heart failure",
+          "source": "MONDO",
+          "id": "5252"
+        }
+      ],
+      "path": [
+        [
+          "Potassium chloride",
+          "contraindicated in",
+          "congestive heart failure"
+        ],
+        [
+          "congestive heart failure",
+          "parent-child",
+          "heart failure"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 353603
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3322621
+        }
+      ],
+      "relation": "contraindication",
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Potassium chloride as contraindicated in congestive heart failure; congestive heart failure is one hierarchy step from heart failure, which the patient's condition \"Heart failure\" maps to.",
+      "label_passages": [],
+      "tokens": 43
+    },
+    "G30": {
+      "id": "G30",
+      "template": "drug_condition",
+      "match": "hierarchy_1hop",
+      "statement": "PrimeKG lists Potassium chloride as contraindicated in heart disease; heart disease is one hierarchy step from heart failure, which the patient's condition \"Heart failure\" maps to.",
+      "drugs": [
+        {
+          "name": "Potassium chloride",
+          "source": "DrugBank",
+          "id": "DB00761"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "condition",
+          "name": "Heart failure"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "heart disease",
+          "source": "MONDO",
+          "id": "5267"
+        },
+        {
+          "name": "heart failure",
+          "source": "MONDO",
+          "id": "5252"
+        }
+      ],
+      "path": [
+        [
+          "Potassium chloride",
+          "contraindicated in",
+          "heart disease"
+        ],
+        [
+          "heart disease",
+          "parent-child",
+          "heart failure"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 363347
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 6037063
+        }
+      ],
+      "relation": "contraindication",
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Potassium chloride as contraindicated in heart disease; heart disease is one hierarchy step from heart failure, which the patient's condition \"Heart failure\" maps to.",
+      "label_passages": [],
+      "tokens": 37
+    },
+    "G31": {
+      "id": "G31",
+      "template": "drug_condition",
+      "match": "hierarchy_1hop",
+      "statement": "PrimeKG lists Spironolactone as contraindicated in diabetes mellitus (disease); diabetes mellitus (disease) is one hierarchy step from type 2 diabetes mellitus, which the patient's condition \"Type 2 diabetes mellitus\" maps to.",
+      "drugs": [
+        {
+          "name": "Spironolactone",
+          "source": "DrugBank",
+          "id": "DB00421"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "condition",
+          "name": "Type 2 diabetes mellitus"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "diabetes mellitus (disease)",
+          "source": "MONDO",
+          "id": "5015"
+        },
+        {
+          "name": "type 2 diabetes mellitus",
+          "source": "MONDO",
+          "id": "5148"
+        }
+      ],
+      "path": [
+        [
+          "Spironolactone",
+          "contraindicated in",
+          "diabetes mellitus (disease)"
+        ],
+        [
+          "diabetes mellitus (disease)",
+          "parent-child",
+          "type 2 diabetes mellitus"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 359019
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 6036934
+        }
+      ],
+      "relation": "contraindication",
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Spironolactone as contraindicated in diabetes mellitus (disease); diabetes mellitus (disease) is one hierarchy step from type 2 diabetes mellitus, which the patient's condition \"Type 2 diabetes mellitus\" maps to.",
+      "label_passages": [],
+      "tokens": 59
+    },
+    "G32": {
+      "id": "G32",
+      "template": "drug_condition",
+      "match": "hierarchy_1hop",
+      "statement": "PrimeKG lists Spironolactone as contraindicated in diabetic ketoacidosis; diabetic ketoacidosis is one hierarchy step from type 2 diabetes mellitus, which the patient's condition \"Type 2 diabetes mellitus\" maps to.",
+      "drugs": [
+        {
+          "name": "Spironolactone",
+          "source": "DrugBank",
+          "id": "DB00421"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "condition",
+          "name": "Type 2 diabetes mellitus"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "diabetic ketoacidosis",
+          "source": "MONDO",
+          "id": "12819"
+        },
+        {
+          "name": "type 2 diabetes mellitus",
+          "source": "MONDO",
+          "id": "5148"
+        }
+      ],
+      "path": [
+        [
+          "Spironolactone",
+          "contraindicated in",
+          "diabetic ketoacidosis"
+        ],
+        [
+          "diabetic ketoacidosis",
+          "parent-child",
+          "type 2 diabetes mellitus"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 359020
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3334240
+        }
+      ],
+      "relation": "contraindication",
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Spironolactone as contraindicated in diabetic ketoacidosis; diabetic ketoacidosis is one hierarchy step from type 2 diabetes mellitus, which the patient's condition \"Type 2 diabetes mellitus\" maps to.",
+      "label_passages": [],
+      "tokens": 61
+    },
+    "G45": {
+      "id": "G45",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists ABCB1 for both Naproxen (transporter) and Atorvastatin (transporter).",
+      "drugs": [
+        {
+          "name": "Naproxen",
+          "source": "DrugBank",
+          "id": "DB00788"
+        },
+        {
+          "name": "Atorvastatin",
+          "source": "DrugBank",
+          "id": "DB01076"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Naproxen"
+        },
+        {
+          "category": "medication",
+          "name": "Atorvastatin"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "ABCB1",
+          "source": "NCBI",
+          "id": "5243"
+        }
+      ],
+      "path": [
+        [
+          "Naproxen",
+          "transporter",
+          "ABCB1"
+        ],
+        [
+          "Atorvastatin",
+          "transporter",
+          "ABCB1"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 344491
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 344538
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists ABCB1 for both Naproxen (transporter) and Atorvastatin (transporter).",
+      "label_passages": [],
+      "tokens": 28
+    },
+    "G46": {
+      "id": "G46",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists ABCB1 for both Naproxen (transporter) and Spironolactone (transporter).",
+      "drugs": [
+        {
+          "name": "Naproxen",
+          "source": "DrugBank",
+          "id": "DB00788"
+        },
+        {
+          "name": "Spironolactone",
+          "source": "DrugBank",
+          "id": "DB00421"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Naproxen"
+        },
+        {
+          "category": "medication",
+          "name": "Spironolactone"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "ABCB1",
+          "source": "NCBI",
+          "id": "5243"
+        }
+      ],
+      "path": [
+        [
+          "Naproxen",
+          "transporter",
+          "ABCB1"
+        ],
+        [
+          "Spironolactone",
+          "transporter",
+          "ABCB1"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 344404
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 344491
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists ABCB1 for both Naproxen (transporter) and Spironolactone (transporter).",
+      "label_passages": [],
+      "tokens": 29
+    },
+    "G47": {
+      "id": "G47",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists ABCB1 for both Spironolactone (transporter) and Atorvastatin (transporter).",
+      "drugs": [
+        {
+          "name": "Spironolactone",
+          "source": "DrugBank",
+          "id": "DB00421"
+        },
+        {
+          "name": "Atorvastatin",
+          "source": "DrugBank",
+          "id": "DB01076"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Spironolactone"
+        },
+        {
+          "category": "medication",
+          "name": "Atorvastatin"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "ABCB1",
+          "source": "NCBI",
+          "id": "5243"
+        }
+      ],
+      "path": [
+        [
+          "Spironolactone",
+          "transporter",
+          "ABCB1"
+        ],
+        [
+          "Atorvastatin",
+          "transporter",
+          "ABCB1"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 344404
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 344538
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists ABCB1 for both Spironolactone (transporter) and Atorvastatin (transporter).",
+      "label_passages": [],
+      "tokens": 30
+    },
+    "G48": {
+      "id": "G48",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists ABCB11 for both Naproxen (transporter) and Atorvastatin (transporter).",
+      "drugs": [
+        {
+          "name": "Naproxen",
+          "source": "DrugBank",
+          "id": "DB00788"
+        },
+        {
+          "name": "Atorvastatin",
+          "source": "DrugBank",
+          "id": "DB01076"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Naproxen"
+        },
+        {
+          "category": "medication",
+          "name": "Atorvastatin"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "ABCB11",
+          "source": "NCBI",
+          "id": "8647"
+        }
+      ],
+      "path": [
+        [
+          "Naproxen",
+          "transporter",
+          "ABCB11"
+        ],
+        [
+          "Atorvastatin",
+          "transporter",
+          "ABCB11"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 343897
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 343919
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists ABCB11 for both Naproxen (transporter) and Atorvastatin (transporter).",
+      "label_passages": [],
+      "tokens": 28
+    },
+    "G49": {
+      "id": "G49",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists ABCB11 for both Naproxen (transporter) and Spironolactone (transporter).",
+      "drugs": [
+        {
+          "name": "Naproxen",
+          "source": "DrugBank",
+          "id": "DB00788"
+        },
+        {
+          "name": "Spironolactone",
+          "source": "DrugBank",
+          "id": "DB00421"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Naproxen"
+        },
+        {
+          "category": "medication",
+          "name": "Spironolactone"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "ABCB11",
+          "source": "NCBI",
+          "id": "8647"
+        }
+      ],
+      "path": [
+        [
+          "Naproxen",
+          "transporter",
+          "ABCB11"
+        ],
+        [
+          "Spironolactone",
+          "transporter",
+          "ABCB11"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 343875
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 343897
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists ABCB11 for both Naproxen (transporter) and Spironolactone (transporter).",
+      "label_passages": [],
+      "tokens": 29
+    },
+    "G50": {
+      "id": "G50",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists ABCB11 for both Spironolactone (transporter) and Atorvastatin (transporter).",
+      "drugs": [
+        {
+          "name": "Spironolactone",
+          "source": "DrugBank",
+          "id": "DB00421"
+        },
+        {
+          "name": "Atorvastatin",
+          "source": "DrugBank",
+          "id": "DB01076"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Spironolactone"
+        },
+        {
+          "category": "medication",
+          "name": "Atorvastatin"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "ABCB11",
+          "source": "NCBI",
+          "id": "8647"
+        }
+      ],
+      "path": [
+        [
+          "Spironolactone",
+          "transporter",
+          "ABCB11"
+        ],
+        [
+          "Atorvastatin",
+          "transporter",
+          "ABCB11"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 343875
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 343919
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists ABCB11 for both Spironolactone (transporter) and Atorvastatin (transporter).",
+      "label_passages": [],
+      "tokens": 30
+    },
+    "G51": {
+      "id": "G51",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists ABCC2 for both Spironolactone (transporter) and Atorvastatin (transporter).",
+      "drugs": [
+        {
+          "name": "Spironolactone",
+          "source": "DrugBank",
+          "id": "DB00421"
+        },
+        {
+          "name": "Atorvastatin",
+          "source": "DrugBank",
+          "id": "DB01076"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Spironolactone"
+        },
+        {
+          "category": "medication",
+          "name": "Atorvastatin"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "ABCC2",
+          "source": "NCBI",
+          "id": "1244"
+        }
+      ],
+      "path": [
+        [
+          "Spironolactone",
+          "transporter",
+          "ABCC2"
+        ],
+        [
+          "Atorvastatin",
+          "transporter",
+          "ABCC2"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 345313
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 345347
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists ABCC2 for both Spironolactone (transporter) and Atorvastatin (transporter).",
+      "label_passages": [],
+      "tokens": 30
+    },
+    "G52": {
+      "id": "G52",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists ALB for both Naproxen (carrier) and Atorvastatin (carrier).",
+      "drugs": [
+        {
+          "name": "Naproxen",
+          "source": "DrugBank",
+          "id": "DB00788"
+        },
+        {
+          "name": "Atorvastatin",
+          "source": "DrugBank",
+          "id": "DB01076"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Naproxen"
+        },
+        {
+          "category": "medication",
+          "name": "Atorvastatin"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "ALB",
+          "source": "NCBI",
+          "id": "213"
+        }
+      ],
+      "path": [
+        [
+          "Naproxen",
+          "carrier",
+          "ALB"
+        ],
+        [
+          "Atorvastatin",
+          "carrier",
+          "ALB"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 321317
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 321379
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists ALB for both Naproxen (carrier) and Atorvastatin (carrier).",
+      "label_passages": [],
+      "tokens": 25
+    },
+    "G53": {
+      "id": "G53",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists ALB for both Naproxen (carrier) and Spironolactone (carrier).",
+      "drugs": [
+        {
+          "name": "Naproxen",
+          "source": "DrugBank",
+          "id": "DB00788"
+        },
+        {
+          "name": "Spironolactone",
+          "source": "DrugBank",
+          "id": "DB00421"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Naproxen"
+        },
+        {
+          "category": "medication",
+          "name": "Spironolactone"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "ALB",
+          "source": "NCBI",
+          "id": "213"
+        }
+      ],
+      "path": [
+        [
+          "Naproxen",
+          "carrier",
+          "ALB"
+        ],
+        [
+          "Spironolactone",
+          "carrier",
+          "ALB"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 321241
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 321317
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists ALB for both Naproxen (carrier) and Spironolactone (carrier).",
+      "label_passages": [],
+      "tokens": 26
+    },
+    "G54": {
+      "id": "G54",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists ALB for both Spironolactone (carrier) and Atorvastatin (carrier).",
+      "drugs": [
+        {
+          "name": "Spironolactone",
+          "source": "DrugBank",
+          "id": "DB00421"
+        },
+        {
+          "name": "Atorvastatin",
+          "source": "DrugBank",
+          "id": "DB01076"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Spironolactone"
+        },
+        {
+          "category": "medication",
+          "name": "Atorvastatin"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "ALB",
+          "source": "NCBI",
+          "id": "213"
+        }
+      ],
+      "path": [
+        [
+          "Spironolactone",
+          "carrier",
+          "ALB"
+        ],
+        [
+          "Atorvastatin",
+          "carrier",
+          "ALB"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 321241
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 321379
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists ALB for both Spironolactone (carrier) and Atorvastatin (carrier).",
+      "label_passages": [],
+      "tokens": 27
+    },
+    "G55": {
+      "id": "G55",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists CYP2C8 for both Naproxen (enzyme) and Atorvastatin (enzyme).",
+      "drugs": [
+        {
+          "name": "Naproxen",
+          "source": "DrugBank",
+          "id": "DB00788"
+        },
+        {
+          "name": "Atorvastatin",
+          "source": "DrugBank",
+          "id": "DB01076"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Naproxen"
+        },
+        {
+          "category": "medication",
+          "name": "Atorvastatin"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "CYP2C8",
+          "source": "NCBI",
+          "id": "1558"
+        }
+      ],
+      "path": [
+        [
+          "Naproxen",
+          "enzyme",
+          "CYP2C8"
+        ],
+        [
+          "Atorvastatin",
+          "enzyme",
+          "CYP2C8"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 325224
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 325261
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists CYP2C8 for both Naproxen (enzyme) and Atorvastatin (enzyme).",
+      "label_passages": [],
+      "tokens": 28
+    },
+    "G56": {
+      "id": "G56",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists CYP2C8 for both Naproxen (enzyme) and Spironolactone (enzyme).",
+      "drugs": [
+        {
+          "name": "Naproxen",
+          "source": "DrugBank",
+          "id": "DB00788"
+        },
+        {
+          "name": "Spironolactone",
+          "source": "DrugBank",
+          "id": "DB00421"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Naproxen"
+        },
+        {
+          "category": "medication",
+          "name": "Spironolactone"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "CYP2C8",
+          "source": "NCBI",
+          "id": "1558"
+        }
+      ],
+      "path": [
+        [
+          "Naproxen",
+          "enzyme",
+          "CYP2C8"
+        ],
+        [
+          "Spironolactone",
+          "enzyme",
+          "CYP2C8"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 325174
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 325224
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists CYP2C8 for both Naproxen (enzyme) and Spironolactone (enzyme).",
+      "label_passages": [],
+      "tokens": 29
+    },
+    "G57": {
+      "id": "G57",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists CYP2C8 for both Spironolactone (enzyme) and Atorvastatin (enzyme).",
+      "drugs": [
+        {
+          "name": "Spironolactone",
+          "source": "DrugBank",
+          "id": "DB00421"
+        },
+        {
+          "name": "Atorvastatin",
+          "source": "DrugBank",
+          "id": "DB01076"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Spironolactone"
+        },
+        {
+          "category": "medication",
+          "name": "Atorvastatin"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "CYP2C8",
+          "source": "NCBI",
+          "id": "1558"
+        }
+      ],
+      "path": [
+        [
+          "Spironolactone",
+          "enzyme",
+          "CYP2C8"
+        ],
+        [
+          "Atorvastatin",
+          "enzyme",
+          "CYP2C8"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 325174
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 325261
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists CYP2C8 for both Spironolactone (enzyme) and Atorvastatin (enzyme).",
+      "label_passages": [],
+      "tokens": 30
+    },
+    "G58": {
+      "id": "G58",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists CYP2C9 for both Naproxen (enzyme) and Atorvastatin (enzyme).",
+      "drugs": [
+        {
+          "name": "Naproxen",
+          "source": "DrugBank",
+          "id": "DB00788"
+        },
+        {
+          "name": "Atorvastatin",
+          "source": "DrugBank",
+          "id": "DB01076"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Naproxen"
+        },
+        {
+          "category": "medication",
+          "name": "Atorvastatin"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "CYP2C9",
+          "source": "NCBI",
+          "id": "1559"
+        }
+      ],
+      "path": [
+        [
+          "Naproxen",
+          "enzyme",
+          "CYP2C9"
+        ],
+        [
+          "Atorvastatin",
+          "enzyme",
+          "CYP2C9"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 324893
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 324944
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists CYP2C9 for both Naproxen (enzyme) and Atorvastatin (enzyme).",
+      "label_passages": [],
+      "tokens": 28
+    },
+    "G59": {
+      "id": "G59",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists SLCO1A2 for both Naproxen (transporter) and Atorvastatin (transporter).",
+      "drugs": [
+        {
+          "name": "Naproxen",
+          "source": "DrugBank",
+          "id": "DB00788"
+        },
+        {
+          "name": "Atorvastatin",
+          "source": "DrugBank",
+          "id": "DB01076"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Naproxen"
+        },
+        {
+          "category": "medication",
+          "name": "Atorvastatin"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "SLCO1A2",
+          "source": "NCBI",
+          "id": "6579"
+        }
+      ],
+      "path": [
+        [
+          "Naproxen",
+          "transporter",
+          "SLCO1A2"
+        ],
+        [
+          "Atorvastatin",
+          "transporter",
+          "SLCO1A2"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 345580
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 345592
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists SLCO1A2 for both Naproxen (transporter) and Atorvastatin (transporter).",
+      "label_passages": [],
+      "tokens": 30
+    },
+    "G60": {
+      "id": "G60",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists SLCO1A2 for both Naproxen (transporter) and Spironolactone (transporter).",
+      "drugs": [
+        {
+          "name": "Naproxen",
+          "source": "DrugBank",
+          "id": "DB00788"
+        },
+        {
+          "name": "Spironolactone",
+          "source": "DrugBank",
+          "id": "DB00421"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Naproxen"
+        },
+        {
+          "category": "medication",
+          "name": "Spironolactone"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "SLCO1A2",
+          "source": "NCBI",
+          "id": "6579"
+        }
+      ],
+      "path": [
+        [
+          "Naproxen",
+          "transporter",
+          "SLCO1A2"
+        ],
+        [
+          "Spironolactone",
+          "transporter",
+          "SLCO1A2"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 345567
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 345580
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists SLCO1A2 for both Naproxen (transporter) and Spironolactone (transporter).",
+      "label_passages": [],
+      "tokens": 31
+    },
+    "G61": {
+      "id": "G61",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists SLCO1A2 for both Spironolactone (transporter) and Atorvastatin (transporter).",
+      "drugs": [
+        {
+          "name": "Spironolactone",
+          "source": "DrugBank",
+          "id": "DB00421"
+        },
+        {
+          "name": "Atorvastatin",
+          "source": "DrugBank",
+          "id": "DB01076"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Spironolactone"
+        },
+        {
+          "category": "medication",
+          "name": "Atorvastatin"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "SLCO1A2",
+          "source": "NCBI",
+          "id": "6579"
+        }
+      ],
+      "path": [
+        [
+          "Spironolactone",
+          "transporter",
+          "SLCO1A2"
+        ],
+        [
+          "Atorvastatin",
+          "transporter",
+          "SLCO1A2"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 345567
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 345592
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists SLCO1A2 for both Spironolactone (transporter) and Atorvastatin (transporter).",
+      "label_passages": [],
+      "tokens": 32
+    },
+    "G62": {
+      "id": "G62",
+      "template": "shared_protein",
+      "match": "exact",
+      "statement": "PrimeKG lists UGT1A3 for both Naproxen (enzyme) and Atorvastatin (enzyme).",
+      "drugs": [
+        {
+          "name": "Naproxen",
+          "source": "DrugBank",
+          "id": "DB00788"
+        },
+        {
+          "name": "Atorvastatin",
+          "source": "DrugBank",
+          "id": "DB01076"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Naproxen"
+        },
+        {
+          "category": "medication",
+          "name": "Atorvastatin"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "UGT1A3",
+          "source": "NCBI",
+          "id": "54659"
+        }
+      ],
+      "path": [
+        [
+          "Naproxen",
+          "enzyme",
+          "UGT1A3"
+        ],
+        [
+          "Atorvastatin",
+          "enzyme",
+          "UGT1A3"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 326702
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 326709
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists UGT1A3 for both Naproxen (enzyme) and Atorvastatin (enzyme).",
+      "label_passages": [],
+      "tokens": 28
+    },
+    "G15": {
+      "id": "G15",
+      "template": "drug_condition",
+      "match": "exact",
+      "statement": "PrimeKG lists Lisinopril as indicated for hypertensive disorder, which matches the patient's condition \"Hypertensive disorder\".",
+      "drugs": [
+        {
+          "name": "Lisinopril",
+          "source": "DrugBank",
+          "id": "DB00722"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "condition",
+          "name": "Hypertensive disorder"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "hypertensive disorder",
+          "source": "MONDO",
+          "id": "5044"
+        }
+      ],
+      "path": [
+        [
+          "Lisinopril",
+          "indicated for",
+          "hypertensive disorder"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 346868
+        }
+      ],
+      "relation": "indication",
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Lisinopril as indicated for hypertensive disorder, which matches the patient's condition \"Hypertensive disorder\".",
+      "label_passages": [],
+      "tokens": 30
+    },
+    "G16": {
+      "id": "G16",
+      "template": "drug_condition",
+      "match": "exact",
+      "statement": "PrimeKG lists Metformin as indicated for type 2 diabetes mellitus, which matches the patient's condition \"Type 2 diabetes mellitus\".",
+      "drugs": [
+        {
+          "name": "Metformin",
+          "source": "DrugBank",
+          "id": "DB00331"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "condition",
+          "name": "Type 2 diabetes mellitus"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "type 2 diabetes mellitus",
+          "source": "MONDO",
+          "id": "5148"
+        }
+      ],
+      "path": [
+        [
+          "Metformin",
+          "indicated for",
+          "type 2 diabetes mellitus"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 368661
+        }
+      ],
+      "relation": "indication",
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Metformin as indicated for type 2 diabetes mellitus, which matches the patient's condition \"Type 2 diabetes mellitus\".",
+      "label_passages": [
+        {
+          "id": "T80",
+          "terms": [
+            "Type 2 diabetes mellitus",
+            "type 2 diabetes mellitus"
+          ]
+        },
+        {
+          "id": "T103",
+          "terms": [
+            "Type 2 diabetes mellitus",
+            "type 2 diabetes mellitus"
+          ]
+        },
+        {
+          "id": "T129",
+          "terms": [
+            "Type 2 diabetes mellitus",
+            "type 2 diabetes mellitus"
+          ]
+        },
+        {
+          "id": "T156",
+          "terms": [
+            "Type 2 diabetes mellitus",
+            "type 2 diabetes mellitus"
+          ]
+        },
+        {
+          "id": "T185",
+          "terms": [
+            "Type 2 diabetes mellitus",
+            "type 2 diabetes mellitus"
+          ]
+        },
+        {
+          "id": "T227",
+          "terms": [
+            "Type 2 diabetes mellitus",
+            "type 2 diabetes mellitus"
+          ]
+        }
+      ],
+      "tokens": 33
+    },
+    "G18": {
+      "id": "G18",
+      "template": "drug_condition",
+      "match": "exact",
+      "statement": "PrimeKG lists Naproxen as indicated for gout, which matches the patient's condition \"Gout\".",
+      "drugs": [
+        {
+          "name": "Naproxen",
+          "source": "DrugBank",
+          "id": "DB00788"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "condition",
+          "name": "Gout"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "gout",
+          "source": "MONDO",
+          "id": "5393"
+        }
+      ],
+      "path": [
+        [
+          "Naproxen",
+          "indicated for",
+          "gout"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 361327
+        }
+      ],
+      "relation": "indication",
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Naproxen as indicated for gout, which matches the patient's condition \"Gout\".",
+      "label_passages": [
+        {
+          "id": "T49",
+          "terms": [
+            "Gout",
+            "gout"
+          ]
+        },
+        {
+          "id": "T75",
+          "terms": [
+            "Gout",
+            "gout"
+          ]
+        },
+        {
+          "id": "T121",
+          "terms": [
+            "Gout",
+            "gout"
+          ]
+        },
+        {
+          "id": "T142",
+          "terms": [
+            "Gout",
+            "gout"
+          ]
+        }
+      ],
+      "tokens": 26
+    },
+    "G21": {
+      "id": "G21",
+      "template": "drug_condition",
+      "match": "exact",
+      "statement": "PrimeKG lists Spironolactone as indicated for hypertensive disorder, which matches the patient's condition \"Hypertensive disorder\".",
+      "drugs": [
+        {
+          "name": "Spironolactone",
+          "source": "DrugBank",
+          "id": "DB00421"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "condition",
+          "name": "Hypertensive disorder"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "hypertensive disorder",
+          "source": "MONDO",
+          "id": "5044"
+        }
+      ],
+      "path": [
+        [
+          "Spironolactone",
+          "indicated for",
+          "hypertensive disorder"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 347100
+        }
+      ],
+      "relation": "indication",
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Spironolactone as indicated for hypertensive disorder, which matches the patient's condition \"Hypertensive disorder\".",
+      "label_passages": [],
+      "tokens": 32
+    },
+    "G33": {
+      "id": "G33",
+      "template": "drug_condition",
+      "match": "hierarchy_1hop",
+      "statement": "PrimeKG lists Spironolactone as indicated for congestive heart failure; congestive heart failure is one hierarchy step from heart failure, which the patient's condition \"Heart failure\" maps to.",
+      "drugs": [
+        {
+          "name": "Spironolactone",
+          "source": "DrugBank",
+          "id": "DB00421"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "condition",
+          "name": "Heart failure"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "congestive heart failure",
+          "source": "MONDO",
+          "id": "5009"
+        },
+        {
+          "name": "heart failure",
+          "source": "MONDO",
+          "id": "5252"
+        }
+      ],
+      "path": [
+        [
+          "Spironolactone",
+          "indicated for",
+          "congestive heart failure"
+        ],
+        [
+          "congestive heart failure",
+          "parent-child",
+          "heart failure"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 353631
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3322621
+        }
+      ],
+      "relation": "indication",
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Spironolactone as indicated for congestive heart failure; congestive heart failure is one hierarchy step from heart failure, which the patient's condition \"Heart failure\" maps to.",
+      "label_passages": [
+        {
+          "id": "T76",
+          "terms": [
+            "congestive heart failure"
+          ]
+        }
+      ],
+      "tokens": 45
+    }
+  },
+  "coverage": {
+    "graph": {
+      "medications": [
+        {
+          "name": "Lisinopril",
+          "mapping_status": "mapped",
+          "primekg": {
+            "source": "DrugBank",
+            "id": "DB00722",
+            "name": "Lisinopril"
+          },
+          "in_graph": true,
+          "graph_targets_by_relation": {
+            "CONTRAINDICATION": 43,
+            "DRUG_DRUG": 13,
+            "DRUG_EFFECT": 125,
+            "DRUG_PROTEIN": 4,
+            "HAS_LABEL": 6,
+            "INDICATION": 6,
+            "OFF_LABEL_USE": 10
+          }
+        },
+        {
+          "name": "Spironolactone",
+          "mapping_status": "mapped",
+          "primekg": {
+            "source": "DrugBank",
+            "id": "DB00421",
+            "name": "Spironolactone"
+          },
+          "in_graph": true,
+          "graph_targets_by_relation": {
+            "CONTRAINDICATION": 19,
+            "DRUG_DRUG": 17,
+            "DRUG_EFFECT": 26,
+            "DRUG_PROTEIN": 46,
+            "HAS_LABEL": 6,
+            "INDICATION": 7,
+            "OFF_LABEL_USE": 1
+          }
+        },
+        {
+          "name": "Potassium chloride",
+          "mapping_status": "mapped",
+          "primekg": {
+            "source": "DrugBank",
+            "id": "DB00761",
+            "name": "Potassium chloride"
+          },
+          "in_graph": true,
+          "graph_targets_by_relation": {
+            "CONTRAINDICATION": 100,
+            "DRUG_DRUG": 12,
+            "DRUG_EFFECT": 22,
+            "DRUG_PROTEIN": 6,
+            "HAS_LABEL": 6,
+            "INDICATION": 2
+          }
+        },
+        {
+          "name": "Metformin",
+          "mapping_status": "mapped",
+          "primekg": {
+            "source": "DrugBank",
+            "id": "DB00331",
+            "name": "Metformin"
+          },
+          "in_graph": true,
+          "graph_targets_by_relation": {
+            "CONTRAINDICATION": 78,
+            "DRUG_DRUG": 17,
+            "DRUG_EFFECT": 58,
+            "DRUG_PROTEIN": 9,
+            "HAS_LABEL": 6,
+            "INDICATION": 2,
+            "OFF_LABEL_USE": 2
+          }
+        },
+        {
+          "name": "Naproxen",
+          "mapping_status": "mapped",
+          "primekg": {
+            "source": "DrugBank",
+            "id": "DB00788",
+            "name": "Naproxen"
+          },
+          "in_graph": true,
+          "graph_targets_by_relation": {
+            "CONTRAINDICATION": 54,
+            "DRUG_DRUG": 20,
+            "DRUG_EFFECT": 170,
+            "DRUG_PROTEIN": 18,
+            "HAS_LABEL": 6,
+            "INDICATION": 20
+          }
+        },
+        {
+          "name": "Atorvastatin",
+          "mapping_status": "mapped",
+          "primekg": {
+            "source": "DrugBank",
+            "id": "DB01076",
+            "name": "Atorvastatin"
+          },
+          "in_graph": true,
+          "graph_targets_by_relation": {
+            "CONTRAINDICATION": 17,
+            "DRUG_DRUG": 13,
+            "DRUG_EFFECT": 112,
+            "DRUG_PROTEIN": 26,
+            "HAS_LABEL": 6,
+            "INDICATION": 12
+          }
+        }
+      ],
+      "symptoms": [
+        {
+          "name": "Muscle weakness",
+          "mapping_status": "mapped",
+          "primekg": {
+            "source": "HPO",
+            "id": "1324",
+            "name": "Muscle weakness"
+          },
+          "in_graph": true
+        },
+        {
+          "name": "Palpitations",
+          "mapping_status": "mapped",
+          "primekg": {
+            "source": "HPO",
+            "id": "1962",
+            "name": "Palpitations"
+          },
+          "in_graph": true
+        },
+        {
+          "name": "Nausea",
+          "mapping_status": "mapped",
+          "primekg": {
+            "source": "HPO",
+            "id": "2018",
+            "name": "Nausea"
+          },
+          "in_graph": true
+        }
+      ],
+      "conditions": [
+        {
+          "name": "Hypertensive disorder",
+          "mapping_status": "mapped",
+          "primekg": {
+            "source": "MONDO",
+            "id": "5044",
+            "name": "hypertensive disorder"
+          },
+          "in_graph": true
+        },
+        {
+          "name": "Type 2 diabetes mellitus",
+          "mapping_status": "mapped",
+          "primekg": {
+            "source": "MONDO",
+            "id": "5148",
+            "name": "type 2 diabetes mellitus"
+          },
+          "in_graph": true
+        },
+        {
+          "name": "Heart failure",
+          "mapping_status": "mapped",
+          "primekg": {
+            "source": "MONDO",
+            "id": "5252",
+            "name": "heart failure"
+          },
+          "in_graph": true
+        },
+        {
+          "name": "Chronic kidney disease, stage 3",
+          "mapping_status": "mapped",
+          "primekg": {
+            "source": "HPO",
+            "id": "12625",
+            "name": "Stage 3 chronic kidney disease"
+          },
+          "in_graph": true
+        },
+        {
+          "name": "Gout",
+          "mapping_status": "mapped",
+          "primekg": {
+            "source": "MONDO",
+            "id": "5393",
+            "name": "gout"
+          },
+          "in_graph": true
+        }
+      ]
+    },
+    "text": [
+      {
+        "drug_name": "Lisinopril",
+        "drug_source": "DrugBank",
+        "drug_id": "DB00722",
+        "status": "indexed"
+      },
+      {
+        "drug_name": "Spironolactone",
+        "drug_source": "DrugBank",
+        "drug_id": "DB00421",
+        "status": "indexed"
+      },
+      {
+        "drug_name": "Potassium chloride",
+        "drug_source": "DrugBank",
+        "drug_id": "DB00761",
+        "status": "indexed"
+      },
+      {
+        "drug_name": "Metformin",
+        "drug_source": "DrugBank",
+        "drug_id": "DB00331",
+        "status": "indexed"
+      },
+      {
+        "drug_name": "Naproxen",
+        "drug_source": "DrugBank",
+        "drug_id": "DB00788",
+        "status": "indexed"
+      },
+      {
+        "drug_name": "Atorvastatin",
+        "drug_source": "DrugBank",
+        "drug_id": "DB01076",
+        "status": "indexed"
+      }
+    ]
+  }
+}

@@ -1,0 +1,2059 @@
+{
+  "patient_id": "DP001",
+  "arm": "text_only",
+  "model": "gpt-6.2-sol",
+  "reasoning_effort": null,
+  "dataset": "dummy",
+  "generated_utc": "2026-12-04T19:55:05+00:00",
+  "budget_tokens": 3000,
+  "graph_share": 0.4,
+  "coverage": "Medications:\n- Amlodipine: label text indexed; graph: contraindication 51, drug drug 13, drug effect 86, drug protein 14, indication 7\n- Furosemide: label text indexed; graph: contraindication 24, drug drug 14, drug effect 71, drug protein 13, indication 3, off label use 3\n- Metoclopramide: label text indexed; graph: contraindication 27, drug drug 20, drug effect 57, drug protein 9, indication 3\n- Levodopa: label text indexed; graph: contraindication 40, drug drug 10, drug protein 11, indication 10, off label use 1\n- Levothyroxine: label text indexed; graph: contraindication 50, drug drug 11, drug effect 44, drug protein 18, indication 15\nPatient terms not mapped to PrimeKG (no graph lookup; label text was still searched by their wording): none\nEvidence budget: 25 items (2901 tokens) fit; 145 lower-ranked items were left out.",
+  "source_file": "C:\\Northeastern\\NLP\\analysis\\Polypharmacy-GraphRAG\\DummyPatientRecord\\patient_DP001.txt",
+  "include_notes": false,
+  "retrieval": {
+    "top_k": 5,
+    "guided_top_k": 3,
+    "links_per_fact": 2,
+    "graph_share": 0.4,
+    "fact_order": "risk facts, hierarchy hops, shared proteins, indications",
+    "mode": "demo_unreviewed",
+    "index_signature": "50cb0fd081779fd1c599717d28f107b839307e88296c589843959339a3e82c10",
+    "graph": {
+      "status": "complete",
+      "kg_file": "kg.csv",
+      "kg_sha256": "0a5a010fcd88dcec572a573d98c26c1c244a11567092b6161d3ded611cfb5c69",
+      "edges": 4112,
+      "nodes": 1217,
+      "loaded_utc": "2026-12-04T19:30:22.711815+00:00"
+    }
+  },
+  "prompt_sha256": {
+    "system": "fc38b87539f314227a86b1d1a2839ea76531e9b8d2f247b164129391e3e9426f",
+    "analysis": "8d5ffbc8ac55c9317fbe3814deb27d2bb135e74ac0563d1694062e6023e4b93e",
+    "recommendation": "4074f22a02dd1db0bbaa4529314a3940ecfe47168693502fca9d1baf33126d80"
+  },
+  "package": {
+    "items": [
+      "T1",
+      "T2",
+      "T3",
+      "T4",
+      "T5",
+      "T6",
+      "T7",
+      "T8",
+      "T9",
+      "T10",
+      "T11",
+      "T12",
+      "T13",
+      "T14",
+      "T15",
+      "T16",
+      "T17",
+      "T18",
+      "T19",
+      "T20",
+      "T21",
+      "T22",
+      "T23",
+      "T24",
+      "T25"
+    ],
+    "tokens": 2901,
+    "omitted": 145
+  },
+  "evidence": {
+    "T1": {
+      "kind": "label_passage",
+      "chunk_id": "34058f5a7d919a67b3c8cc697b319f8b902b059bac081f61adcb89bcf7d9e38b",
+      "text": "Larger doses may produce serious or even life-threatening manifestations of toxicity . ( 6 )",
+      "drug": {
+        "name": "Levothyroxine",
+        "source": "DrugBank",
+        "id": "DB00451"
+      },
+      "section": "boxed_warning",
+      "best_score": 0.770946741104126,
+      "rrf": 0.145764,
+      "labels": [
+        {
+          "api": "dailymed",
+          "set_id": "bf8a952c-f05b-4814-b55a-ed04be015269",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=bf8a952c-f05b-4814-b55a-ed04be015269",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q49",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.7245991826057434
+        },
+        {
+          "query": "Q50",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.695168673992157
+        },
+        {
+          "query": "Q51",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.6344482898712158
+        },
+        {
+          "query": "Q53",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.770946741104126
+        },
+        {
+          "query": "Q54",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.6850309371948242
+        },
+        {
+          "query": "Q55",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.7270383238792419
+        },
+        {
+          "query": "Q56",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.7111206650733948
+        },
+        {
+          "query": "Q57",
+          "origin": "patient_query",
+          "rank": 5,
+          "score": 0.5729628205299377
+        },
+        {
+          "query": "Q59",
+          "origin": "patient_query",
+          "rank": 4,
+          "score": 0.5793609023094177
+        },
+        {
+          "query": "Q73",
+          "origin": "graph_guided",
+          "rank": 1,
+          "score": 0.616886556148529
+        },
+        {
+          "query": "Q83",
+          "origin": "graph_guided",
+          "rank": 1,
+          "score": 0.7245991826057434
+        },
+        {
+          "query": "Q94",
+          "origin": "graph_guided",
+          "rank": 1,
+          "score": 0.732297420501709
+        },
+        {
+          "query": "Q95",
+          "origin": "graph_guided",
+          "rank": 1,
+          "score": 0.7446050047874451
+        },
+        {
+          "query": "Q96",
+          "origin": "graph_guided",
+          "rank": 1,
+          "score": 0.673501193523407
+        }
+      ],
+      "graph_facts": [],
+      "tokens": 18
+    },
+    "T2": {
+      "kind": "label_passage",
+      "chunk_id": "08eaa754a713e717d311f962a271339bb08915ef8b77e08e8744912f60cabc6d",
+      "text": "relationship is uncertain; they are listed to alert the physician to a possible relationship: Cardiovascular: arrhythmia (including ventricular tachycardia and atrial fibrillation), bradycardia, chest pain, peripheral ischemia, syncope, tachycardia, vasculitis. Central and Peripheral Nervous System: hypoesthesia, neuropathy peripheral, paresthesia, tremor, vertigo. Gastrointestinal: anorexia, constipation, dysphagia, diarrhea, flatulence, pancreatitis, vomiting, gingival hyperplasia. General: allergic reaction, asthenia, 1 back pain, hot flushes, malaise, pain, rigors, weight gain, weight decrease.",
+      "drug": {
+        "name": "Amlodipine",
+        "source": "DrugBank",
+        "id": "DB00381"
+      },
+      "section": "adverse_reactions",
+      "best_score": 0.7010282874107361,
+      "rrf": 0.142377,
+      "labels": [
+        {
+          "api": "openfda",
+          "set_id": "00a037f6-b17f-4d21-9a9a-0e682f68d483",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00a037f6-b17f-4d21-9a9a-0e682f68d483",
+          "review_required": true
+        },
+        {
+          "api": "openfda",
+          "set_id": "01139e81-a4fa-4e13-acdf-c75c79a1aa9c",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=01139e81-a4fa-4e13-acdf-c75c79a1aa9c",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q1",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.6759531497955322
+        },
+        {
+          "query": "Q2",
+          "origin": "patient_query",
+          "rank": 4,
+          "score": 0.6268216371536255
+        },
+        {
+          "query": "Q5",
+          "origin": "patient_query",
+          "rank": 4,
+          "score": 0.592969536781311
+        },
+        {
+          "query": "Q6",
+          "origin": "patient_query",
+          "rank": 3,
+          "score": 0.6720166802406311
+        },
+        {
+          "query": "Q7",
+          "origin": "patient_query",
+          "rank": 3,
+          "score": 0.6456289291381836
+        },
+        {
+          "query": "Q8",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.6394304037094116
+        },
+        {
+          "query": "Q10",
+          "origin": "patient_query",
+          "rank": 4,
+          "score": 0.6240106821060181
+        },
+        {
+          "query": "Q11",
+          "origin": "patient_query",
+          "rank": 3,
+          "score": 0.5949395298957825
+        },
+        {
+          "query": "Q12",
+          "origin": "patient_query",
+          "rank": 4,
+          "score": 0.5981220006942749
+        },
+        {
+          "query": "Q82",
+          "origin": "graph_guided",
+          "rank": 2,
+          "score": 0.6759531497955322
+        },
+        {
+          "query": "Q89",
+          "origin": "graph_guided",
+          "rank": 3,
+          "score": 0.7010282874107361
+        },
+        {
+          "query": "Q90",
+          "origin": "graph_guided",
+          "rank": 2,
+          "score": 0.6911524534225464
+        },
+        {
+          "query": "Q91",
+          "origin": "graph_guided",
+          "rank": 1,
+          "score": 0.7009217739105225
+        }
+      ],
+      "graph_facts": [
+        {
+          "id": "G19",
+          "terms": [
+            "Tremor"
+          ]
+        },
+        {
+          "id": "G23",
+          "terms": [
+            "Dysphagia",
+            "Tremor"
+          ]
+        }
+      ],
+      "tokens": 161
+    },
+    "T3": {
+      "kind": "label_passage",
+      "chunk_id": "bd40745ab2df680017af61a12c56647150f3ec34ed371e0d444a24003d3e8dd5",
+      "text": "hyperglycemia 2. glycosuria 3. hyperuricemia 4. muscle spasm 5. weakness 6. restlessness 7. urinary bladder spasm 8. thrombophlebitis 9. fever Whenever adverse reactions are moderate or severe, furosemide dosage should be reduced or therapy withdrawn.",
+      "drug": {
+        "name": "Furosemide",
+        "source": "DrugBank",
+        "id": "DB00695"
+      },
+      "section": "adverse_reactions",
+      "best_score": 0.7710229158401489,
+      "rrf": 0.12961,
+      "labels": [
+        {
+          "api": "openfda",
+          "set_id": "01a5f094-b473-4e46-9e61-69d5ec6dd766",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=01a5f094-b473-4e46-9e61-69d5ec6dd766",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q13",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.6556826233863831
+        },
+        {
+          "query": "Q14",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.6714926958084106
+        },
+        {
+          "query": "Q15",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.6899743676185608
+        },
+        {
+          "query": "Q17",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.6758416891098022
+        },
+        {
+          "query": "Q18",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.7165155410766602
+        },
+        {
+          "query": "Q19",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.6452889442443848
+        },
+        {
+          "query": "Q22",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.6995165348052979
+        },
+        {
+          "query": "Q24",
+          "origin": "patient_query",
+          "rank": 5,
+          "score": 0.6067872047424316
+        },
+        {
+          "query": "Q98",
+          "origin": "graph_guided",
+          "rank": 1,
+          "score": 0.7617915272712708
+        },
+        {
+          "query": "Q99",
+          "origin": "graph_guided",
+          "rank": 1,
+          "score": 0.7710229158401489
+        },
+        {
+          "query": "Q100",
+          "origin": "graph_guided",
+          "rank": 1,
+          "score": 0.7574144005775452
+        }
+      ],
+      "graph_facts": [],
+      "tokens": 68
+    },
+    "T4": {
+      "kind": "label_passage",
+      "chunk_id": "5367957781cbd0f4f7f893e85c78cc0e45e9ad409de6530d164c7381e6bd0ad3",
+      "text": "relationship is uncertain; they are listed to alert the physician to a possible relationship: Cardiovascular arrhythmia (including ventricular tachycardia and atrial fibrillation), bradycardia, chest pain, peripheral ischemia, syncope, tachycardia, vasculitis. Central and Peripheral Nervous System hypoesthesia, neuropathy peripheral, paresthesia, tremor, vertigo. Gastrointestinal anorexia, constipation, dysphagia, diarrhea, flatulence, pancreatitis, vomiting, gingival hyperplasia. General allergic reaction, asthenia, 1 back pain, hot flushes, malaise, pain, rigors, weight gain, weight decrease.",
+      "drug": {
+        "name": "Amlodipine",
+        "source": "DrugBank",
+        "id": "DB00381"
+      },
+      "section": "adverse_reactions",
+      "best_score": 0.7051670551300049,
+      "rrf": 0.127536,
+      "labels": [
+        {
+          "api": "openfda",
+          "set_id": "003dd1ec-16f8-4f96-b6a8-c4689d35892a",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=003dd1ec-16f8-4f96-b6a8-c4689d35892a",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q1",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.6796295046806335
+        },
+        {
+          "query": "Q2",
+          "origin": "patient_query",
+          "rank": 3,
+          "score": 0.6280348896980286
+        },
+        {
+          "query": "Q5",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.5981613993644714
+        },
+        {
+          "query": "Q6",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.6721523404121399
+        },
+        {
+          "query": "Q7",
+          "origin": "patient_query",
+          "rank": 4,
+          "score": 0.6413058042526245
+        },
+        {
+          "query": "Q8",
+          "origin": "patient_query",
+          "rank": 3,
+          "score": 0.6366166472434998
+        },
+        {
+          "query": "Q10",
+          "origin": "patient_query",
+          "rank": 5,
+          "score": 0.6196144223213196
+        },
+        {
+          "query": "Q12",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.6028754711151123
+        },
+        {
+          "query": "Q82",
+          "origin": "graph_guided",
+          "rank": 1,
+          "score": 0.6796295046806335
+        },
+        {
+          "query": "Q89",
+          "origin": "graph_guided",
+          "rank": 2,
+          "score": 0.7051670551300049
+        },
+        {
+          "query": "Q90",
+          "origin": "graph_guided",
+          "rank": 1,
+          "score": 0.693587601184845
+        },
+        {
+          "query": "Q91",
+          "origin": "graph_guided",
+          "rank": 2,
+          "score": 0.6980403065681458
+        }
+      ],
+      "graph_facts": [
+        {
+          "id": "G19",
+          "terms": [
+            "Tremor"
+          ]
+        },
+        {
+          "id": "G23",
+          "terms": [
+            "Dysphagia",
+            "Tremor"
+          ]
+        }
+      ],
+      "tokens": 157
+    },
+    "T5": {
+      "kind": "label_passage",
+      "chunk_id": "ddbee3857b059f20d1ab147c9ee68469d4de80c6c8fa81a0242ac8ebb0f0591c",
+      "text": "Purpose First Aid Antiseptic",
+      "drug": {
+        "name": "Furosemide",
+        "source": "DrugBank",
+        "id": "DB00695"
+      },
+      "section": "purpose",
+      "best_score": 0.7088427543640137,
+      "rrf": 0.113192,
+      "labels": [
+        {
+          "api": "openfda",
+          "set_id": "06b901dc-0f1d-424f-8c4b-a29113cbab25",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=06b901dc-0f1d-424f-8c4b-a29113cbab25",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q13",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.6321786642074585
+        },
+        {
+          "query": "Q14",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.7079410552978516
+        },
+        {
+          "query": "Q15",
+          "origin": "patient_query",
+          "rank": 4,
+          "score": 0.6530394554138184
+        },
+        {
+          "query": "Q18",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.7088427543640137
+        },
+        {
+          "query": "Q19",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.6626561880111694
+        },
+        {
+          "query": "Q20",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.6991524696350098
+        },
+        {
+          "query": "Q22",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.6864161491394043
+        }
+      ],
+      "graph_facts": [],
+      "tokens": 6
+    },
+    "T6": {
+      "kind": "label_passage",
+      "chunk_id": "d3ab38d6221f3adba1ffc79dfd15e7595d92ba8d4c7a631659e63f11304cb429",
+      "text": "in the clinical trials of a drug cannot be directly compared to rates in the clinical trials of another drug and may not reflect the rates observed in practice. Amlodipine has been evaluated for safety in more than 11,000 patients in U.S. and foreign clinical trials. In general, treatment with amlodipine was well-tolerated at doses up to 10 mg daily. Most adverse reactions reported during therapy with amlodipine were of mild or moderate severity. In controlled clinical trials directly comparing amlodipine (N=1730) at doses up to 10 mg to placebo (N=1250), discontinuation of amlodipine because of adverse reactions was required in only about 1.5% of patients and was not significantly different from placebo (about 1%).",
+      "drug": {
+        "name": "Amlodipine",
+        "source": "DrugBank",
+        "id": "DB00381"
+      },
+      "section": "adverse_reactions",
+      "best_score": 0.716840386390686,
+      "rrf": 0.096055,
+      "labels": [
+        {
+          "api": "openfda",
+          "set_id": "003dd1ec-16f8-4f96-b6a8-c4689d35892a",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=003dd1ec-16f8-4f96-b6a8-c4689d35892a",
+          "review_required": true
+        },
+        {
+          "api": "openfda",
+          "set_id": "00a037f6-b17f-4d21-9a9a-0e682f68d483",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00a037f6-b17f-4d21-9a9a-0e682f68d483",
+          "review_required": true
+        },
+        {
+          "api": "openfda",
+          "set_id": "01139e81-a4fa-4e13-acdf-c75c79a1aa9c",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=01139e81-a4fa-4e13-acdf-c75c79a1aa9c",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q1",
+          "origin": "patient_query",
+          "rank": 5,
+          "score": 0.6083182096481323
+        },
+        {
+          "query": "Q6",
+          "origin": "patient_query",
+          "rank": 4,
+          "score": 0.6637842655181885
+        },
+        {
+          "query": "Q7",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.6515829563140869
+        },
+        {
+          "query": "Q8",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.6472463607788086
+        },
+        {
+          "query": "Q10",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.6422439813613892
+        },
+        {
+          "query": "Q12",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.6041796207427979
+        },
+        {
+          "query": "Q89",
+          "origin": "graph_guided",
+          "rank": 1,
+          "score": 0.716840386390686
+        },
+        {
+          "query": "Q90",
+          "origin": "graph_guided",
+          "rank": 3,
+          "score": 0.6842306852340698
+        }
+      ],
+      "graph_facts": [],
+      "tokens": 164
+    },
+    "T7": {
+      "kind": "label_passage",
+      "chunk_id": "01d6745d7cfb248381d160b5f7a1b4946f3f93c2a2d66a010aee3d99a580b07e",
+      "text": "In general, the incidence of adverse reactions correlates with the dose and duration of metoclopramide administration. The following reactions have been reported, although in most instances, data do not permit an estimate of frequency:",
+      "drug": {
+        "name": "Metoclopramide",
+        "source": "DrugBank",
+        "id": "DB01233"
+      },
+      "section": "adverse_reactions",
+      "best_score": 0.737563967704773,
+      "rrf": 0.081174,
+      "labels": [
+        {
+          "api": "dailymed",
+          "set_id": "3ce3245f-7021-5135-e063-6394a90a7d95",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3ce3245f-7021-5135-e063-6394a90a7d95",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q26",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.6663964986801147
+        },
+        {
+          "query": "Q27",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.6217383742332458
+        },
+        {
+          "query": "Q29",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.6344965696334839
+        },
+        {
+          "query": "Q32",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.6706485748291016
+        },
+        {
+          "query": "Q34",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.6797673106193542
+        },
+        {
+          "query": "Q81",
+          "origin": "graph_guided",
+          "rank": 2,
+          "score": 0.6663964986801147
+        },
+        {
+          "query": "Q85",
+          "origin": "graph_guided",
+          "rank": 2,
+          "score": 0.737563967704773
+        },
+        {
+          "query": "Q86",
+          "origin": "graph_guided",
+          "rank": 2,
+          "score": 0.6930463314056396
+        }
+      ],
+      "graph_facts": [],
+      "tokens": 46
+    },
+    "T8": {
+      "kind": "label_passage",
+      "chunk_id": "b6a39fa5da28ac51ef637447f2c32595a150ce9e93857e05ee95ee9f010f2ee1",
+      "text": ", rash maculopapular. Special Senses abnormal vision, conjunctivitis, diplopia, eye pain, tinnitus. Urinary System micturition frequency, micturition disorder, nocturia. Autonomic Nervous System dry mouth, sweating increased. Metabolic and Nutritional hyperglycemia, thirst. Hemopoietic leukopenia, purpura, thrombocytopenia. 1 These events occurred in less than 1% in placebo-controlled trials, but the incidence of these side effects was between 1% and 2% in all multiple dose studies. Amlodipine therapy has not been associated with clinically significant changes in routine laboratory tests.",
+      "drug": {
+        "name": "Amlodipine",
+        "source": "DrugBank",
+        "id": "DB00381"
+      },
+      "section": "adverse_reactions",
+      "best_score": 0.7000067234039307,
+      "rrf": 0.08043,
+      "labels": [
+        {
+          "api": "openfda",
+          "set_id": "003dd1ec-16f8-4f96-b6a8-c4689d35892a",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=003dd1ec-16f8-4f96-b6a8-c4689d35892a",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q3",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.6160753965377808
+        },
+        {
+          "query": "Q5",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.5999979376792908
+        },
+        {
+          "query": "Q8",
+          "origin": "patient_query",
+          "rank": 4,
+          "score": 0.6314143538475037
+        },
+        {
+          "query": "Q9",
+          "origin": "patient_query",
+          "rank": 4,
+          "score": 0.5620437264442444
+        },
+        {
+          "query": "Q10",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.6427488923072815
+        },
+        {
+          "query": "Q91",
+          "origin": "graph_guided",
+          "rank": 3,
+          "score": 0.6909837126731873
+        },
+        {
+          "query": "Q92",
+          "origin": "graph_guided",
+          "rank": 1,
+          "score": 0.7000067234039307
+        }
+      ],
+      "graph_facts": [
+        {
+          "id": "G23",
+          "terms": [
+            "Diplopia"
+          ]
+        }
+      ],
+      "tokens": 144
+    },
+    "T9": {
+      "kind": "label_passage",
+      "chunk_id": "a7d08c0b1423cae65143208a5e89fade159a0ac9901d510e2d4779687ebf91e1",
+      "text": "rash maculopapular. Special Senses: abnormal vision, conjunctivitis, diplopia, eye pain, tinnitus. Urinary System: micturition frequency, micturition disorder, nocturia. Autonomic Nervous System: dry mouth, sweating increased. Metabolic and Nutritional: hyperglycemia, thirst. Hemopoietic: leukopenia, purpura, thrombocytopenia. 1 These events occurred in less than 1% in placebo-controlled trials, but the incidence of these side effects was between 1% and 2% in all multiple dose studies. Amlodipine therapy has not been associated with clinically significant changes in routine laboratory tests.",
+      "drug": {
+        "name": "Amlodipine",
+        "source": "DrugBank",
+        "id": "DB00381"
+      },
+      "section": "adverse_reactions",
+      "best_score": 0.6845678687095642,
+      "rrf": 0.079389,
+      "labels": [
+        {
+          "api": "openfda",
+          "set_id": "00a037f6-b17f-4d21-9a9a-0e682f68d483",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00a037f6-b17f-4d21-9a9a-0e682f68d483",
+          "review_required": true
+        },
+        {
+          "api": "openfda",
+          "set_id": "01139e81-a4fa-4e13-acdf-c75c79a1aa9c",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=01139e81-a4fa-4e13-acdf-c75c79a1aa9c",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q3",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.604398250579834
+        },
+        {
+          "query": "Q5",
+          "origin": "patient_query",
+          "rank": 3,
+          "score": 0.5929819941520691
+        },
+        {
+          "query": "Q8",
+          "origin": "patient_query",
+          "rank": 5,
+          "score": 0.6192923784255981
+        },
+        {
+          "query": "Q9",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.5643414258956909
+        },
+        {
+          "query": "Q10",
+          "origin": "patient_query",
+          "rank": 3,
+          "score": 0.6322507262229919
+        },
+        {
+          "query": "Q92",
+          "origin": "graph_guided",
+          "rank": 2,
+          "score": 0.6845678687095642
+        }
+      ],
+      "graph_facts": [
+        {
+          "id": "G23",
+          "terms": [
+            "Diplopia"
+          ]
+        }
+      ],
+      "tokens": 148
+    },
+    "T10": {
+      "kind": "label_passage",
+      "chunk_id": "da250e0ea08575009a6eddd3494193b9028eda679ed7bfecb9d56ce297dfe2c2",
+      "text": ": allergic reaction, asthenia, 1 back pain, hot flushes, malaise, pain, rigors, weight gain, weight decrease. Musculoskeletal System: arthralgia, arthrosis, muscle cramps, 1 myalgia. Psychiatric: sexual dysfunction (male 1 and female), insomnia, nervousness, depression, abnormal dreams, anxiety, depersonalization. Respiratory System: dyspnea, 1 epistaxis. Skin and Appendages: angioedema, erythema multiforme, pruritus, 1 rash, 1 rash erythematous, rash maculopapular. Special Senses: abnormal vision, conjunctivitis, diplopia, eye pain, tinnitus.",
+      "drug": {
+        "name": "Amlodipine",
+        "source": "DrugBank",
+        "id": "DB00381"
+      },
+      "section": "adverse_reactions",
+      "best_score": 0.6933193206787109,
+      "rrf": 0.078885,
+      "labels": [
+        {
+          "api": "openfda",
+          "set_id": "00a037f6-b17f-4d21-9a9a-0e682f68d483",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00a037f6-b17f-4d21-9a9a-0e682f68d483",
+          "review_required": true
+        },
+        {
+          "api": "openfda",
+          "set_id": "01139e81-a4fa-4e13-acdf-c75c79a1aa9c",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=01139e81-a4fa-4e13-acdf-c75c79a1aa9c",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q1",
+          "origin": "patient_query",
+          "rank": 3,
+          "score": 0.6194971799850464
+        },
+        {
+          "query": "Q2",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.6360132694244385
+        },
+        {
+          "query": "Q3",
+          "origin": "patient_query",
+          "rank": 4,
+          "score": 0.5866987705230713
+        },
+        {
+          "query": "Q7",
+          "origin": "patient_query",
+          "rank": 5,
+          "score": 0.6286588907241821
+        },
+        {
+          "query": "Q9",
+          "origin": "patient_query",
+          "rank": 3,
+          "score": 0.5638381838798523
+        },
+        {
+          "query": "Q82",
+          "origin": "graph_guided",
+          "rank": 3,
+          "score": 0.6194971799850464
+        },
+        {
+          "query": "Q93",
+          "origin": "graph_guided",
+          "rank": 2,
+          "score": 0.6933193206787109
+        }
+      ],
+      "graph_facts": [
+        {
+          "id": "G23",
+          "terms": [
+            "Anxiety",
+            "Diplopia"
+          ]
+        }
+      ],
+      "tokens": 161
+    },
+    "T11": {
+      "kind": "label_passage",
+      "chunk_id": "11009a30f8df2caa3e6ea898de60b70d0ea2bf7c5cf4538d44ca797d3b543025",
+      "text": "s, muscle weakness, increased appetite, weight loss, diarrhea, heat intolerance, menstrual irregularities, and skin rash. ( 6 ) To report SUSPECTED ADVERSE REACTIONS, contact Macleods Pharma USA, Inc., at 1-888-943-3210 or 1-855-926-3384 or FDA at 1-800-FDA-1088 or www.fda.gov/medwatch.",
+      "drug": {
+        "name": "Levothyroxine",
+        "source": "DrugBank",
+        "id": "DB00451"
+      },
+      "section": "adverse_reactions",
+      "best_score": 0.6995784640312195,
+      "rrf": 0.064012,
+      "labels": [
+        {
+          "api": "openfda",
+          "set_id": "01d2c8c9-db54-4002-8f79-4ec396531024",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=01d2c8c9-db54-4002-8f79-4ec396531024",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q50",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.6691372394561768
+        },
+        {
+          "query": "Q54",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.667233943939209
+        },
+        {
+          "query": "Q55",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.6995784640312195
+        },
+        {
+          "query": "Q60",
+          "origin": "patient_query",
+          "rank": 4,
+          "score": 0.6113810539245605
+        },
+        {
+          "query": "Q96",
+          "origin": "graph_guided",
+          "rank": 2,
+          "score": 0.6589291095733643
+        }
+      ],
+      "graph_facts": [],
+      "tokens": 93
+    },
+    "T12": {
+      "kind": "label_passage",
+      "chunk_id": "7a8fc8a04ae3525a136d4fef127f469c2aa7ffc38a69cecb222d98ec15b638c5",
+      "text": "Metoclopramide should not be used whenever stimulation of gastrointestinal motility might be dangerous, e.g., in the presence of gastrointestinal hemorrhage, mechanical obstruction or perforation. Metoclopramide is contraindicated in patients with pheochromocytoma because the drug may cause a hypertensive crisis, probably due to release of catecholamines from the tumor. Such hypertensive crises may be controlled by phentolamine. Metoclopramide is contraindicated in patients with known sensitivity or intolerance to the drug.",
+      "drug": {
+        "name": "Metoclopramide",
+        "source": "DrugBank",
+        "id": "DB01233"
+      },
+      "section": "contraindications",
+      "best_score": 0.8023095726966858,
+      "rrf": 0.063524,
+      "labels": [
+        {
+          "api": "dailymed",
+          "set_id": "55b3fecb-f60c-474b-9530-915b0e68bf85",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=55b3fecb-f60c-474b-9530-915b0e68bf85",
+          "review_required": true
+        },
+        {
+          "api": "dailymed",
+          "set_id": "917494a9-cff1-4ee6-9523-e112120373c5",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=917494a9-cff1-4ee6-9523-e112120373c5",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q26",
+          "origin": "patient_query",
+          "rank": 3,
+          "score": 0.6642071008682251
+        },
+        {
+          "query": "Q27",
+          "origin": "patient_query",
+          "rank": 5,
+          "score": 0.6025207042694092
+        },
+        {
+          "query": "Q30",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.7516558766365051
+        },
+        {
+          "query": "Q32",
+          "origin": "patient_query",
+          "rank": 3,
+          "score": 0.6562294363975525
+        },
+        {
+          "query": "Q78",
+          "origin": "graph_guided",
+          "rank": 3,
+          "score": 0.8023095726966858
+        }
+      ],
+      "graph_facts": [],
+      "tokens": 130
+    },
+    "T13": {
+      "kind": "label_passage",
+      "chunk_id": "f54c95a499103699a7ee6ed1ea8519cf4971815c2421d38aa7b3cf6198448f34",
+      "text": "increased pulse and blood pressure, heart failure, angina, myocardial infarction, cardiac arrest • Respiratory: dyspnea • Gastrointestinal: diarrhea, vomiting, abdominal cramps, elevations in liver function tests • Dermatologic: hair loss, flushing, rash • Endocrine: decreased bone mineral density • Reproductive: menstrual irregularities, impaired fertility Seizures have been reported rarely with the institution of levothyroxine therapy. Adverse reactions associated with Levothyroxine Sodium Tablets therapy are primarily those of hyperthyroidism due to therapeutic overdosage: arrhythmias, myocardial infarction, dyspnea, muscle spasm, headache, nervousness, irritability, insomnia, tremors, muscle",
+      "drug": {
+        "name": "Levothyroxine",
+        "source": "DrugBank",
+        "id": "DB00451"
+      },
+      "section": "adverse_reactions",
+      "best_score": 0.7219504117965698,
+      "rrf": 0.063516,
+      "labels": [
+        {
+          "api": "openfda",
+          "set_id": "00a4fc0b-7162-455e-8ed3-56efdbbe182e",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00a4fc0b-7162-455e-8ed3-56efdbbe182e",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q49",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.7010635733604431
+        },
+        {
+          "query": "Q50",
+          "origin": "patient_query",
+          "rank": 3,
+          "score": 0.6439173817634583
+        },
+        {
+          "query": "Q54",
+          "origin": "patient_query",
+          "rank": 5,
+          "score": 0.6432143449783325
+        },
+        {
+          "query": "Q56",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.6720631122589111
+        },
+        {
+          "query": "Q83",
+          "origin": "graph_guided",
+          "rank": 2,
+          "score": 0.7010635733604431
+        },
+        {
+          "query": "Q94",
+          "origin": "graph_guided",
+          "rank": 2,
+          "score": 0.7219504117965698
+        },
+        {
+          "query": "Q95",
+          "origin": "graph_guided",
+          "rank": 2,
+          "score": 0.7172190546989441
+        },
+        {
+          "query": "Q96",
+          "origin": "graph_guided",
+          "rank": 3,
+          "score": 0.6529572010040283
+        }
+      ],
+      "graph_facts": [],
+      "tokens": 163
+    },
+    "T14": {
+      "kind": "label_passage",
+      "chunk_id": "6b2374510be861b9880ae5aab141d1bf520bb74e690b582b332879904b2b83e1",
+      "text": "General allergic reaction, asthenia, 1 back pain, hot flushes, malaise, pain, rigors, weight gain, weight decrease. Musculoskeletal System arthralgia, arthrosis, muscle cramps, 1 myalgia. Psychiatric sexual dysfunction (male 1 and female), insomnia, nervousness, depression, abnormal dreams, anxiety, depersonalization. Respiratory System dyspnea, 1 epistaxis. Skin and Appendages angioedema, erythema multiforme, pruritus, 1 rash, 1 rash erythematous, rash maculopapular. Special Senses abnormal vision, conjunctivitis, diplopia, eye pain, tinnitus.",
+      "drug": {
+        "name": "Amlodipine",
+        "source": "DrugBank",
+        "id": "DB00381"
+      },
+      "section": "adverse_reactions",
+      "best_score": 0.6966095566749573,
+      "rrf": 0.063276,
+      "labels": [
+        {
+          "api": "openfda",
+          "set_id": "003dd1ec-16f8-4f96-b6a8-c4689d35892a",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=003dd1ec-16f8-4f96-b6a8-c4689d35892a",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q1",
+          "origin": "patient_query",
+          "rank": 4,
+          "score": 0.618381917476654
+        },
+        {
+          "query": "Q2",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.6372196674346924
+        },
+        {
+          "query": "Q3",
+          "origin": "patient_query",
+          "rank": 3,
+          "score": 0.5875342488288879
+        },
+        {
+          "query": "Q5",
+          "origin": "patient_query",
+          "rank": 5,
+          "score": 0.5647167563438416
+        },
+        {
+          "query": "Q92",
+          "origin": "graph_guided",
+          "rank": 3,
+          "score": 0.6648114919662476
+        },
+        {
+          "query": "Q93",
+          "origin": "graph_guided",
+          "rank": 1,
+          "score": 0.6966095566749573
+        }
+      ],
+      "graph_facts": [
+        {
+          "id": "G23",
+          "terms": [
+            "Anxiety",
+            "Diplopia"
+          ]
+        }
+      ],
+      "tokens": 156
+    },
+    "T15": {
+      "kind": "label_passage",
+      "chunk_id": "3c38f40cd66f0b11301e4bb6b86cff1a102ffc087339fb66ff6a68f174e1fc11",
+      "text": "its ototoxicity potentiated. Asymptomatic hyperuricemia can occur and gout may rarely be precipitated. Patients allergic to sulfonamides may also be allergic to furosemide. The possibility exists of exacerbation or activation of systemic lupus erythematosus. As with many other drugs, patients should be observed regularly for the possible occurrence of blood dyscrasias, liver or kidney damage, or other idiosyncratic reactions.",
+      "drug": {
+        "name": "Furosemide",
+        "source": "DrugBank",
+        "id": "DB00695"
+      },
+      "section": "precautions",
+      "best_score": 0.7471910715103149,
+      "rrf": 0.063244,
+      "labels": [
+        {
+          "api": "dailymed",
+          "set_id": "12719d48-49b8-422d-a7ae-9e3a29adbb50",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=12719d48-49b8-422d-a7ae-9e3a29adbb50",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q17",
+          "origin": "patient_query",
+          "rank": 3,
+          "score": 0.6498148441314697
+        },
+        {
+          "query": "Q18",
+          "origin": "patient_query",
+          "rank": 3,
+          "score": 0.6831444501876831
+        },
+        {
+          "query": "Q19",
+          "origin": "patient_query",
+          "rank": 3,
+          "score": 0.619044840335846
+        },
+        {
+          "query": "Q22",
+          "origin": "patient_query",
+          "rank": 4,
+          "score": 0.6552819013595581
+        },
+        {
+          "query": "Q99",
+          "origin": "graph_guided",
+          "rank": 3,
+          "score": 0.7471910715103149
+        }
+      ],
+      "graph_facts": [],
+      "tokens": 102
+    },
+    "T16": {
+      "kind": "label_passage",
+      "chunk_id": "7202b046acb3fc52e4cbfbdcd17abcd783c9ca1d79115f9eb5d6804de62d27d2",
+      "text": "Metoclopramide should not be used whenever stimulation of gastrointestinal motility might be dangerous, e.g., in the presence of gastrointestinal hemorrhage, mechanical obstruction, or perforation. Metoclopramide is contraindicated in patients with pheochromocytoma because the drug may cause a hypertensive crisis, probably due to release of catecholamines from the tumor. Such hypertensive crises may be controlled by phentolamine. Metoclopramide is contraindicated in patients with known sensitivity or intolerance to the drug.",
+      "drug": {
+        "name": "Metoclopramide",
+        "source": "DrugBank",
+        "id": "DB01233"
+      },
+      "section": "contraindications",
+      "best_score": 0.7487602233886719,
+      "rrf": 0.063004,
+      "labels": [
+        {
+          "api": "dailymed",
+          "set_id": "3ce3245f-7021-5135-e063-6394a90a7d95",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3ce3245f-7021-5135-e063-6394a90a7d95",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q26",
+          "origin": "patient_query",
+          "rank": 4,
+          "score": 0.6634724140167236
+        },
+        {
+          "query": "Q27",
+          "origin": "patient_query",
+          "rank": 4,
+          "score": 0.6035921573638916
+        },
+        {
+          "query": "Q30",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.7487602233886719
+        },
+        {
+          "query": "Q32",
+          "origin": "patient_query",
+          "rank": 4,
+          "score": 0.6554512977600098
+        }
+      ],
+      "graph_facts": [],
+      "tokens": 131
+    },
+    "T17": {
+      "kind": "label_passage",
+      "chunk_id": "94bf424991336e5c6129fd727d96c87cc699d239c59a1098d939a9a5430a2422",
+      "text": "their anorectic effects [see Adverse Reactions ( 6 ) , Drug Interactions ( 7.7 ) , and Overdosage ( 10 )] . WARNING: NOT FOR TREATMENT OF OBESITY OR FOR WEIGHT LOSS See full prescribing information for complete boxed warning • Thyroid hormones, including Levothyroxine Sodium Tablets should not be used for the treatment of obesity or for weight loss. • Doses beyond the range of daily hormonal requirements may produce serious or even life threatening manifestations of toxicity ( 6 , 10 ).",
+      "drug": {
+        "name": "Levothyroxine",
+        "source": "DrugBank",
+        "id": "DB00451"
+      },
+      "section": "boxed_warning",
+      "best_score": 0.7389273643493652,
+      "rrf": 0.062756,
+      "labels": [
+        {
+          "api": "openfda",
+          "set_id": "00a4fc0b-7162-455e-8ed3-56efdbbe182e",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00a4fc0b-7162-455e-8ed3-56efdbbe182e",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q51",
+          "origin": "patient_query",
+          "rank": 5,
+          "score": 0.622447669506073
+        },
+        {
+          "query": "Q53",
+          "origin": "patient_query",
+          "rank": 4,
+          "score": 0.7389273643493652
+        },
+        {
+          "query": "Q54",
+          "origin": "patient_query",
+          "rank": 3,
+          "score": 0.6513264179229736
+        },
+        {
+          "query": "Q55",
+          "origin": "patient_query",
+          "rank": 3,
+          "score": 0.6537471413612366
+        }
+      ],
+      "graph_facts": [],
+      "tokens": 106
+    },
+    "T18": {
+      "kind": "label_passage",
+      "chunk_id": "a42055e782cc086c204d153f3f4c51c7da03f763db1f3c654368002346692fef",
+      "text": "7. urinary bladder spasm 3. hyperuricemia 8. thrombophlebitis 4. muscle spasm 9. fever 5. weakness Whenever adverse reactions are moderate or severe, furosemide dosage should be reduced or therapy withdrawn. To report SUSPECTED ADVERSE REACTIONS, contact Solco Healthcare US, LLC at 1-866-257-2597 or FDA at 1-800-FDA-1088 or www.fda.gov/medwatch.",
+      "drug": {
+        "name": "Furosemide",
+        "source": "DrugBank",
+        "id": "DB00695"
+      },
+      "section": "adverse_reactions",
+      "best_score": 0.7216346859931946,
+      "rrf": 0.062756,
+      "labels": [
+        {
+          "api": "openfda",
+          "set_id": "020bc039-9e99-4895-96f8-0c6a556d3e67",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=020bc039-9e99-4895-96f8-0c6a556d3e67",
+          "review_required": true
+        },
+        {
+          "api": "openfda",
+          "set_id": "06b901dc-0f1d-424f-8c4b-a29113cbab25",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=06b901dc-0f1d-424f-8c4b-a29113cbab25",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q13",
+          "origin": "patient_query",
+          "rank": 5,
+          "score": 0.6056762933731079
+        },
+        {
+          "query": "Q14",
+          "origin": "patient_query",
+          "rank": 3,
+          "score": 0.6494139432907104
+        },
+        {
+          "query": "Q18",
+          "origin": "patient_query",
+          "rank": 4,
+          "score": 0.6787396669387817
+        },
+        {
+          "query": "Q22",
+          "origin": "patient_query",
+          "rank": 3,
+          "score": 0.6699090003967285
+        },
+        {
+          "query": "Q98",
+          "origin": "graph_guided",
+          "rank": 3,
+          "score": 0.7216346859931946
+        }
+      ],
+      "graph_facts": [],
+      "tokens": 98
+    },
+    "T19": {
+      "kind": "label_passage",
+      "chunk_id": "7c0d2d277494173908a27fd3e8421fba81f9baefffa2f245ff66262f52391844",
+      "text": "OVERDOSAGE The principal signs and symptoms of overdose with furosemide are dehydration, blood volume reduction, hypotension, electrolyte imbalance, hypokalemia and hypochloremic alkalosis, and are extensions of its diuretic action. The acute toxicity of furosemide has been determined in mice, rats and dogs. In all three, the oral LD 50 exceeded 1000 mg/kg body weight, while the intravenous LD 50 ranged from 300 to 680 mg/kg. The acute intragastric toxicity in neonatal rats is 7 to 10 times that of adult rats. The concentration of furosemide in biological fluids associated with toxicity or death is not known.",
+      "drug": {
+        "name": "Furosemide",
+        "source": "DrugBank",
+        "id": "DB00695"
+      },
+      "section": "overdosage",
+      "best_score": 0.6743102669715881,
+      "rrf": 0.062508,
+      "labels": [
+        {
+          "api": "openfda",
+          "set_id": "01a5f094-b473-4e46-9e61-69d5ec6dd766",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=01a5f094-b473-4e46-9e61-69d5ec6dd766",
+          "review_required": true
+        },
+        {
+          "api": "openfda",
+          "set_id": "020bc039-9e99-4895-96f8-0c6a556d3e67",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=020bc039-9e99-4895-96f8-0c6a556d3e67",
+          "review_required": true
+        },
+        {
+          "api": "openfda",
+          "set_id": "06b901dc-0f1d-424f-8c4b-a29113cbab25",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=06b901dc-0f1d-424f-8c4b-a29113cbab25",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q13",
+          "origin": "patient_query",
+          "rank": 4,
+          "score": 0.6185011863708496
+        },
+        {
+          "query": "Q18",
+          "origin": "patient_query",
+          "rank": 5,
+          "score": 0.6743102669715881
+        },
+        {
+          "query": "Q19",
+          "origin": "patient_query",
+          "rank": 4,
+          "score": 0.6151503324508667
+        },
+        {
+          "query": "Q20",
+          "origin": "patient_query",
+          "rank": 3,
+          "score": 0.6672176718711853
+        }
+      ],
+      "graph_facts": [],
+      "tokens": 148
+    },
+    "T20": {
+      "kind": "label_passage",
+      "chunk_id": "df826f3405d2ad23be5ce8c8bd61312e010645863e0c2189a0b588bc608dff13",
+      "text": "ulcer, anorexia, vomiting, diarrhea, constipation, dyspepsia, dry mouth, taste alterations. Hematologic Agranulocytosis, hemolytic and non-hemolytic anemia, thrombocytopenia, leukopenia. Hypersensitivity Angioedema, urticaria, pruritus, Henoch-Schönlein purpura, bullous lesions (including pemphigus-like reactions). Musculoskeletal Back pain, shoulder pain, muscle cramps.",
+      "drug": {
+        "name": "Levodopa",
+        "source": "DrugBank",
+        "id": "DB01235"
+      },
+      "section": "adverse_reactions",
+      "best_score": 0.6907892823219299,
+      "rrf": 0.04918,
+      "labels": [
+        {
+          "api": "dailymed",
+          "set_id": "a855cdc7-9697-4048-a400-5699b07452af",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a855cdc7-9697-4048-a400-5699b07452af",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q39",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.6419990062713623
+        },
+        {
+          "query": "Q44",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.6481062173843384
+        },
+        {
+          "query": "Q46",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.6907892823219299
+        }
+      ],
+      "graph_facts": [],
+      "tokens": 120
+    },
+    "T21": {
+      "kind": "label_passage",
+      "chunk_id": "05214eba12f27bb9c3afcf854af19745b897fd83de1be37fa81ecb30f7da2bf8",
+      "text": "with use of amlodipine. Postmarketing reporting has also revealed a possible association between extrapyramidal disorder and amlodipine. Amlodipine has been used safely in patients with chronic obstructive pulmonary disease, well-compensated congestive heart failure, coronary artery disease, peripheral vascular disease, diabetes mellitus, and abnormal lipid profiles.",
+      "drug": {
+        "name": "Amlodipine",
+        "source": "DrugBank",
+        "id": "DB00381"
+      },
+      "section": "adverse_reactions",
+      "best_score": 0.6787038445472717,
+      "rrf": 0.048172,
+      "labels": [
+        {
+          "api": "openfda",
+          "set_id": "003dd1ec-16f8-4f96-b6a8-c4689d35892a",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=003dd1ec-16f8-4f96-b6a8-c4689d35892a",
+          "review_required": true
+        },
+        {
+          "api": "openfda",
+          "set_id": "00a037f6-b17f-4d21-9a9a-0e682f68d483",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00a037f6-b17f-4d21-9a9a-0e682f68d483",
+          "review_required": true
+        },
+        {
+          "api": "openfda",
+          "set_id": "01139e81-a4fa-4e13-acdf-c75c79a1aa9c",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=01139e81-a4fa-4e13-acdf-c75c79a1aa9c",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q2",
+          "origin": "patient_query",
+          "rank": 5,
+          "score": 0.6065202355384827
+        },
+        {
+          "query": "Q6",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.6787038445472717
+        },
+        {
+          "query": "Q7",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.6616894602775574
+        },
+        {
+          "query": "Q93",
+          "origin": "graph_guided",
+          "rank": 3,
+          "score": 0.6681367754936218
+        }
+      ],
+      "graph_facts": [],
+      "tokens": 78
+    },
+    "T22": {
+      "kind": "label_passage",
+      "chunk_id": "88ae2670152f736813713dc155c89dda70d6a4a0a1e1e08cca75d6cc86cfb28d",
+      "text": "will occur more rapidly with carbidopa and levodopa tablets than with levodopa. The occurrence of involuntary movements may require dosage reduction. Blepharospasm may be a useful early sign of excess dosage in some patients. Addition of Other Antiparkinsonian Medications Standard drugs for Parkinson's disease, other than levodopa without a decarboxylase inhibitor, may be used concomitantly while carbidopa and levodopa tablets are being administered, although dosage adjustments may be required. Interruption of Therapy Sporadic cases of hyperpyrexia and confusion have been associated with dose reductions and withdrawal of carbidopa and levodopa tablets.",
+      "drug": {
+        "name": "Levodopa",
+        "source": "DrugBank",
+        "id": "DB01235"
+      },
+      "section": "dosage_and_administration",
+      "best_score": 0.7935379147529602,
+      "rrf": 0.047907,
+      "labels": [
+        {
+          "api": "openfda",
+          "set_id": "0215da3f-13a0-400d-ac2d-20c839bd89ef",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0215da3f-13a0-400d-ac2d-20c839bd89ef",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q37",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.7052146792411804
+        },
+        {
+          "query": "Q38",
+          "origin": "patient_query",
+          "rank": 5,
+          "score": 0.6413036584854126
+        },
+        {
+          "query": "Q43",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.7935379147529602
+        }
+      ],
+      "graph_facts": [
+        {
+          "id": "G11",
+          "terms": [
+            "Parkinson disease"
+          ]
+        },
+        {
+          "id": "G22",
+          "terms": [
+            "Parkinson disease"
+          ]
+        },
+        {
+          "id": "G23",
+          "terms": [
+            "Parkinson disease"
+          ]
+        },
+        {
+          "id": "G24",
+          "terms": [
+            "Parkinson disease"
+          ]
+        },
+        {
+          "id": "G25",
+          "terms": [
+            "Parkinson disease"
+          ]
+        }
+      ],
+      "tokens": 139
+    },
+    "T23": {
+      "kind": "label_passage",
+      "chunk_id": "e5908fbc9401d904cd07aa60e0dda7fa82e4eef3c7eec904c28fd5eaac87fbc3",
+      "text": "asthma. Rarely, angioneurotic edema, including glossal or laryngeal edema. Miscellaneous Visual disturbances, Porphyria. Transient flushing of the face and upper body, without alterations in vital signs, following high doses intravenously.",
+      "drug": {
+        "name": "Metoclopramide",
+        "source": "DrugBank",
+        "id": "DB01233"
+      },
+      "section": "adverse_reactions",
+      "best_score": 0.7233173251152039,
+      "rrf": 0.047907,
+      "labels": [
+        {
+          "api": "openfda",
+          "set_id": "146803a1-199d-4789-b128-e974bdd03322",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=146803a1-199d-4789-b128-e974bdd03322",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q25",
+          "origin": "patient_query",
+          "rank": 5,
+          "score": 0.6645355224609375
+        },
+        {
+          "query": "Q26",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.6831755042076111
+        },
+        {
+          "query": "Q27",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.6208547949790955
+        },
+        {
+          "query": "Q81",
+          "origin": "graph_guided",
+          "rank": 1,
+          "score": 0.6831755042076111
+        },
+        {
+          "query": "Q86",
+          "origin": "graph_guided",
+          "rank": 1,
+          "score": 0.7233173251152039
+        },
+        {
+          "query": "Q87",
+          "origin": "graph_guided",
+          "rank": 3,
+          "score": 0.6920759081840515
+        }
+      ],
+      "graph_facts": [],
+      "tokens": 52
+    },
+    "T24": {
+      "kind": "label_passage",
+      "chunk_id": "cb273ba02b27f75758166f79479afe61004406b1bf2cc5b3b1d925957b37f39a",
+      "text": "Adverse reactions associated with Levothyroxine Sodium Tablets therapy are primarily those of hyperthyroidism due to therapeutic overdosage [see Warnings and Precautions ( 5 ) and Overdosage ( 10 )] . They include the following: General: fatigue, increased appetite, weight loss, heat intolerance, fever, excessive sweating Central nervous system: headache, hyperactivity, nervousness, anxiety, irritability, emotional lability, insomnia Musculoskeletal: tremors, muscle weakness, muscle spasm Cardiovascular: palpitations, tachycardia, arrhythmias, increased pulse and blood pressure, heart failure, angina, myocardial infarction, cardiac arrest Respiratory: dyspnea Gastrointestinal: diarrhea, vomiting",
+      "drug": {
+        "name": "Levothyroxine",
+        "source": "DrugBank",
+        "id": "DB00451"
+      },
+      "section": "adverse_reactions",
+      "best_score": 0.7209110856056213,
+      "rrf": 0.047875,
+      "labels": [
+        {
+          "api": "dailymed",
+          "set_id": "4ddcaec1-a58f-340b-9bc1-bbe048b8c885",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4ddcaec1-a58f-340b-9bc1-bbe048b8c885",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q49",
+          "origin": "patient_query",
+          "rank": 3,
+          "score": 0.6990169882774353
+        },
+        {
+          "query": "Q52",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.7007229328155518
+        },
+        {
+          "query": "Q56",
+          "origin": "patient_query",
+          "rank": 3,
+          "score": 0.6606544256210327
+        },
+        {
+          "query": "Q83",
+          "origin": "graph_guided",
+          "rank": 3,
+          "score": 0.6990169882774353
+        },
+        {
+          "query": "Q94",
+          "origin": "graph_guided",
+          "rank": 3,
+          "score": 0.7209110856056213
+        },
+        {
+          "query": "Q95",
+          "origin": "graph_guided",
+          "rank": 3,
+          "score": 0.7117905616760254
+        }
+      ],
+      "graph_facts": [
+        {
+          "id": "G24",
+          "terms": [
+            "Anxiety"
+          ]
+        }
+      ],
+      "tokens": 163
+    },
+    "T25": {
+      "kind": "label_passage",
+      "chunk_id": "1f9b1e770b65ebba065eedc679dcb60c28d2dacc74115ca85169c5275cd85633",
+      "text": "its ototoxicity potentiated. Asymptomatic hyperuricemia can occur and gout may rarely be precipitated. Patients allergic to sulfonamides may also be allergic to furosemide. The possibility exists of exacerbation or activation of systemic lupus erythematosus. As with many other drugs, patients should be observed regularly for the possible occurrence of blood dyscrasias, liver or kidney damage, or other idiosyncratic reactions. Information for Patients Patients receiving furosemide should be advised that they may experience symptoms from excessive fluid and/or electrolyte losses. The postural hypotension that sometimes occurs can usually be managed by getting up slowly.",
+      "drug": {
+        "name": "Furosemide",
+        "source": "DrugBank",
+        "id": "DB00695"
+      },
+      "section": "precautions",
+      "best_score": 0.6640353798866272,
+      "rrf": 0.047875,
+      "labels": [
+        {
+          "api": "openfda",
+          "set_id": "020bc039-9e99-4895-96f8-0c6a556d3e67",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=020bc039-9e99-4895-96f8-0c6a556d3e67",
+          "review_required": true
+        },
+        {
+          "api": "openfda",
+          "set_id": "06b901dc-0f1d-424f-8c4b-a29113cbab25",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=06b901dc-0f1d-424f-8c4b-a29113cbab25",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q13",
+          "origin": "patient_query",
+          "rank": 3,
+          "score": 0.6199301481246948
+        },
+        {
+          "query": "Q15",
+          "origin": "patient_query",
+          "rank": 3,
+          "score": 0.6640353798866272
+        },
+        {
+          "query": "Q17",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.6557532548904419
+        }
+      ],
+      "graph_facts": [],
+      "tokens": 149
+    }
+  },
+  "analysis": {
+    "summary": "The priority is prompt review of metoclopramide: tremor and bradykinesia began after it was started, and continued dopamine blockade can worsen parkinsonism and oppose carbidopa/levodopa. Metoclopramide has also been used for about 14 months at 30 mg/day despite an estimated creatinine clearance of 38 mL/min, increasing concern for movement toxicity. Amlodipine-related ankle edema may have prompted a furosemide prescribing cascade, with persistent swelling and potassium now 3.3 mmol/L.",
+    "conflicts": [
+      {
+        "conflict_id": "C1",
+        "title": "Metoclopramide may cause or worsen parkinsonism and oppose levodopa",
+        "category": "drug_drug_interaction",
+        "drugs": [
+          "metoclopramide",
+          "carbidopa/levodopa"
+        ],
+        "patient_findings": [
+          "Metoclopramide 10 mg three times daily started 2025-09-15.",
+          "Right-hand resting tremor began 2025-12-05; bradykinesia with slower walking and rising from a chair began 2026-01-10.",
+          "Parkinson disease was diagnosed in February 2026; carbidopa/levodopa 25/100 mg three times daily started 2026-02-20 while metoclopramide continued."
+        ],
+        "pathway": "Metoclopramide blocks central dopamine D2 receptors, which can cause parkinsonism or unmask or worsen Parkinson disease. Motor symptoms began before carbidopa/levodopa was added; if they were drug-induced, its addition represents a possible prescribing cascade. Continued dopamine blockade can blunt levodopa's motor benefit.",
+        "severity": "high",
+        "severity_rationale": "Ongoing dopamine blockade in an 82-year-old with impaired gait and transfers warrants prompt clinician review because worsening mobility could lead to falls or loss of independence. The asymmetric resting tremor leaves underlying Parkinson disease plausible, but that does not remove the risk of aggravating it.",
+        "evidence_ids": [],
+        "evidence_support": "not_in_retrieved_evidence",
+        "support_explanation": "The D2-blockade mechanism, risk of drug-induced or worsened parkinsonism, and opposition to levodopa are based on general pharmacology. The retrieved passages do not state these links, and the timeline alone cannot distinguish medication-induced symptoms from underlying Parkinson disease."
+      },
+      {
+        "conflict_id": "C2",
+        "title": "Prolonged metoclopramide use at a dose concerning for renal function",
+        "category": "dose_or_lab_concern",
+        "drugs": [
+          "metoclopramide"
+        ],
+        "patient_findings": [
+          "Age 82 years; female; weight 61 kg.",
+          "Serum creatinine 1.1 mg/dL on 2026-11-10; estimated Cockcroft–Gault creatinine clearance approximately 38 mL/min.",
+          "Metoclopramide 30 mg/day for about 14 months as of 2026-11-18."
+        ],
+        "pathway": "Reduced renal clearance can increase metoclopramide exposure at 30 mg/day. Prolonged treatment adds cumulative risk of movement toxicity, including tardive dyskinesia.",
+        "severity": "moderate",
+        "severity_rationale": "The estimated clearance warrants dose review, and 14 months substantially exceeds the usual 12-week limit. Tardive dyskinesia can persist, but the record does not describe it; the current parkinsonian findings are addressed in C1.",
+        "evidence_ids": [
+          "T7"
+        ],
+        "evidence_support": "partially_supported",
+        "support_explanation": "T7 states that adverse reactions correlate with dose and duration. The renal dose concern, usual 12-week limit, and specific risk of tardive dyskinesia come from general pharmacology and prescribing knowledge, not from the retrieved passage."
+      },
+      {
+        "conflict_id": "C3",
+        "title": "Furosemide likely contributes to hypokalemia",
+        "category": "side_effect_explains_symptom",
+        "drugs": [
+          "furosemide"
+        ],
+        "patient_findings": [
+          "Furosemide 20 mg daily since 2025-07-02.",
+          "Potassium 3.3 mmol/L on 2026-11-10 (usual adult range 3.5–5.0 mmol/L)."
+        ],
+        "pathway": "Loop diuresis increases urinary potassium loss, which can contribute to the measured hypokalemia.",
+        "severity": "moderate",
+        "severity_rationale": "The potassium level warrants timely reassessment and review of ongoing diuretic need. No arrhythmia or symptoms specifically attributable to hypokalemia are documented.",
+        "evidence_ids": [
+          "T19",
+          "T25"
+        ],
+        "evidence_support": "supported",
+        "support_explanation": "T19 explicitly identifies hypokalemia as an extension of furosemide's diuretic action in overdose, and T25 warns of electrolyte losses during treatment. General pharmacology supports potassium loss at therapeutic doses; the record does not suggest an overdose or establish furosemide as the sole cause."
+      },
+      {
+        "conflict_id": "C4",
+        "title": "Possible amlodipine-to-furosemide prescribing cascade",
+        "category": "prescribing_cascade",
+        "drugs": [
+          "amlodipine",
+          "furosemide"
+        ],
+        "patient_findings": [
+          "Amlodipine 10 mg daily started 2025-03-10.",
+          "Mild bilateral ankle swelling began 2025-05-20, is worse in the evening, and persists.",
+          "Furosemide 20 mg daily started 2025-07-02 for ankle swelling."
+        ],
+        "pathway": "Amlodipine can dilate precapillary arterioles, increasing capillary pressure and causing dependent edema without systemic volume overload. Swelling began after amlodipine and prompted furosemide, which does not correct that mechanism; edema persists and potassium loss is a separate observed concern (C3).",
+        "severity": "moderate",
+        "severity_rationale": "The timing and edema pattern support a possible cascade. The swelling is mild, but persistent edema and a plausible diuretic adverse effect make the ongoing regimen worth reviewing. Other causes of edema have not been excluded.",
+        "evidence_ids": [],
+        "evidence_support": "not_in_retrieved_evidence",
+        "support_explanation": "Amlodipine-associated dependent edema and the limited role of diuresis for that mechanism come from general pharmacology. No retrieved passage states this link; the sequence comes from the patient record."
+      }
+    ],
+    "not_conflicts": [
+      "Amlodipine for hypertension and levothyroxine for hypothyroidism are appropriate indication matches. The seated systolic BP is 124 mmHg, and TSH is 2.4 mIU/L (usual adult range approximately 0.4–4.0 mIU/L).",
+      "Metoclopramide's use for gastroparesis and carbidopa/levodopa's use for Parkinson disease are not conflicts by indication alone. The concern is their concurrent use and the timing of the motor symptoms.",
+      "Levothyroxine excess is not a persuasive explanation for the tremor: T24 links tremor to overreplacement, but TSH is within the usual range and the recorded dose long predates symptom onset.",
+      "Amlodipine is a less compelling explanation for the motor syndrome: T2 lists tremor with uncertain causality, and T21 describes a possible postmarketing association with extrapyramidal disorders. Neither establishes a separate clinically meaningful conflict in this case.",
+      "Additive orthostatic effects from amlodipine, furosemide, and carbidopa/levodopa are possible on general pharmacology grounds; T25 notes postural hypotension with furosemide. No orthostatic symptoms or standing BP are documented, and seated systolic BP of 124 mmHg neither supports nor rules out orthostasis."
+    ],
+    "evidence_gaps": [
+      "This was a label-only review. All listed medications had indexed label text, but no graph facts were retrieved. Only 25 passages fit the budget; 145 lower-ranked items were omitted.",
+      "The retrieved passages did not verify the metoclopramide–levodopa interaction, Parkinson-specific precautions, renal dosing, the usual duration limit, or amlodipine-associated dependent edema.",
+      "No neurologic examination details beyond the recorded symptoms, response to levodopa, or course after a metoclopramide change are available to distinguish drug-induced parkinsonism from underlying Parkinson disease.",
+      "Only one creatinine and potassium value are provided. Baseline and repeat potassium, magnesium, orthostatic vitals, and a volume-status assessment would help clarify diuretic risk and the cause of edema."
+    ]
+  },
+  "recommendations": {
+    "recommendations": [
+      {
+        "conflict_id": "C1",
+        "action": "discontinue",
+        "recommendation": "Consider stopping metoclopramide 10 mg three times daily today: at age 82, new resting tremor and bradykinesia after initiation raise concern for drug-induced or aggravated parkinsonism, and dopamine blockade can oppose levodopa. Keep carbidopa/levodopa 25/100 mg three times daily unchanged initially and reassess motor function after metoclopramide withdrawal rather than increasing levodopa now.",
+        "alternatives": [
+          {
+            "option": "Dietitian-guided small, frequent, low-fat, small-particle meals",
+            "rationale": "Provides initial gastroparesis support without dopamine blockade or a new drug interaction.",
+            "cautions": "Preserve calorie and protein intake and keep carbidopa/levodopa timing consistent relative to meals. Seek prompt gastroenterology review if vomiting or poor intake makes this approach inadequate."
+          }
+        ],
+        "monitoring": [
+          "Document tremor, gait, transfers, falls, and any involuntary movements before withdrawal; reassess in 1–2 weeks and again in 4–8 weeks. Persistent asymmetric findings warrant neurologic reassessment and do not by themselves exclude a drug contribution.",
+          "Check nausea, vomiting, oral intake, and hydration within several days; assess sooner if she cannot maintain fluids."
+        ],
+        "urgency": "urgent",
+        "evidence_ids": [
+          "T22"
+        ],
+        "basis": "both"
+      },
+      {
+        "conflict_id": "C2",
+        "action": "discontinue",
+        "recommendation": "Use the same metoclopramide discontinuation as in C1, not a separate dose change. At an estimated Cockcroft–Gault creatinine clearance of about 38 mL/min, 30 mg/day raises concern for accumulation, and about 14 months of use exceeds the usual 12-week limit; T7 supports the dose–duration relationship, while the renal and duration thresholds come from general prescribing knowledge.",
+        "alternatives": [],
+        "monitoring": [
+          "At the C1 baseline and follow-up exams, specifically look for new or persistent involuntary mouth, tongue, or limb movements.",
+          "Repeat creatinine with the electrolyte check in C3 to confirm current renal function."
+        ],
+        "urgency": "urgent",
+        "evidence_ids": [
+          "T7"
+        ],
+        "basis": "both"
+      },
+      {
+        "conflict_id": "C3",
+        "action": "discontinue",
+        "recommendation": "Recheck potassium today: the value from eight days ago was 3.3 mmol/L (usual adult range 3.5–5.0 mmol/L). If examination and history confirm that furosemide 20 mg daily is being used only for ankle swelling without systemic congestion, consider stopping it; if potassium remains low, consider short-term oral replacement based on the repeat value, magnesium, and renal function.",
+        "alternatives": [],
+        "monitoring": [
+          "Check potassium, magnesium, creatinine, and volume status today. Obtain an ECG and assess promptly if she reports palpitations or syncope, or if repeat potassium is substantially lower.",
+          "Repeat electrolytes within 3–7 days after stopping furosemide or starting replacement, sooner if the repeat potassium is lower or symptoms develop. Check for weight gain, dyspnea, or worsening edema after withdrawal."
+        ],
+        "urgency": "urgent",
+        "evidence_ids": [
+          "T19",
+          "T25"
+        ],
+        "basis": "both"
+      },
+      {
+        "conflict_id": "C4",
+        "action": "reduce_dose",
+        "recommendation": "After checking volume status and seated and standing BP, consider reducing amlodipine from 10 mg to 5 mg once daily within days if BP permits; seated systolic BP was 124 mmHg. This addresses a plausible cause of her persistent dependent edema; use the furosemide decision in C3 rather than adding or escalating a diuretic for presumed amlodipine edema.",
+        "alternatives": [],
+        "monitoring": [
+          "Review seated and standing BP, dizziness, falls, and ankle swelling in 1–2 weeks. If swelling persists despite dose reduction, reassess for other causes rather than reflexively restarting furosemide."
+        ],
+        "urgency": "soon",
+        "evidence_ids": [],
+        "basis": "general_clinical_knowledge"
+      }
+    ],
+    "overall_plan": "Today, address both priorities: consider stopping metoclopramide once, resolving C1 and C2, and repeat electrolytes and assess volume status before deciding whether furosemide can be stopped. Keep carbidopa/levodopa stable initially; T22 supports avoiding abrupt interruption, while the dopamine-blockade interaction is based on general pharmacology rather than the retrieved passages. Within days, consider lowering amlodipine if BP permits; this addresses the suspected cause of edema in C4, while stopping unnecessary furosemide in C3 addresses potassium loss and removes the second drug in the possible cascade. No graph facts were retrieved, and no retrieved passage verified the amlodipine–edema link.",
+    "questions_for_clinician": [
+      "How much benefit is metoclopramide still providing, and can she maintain hydration, nutrition, and weight without it?",
+      "Were there subtle motor symptoms before metoclopramide, what benefit has carbidopa/levodopa provided, and are falls or involuntary movements present?",
+      "Is there any indication for furosemide beyond ankle swelling, or evidence of systemic congestion such as dyspnea, orthopnea, or recent weight gain?",
+      "What are the current potassium, magnesium, creatinine, and seated and standing BP? Are vomiting, poor intake, or other losses contributing to the low potassium?"
+    ]
+  },
+  "citation_check": {
+    "citations": 7,
+    "valid": 7,
+    "unknown_handles": [],
+    "conflicts_without_evidence": [
+      "C1",
+      "C4"
+    ]
+  },
+  "usage": {
+    "analysis": {
+      "input_tokens": 6302,
+      "output_tokens": 2146,
+      "total_tokens": 8448,
+      "input_token_details": {
+        "audio": 0,
+        "cache_read": 0,
+        "cache_creation": 6299
+      },
+      "output_token_details": {
+        "audio": 0,
+        "reasoning": 188
+      }
+    },
+    "recommendations": {
+      "input_tokens": 7707,
+      "output_tokens": 1591,
+      "total_tokens": 9298,
+      "input_token_details": {
+        "audio": 0,
+        "cache_read": 0,
+        "cache_creation": 7704
+      },
+      "output_token_details": {
+        "audio": 0,
+        "reasoning": 314
+      }
+    }
+  }
+}

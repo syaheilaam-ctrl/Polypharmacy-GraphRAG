@@ -1,0 +1,4 @@
+relation,display_relation,x_index,x_id,x_type,x_name,x_source,y_index,y_id,y_type,y_name,y_source
+contraindication,contraindication,15193,DB05271,drug,Rotigotine,DrugBank,33577,5044,disease,hypertensive disorder,MONDO
+indication,indication,16687,DB00492,drug,Fosinopril,DrugBank,33577,5044,disease,hypertensive disorder,MONDO
+drug_drug,synergistic interaction,16086,DB00001,drug,Lepirudin,DrugBank,15019,DB06605,drug,Apixaban,DrugBank

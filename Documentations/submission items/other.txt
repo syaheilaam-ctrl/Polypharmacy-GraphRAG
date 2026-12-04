@@ -1,0 +1,28 @@
+WHERE TO START
+Project entry point: Polypharmacy_GraphRAG.ipynb (run with output saved)
+Run and replicate guide: README.md
+System design (diagram, models, formulas): Documentations/design.md
+Second notebook: Documentations/Regression_Tests.ipynb (37 offline software tests, all passing,
+output saved)
+
+WHAT THE PROJECT IS
+We compare three ways of giving an LLM evidence for a medication-risk review of older adults:
+drug-label text only, a knowledge graph (PrimeKG) only, or both combined (GraphRAG). Four
+fictional patients carry 14 planted medication conflicts. The LLM is called through the OpenAI
+API, in two steps (find conflicts, then recommend actions).
+
+RESULTS IN ONE PARAGRAPH
+All three arms found 13 of 14 planted conflicts, so we saw no accuracy difference (RQ1). The
+combined arm had the best-supported claims (9 of 19 fully supported, against 6 and 3) but the
+same false alarms in every arm (RQ2, a small trend). The test is small and easy, so these are
+indications, not proof. Full tables and limitations are at the end of the notebook.
+
+HOW THE SUBMISSION ITEMS MAP TO THE PROJECT
+output_analysis_evaluation.txt: the scoring of the 12 saved reports against the answer key,
+followed by the readable text of all 12 reports. These are the same reports the notebook reads.
+The notebook never calls the OpenAI API; only the optional step of regenerating reports does
+(about 22,000 tokens per report). LLM output varies between runs, so regenerated reports may
+word findings differently.
+
+NOTES
+- LLMReport/reports/ is committed on purpose, because it holds the results.
