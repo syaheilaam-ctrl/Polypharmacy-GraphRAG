@@ -75,7 +75,7 @@ from DataMapping.graph.build import key_for, node_label, relationship_type
 ROOT = Path(__file__).resolve().parent.parent
 DEFAULT_MAPPING_DIR = ROOT / 'DataMapping' / 'output'
 DEFAULT_PATIENTS = DEFAULT_MAPPING_DIR / 'mapped_patients'
-DEFAULT_KG = ROOT / 'DatasetMapping_Sayan' / 'primeKGDataset' / 'kg.csv'
+DEFAULT_KG = ROOT / 'DataMapping' / 'primeKGDataset' / 'kg.csv'
 KG_COLUMNS = ('relation', 'display_relation', 'x_index', 'x_id', 'x_type', 'x_name', 'x_source',
               'y_index', 'y_id', 'y_type', 'y_name', 'y_source')
 DRUG_RELATIONS = frozenset({'drug_effect', 'indication', 'contraindication', 'off-label use',
@@ -653,7 +653,7 @@ def parse_args(argv=None):
     expand = commands.add_parser('expand', help='Import the PrimeKG edges around the patients into Neo4j')
     env_kg = os.environ.get('PRIMEKG_CSV')
     expand.add_argument('--kg', type=Path, default=Path(env_kg).expanduser() if env_kg else DEFAULT_KG,
-                        help='Full PrimeKG kg.csv (default: PRIMEKG_CSV or DatasetMapping_Sayan/primeKGDataset/kg.csv)')
+                        help='Full PrimeKG kg.csv (default: PRIMEKG_CSV or DataMapping/primeKGDataset/kg.csv)')
     expand.add_argument('--mapping-dir', type=Path, default=DEFAULT_MAPPING_DIR,
                         help='DataMapping output with patient_entities.csv')
     expand.add_argument('--batch-size', type=int, default=500)

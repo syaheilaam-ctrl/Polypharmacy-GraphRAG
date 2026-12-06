@@ -2,8 +2,7 @@ WHERE TO START
 Project entry point: Polypharmacy_GraphRAG.ipynb (run with output saved)
 Run and replicate guide: README.md
 System design (diagram, models, formulas): Documentations/design.md
-Second notebook: Documentations/Regression_Tests.ipynb (37 offline software tests, all passing,
-output saved)
+Second notebook: Documentations/Regression_Tests.ipynb (unit tests)
 
 WHAT THE PROJECT IS
 We compare three ways of giving an LLM evidence for a medication-risk review of older adults:

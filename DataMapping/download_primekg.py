@@ -1,6 +1,6 @@
 # Group: Syaheila Abd Majid, Sayan Pramanik, Muchen Qi, Kamya Kanara.
 # Pipeline role: First-time setup: downloads and checksum-verifies the full PrimeKG kg.csv used to expand the graph.
-# Output: DatasetMapping_Sayan/primeKGDataset/kg.csv and kg.csv.source.json.
+# Output: DataMapping/primeKGDataset/kg.csv and kg.csv.source.json.
 """Download and checksum-verify PrimeKG's full kg.csv from Harvard Dataverse."""
 
 import argparse
@@ -85,7 +85,7 @@ def download(output):
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--output', type=Path,
-                        default=ROOT/'DatasetMapping_Sayan/primeKGDataset/kg.csv')
+                        default=ROOT/'DataMapping/primeKGDataset/kg.csv')
     args = parser.parse_args(argv)
     download(args.output)
 
