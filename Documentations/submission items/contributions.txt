@@ -1,0 +1,33 @@
+Contributions listed here as the lead for every delivery components:
+Syaheila Abd Majid:
+    - Plan and coordinate the project deliveries
+    - Repository management
+    - One pager write up
+    - Implementation design
+    - Implementations:
+        - Patients Input
+        - Data sources mapping
+        - Text Retrieval
+        - Scoring and evaluation
+    - Documentations + Compilation of Submission Items
+Sayan Pramanik:
+    - Come up with the project idea
+    - Co-write project proposal
+    - Explore datasets
+    - Implementations:
+        - Knowledge Graph Retrieval + Neo4j setup
+        - LLM risk report
+        - Result evaluation
+Muchen Qi:
+    - Literature review
+    - Research Paper write up
+Kamya Kanara:
+    - Literature review
+    - Data mapping result data review
+
+To make sure everyone understood the project and its components, and stayed updated, 
+we had regular meetings and used our Teams group chat to discuss progress, questions and issues. 
+We started with a README to explain the overall plan, then created a design.md file to break down 
+how each component works and connects with the others. This way, everyone could still follow 
+the technical side of the project, even though we split the main tasks between two people 
+leading the code work and two leading on the research paper.

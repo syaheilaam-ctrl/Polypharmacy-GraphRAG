@@ -1,0 +1,374 @@
+================================================================================================
+MEDICATION CONFLICT REPORT
+Research prototype output about a fictional patient, for review by a clinician. It is not
+medical advice. Retrieved evidence is a set of candidates, not a verdict, and the model can be
+wrong.
+================================================================================================
+Patient     DP003, 81 years, female
+Generated   2026-12-04T21:12:33+00:00
+Model       gpt-6.2-sol (OpenAI API, via LangChain)
+Evidence    graph_only arm: 87 items, 2534 of 3000 tokens, Neo4j dataset 'dummy'
+
+SUMMARY
+Melena, a hemoglobin fall from 12.9 to 9.8 g/dL, and an INR of 4.6 suggest clinically
+significant gastrointestinal bleeding and warrant immediate clinical evaluation. Ibuprofen was
+added to warfarin and clopidogrel about two weeks before melena, and amiodarone started about
+seven weeks before the elevated INR is a likely contributor to excessive anticoagulation. The
+immediate bleeding risk takes priority over the separate concerns about ibuprofen in coronary
+artery disease and reduced clopidogrel activation with omeprazole.
+
+MEDICATIONS
+- Warfarin 5 mg oral once daily, since 2019-04-02, for stroke prevention in atrial fibrillation
+- Clopidogrel 75 mg oral once daily, since 2025-06-12, for a coronary stent placed in June 2025
+- Amiodarone 200 mg oral once daily, since 2026-09-15, for rhythm control of atrial fibrillation
+- Ibuprofen 400 mg oral three times daily, since 2026-10-20, for knee osteoarthritis pain
+- Omeprazole 20 mg oral once daily, since 2020-03-01, for gastroesophageal reflux disease
+
+POTENTIAL CONFLICTS (4)
+
+[C1] Ibuprofen added to warfarin and clopidogrel: suspected gastrointestinal bleeding
+     HIGH severity, drug drug interaction
+     Drugs: ibuprofen, warfarin, clopidogrel
+     Findings: Age 81 years; weight 58 kg; Ibuprofen 400 mg three times daily started
+     2026-10-20; warfarin 5 mg daily and clopidogrel 75 mg daily were already in use; Ecchymoses
+     from 2026-10-30, fatigue from 2026-11-01, and melena from 2026-11-04; Hemoglobin 9.8 g/dL
+     on 2026-11-05, down from 12.9 g/dL on 2026-07-14 (usual adult female range approximately
+     12–16 g/dL); INR 4.6 on 2026-11-05 (usual untreated adult range approximately 0.8–1.2;
+     usual warfarin target for atrial fibrillation 2.0–3.0); Platelets 214 × 10^9/L (usual adult
+     range approximately 150–450 × 10^9/L)
+     Pathway: New scheduled ibuprofen can injure gastrointestinal mucosa and transiently impair
+     platelet function. Clopidogrel inhibits platelets and warfarin impairs coagulation, with
+     excess anticoagulation as described in C2. Together these effects make gastrointestinal
+     bleeding more likely and can explain the melena and hemoglobin fall; blood loss is a more
+     compelling explanation for fatigue than a direct drug effect.
+     Why this severity: Melena with a 3.1 g/dL hemoglobin fall and supratherapeutic INR is
+     concerning for active or recent clinically significant bleeding. A normal platelet count
+     does not exclude drug-induced platelet dysfunction.
+     Evidence (partially supported): G5, G7, and G9 list the pairwise interactions; G20 and G22
+     list melena directly, and G23 links clopidogrel to gastrointestinal hemorrhage with a one-
+     step hierarchy match to melena. The mechanisms and assessment of additive bleeding risk
+     come from general pharmacology and the patient's timeline and findings.
+       G5  PrimeKG: Ibuprofen -[synergistic interaction]-> Clopidogrel (kg.csv row 630551,
+       kg.csv row 1486879)
+       G7  PrimeKG: Ibuprofen -[synergistic interaction]-> Warfarin (kg.csv row 769165, kg.csv
+       row 1486831)
+       G9  PrimeKG: Warfarin -[synergistic interaction]-> Clopidogrel (kg.csv row 630391, kg.csv
+       row 768978)
+       G20  PrimeKG: Ibuprofen -[side effect]-> Melena (kg.csv row 3368726)
+       G22  PrimeKG: Warfarin -[side effect]-> Melena (kg.csv row 3408593)
+       G23  PrimeKG: Clopidogrel -[side effect]-> Gastrointestinal hemorrhage; Gastrointestinal
+       hemorrhage -[parent-child]-> Melena (kg.csv row 3359753, kg.csv row 5781225)
+
+[C2] Amiodarone potentiates warfarin: INR 4.6
+     HIGH severity, drug drug interaction
+     Drugs: amiodarone, warfarin
+     Findings: Amiodarone 200 mg daily started 2026-09-15; the record lists warfarin 5 mg daily
+     with no documented dose change; INR 4.6 on 2026-11-05, about seven weeks after amiodarone
+     initiation (usual untreated adult range approximately 0.8–1.2; usual warfarin target for
+     atrial fibrillation 2.0–3.0); Ecchymoses and suspected gastrointestinal bleeding as
+     described in C1
+     Pathway: After amiodarone initiation, inhibition of warfarin metabolism, especially
+     CYP2C9-mediated clearance of S-warfarin, can build over several weeks, increasing
+     anticoagulant effect and contributing to INR 4.6.
+     Why this severity: This is a likely driver of excessive anticoagulation in a patient with
+     suspected active bleeding. Prior INR values are unavailable, so the magnitude attributable
+     to amiodarone cannot be established.
+     Evidence (partially supported): G4 lists the interaction, and G67 identifies CYP2C9 as
+     shared. Neither establishes inhibition or its time course; those details come from general
+     pharmacology.
+       G4  PrimeKG: Amiodarone -[synergistic interaction]-> Warfarin (kg.csv row 769208, kg.csv
+       row 1732686)
+       G67  PrimeKG: Amiodarone -[enzyme]-> CYP2C9; Warfarin -[enzyme]-> CYP2C9 (kg.csv row
+       324875, kg.csv row 324954)
+
+[C3] Scheduled ibuprofen in established coronary artery disease
+     MODERATE severity, drug condition
+     Drugs: ibuprofen
+     Findings: Coronary artery disease with coronary stent placed in June 2025; Age 81 years;
+     ibuprofen 400 mg three times daily since 2026-10-20
+     Pathway: Systemic ibuprofen can increase arterial thrombotic risk; established coronary
+     artery disease increases the patient's baseline risk of an ischemic event.
+     Why this severity: Scheduled systemic ibuprofen merits review in a patient with established
+     coronary disease. No acute ischemic event is documented; the separate bleeding concern is
+     more urgent.
+     Evidence (partially supported): G12 flags ibuprofen as contraindicated in coronary artery
+     disease. General pharmacology supports cardiovascular caution, but the graph entry alone
+     does not establish a blanket FDA-label contraindication for all patients with coronary
+     artery disease.
+       G12  PrimeKG: Ibuprofen -[contraindicated in]-> coronary artery disease (kg.csv row
+       369282)
+
+[C4] Omeprazole may reduce clopidogrel activation
+     MODERATE severity, drug drug interaction
+     Drugs: omeprazole, clopidogrel
+     Findings: Omeprazole 20 mg daily since 2020-03-01; clopidogrel 75 mg daily since
+     2025-06-12; Coronary stent placed in June 2025; no recurrent ischemia or stent thrombosis
+     documented
+     Pathway: Omeprazole inhibits CYP2C19, which can reduce formation of clopidogrel's active
+     metabolite and weaken platelet inhibition. This is an efficacy concern, not an explanation
+     for the elevated INR or current bleeding.
+     Why this severity: The interaction merits review if clopidogrel remains indicated, while
+     preserving appropriate gastrointestinal protection. There is no documented treatment
+     failure.
+     Evidence (partially supported): G8 lists an interaction and G51 identifies shared CYP2C19
+     involvement. The direction of effect and reduced clopidogrel activation come from general
+     pharmacology, not the graph's 'synergistic' descriptor.
+       G8  PrimeKG: Omeprazole -[synergistic interaction]-> Clopidogrel (kg.csv row 630240,
+       kg.csv row 1379629)
+       G51  PrimeKG: Omeprazole -[enzyme]-> CYP2C19; Clopidogrel -[enzyme]-> CYP2C19 (kg.csv row
+       325687, kg.csv row 325755)
+
+RECOMMENDATIONS
+
+[C1] DISCONTINUE, urgent
+     Stop ibuprofen 400 mg three times daily and arrange emergency evaluation today for
+     suspected upper gastrointestinal bleeding. In this 81-year-old taking warfarin and
+     clopidogrel, melena with hemoglobin 9.8 g/dL (prior 12.9; usual adult female range 12–16
+     g/dL) warrants assessment now rather than an outpatient recheck.
+     Alternatives:
+       - Physical therapy for knee osteoarthritis and assessment for a cane after stabilization:
+       Can improve mobility and reduce knee loading without adding bleeding, cardiovascular, or
+       renal risk. Caution: Defer exercise progression until bleeding and symptomatic anemia
+       have been assessed; fit the cane and review gait and fall risk.
+     Monitoring: Check hemodynamics, CBC, INR, and renal function on arrival; follow vitals,
+     stool findings, and serial hemoglobin according to clinical status.; Obtain urgent
+     gastroenterology assessment for source control and endoscopy after initial stabilization.
+     Basis: both (G5, G7, G9, G20, G22, G23)
+
+[C2] REDUCE DOSE, urgent
+     Hold warfarin 5 mg daily during emergency assessment for suspected active bleeding with INR
+     4.6 (usual atrial fibrillation treatment target 2.0–3.0; untreated adult range
+     approximately 0.8–1.2); if bleeding is life-threatening or ongoing and major, consider
+     rapid reversal with four-factor prothrombin complex concentrate and intravenous vitamin K
+     per hospital protocol. Once hemostasis is secure, set a restart date to restore atrial
+     fibrillation stroke protection and, if amiodarone 200 mg daily continues, restart warfarin
+     below the prior 5 mg daily using the INR trend and verified dose history.
+     Monitoring: Recheck INR on arrival and serially during the hold; if reversal is given,
+     confirm response per hospital protocol.; Recheck INR within 2–3 days of restarting and at
+     least weekly until stable; increase monitoring again if amiodarone is changed or stopped,
+     because its effect can persist for weeks.
+     Basis: both (G4, G67)
+
+[C3] DISCONTINUE, urgent
+     The ibuprofen stop in C1 also resolves C3: avoid restarting scheduled oral ibuprofen or
+     substituting another oral NSAID given established coronary disease, recent suspected
+     bleeding, and estimated creatinine clearance of about 40 mL/min if creatinine is stable.
+     Monitoring: Trend creatinine during the acute assessment and reassess knee pain, mobility,
+     and over-the-counter analgesic use at early follow-up.
+     Basis: both (G12)
+
+[C4] SUBSTITUTE, soon
+     If cardiology confirms clopidogrel 75 mg daily is still needed, use pantoprazole instead of
+     omeprazole 20 mg daily rather than separating their administration times. Preserve acid
+     suppression during the bleed evaluation and let gastroenterology guide the acute regimen;
+     pantoprazole 40 mg orally once daily before breakfast is a maintenance option once
+     appropriate, without renal dose adjustment at the estimated creatinine clearance of about
+     40 mL/min.
+     Alternatives:
+       - Pantoprazole in place of omeprazole: Maintains acid suppression for reflux and
+       gastrointestinal protection while inhibiting CYP2C19 less than omeprazole if clopidogrel
+       continues. Caution: Do not substitute a maintenance dose for the acute bleeding regimen.
+       Check INR after the switch if warfarin is being taken, or as part of the warfarin restart
+       plan.
+     Monitoring: Confirm the clopidogrel plan during the acute admission and select the
+     maintenance acid-suppression regimen before discharge.; Check INR within several days of
+     the switch if already back on warfarin; reassess reflux and any recurrent melena at early
+     follow-up.
+     Basis: both (G8, G51)
+
+OVERALL PLAN
+First, arrange emergency bleeding assessment, stop ibuprofen once for C1 and C3, and hold
+warfarin with reversal guided by bleeding severity. During the acute evaluation, coordinate any
+clopidogrel interruption with cardiology: stopping it can increase stent-thrombosis risk if it
+is still required, but more than 12 months after PCI, resumed oral anticoagulation alone may be
+appropriate if coronary disease is stable and there is no history of stent thrombosis. After
+hemostasis, document the anticoagulation restart date and INR follow-up, then finalize the
+maintenance acid-suppression and knee-pain plans. The graph supports the risk flags; mechanisms
+and management are based on general clinical knowledge because no label passages were retrieved.
+
+QUESTIONS FOR THE CLINICIAN
+- Is bleeding ongoing or causing hemodynamic compromise, and what do repeat hemoglobin, INR,
+creatinine, and endoscopic findings show?
+- What was the verified warfarin dose and INR trend before and after amiodarone started? Were
+there missed or extra doses, new medications, or dietary changes?
+- Is amiodarone 200 mg daily still needed for rhythm control, and who will manage warfarin
+restart and INR checks if the amiodarone plan changes?
+- Was the June 2025 PCI for acute coronary syndrome or stable disease? Was it complex, has there
+been prior stent thrombosis or recurrent ischemia, and does cardiology still recommend
+clopidogrel alongside anticoagulation?
+- When is the bleeding source controlled enough to resume anticoagulation, and what acid-
+suppression dose and duration does the source require?
+
+CHECKED AND NOT CONSIDERED CONFLICTS
+- Warfarin for atrial fibrillation stroke prevention and clopidogrel for the coronary stent are
+distinct indications, not duplicate therapy. Their additive bleeding risk is captured in C1; the
+current need for clopidogrel cannot be determined from the record.
+- Amiodarone for atrial fibrillation rhythm control (G11), ibuprofen for osteoarthritis pain
+(G13), and omeprazole for gastroesophageal reflux disease (G14) are indication matches, not
+conflicts by themselves.
+- The proposed arthritis cascades (G24, G25) are not supported: osteoarthritis predates both
+clopidogrel and omeprazole. The reflux cascade (G26) is also not supported: both reflux disease
+and omeprazole use predate ibuprofen.
+- Separate direct drug-induced fatigue is not established despite G15–G19; suspected blood loss
+better fits the concurrent findings. G21 alone does not implicate longstanding omeprazole as the
+cause of the new melena.
+- The longstanding warfarin–omeprazole pairing (G10) is not a convincing separate explanation
+for the current INR without a recent change. The other graph interaction flags (G1–G3, G6) and
+shared-protein findings do not establish additional clinically meaningful interactions here.
+
+EVIDENCE GAPS AND COVERAGE
+- Graph-only run: all five drugs had graph data and indexed labels, but no label passages were
+retrieved. Label-specific warnings, contraindication wording, and management guidance could not
+be checked against retrieved evidence. All patient terms mapped and no ranked items were omitted
+for budget.
+- No pre-amiodarone INR trend, recent warfarin dose or adherence history, vital signs, serial
+hemoglobin, or gastrointestinal source evaluation was supplied. The bleeding source, current
+stability, and exact contribution of each drug remain unconfirmed.
+- Serum creatinine was 1.0 mg/dL; at age 81 and 58 kg, estimated Cockcroft–Gault creatinine
+clearance is about 40 mL/min by general clinical calculation, assuming stable creatinine. This
+suggests reduced renal reserve, but without a prior creatinine or trend, acute kidney injury
+cannot be assessed.
+- The stent indication, procedural details, and intended antiplatelet duration are unavailable,
+limiting assessment of the ongoing benefit of clopidogrel alongside warfarin.
+Medications:
+- Warfarin: label text indexed; graph: contraindication 55, drug drug 19, drug effect 46, drug
+protein 10, indication 3, off label use 1
+- Clopidogrel: label text indexed; graph: contraindication 7, drug drug 14, drug effect 103,
+drug protein 12, indication 3
+- Amiodarone: label text indexed; graph: contraindication 27, drug drug 21, drug effect 112,
+drug protein 31, indication 1, off label use 1
+- Ibuprofen: label text indexed; graph: contraindication 81, drug drug 19, drug effect 144, drug
+protein 27, indication 9
+- Omeprazole: label text indexed; graph: contraindication 8, drug drug 15, drug effect 123, drug
+protein 14, indication 9
+Patient terms not mapped to PrimeKG (no graph lookup; label text was still searched by their
+wording): none
+Evidence budget: 87 items (2534 tokens) fit; 0 lower-ranked items were left out.
+
+CITATION CHECK
+22 of 22 citations point to evidence the model was given.
+
+EVIDENCE GIVEN TO THE MODEL
+  G1  PrimeKG lists a drug-drug interaction (synergistic interaction) between Amiodarone and
+  Clopidogrel.
+  G2  PrimeKG lists a drug-drug interaction (synergistic interaction) between Amiodarone and
+  Ibuprofen.
+  G3  PrimeKG lists a drug-drug interaction (synergistic interaction) between Amiodarone and
+  Omeprazole.
+  G4  PrimeKG lists a drug-drug interaction (synergistic interaction) between Amiodarone and
+  Warfarin.
+  G5  PrimeKG lists a drug-drug interaction (synergistic interaction) between Ibuprofen and
+  Clopidogrel.
+  G6  PrimeKG lists a drug-drug interaction (synergistic interaction) between Ibuprofen and
+  Omeprazole.
+  G7  PrimeKG lists a drug-drug interaction (synergistic interaction) between Ibuprofen and
+  Warfarin.
+  G8  PrimeKG lists a drug-drug interaction (synergistic interaction) between Omeprazole and
+  Clopidogrel.
+  G9  PrimeKG lists a drug-drug interaction (synergistic interaction) between Warfarin and
+  Clopidogrel.
+  G10  PrimeKG lists a drug-drug interaction (synergistic interaction) between Warfarin and
+  Omeprazole.
+  G12  PrimeKG lists Ibuprofen as contraindicated in coronary artery disease, which matches the
+  patient's condition "Coronary artery disease".
+  G15  PrimeKG lists Fatigue as a side effect of Amiodarone, which matches the patient's symptom
+  "Fatigue".
+  G16  PrimeKG lists Fatigue as a side effect of Clopidogrel, which matches the patient's
+  symptom "Fatigue".
+  G17  PrimeKG lists Fatigue as a side effect of Ibuprofen, which matches the patient's symptom
+  "Fatigue".
+  G18  PrimeKG lists Fatigue as a side effect of Omeprazole, which matches the patient's symptom
+  "Fatigue".
+  G19  PrimeKG lists Fatigue as a side effect of Warfarin, which matches the patient's symptom
+  "Fatigue".
+  G20  PrimeKG lists Melena as a side effect of Ibuprofen, which matches the patient's symptom
+  "Melena".
+  G21  PrimeKG lists Melena as a side effect of Omeprazole, which matches the patient's symptom
+  "Melena".
+  G22  PrimeKG lists Melena as a side effect of Warfarin, which matches the patient's symptom
+  "Melena".
+  G24  Prescribing-cascade pattern: PrimeKG lists Arthritis as side effect of Clopidogrel;
+  osteoarthritis has it as a feature, and Ibuprofen is indicated for osteoarthritis. Started:
+  Clopidogrel 2025-06-12, Ibuprofen 2026-10-20.
+  G25  Prescribing-cascade pattern: PrimeKG lists Arthritis as side effect of Omeprazole;
+  osteoarthritis has it as a feature, and Ibuprofen is indicated for osteoarthritis. Started:
+  Omeprazole 2020-03-01, Ibuprofen 2026-10-20.
+  G26  Prescribing-cascade pattern: PrimeKG lists Gastroesophageal reflux as side effect of
+  Ibuprofen; gastroesophageal reflux disease has it as a feature, and Omeprazole is indicated
+  for gastroesophageal reflux disease. Started: Ibuprofen 2026-10-20, Omeprazole 2020-03-01.
+  G23  PrimeKG lists Gastrointestinal hemorrhage as a side effect of Clopidogrel;
+  Gastrointestinal hemorrhage is one hierarchy step from Melena, which the patient's symptom
+  "Melena" maps to.
+  G27  PrimeKG lists ABCB1 for both Amiodarone (transporter) and Clopidogrel (transporter).
+  G28  PrimeKG lists ABCB1 for both Amiodarone (transporter) and Ibuprofen (transporter).
+  G29  PrimeKG lists ABCB1 for both Amiodarone (transporter) and Omeprazole (transporter).
+  G30  PrimeKG lists ABCB1 for both Ibuprofen (transporter) and Clopidogrel (transporter).
+  G31  PrimeKG lists ABCB1 for both Ibuprofen (transporter) and Omeprazole (transporter).
+  G32  PrimeKG lists ABCB1 for both Omeprazole (transporter) and Clopidogrel (transporter).
+  G33  PrimeKG lists ALB for both Amiodarone (carrier) and Ibuprofen (carrier).
+  G34  PrimeKG lists ALB for both Amiodarone (carrier) and Warfarin (carrier).
+  G35  PrimeKG lists ALB for both Ibuprofen (carrier) and Warfarin (carrier).
+  G36  PrimeKG lists CYP1A1 for both Amiodarone (enzyme) and Omeprazole (enzyme).
+  G37  PrimeKG lists CYP1A2 for both Amiodarone (enzyme) and Clopidogrel (enzyme).
+  G38  PrimeKG lists CYP1A2 for both Amiodarone (enzyme) and Omeprazole (enzyme).
+  G39  PrimeKG lists CYP1A2 for both Amiodarone (enzyme) and Warfarin (enzyme).
+  G40  PrimeKG lists CYP1A2 for both Omeprazole (enzyme) and Clopidogrel (enzyme).
+  G41  PrimeKG lists CYP1A2 for both Warfarin (enzyme) and Clopidogrel (enzyme).
+  G42  PrimeKG lists CYP1A2 for both Warfarin (enzyme) and Omeprazole (enzyme).
+  G43  PrimeKG lists CYP2C18 for both Warfarin (enzyme) and Omeprazole (enzyme).
+  G44  PrimeKG lists CYP2C19 for both Amiodarone (enzyme) and Clopidogrel (enzyme).
+  G45  PrimeKG lists CYP2C19 for both Amiodarone (enzyme) and Ibuprofen (enzyme).
+  G46  PrimeKG lists CYP2C19 for both Amiodarone (enzyme) and Omeprazole (enzyme).
+  G47  PrimeKG lists CYP2C19 for both Amiodarone (enzyme) and Warfarin (enzyme).
+  G48  PrimeKG lists CYP2C19 for both Ibuprofen (enzyme) and Clopidogrel (enzyme).
+  G49  PrimeKG lists CYP2C19 for both Ibuprofen (enzyme) and Omeprazole (enzyme).
+  G50  PrimeKG lists CYP2C19 for both Ibuprofen (enzyme) and Warfarin (enzyme).
+  G51  PrimeKG lists CYP2C19 for both Omeprazole (enzyme) and Clopidogrel (enzyme).
+  G52  PrimeKG lists CYP2C19 for both Warfarin (enzyme) and Clopidogrel (enzyme).
+  G53  PrimeKG lists CYP2C19 for both Warfarin (enzyme) and Omeprazole (enzyme).
+  G54  PrimeKG lists CYP2C8 for both Amiodarone (enzyme) and Clopidogrel (enzyme).
+  G55  PrimeKG lists CYP2C8 for both Amiodarone (enzyme) and Ibuprofen (enzyme).
+  G56  PrimeKG lists CYP2C8 for both Amiodarone (enzyme) and Omeprazole (enzyme).
+  G57  PrimeKG lists CYP2C8 for both Amiodarone (enzyme) and Warfarin (enzyme).
+  G58  PrimeKG lists CYP2C8 for both Ibuprofen (enzyme) and Clopidogrel (enzyme).
+  G59  PrimeKG lists CYP2C8 for both Ibuprofen (enzyme) and Omeprazole (enzyme).
+  G60  PrimeKG lists CYP2C8 for both Ibuprofen (enzyme) and Warfarin (enzyme).
+  G61  PrimeKG lists CYP2C8 for both Omeprazole (enzyme) and Clopidogrel (enzyme).
+  G62  PrimeKG lists CYP2C8 for both Warfarin (enzyme) and Clopidogrel (enzyme).
+  G63  PrimeKG lists CYP2C8 for both Warfarin (enzyme) and Omeprazole (enzyme).
+  G64  PrimeKG lists CYP2C9 for both Amiodarone (enzyme) and Clopidogrel (enzyme).
+  G65  PrimeKG lists CYP2C9 for both Amiodarone (enzyme) and Ibuprofen (enzyme).
+  G66  PrimeKG lists CYP2C9 for both Amiodarone (enzyme) and Omeprazole (enzyme).
+  G67  PrimeKG lists CYP2C9 for both Amiodarone (enzyme) and Warfarin (enzyme).
+  G68  PrimeKG lists CYP2C9 for both Ibuprofen (enzyme) and Clopidogrel (enzyme).
+  G69  PrimeKG lists CYP2C9 for both Ibuprofen (enzyme) and Omeprazole (enzyme).
+  G70  PrimeKG lists CYP2C9 for both Ibuprofen (enzyme) and Warfarin (enzyme).
+  G71  PrimeKG lists CYP2C9 for both Omeprazole (enzyme) and Clopidogrel (enzyme).
+  G72  PrimeKG lists CYP2C9 for both Warfarin (enzyme) and Clopidogrel (enzyme).
+  G73  PrimeKG lists CYP2C9 for both Warfarin (enzyme) and Omeprazole (enzyme).
+  G74  PrimeKG lists CYP2D6 for both Amiodarone (enzyme) and Omeprazole (enzyme).
+  G75  PrimeKG lists CYP3A4 for both Amiodarone (enzyme) and Clopidogrel (enzyme).
+  G76  PrimeKG lists CYP3A4 for both Amiodarone (enzyme) and Ibuprofen (enzyme).
+  G77  PrimeKG lists CYP3A4 for both Amiodarone (enzyme) and Omeprazole (enzyme).
+  G78  PrimeKG lists CYP3A4 for both Amiodarone (enzyme) and Warfarin (enzyme).
+  G79  PrimeKG lists CYP3A4 for both Ibuprofen (enzyme) and Clopidogrel (enzyme).
+  G80  PrimeKG lists CYP3A4 for both Ibuprofen (enzyme) and Omeprazole (enzyme).
+  G81  PrimeKG lists CYP3A4 for both Ibuprofen (enzyme) and Warfarin (enzyme).
+  G82  PrimeKG lists CYP3A4 for both Omeprazole (enzyme) and Clopidogrel (enzyme).
+  G83  PrimeKG lists CYP3A4 for both Warfarin (enzyme) and Clopidogrel (enzyme).
+  G84  PrimeKG lists CYP3A4 for both Warfarin (enzyme) and Omeprazole (enzyme).
+  G85  PrimeKG lists PPARA for both Amiodarone (target) and Ibuprofen (target).
+  G86  PrimeKG lists PPARG for both Amiodarone (target) and Ibuprofen (target).
+  G87  PrimeKG lists SLC22A2 for both Amiodarone (transporter) and Clopidogrel (transporter).
+  G11  PrimeKG lists Amiodarone as used off-label for atrial fibrillation (disease), which
+  matches the patient's condition "Atrial fibrillation".
+  G13  PrimeKG lists Ibuprofen as indicated for osteoarthritis, which matches the patient's
+  condition "Osteoarthritis".
+  G14  PrimeKG lists Omeprazole as indicated for gastroesophageal reflux disease, which matches
+  the patient's condition "Gastroesophageal reflux disease".
+
+================================================================================================
+Research prototype output about a fictional patient, for review by a clinician. It is not
+medical advice. Retrieved evidence is a set of candidates, not a verdict, and the model can be
+wrong.
+================================================================================================

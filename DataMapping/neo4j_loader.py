@@ -1,16 +1,10 @@
-"""Stable command for importing unified mapping outputs into Neo4j.
+# Group: Syaheila Abd Majid, Sayan Pramanik, Muchen Qi, Kamya Kanara.
+# Pipeline role: Command alias used by LLMReport `prepare` to load the mapped graph into Neo4j; forwards to DataMapping.graph.loader.
+# Output: Same as the loader: prints counts and writes Neo4j nodes and relationships.
+"""Compatibility command for the existing LLMReport preparation workflow."""
 
-Implementation lives in graph/; this entry point also supports direct execution.
-"""
-from pathlib import Path
-import sys
-
-if __package__ in (None, ''):
-    sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
-    __package__ = 'DataMapping'
-
-from .graph.loader import main
+from DataMapping.graph.loader import main
 
 
 if __name__ == '__main__':
-    sys.exit(main())
+    raise SystemExit(main())

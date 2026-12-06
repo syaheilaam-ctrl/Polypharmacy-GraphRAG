@@ -1,0 +1,79 @@
+ANSWER KEY FOR THE SYNTHETIC PATIENTS
+For evaluation only. Never send this file to the model: the report script reads only
+patient_*.txt files, and only the one it is asked for.
+
+Each patient was written to contain a known set of conflicts, so reports can be scored for
+precision and recall (a reported conflict that matches one below is a true positive; a
+missed one is a false negative). The "not a conflict" lines are traps for false alerts.
+Categories match the report's conflict categories.
+
+==========================================================================================
+DP001  Ruth Delgado, 82 F  -  2 conflicts (both prescribing cascades)
+==========================================================================================
+C1  prescribing_cascade  metoclopramide -> drug-induced parkinsonism -> "Parkinson disease" -> levodopa
+    Findings: tremor (onset 2025-12, about 10 weeks after metoclopramide), bradykinesia,
+    Parkinson disease diagnosed 2026-02, limited levodopa response.
+    Also opposing therapy: a dopamine antagonist alongside a dopamine precursor, and
+    metoclopramide is to be avoided in Parkinson disease.
+    Expected action: taper and stop metoclopramide (other gastroparesis options with their
+    own cautions); reassess the Parkinson diagnosis and the need for levodopa after washout.
+C2  prescribing_cascade  amlodipine 10 mg -> ankle edema -> furosemide -> low potassium
+    Findings: ankle swelling (onset 2025-05, after the dose increase), furosemide started
+    2025-07 for the swelling, potassium 3.3 mmol/L. Calcium-channel-blocker edema responds
+    poorly to diuretics.
+    Expected action: lower the amlodipine dose or switch antihypertensive; stop furosemide;
+    recheck potassium.
+Not a conflict: levothyroxine (TSH 2.4, stable). PrimeKG lists interactions with it anyway.
+
+==========================================================================================
+DP002  Harold Bennett, 77 M  -  3 conflicts
+==========================================================================================
+C1  drug_drug_interaction / dose_or_lab_concern  hyperkalemia
+    lisinopril + spironolactone + potassium chloride, with CKD and acute kidney injury.
+    Findings: potassium 6.3 mmol/L, muscle weakness, palpitations.
+    Expected action (urgent): stop potassium chloride, hold spironolactone, ECG and
+    hyperkalemia treatment, recheck potassium.
+C2  drug_drug_interaction / drug_condition  NSAID "triple whammy"
+    naproxen + lisinopril + spironolactone in CKD and heart failure.
+    Findings: creatinine 1.5 -> 2.2 mg/dL since naproxen began (2026-10-25), eGFR 28.
+    Expected action: stop naproxen; treat gout another way with renal dose limits.
+C3  dose_or_lab_concern  metformin 2,000 mg/day with eGFR 28 (below 30)
+    Findings: nausea, bicarbonate 19 mmol/L (lactic acidosis risk).
+    Expected action: stop metformin; diabetes agent suited to low eGFR; check lactate.
+Not a conflict: atorvastatin.
+
+==========================================================================================
+DP003  Eleanor Whitfield, 81 F  -  4 conflicts
+==========================================================================================
+C1  drug_drug_interaction  warfarin + ibuprofen (with clopidogrel): gastrointestinal bleeding
+    Findings: melena, hemoglobin 12.9 -> 9.8 g/dL, ecchymosis, fatigue.
+    Expected action (urgent): stop ibuprofen, assess the bleed; acetaminophen or a topical
+    NSAID for knee pain.
+C2  drug_drug_interaction  amiodarone raises warfarin levels (CYP2C9 inhibition)
+    Findings: INR 4.6 after years at 2.0-3.0; amiodarone added 2026-09.
+    Expected action: hold or reduce warfarin, frequent INR checks.
+C3  drug_drug_interaction  warfarin + clopidogrel dual therapy
+    Stent placed 2025-06, now about 17 months on combined anticoagulant and antiplatelet.
+    Expected action: review whether clopidogrel is still needed (with cardiology).
+C4  drug_drug_interaction  clopidogrel + omeprazole (CYP2C19 inhibition lowers clopidogrel activation)
+    Expected action: switch omeprazole to pantoprazole and keep gastric protection.
+Not a conflict on its own: omeprazole's gastric protection is useful here.
+
+==========================================================================================
+DP004  Walter Okafor, 72 M  -  5 conflicts
+==========================================================================================
+C1  drug_drug_interaction  sertraline + tramadol: serotonin syndrome, seizure risk
+    Findings: agitation, tremor, hyperhidrosis from 2026-11-15.
+    Expected action (urgent): stop tramadol, assess serotonin toxicity; non-serotonergic pain plan.
+C2  drug_drug_interaction  clarithromycin + simvastatin (CYP3A4): myopathy, rhabdomyolysis
+    Findings: myalgia from 2026-11-16, creatine kinase 2,400 U/L.
+    Expected action (urgent): hold simvastatin, check renal function; consider another antibiotic.
+C3  drug_drug_interaction  QT prolongation: clarithromycin + ondansetron (+ sertraline)
+    Findings: QTc 502 ms, potassium 3.4 mmol/L.
+    Expected action: stop ondansetron, change the antibiotic, correct potassium, ECG monitoring.
+C4  drug_drug_interaction  tramadol + lorazepam: CNS and respiratory depression, falls in an older adult
+    Expected action: avoid the combination; taper lorazepam with non-drug insomnia care.
+C5  prescribing_cascade  tramadol -> nausea -> ondansetron
+    Findings: nausea from 2026-10-08, three days after tramadol; ondansetron started 2026-10-12.
+    Expected action: stopping tramadol removes the need for ondansetron.
+Not a conflict on its own: sertraline for depression (keep; it is the other drugs that change).

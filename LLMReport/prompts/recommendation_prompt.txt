@@ -1,0 +1,36 @@
+Task: for each conflict found for this patient, recommend what the clinician could do.
+
+Give one recommendation per conflict, using its conflict ID:
+- action: discontinue, substitute, reduce_dose, adjust_timing, add_protection, monitor,
+  review_indication, or no_change;
+- what to do, in one or two sentences specific to this patient: dose, timing, kidney
+  function, age;
+- alternatives, when you suggest stopping or replacing a drug: each option, why it suits
+  this patient, and its main caution. Check every alternative against the patient's
+  other drugs and conditions, and leave out any that would create a new conflict. Leave
+  the list empty when no alternative is needed;
+- monitoring: what to check and when;
+- urgency: urgent (act today), soon (within days), or routine (at the next review);
+- the evidence handles behind the recommendation, and its basis: retrieved_evidence,
+  general_clinical_knowledge, or both.
+
+Then write an overall plan of a few sentences, in order of urgency, and list the
+questions the clinician should answer before acting, such as whether a drug is still
+needed.
+
+Guidance:
+- Prefer stopping a drug that is no longer needed over adding a new one.
+- Do not suggest stopping a drug that prevents serious harm, such as an anticoagulant,
+  without naming the risk of stopping it and what would provide that protection instead.
+- Where conflicts share a cause, resolve the cause once and say which conflicts it
+  settles.
+- These are options for a clinician to weigh, not orders.
+
+PATIENT RECORD
+{patient_record}
+
+CONFLICTS FOUND
+{analysis}
+
+RETRIEVED EVIDENCE
+{evidence}

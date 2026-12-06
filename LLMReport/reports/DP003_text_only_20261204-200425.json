@@ -1,0 +1,2415 @@
+{
+  "patient_id": "DP003",
+  "arm": "text_only",
+  "model": "gpt-6.2-sol",
+  "reasoning_effort": null,
+  "dataset": "dummy",
+  "generated_utc": "2026-12-04T20:04:25+00:00",
+  "budget_tokens": 3000,
+  "graph_share": 0.4,
+  "coverage": "Medications:\n- Warfarin: label text indexed; graph: contraindication 55, drug drug 19, drug effect 46, drug protein 10, indication 3, off label use 1\n- Clopidogrel: label text indexed; graph: contraindication 7, drug drug 14, drug effect 103, drug protein 12, indication 3\n- Amiodarone: label text indexed; graph: contraindication 27, drug drug 21, drug effect 112, drug protein 31, indication 1, off label use 1\n- Ibuprofen: label text indexed; graph: contraindication 81, drug drug 19, drug effect 144, drug protein 27, indication 9\n- Omeprazole: label text indexed; graph: contraindication 8, drug drug 15, drug effect 123, drug protein 14, indication 9\nPatient terms not mapped to PrimeKG (no graph lookup; label text was still searched by their wording): none\nEvidence budget: 29 items (2958 tokens) fit; 132 lower-ranked items were left out.",
+  "source_file": "C:\\Northeastern\\NLP\\analysis\\Polypharmacy-GraphRAG\\DummyPatientRecord\\patient_DP003.txt",
+  "include_notes": false,
+  "retrieval": {
+    "top_k": 5,
+    "guided_top_k": 3,
+    "links_per_fact": 2,
+    "graph_share": 0.4,
+    "fact_order": "risk facts, hierarchy hops, shared proteins, indications",
+    "mode": "demo_unreviewed",
+    "index_signature": "50cb0fd081779fd1c599717d28f107b839307e88296c589843959339a3e82c10",
+    "graph": {
+      "status": "complete",
+      "kg_file": "kg.csv",
+      "kg_sha256": "0a5a010fcd88dcec572a573d98c26c1c244a11567092b6161d3ded611cfb5c69",
+      "edges": 4112,
+      "nodes": 1217,
+      "loaded_utc": "2026-12-04T19:30:22.711815+00:00"
+    }
+  },
+  "prompt_sha256": {
+    "system": "fc38b87539f314227a86b1d1a2839ea76531e9b8d2f247b164129391e3e9426f",
+    "analysis": "8d5ffbc8ac55c9317fbe3814deb27d2bb135e74ac0563d1694062e6023e4b93e",
+    "recommendation": "4074f22a02dd1db0bbaa4529314a3940ecfe47168693502fca9d1baf33126d80"
+  },
+  "package": {
+    "items": [
+      "T1",
+      "T2",
+      "T3",
+      "T4",
+      "T5",
+      "T6",
+      "T7",
+      "T8",
+      "T9",
+      "T10",
+      "T11",
+      "T12",
+      "T13",
+      "T14",
+      "T15",
+      "T16",
+      "T17",
+      "T18",
+      "T19",
+      "T20",
+      "T21",
+      "T22",
+      "T23",
+      "T24",
+      "T25",
+      "T26",
+      "T27",
+      "T28",
+      "T29"
+    ],
+    "tokens": 2958,
+    "omitted": 132
+  },
+  "evidence": {
+    "T1": {
+      "kind": "label_passage",
+      "chunk_id": "6e0bb1948d70773df17750a25cab3b1124d08d6682a39f4bf2651280c4bb211c",
+      "text": "The following adverse reactions are described elsewhere in labeling: • Hypotension [see Warnings and Precautions (5.1)] • Hepatic injury [see Warnings and Precautions (5.3)] • Rhythm disturbances [see Warnings and Precautions (5.4)] • Pulmonary injury [see Warnings and Precautions (5.5)] • Thyroid injury [see Warnings and Precautions (5.7)] • Hypersensitivity [see Warnings and Precautions (5.11)]",
+      "drug": {
+        "name": "Amiodarone",
+        "source": "DrugBank",
+        "id": "DB01118"
+      },
+      "section": "adverse_reactions",
+      "best_score": 0.7457541227340698,
+      "rrf": 0.161869,
+      "labels": [
+        {
+          "api": "dailymed",
+          "set_id": "0a28ae25-7cc4-4ac0-a2ba-7820fb93e25c",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0a28ae25-7cc4-4ac0-a2ba-7820fb93e25c",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q27",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.6110796332359314
+        },
+        {
+          "query": "Q28",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.7302114963531494
+        },
+        {
+          "query": "Q29",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.7457541227340698
+        },
+        {
+          "query": "Q31",
+          "origin": "patient_query",
+          "rank": 4,
+          "score": 0.7032921314239502
+        },
+        {
+          "query": "Q32",
+          "origin": "patient_query",
+          "rank": 4,
+          "score": 0.6316459774971008
+        },
+        {
+          "query": "Q33",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.613757312297821
+        },
+        {
+          "query": "Q34",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.6864809989929199
+        },
+        {
+          "query": "Q35",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.6855627298355103
+        },
+        {
+          "query": "Q36",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.6891040205955505
+        },
+        {
+          "query": "Q38",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.6413646936416626
+        },
+        {
+          "query": "Q87",
+          "origin": "graph_guided",
+          "rank": 1,
+          "score": 0.7457541227340698
+        }
+      ],
+      "graph_facts": [],
+      "tokens": 101
+    },
+    "T2": {
+      "kind": "label_passage",
+      "chunk_id": "b6e98325acf13f84499f0155bf397c58e00c68b33f7e5f271b27262447465afc",
+      "text": "The following serious adverse reactions are discussed below and elsewhere in the labeling: • Bleeding [see Warnings and Precautions ( 5.2 )] • Thrombotic thrombocytopenic purpura [see Warnings and Precautions ( 5.4 )]",
+      "drug": {
+        "name": "Clopidogrel",
+        "source": "DrugBank",
+        "id": "DB00758"
+      },
+      "section": "adverse_reactions",
+      "best_score": 0.8060864210128784,
+      "rrf": 0.161132,
+      "labels": [
+        {
+          "api": "dailymed",
+          "set_id": "4cd07a3c-9673-4aa0-b76a-d79df2399ee1",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4cd07a3c-9673-4aa0-b76a-d79df2399ee1",
+          "review_required": true
+        },
+        {
+          "api": "dailymed",
+          "set_id": "602d4863-a62e-24d8-e063-6394a90a359e",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=602d4863-a62e-24d8-e063-6394a90a359e",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q14",
+          "origin": "patient_query",
+          "rank": 5,
+          "score": 0.6174015998840332
+        },
+        {
+          "query": "Q15",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.6983711123466492
+        },
+        {
+          "query": "Q16",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.6797745823860168
+        },
+        {
+          "query": "Q17",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.7541201710700989
+        },
+        {
+          "query": "Q19",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.6826992034912109
+        },
+        {
+          "query": "Q20",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.6898106336593628
+        },
+        {
+          "query": "Q21",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.7290593385696411
+        },
+        {
+          "query": "Q22",
+          "origin": "patient_query",
+          "rank": 3,
+          "score": 0.7255343198776245
+        },
+        {
+          "query": "Q23",
+          "origin": "patient_query",
+          "rank": 5,
+          "score": 0.726141095161438
+        },
+        {
+          "query": "Q25",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.6486968994140625
+        },
+        {
+          "query": "Q88",
+          "origin": "graph_guided",
+          "rank": 1,
+          "score": 0.6797745823860168
+        },
+        {
+          "query": "Q95",
+          "origin": "graph_guided",
+          "rank": 1,
+          "score": 0.8060864210128784
+        },
+        {
+          "query": "Q96",
+          "origin": "graph_guided",
+          "rank": 1,
+          "score": 0.7394217252731323
+        }
+      ],
+      "graph_facts": [],
+      "tokens": 53
+    },
+    "T3": {
+      "kind": "label_passage",
+      "chunk_id": "9141338c255ab05e9c4be74aa3b209821b61942fd5837478ca278e91b8f9e076",
+      "text": "The following adverse reactions are described elsewhere in labeling: • Hypotension [see Warnings and Precautions (5.1) ] • Hepatic injury [see Warnings and Precautions (5.3) ] • Rhythm disturbances [see Warnings and Precautions (5.4) ] • Pulmonary injury [see Warnings and Precautions (5.5) ] • Thyroid injury [see Warnings and Precautions (5.7) ] • Hypersensitivity [see Warnings and Precautions (5.11) ]",
+      "drug": {
+        "name": "Amiodarone",
+        "source": "DrugBank",
+        "id": "DB01118"
+      },
+      "section": "adverse_reactions",
+      "best_score": 0.7457541227340698,
+      "rrf": 0.159289,
+      "labels": [
+        {
+          "api": "dailymed",
+          "set_id": "3a53668c-adda-44c2-a743-e79e467437e3",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3a53668c-adda-44c2-a743-e79e467437e3",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q27",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.6110796332359314
+        },
+        {
+          "query": "Q28",
+          "origin": "patient_query",
+          "rank": 3,
+          "score": 0.7302114963531494
+        },
+        {
+          "query": "Q29",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.7457541227340698
+        },
+        {
+          "query": "Q31",
+          "origin": "patient_query",
+          "rank": 5,
+          "score": 0.7032921314239502
+        },
+        {
+          "query": "Q32",
+          "origin": "patient_query",
+          "rank": 5,
+          "score": 0.6316459774971008
+        },
+        {
+          "query": "Q33",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.613757312297821
+        },
+        {
+          "query": "Q34",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.6864809989929199
+        },
+        {
+          "query": "Q35",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.6855627298355103
+        },
+        {
+          "query": "Q36",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.6891040205955505
+        },
+        {
+          "query": "Q38",
+          "origin": "patient_query",
+          "rank": 3,
+          "score": 0.6413646936416626
+        },
+        {
+          "query": "Q87",
+          "origin": "graph_guided",
+          "rank": 2,
+          "score": 0.7457541227340698
+        }
+      ],
+      "graph_facts": [],
+      "tokens": 101
+    },
+    "T4": {
+      "kind": "label_passage",
+      "chunk_id": "f3d80ad9ed1ce1e12106bda47d1f18ed7a8cdc6ebe459f3f343d2a2ff60326b1",
+      "text": "potential high levels of non-compliance ( 4 ) Spinal puncture and other diagnostic or therapeutic procedures with potential for uncontrollable bleeding ( 4 ) Hypersensitivity to warfarin or any component of the product ( 4 ) Major regional or lumbar block anesthesia ( 4 ) Malignant hypertension ( 4 )",
+      "drug": {
+        "name": "Warfarin",
+        "source": "DrugBank",
+        "id": "DB00682"
+      },
+      "section": "contraindications",
+      "best_score": 0.7265182733535767,
+      "rrf": 0.143682,
+      "labels": [
+        {
+          "api": "openfda",
+          "set_id": "0cbce382-9c88-4f58-ae0f-532a841e8f95",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0cbce382-9c88-4f58-ae0f-532a841e8f95",
+          "review_required": true
+        },
+        {
+          "api": "openfda",
+          "set_id": "1244c338-9140-425a-bf2a-9da6b4ac0287",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1244c338-9140-425a-bf2a-9da6b4ac0287",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q1",
+          "origin": "patient_query",
+          "rank": 5,
+          "score": 0.5884364247322083
+        },
+        {
+          "query": "Q2",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.699323832988739
+        },
+        {
+          "query": "Q3",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.6453089118003845
+        },
+        {
+          "query": "Q5",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.7265182733535767
+        },
+        {
+          "query": "Q6",
+          "origin": "patient_query",
+          "rank": 4,
+          "score": 0.6048661470413208
+        },
+        {
+          "query": "Q7",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.6727243065834045
+        },
+        {
+          "query": "Q9",
+          "origin": "patient_query",
+          "rank": 3,
+          "score": 0.6568693518638611
+        },
+        {
+          "query": "Q10",
+          "origin": "patient_query",
+          "rank": 4,
+          "score": 0.6730784177780151
+        },
+        {
+          "query": "Q12",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.6118046045303345
+        }
+      ],
+      "graph_facts": [],
+      "tokens": 67
+    },
+    "T5": {
+      "kind": "label_passage",
+      "chunk_id": "f932d7e22148e7611b3796b5fb4dfd8004301d2858328e085a1e516983f3d800",
+      "text": "Stop use and ask a doctor if: • your heartburn continues or worsens • you need to take this product for more than 14 days • you need to take more than 1 course of treatment every 4 months • you get diarrhea • you develop a rash or joint pain",
+      "drug": {
+        "name": "Omeprazole",
+        "source": "DrugBank",
+        "id": "DB00338"
+      },
+      "section": "stop_use",
+      "best_score": 0.7490540742874146,
+      "rrf": 0.142176,
+      "labels": [
+        {
+          "api": "openfda",
+          "set_id": "015b1c8f-9d5b-4afc-a55c-1a731b5fc72a",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=015b1c8f-9d5b-4afc-a55c-1a731b5fc72a",
+          "review_required": true
+        },
+        {
+          "api": "openfda",
+          "set_id": "01bde9ca-0114-426d-8188-c55aefaa0961",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=01bde9ca-0114-426d-8188-c55aefaa0961",
+          "review_required": true
+        },
+        {
+          "api": "openfda",
+          "set_id": "0340ef94-d2b4-47af-a045-d0d031293984",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0340ef94-d2b4-47af-a045-d0d031293984",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q53",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.5887278318405151
+        },
+        {
+          "query": "Q54",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.6742982864379883
+        },
+        {
+          "query": "Q55",
+          "origin": "patient_query",
+          "rank": 4,
+          "score": 0.6532560586929321
+        },
+        {
+          "query": "Q56",
+          "origin": "patient_query",
+          "rank": 5,
+          "score": 0.6550290584564209
+        },
+        {
+          "query": "Q57",
+          "origin": "patient_query",
+          "rank": 5,
+          "score": 0.7097285389900208
+        },
+        {
+          "query": "Q58",
+          "origin": "patient_query",
+          "rank": 3,
+          "score": 0.7490540742874146
+        },
+        {
+          "query": "Q59",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.6429846882820129
+        },
+        {
+          "query": "Q60",
+          "origin": "patient_query",
+          "rank": 3,
+          "score": 0.635430634021759
+        },
+        {
+          "query": "Q63",
+          "origin": "patient_query",
+          "rank": 5,
+          "score": 0.6164355874061584
+        }
+      ],
+      "graph_facts": [],
+      "tokens": 56
+    },
+    "T6": {
+      "kind": "label_passage",
+      "chunk_id": "ab55286860c61c792fdc21438c66b52b503966fc9b3a8bd3901501a6a86b2180",
+      "text": "The following serious adverse reactions are discussed below and elsewhere in the labeling: Bleeding [see Warnings and Precautions (5.2) ] Thrombotic thrombocytopenic purpura [see Warnings and Precautions (5.4) ]",
+      "drug": {
+        "name": "Clopidogrel",
+        "source": "DrugBank",
+        "id": "DB00758"
+      },
+      "section": "adverse_reactions",
+      "best_score": 0.8046402931213379,
+      "rrf": 0.126783,
+      "labels": [
+        {
+          "api": "dailymed",
+          "set_id": "16aef4f6-6b90-4d5f-9e07-c9927adf3841",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=16aef4f6-6b90-4d5f-9e07-c9927adf3841",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q15",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.6909989714622498
+        },
+        {
+          "query": "Q16",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.6688641309738159
+        },
+        {
+          "query": "Q17",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.7493237257003784
+        },
+        {
+          "query": "Q19",
+          "origin": "patient_query",
+          "rank": 4,
+          "score": 0.6693943738937378
+        },
+        {
+          "query": "Q20",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.6810976266860962
+        },
+        {
+          "query": "Q21",
+          "origin": "patient_query",
+          "rank": 3,
+          "score": 0.7203876376152039
+        },
+        {
+          "query": "Q22",
+          "origin": "patient_query",
+          "rank": 5,
+          "score": 0.7210657596588135
+        },
+        {
+          "query": "Q25",
+          "origin": "patient_query",
+          "rank": 5,
+          "score": 0.6393396854400635
+        },
+        {
+          "query": "Q88",
+          "origin": "graph_guided",
+          "rank": 2,
+          "score": 0.6688641309738159
+        },
+        {
+          "query": "Q95",
+          "origin": "graph_guided",
+          "rank": 2,
+          "score": 0.8046402931213379
+        },
+        {
+          "query": "Q96",
+          "origin": "graph_guided",
+          "rank": 2,
+          "score": 0.729988694190979
+        }
+      ],
+      "graph_facts": [],
+      "tokens": 51
+    },
+    "T7": {
+      "kind": "label_passage",
+      "chunk_id": "0dc49465dc69b7c49a02e32b5509b893369a5a7b11a25a3c5c62ec87241be2aa",
+      "text": "ole, and warfarin concomitantly. Increases in INR and prothrombin time may lead to abnormal bleeding and even death. Intervention: Monitor INR and prothrombin time and adjust the dose of warfarin, if needed, to maintain target INR range. Methotrexate Clinical Impact: Concomitant use of omeprazole with methotrexate (primarily at high dose) may elevate and prolong serum concentrations of methotrexate and/or its metabolite hydroxymethotrexate, possibly leading to methotrexate toxicities. No formal drug interaction studies of high-dose methotrexate with PPIs have been conducted [see Warnings and Precautions (5.12) ].",
+      "drug": {
+        "name": "Omeprazole",
+        "source": "DrugBank",
+        "id": "DB00338"
+      },
+      "section": "drug_interactions",
+      "best_score": 0.7390562891960144,
+      "rrf": 0.111912,
+      "labels": [
+        {
+          "api": "dailymed",
+          "set_id": "205652e1-7fbc-4b6a-bbd6-2fd346d812df",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=205652e1-7fbc-4b6a-bbd6-2fd346d812df",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q56",
+          "origin": "patient_query",
+          "rank": 3,
+          "score": 0.6677852272987366
+        },
+        {
+          "query": "Q60",
+          "origin": "patient_query",
+          "rank": 4,
+          "score": 0.6304121017456055
+        },
+        {
+          "query": "Q61",
+          "origin": "patient_query",
+          "rank": 3,
+          "score": 0.6480523943901062
+        },
+        {
+          "query": "Q62",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.6698315739631653
+        },
+        {
+          "query": "Q63",
+          "origin": "patient_query",
+          "rank": 4,
+          "score": 0.6175925731658936
+        },
+        {
+          "query": "Q64",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.5704178214073181
+        },
+        {
+          "query": "Q65",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.6687951683998108
+        },
+        {
+          "query": "Q85",
+          "origin": "graph_guided",
+          "rank": 1,
+          "score": 0.7390562891960144
+        }
+      ],
+      "graph_facts": [
+        {
+          "id": "G10",
+          "terms": [
+            "Warfarin"
+          ]
+        },
+        {
+          "id": "G42",
+          "terms": [
+            "Warfarin"
+          ]
+        },
+        {
+          "id": "G43",
+          "terms": [
+            "Warfarin"
+          ]
+        },
+        {
+          "id": "G53",
+          "terms": [
+            "Warfarin"
+          ]
+        },
+        {
+          "id": "G63",
+          "terms": [
+            "Warfarin"
+          ]
+        },
+        {
+          "id": "G73",
+          "terms": [
+            "Warfarin"
+          ]
+        },
+        {
+          "id": "G84",
+          "terms": [
+            "Warfarin"
+          ]
+        }
+      ],
+      "tokens": 163
+    },
+    "T8": {
+      "kind": "label_passage",
+      "chunk_id": "e5ac1f66ce680e592e1acb6a0e3a6903ff4f89da821ee1fa8ee13ada9d67ddfe",
+      "text": "Amiodarone should be administered only by physicians who are experienced in the treatment of life-threatening arrhythmias, who are thoroughly familiar with the risks and benefits of amiodarone therapy, and who have access to facilities adequate for monitoring the effectiveness and side effects of treatment. Because of the long half-life of amiodarone and its metabolite desethylamiodarone, the potential for adverse reactions or interactions, as well as observed adverse effects, can persist following amiodarone withdrawal.",
+      "drug": {
+        "name": "Amiodarone",
+        "source": "DrugBank",
+        "id": "DB01118"
+      },
+      "section": "warnings_and_cautions",
+      "best_score": 0.7602798938751221,
+      "rrf": 0.110135,
+      "labels": [
+        {
+          "api": "dailymed",
+          "set_id": "0a28ae25-7cc4-4ac0-a2ba-7820fb93e25c",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0a28ae25-7cc4-4ac0-a2ba-7820fb93e25c",
+          "review_required": true
+        },
+        {
+          "api": "dailymed",
+          "set_id": "3a53668c-adda-44c2-a743-e79e467437e3",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3a53668c-adda-44c2-a743-e79e467437e3",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q27",
+          "origin": "patient_query",
+          "rank": 4,
+          "score": 0.5821377635002136
+        },
+        {
+          "query": "Q28",
+          "origin": "patient_query",
+          "rank": 4,
+          "score": 0.7242846488952637
+        },
+        {
+          "query": "Q29",
+          "origin": "patient_query",
+          "rank": 3,
+          "score": 0.7010635733604431
+        },
+        {
+          "query": "Q30",
+          "origin": "patient_query",
+          "rank": 4,
+          "score": 0.7602798938751221
+        },
+        {
+          "query": "Q31",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.715099036693573
+        },
+        {
+          "query": "Q32",
+          "origin": "patient_query",
+          "rank": 3,
+          "score": 0.6318219900131226
+        },
+        {
+          "query": "Q33",
+          "origin": "patient_query",
+          "rank": 5,
+          "score": 0.60360187292099
+        },
+        {
+          "query": "Q87",
+          "origin": "graph_guided",
+          "rank": 3,
+          "score": 0.7010635733604431
+        }
+      ],
+      "graph_facts": [],
+      "tokens": 103
+    },
+    "T9": {
+      "kind": "label_passage",
+      "chunk_id": "b1add6cb95d6dd9b735f4d5aaff7d3c1ef20d1b1281ded01f4eab6c70873e6d8",
+      "text": "( 4 ) Spinal puncture and other diagnostic or therapeutic procedures with potential for uncontrollable bleeding ( 4 ) Hypersensitivity to warfarin or any component of the product ( 4 ) Major regional or lumbar block anesthesia ( 4 ) Malignant hypertension ( 4 )",
+      "drug": {
+        "name": "Warfarin",
+        "source": "DrugBank",
+        "id": "DB00682"
+      },
+      "section": "contraindications",
+      "best_score": 0.7230935096740723,
+      "rrf": 0.096535,
+      "labels": [
+        {
+          "api": "openfda",
+          "set_id": "19a69a72-ac5d-45d5-a94d-a5aaecbe4730",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=19a69a72-ac5d-45d5-a94d-a5aaecbe4730",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q1",
+          "origin": "patient_query",
+          "rank": 3,
+          "score": 0.593084454536438
+        },
+        {
+          "query": "Q2",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.701374888420105
+        },
+        {
+          "query": "Q3",
+          "origin": "patient_query",
+          "rank": 3,
+          "score": 0.6325733065605164
+        },
+        {
+          "query": "Q5",
+          "origin": "patient_query",
+          "rank": 3,
+          "score": 0.7230935096740723
+        },
+        {
+          "query": "Q7",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.6736310720443726
+        },
+        {
+          "query": "Q12",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.6061986684799194
+        }
+      ],
+      "graph_facts": [],
+      "tokens": 60
+    },
+    "T10": {
+      "kind": "label_passage",
+      "chunk_id": "a64a866607aeeaa8f5c2c164b0a1b0536b410412c435c817509b7aa843ab97a1",
+      "text": "Do not use if you have: • trouble or pain swallowing food, vomiting with blood, or bloody or black stools • heartburn with lightheadedness, sweating or dizziness • chest or shoulder pain with shortness of breath; sweating; pain spreading to arms, neck or shoulders; or lightheadedness • frequent chest pain These may be signs of a serious condition. See your doctor.",
+      "drug": {
+        "name": "Omeprazole",
+        "source": "DrugBank",
+        "id": "DB00338"
+      },
+      "section": "do_not_use",
+      "best_score": 0.7248442769050598,
+      "rrf": 0.096055,
+      "labels": [
+        {
+          "api": "openfda",
+          "set_id": "01bde9ca-0114-426d-8188-c55aefaa0961",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=01bde9ca-0114-426d-8188-c55aefaa0961",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q55",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.7015572190284729
+        },
+        {
+          "query": "Q56",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.6715729832649231
+        },
+        {
+          "query": "Q58",
+          "origin": "patient_query",
+          "rank": 4,
+          "score": 0.7248442769050598
+        },
+        {
+          "query": "Q59",
+          "origin": "patient_query",
+          "rank": 5,
+          "score": 0.6202425360679626
+        },
+        {
+          "query": "Q61",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.6536757349967957
+        },
+        {
+          "query": "Q62",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.655468225479126
+        }
+      ],
+      "graph_facts": [],
+      "tokens": 81
+    },
+    "T11": {
+      "kind": "label_passage",
+      "chunk_id": "25890877c426866d4bad9465183a5a9a3437f4e0c4d9c7b8972a6d3df75e8df1",
+      "text": "Do not use if you have: • trouble or pain swallowing food, vomiting with blood, or bloody or black stools • heartburn with lightheadedness, sweating or dizziness • chest pain or shoulder pain with shortness of breath; sweating; pain spreading to arms, neck or shoulders; or lightheadedness • frequent chest pain These may be signs of a serious condition. See your doctor.",
+      "drug": {
+        "name": "Omeprazole",
+        "source": "DrugBank",
+        "id": "DB00338"
+      },
+      "section": "do_not_use",
+      "best_score": 0.7132269740104675,
+      "rrf": 0.096023,
+      "labels": [
+        {
+          "api": "openfda",
+          "set_id": "015b1c8f-9d5b-4afc-a55c-1a731b5fc72a",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=015b1c8f-9d5b-4afc-a55c-1a731b5fc72a",
+          "review_required": true
+        },
+        {
+          "api": "openfda",
+          "set_id": "0340ef94-d2b4-47af-a045-d0d031293984",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0340ef94-d2b4-47af-a045-d0d031293984",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q55",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.6991295218467712
+        },
+        {
+          "query": "Q56",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.6716068387031555
+        },
+        {
+          "query": "Q57",
+          "origin": "patient_query",
+          "rank": 3,
+          "score": 0.7132269740104675
+        },
+        {
+          "query": "Q59",
+          "origin": "patient_query",
+          "rank": 4,
+          "score": 0.6209392547607422
+        },
+        {
+          "query": "Q61",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.6516405344009399
+        },
+        {
+          "query": "Q62",
+          "origin": "patient_query",
+          "rank": 3,
+          "score": 0.6535403728485107
+        }
+      ],
+      "graph_facts": [],
+      "tokens": 82
+    },
+    "T12": {
+      "kind": "label_passage",
+      "chunk_id": "cde86bba95c850611634148ecb7536d8121b00a4701bbf4d752700e75e29da7b",
+      "text": "Omeprazole delayed-release capsules are contraindicated in patients with known hypersensitivity reactions including anaphylaxis to the formulation or any substituted benzimidazole. Hypersensitivity reactions may include anaphylaxis, anaphylactic shock, angioedema, bronchospasm, acute tubulointerstitial nephritis, and urticaria [see Warnings and Precautions (5.2) , Adverse Reactions (6) ]. Proton pump inhibitors (PPIs), including omeprazole, are contraindicated in patients receiving rilpivirine-containing products [see Drug Interactions (7) ].",
+      "drug": {
+        "name": "Omeprazole",
+        "source": "DrugBank",
+        "id": "DB00338"
+      },
+      "section": "contraindications",
+      "best_score": 0.6569521427154541,
+      "rrf": 0.080414,
+      "labels": [
+        {
+          "api": "dailymed",
+          "set_id": "205652e1-7fbc-4b6a-bbd6-2fd346d812df",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=205652e1-7fbc-4b6a-bbd6-2fd346d812df",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q53",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.6138582229614258
+        },
+        {
+          "query": "Q54",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.6556878089904785
+        },
+        {
+          "query": "Q55",
+          "origin": "patient_query",
+          "rank": 3,
+          "score": 0.6569521427154541
+        },
+        {
+          "query": "Q56",
+          "origin": "patient_query",
+          "rank": 4,
+          "score": 0.6550599336624146
+        },
+        {
+          "query": "Q59",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.6503887176513672
+        }
+      ],
+      "graph_facts": [],
+      "tokens": 142
+    },
+    "T13": {
+      "kind": "label_passage",
+      "chunk_id": "8016b499de79dfbcefa897410d87ec609bd788404b1bdb8f39971733215a0ba7",
+      "text": ", having any of the following features: prior ischemic stroke, transient ischemic attack, or systemic embolism, or 2 of the following risk factors: age greater than 75 years, moderately or severely impaired left ventricular systolic function and/or heart failure, history of hypertension, or diabetes mellitus), long-term anticoagulation with warfarin is recommended. In patients with non-valvular AF that is persistent or paroxysmal and at an intermediate risk of ischemic stroke (i.e., having 1 of the following risk factors: age greater than 75 years, moderately or severely impaired left ventricular systolic function and/or heart failure, history of hypertension, or diabetes mellitus), long-",
+      "drug": {
+        "name": "Warfarin",
+        "source": "DrugBank",
+        "id": "DB00682"
+      },
+      "section": "dosage_and_administration",
+      "best_score": 0.7271660566329956,
+      "rrf": 0.079926,
+      "labels": [
+        {
+          "api": "openfda",
+          "set_id": "19a69a72-ac5d-45d5-a94d-a5aaecbe4730",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=19a69a72-ac5d-45d5-a94d-a5aaecbe4730",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q4",
+          "origin": "patient_query",
+          "rank": 4,
+          "score": 0.7265625596046448
+        },
+        {
+          "query": "Q5",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.7271660566329956
+        },
+        {
+          "query": "Q9",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.6701153516769409
+        },
+        {
+          "query": "Q10",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.6937875151634216
+        },
+        {
+          "query": "Q12",
+          "origin": "patient_query",
+          "rank": 5,
+          "score": 0.5909679532051086
+        }
+      ],
+      "graph_facts": [],
+      "tokens": 163
+    },
+    "T14": {
+      "kind": "label_passage",
+      "chunk_id": "ace5766df3d1617729dc725f5a58abf5262badbb6e55df38837d643c99de41cf",
+      "text": "conducted under widely varying conditions and durations of follow-up, adverse reaction rates observed in the clinical trials of a drug cannot be directly compared to rates in the clinical trials of another drug and may not reflect the rates observed in practice. Clopidogrel tablets has been evaluated for safety in more than 54,000 patients, including over 21,000 patients treated for one year or more. The clinically important adverse reactions observed in trials comparing clopidogrel tablets plus aspirin to placebo plus aspirin and trials comparing clopidogrel tablets alone to aspirin alone are discussed below.",
+      "drug": {
+        "name": "Clopidogrel",
+        "source": "DrugBank",
+        "id": "DB00758"
+      },
+      "section": "adverse_reactions",
+      "best_score": 0.7280986309051514,
+      "rrf": 0.079165,
+      "labels": [
+        {
+          "api": "openfda",
+          "set_id": "03bec9ad-cd22-44d3-9b82-2796157de1d1",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=03bec9ad-cd22-44d3-9b82-2796157de1d1",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q14",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.6323878169059753
+        },
+        {
+          "query": "Q15",
+          "origin": "patient_query",
+          "rank": 5,
+          "score": 0.6573808193206787
+        },
+        {
+          "query": "Q16",
+          "origin": "patient_query",
+          "rank": 5,
+          "score": 0.6485260128974915
+        },
+        {
+          "query": "Q20",
+          "origin": "patient_query",
+          "rank": 3,
+          "score": 0.6657460927963257
+        },
+        {
+          "query": "Q21",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.7280986309051514
+        },
+        {
+          "query": "Q96",
+          "origin": "graph_guided",
+          "rank": 3,
+          "score": 0.7032707929611206
+        }
+      ],
+      "graph_facts": [],
+      "tokens": 125
+    },
+    "T15": {
+      "kind": "label_passage",
+      "chunk_id": "0d70e3397ceaadf23a4886535c2610b567b80bf5d65d682484f4291607e8b59e",
+      "text": "treats frequent heartburn (occurs 2 or more days a week) not intended for immediate relief of heartburn; this drug may take 1 to 4 days for full effect",
+      "drug": {
+        "name": "Omeprazole",
+        "source": "DrugBank",
+        "id": "DB00338"
+      },
+      "section": "indications_and_usage",
+      "best_score": 0.7156412601470947,
+      "rrf": 0.078644,
+      "labels": [
+        {
+          "api": "dailymed",
+          "set_id": "0186d317-fbef-ba4c-450f-5955db30a414",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0186d317-fbef-ba4c-450f-5955db30a414",
+          "review_required": true
+        },
+        {
+          "api": "dailymed",
+          "set_id": "ad299479-68af-297f-d744-a1b5d21389bd",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ad299479-68af-297f-d744-a1b5d21389bd",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q54",
+          "origin": "patient_query",
+          "rank": 3,
+          "score": 0.6514263153076172
+        },
+        {
+          "query": "Q57",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.7156412601470947
+        },
+        {
+          "query": "Q59",
+          "origin": "patient_query",
+          "rank": 3,
+          "score": 0.6252795457839966
+        },
+        {
+          "query": "Q60",
+          "origin": "patient_query",
+          "rank": 5,
+          "score": 0.6302140951156616
+        },
+        {
+          "query": "Q61",
+          "origin": "patient_query",
+          "rank": 5,
+          "score": 0.6103729605674744
+        }
+      ],
+      "graph_facts": [],
+      "tokens": 33
+    },
+    "T16": {
+      "kind": "label_passage",
+      "chunk_id": "8dbe10288a7da96f861fff33a78884730f9548805909a870003804e0fe86a16d",
+      "text": "the importance of this follow-up (see WARNINGS , Gastrointestinal Effects- Risk of Ulceration, Bleeding and Perforation ). Serious Skin Reactions, including DRESS Advise patients to stop taking ibuprofen tablets immediately if they develop any type of rash or fever and to contact their healthcare provider as soon as possible [ see Warnings ]. Heart Failure And Edema Advise patients to be alert for the symptoms of congestive heart failure including shortness of breath, unexplained weight gain, or edema and to contact their healthcare provider if such symptoms occur [ see Warnings ] .",
+      "drug": {
+        "name": "Ibuprofen",
+        "source": "DrugBank",
+        "id": "DB01050"
+      },
+      "section": "precautions",
+      "best_score": 0.6525881290435791,
+      "rrf": 0.064541,
+      "labels": [
+        {
+          "api": "openfda",
+          "set_id": "00872852-680a-41b3-901b-b991b12a176d",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00872852-680a-41b3-901b-b991b12a176d",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q40",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.6115574836730957
+        },
+        {
+          "query": "Q41",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.6525881290435791
+        },
+        {
+          "query": "Q42",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.6405867338180542
+        },
+        {
+          "query": "Q43",
+          "origin": "patient_query",
+          "rank": 4,
+          "score": 0.6180867552757263
+        },
+        {
+          "query": "Q69",
+          "origin": "graph_guided",
+          "rank": 1,
+          "score": 0.5637105703353882
+        },
+        {
+          "query": "Q89",
+          "origin": "graph_guided",
+          "rank": 1,
+          "score": 0.6405867338180542
+        },
+        {
+          "query": "Q92",
+          "origin": "graph_guided",
+          "rank": 2,
+          "score": 0.6115574836730957
+        }
+      ],
+      "graph_facts": [],
+      "tokens": 122
+    },
+    "T17": {
+      "kind": "label_passage",
+      "chunk_id": "9bf599b149de186f899dc42771fd7752501525ef916c5a4642c722604dc8858c",
+      "text": "; anaphylaxis; bronchospasm (see CONTRAINDICATIONS ) Serum sickness, lupus erythematosus syndrome. Henoch-Schonlein vasculitis, angioedema RENAL Acute renal failure (see PRECAUTIONS ), decreased creatinine clearance, poliuria, azotemia, cystitis, Hematuria Renal papillary necrosis MISCELLANEOUS Dry eyes and mouth, gingival ulcer, rhinitis * Reactions occurring in 3% to 9% of patients treated with ibuprofen tablets.",
+      "drug": {
+        "name": "Ibuprofen",
+        "source": "DrugBank",
+        "id": "DB01050"
+      },
+      "section": "adverse_reactions",
+      "best_score": 0.6320964097976685,
+      "rrf": 0.064269,
+      "labels": [
+        {
+          "api": "dailymed",
+          "set_id": "61210474-052a-4457-e063-6394a90a3c6e",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=61210474-052a-4457-e063-6394a90a3c6e",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q41",
+          "origin": "patient_query",
+          "rank": 3,
+          "score": 0.6276244521141052
+        },
+        {
+          "query": "Q42",
+          "origin": "patient_query",
+          "rank": 3,
+          "score": 0.6320964097976685
+        },
+        {
+          "query": "Q51",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.5783871412277222
+        },
+        {
+          "query": "Q52",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.6284030675888062
+        },
+        {
+          "query": "Q89",
+          "origin": "graph_guided",
+          "rank": 3,
+          "score": 0.6320964097976685
+        }
+      ],
+      "graph_facts": [],
+      "tokens": 117
+    },
+    "T18": {
+      "kind": "label_passage",
+      "chunk_id": "8a8a7da206178d3126945184b6efbb7e753ee3eda752c6d7d6339ca3433024ff",
+      "text": "Amiodarone hydrochloride tablets are indicated for the treatment of documented, life-threatening recurrent ventricular fibrillation and life-threatening recurrent hemodynamically unstable tachycardia in adults who have not responded to adequate doses of other available antiarrhythmics or when alternative agents cannot be tolerated.",
+      "drug": {
+        "name": "Amiodarone",
+        "source": "DrugBank",
+        "id": "DB01118"
+      },
+      "section": "indications_and_usage",
+      "best_score": 0.7632575035095215,
+      "rrf": 0.064045,
+      "labels": [
+        {
+          "api": "dailymed",
+          "set_id": "51a88e8e-da02-4b97-9e7e-442fbffd908d",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=51a88e8e-da02-4b97-9e7e-442fbffd908d",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q28",
+          "origin": "patient_query",
+          "rank": 5,
+          "score": 0.720965564250946
+        },
+        {
+          "query": "Q30",
+          "origin": "patient_query",
+          "rank": 3,
+          "score": 0.7632575035095215
+        },
+        {
+          "query": "Q31",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.7479270100593567
+        },
+        {
+          "query": "Q32",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.6412239074707031
+        }
+      ],
+      "graph_facts": [],
+      "tokens": 69
+    },
+    "T19": {
+      "kind": "label_passage",
+      "chunk_id": "eda005f6d9a3906ff621916b35bd274978f8d981850a9aee90070c09a7a1bef2",
+      "text": "signs or symptoms of anemia. In two postmarketing clinical studies the incidence of a decreased hemoglobin level was greater than previously reported. Decrease in hemoglobin of 1 gram or more was observed in 17.1% of 193 patients on 1600 mg ibuprofen daily (osteoarthritis), and in 22.8% of 189 patients taking 2400 mg of ibuprofen daily (rheumatoid arthritis). Positive stool occult blood tests and elevated serum creatinine levels were also observed in these studies. NSAIDs inhibit platelet aggregation and have been shown to prolong bleeding time in some patients. Unlike aspirin, their effect on platelet function is quantitatively less, of shorter duration, and reversible.",
+      "drug": {
+        "name": "Ibuprofen",
+        "source": "DrugBank",
+        "id": "DB01050"
+      },
+      "section": "precautions",
+      "best_score": 0.6772708892822266,
+      "rrf": 0.064012,
+      "labels": [
+        {
+          "api": "openfda",
+          "set_id": "00872852-680a-41b3-901b-b991b12a176d",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00872852-680a-41b3-901b-b991b12a176d",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q48",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.6580744981765747
+        },
+        {
+          "query": "Q49",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.6772708892822266
+        },
+        {
+          "query": "Q50",
+          "origin": "patient_query",
+          "rank": 4,
+          "score": 0.5746557116508484
+        },
+        {
+          "query": "Q51",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.5472782850265503
+        }
+      ],
+      "graph_facts": [
+        {
+          "id": "G13",
+          "terms": [
+            "Osteoarthritis",
+            "osteoarthritis"
+          ]
+        },
+        {
+          "id": "G24",
+          "terms": [
+            "osteoarthritis"
+          ]
+        },
+        {
+          "id": "G25",
+          "terms": [
+            "osteoarthritis"
+          ]
+        }
+      ],
+      "tokens": 160
+    },
+    "T20": {
+      "kind": "label_passage",
+      "chunk_id": "da45093be4ffa4ab5d4dc3e3df9f27944c060c9d8bef428a7290760f7679291f",
+      "text": ": Pulmonary inflammation or fibrosis. Other Common: Flushing, abnormal taste and smell, edema, abnormal salivation, coagulation abnormalities. Uncommon: Blue skin discoloration, rash, spontaneous ecchymosis, alopecia, hypotension, and cardiac conduction abnormalities. 6.2 Post-marketing Experience The following adverse reactions have been identified during post-approval use of amiodarone hydrochloride. Because these reactions are reported voluntarily from a population of uncertain size, it is not always possible to reliably estimate their frequency or establish a causal relationship to drug exposure.",
+      "drug": {
+        "name": "Amiodarone",
+        "source": "DrugBank",
+        "id": "DB01118"
+      },
+      "section": "adverse_reactions",
+      "best_score": 0.7464635968208313,
+      "rrf": 0.063797,
+      "labels": [
+        {
+          "api": "openfda",
+          "set_id": "02f4a736-63ed-4ad4-a1f1-b21a71e928bd",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=02f4a736-63ed-4ad4-a1f1-b21a71e928bd",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q28",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.7464635968208313
+        },
+        {
+          "query": "Q34",
+          "origin": "patient_query",
+          "rank": 5,
+          "score": 0.6637767553329468
+        },
+        {
+          "query": "Q36",
+          "origin": "patient_query",
+          "rank": 4,
+          "score": 0.6595618724822998
+        },
+        {
+          "query": "Q37",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.6206222176551819
+        }
+      ],
+      "graph_facts": [],
+      "tokens": 124
+    },
+    "T21": {
+      "kind": "label_passage",
+      "chunk_id": "2311551699f03ee304a6b476cfaca3640949104b0240dd33b681bcfd5ade40d6",
+      "text": "loating Skin disorders: rash, dermatitis (including bullous eruptions), pruritus, alopecia Respiratory disorders: tracheal or tracheobronchial calcification General disorders: chills",
+      "drug": {
+        "name": "Warfarin",
+        "source": "DrugBank",
+        "id": "DB00682"
+      },
+      "section": "adverse_reactions",
+      "best_score": 0.6675276756286621,
+      "rrf": 0.063532,
+      "labels": [
+        {
+          "api": "dailymed",
+          "set_id": "61ab23a7-bc67-4777-854a-bf43c788a69a",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=61ab23a7-bc67-4777-854a-bf43c788a69a",
+          "review_required": true
+        },
+        {
+          "api": "dailymed",
+          "set_id": "6b227c9e-02e9-4ec9-8b11-3ab6fe5093e5",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6b227c9e-02e9-4ec9-8b11-3ab6fe5093e5",
+          "review_required": true
+        },
+        {
+          "api": "dailymed",
+          "set_id": "73b8e5ab-86f8-44f8-b290-346acb81c9ae",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=73b8e5ab-86f8-44f8-b290-346acb81c9ae",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q2",
+          "origin": "patient_query",
+          "rank": 5,
+          "score": 0.6675276756286621
+        },
+        {
+          "query": "Q3",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.6413074135780334
+        },
+        {
+          "query": "Q6",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.6338222622871399
+        },
+        {
+          "query": "Q7",
+          "origin": "patient_query",
+          "rank": 4,
+          "score": 0.595342755317688
+        },
+        {
+          "query": "Q91",
+          "origin": "graph_guided",
+          "rank": 1,
+          "score": 0.6413074135780334
+        }
+      ],
+      "graph_facts": [],
+      "tokens": 45
+    },
+    "T22": {
+      "kind": "label_passage",
+      "chunk_id": "2fadcd0ba343526fa4383d4a3db94eb716373b360426722bebfa22d685ef3153",
+      "text": "Ask a doctor before use if you have: • had heartburn over 3 months. This may be a sign of a more serious condition. • frequent wheezing, particularly with heartburn • unexplained weight loss • nausea or vomiting • stomach pain",
+      "drug": {
+        "name": "Omeprazole",
+        "source": "DrugBank",
+        "id": "DB00338"
+      },
+      "section": "ask_doctor",
+      "best_score": 0.762092113494873,
+      "rrf": 0.048172,
+      "labels": [
+        {
+          "api": "openfda",
+          "set_id": "015b1c8f-9d5b-4afc-a55c-1a731b5fc72a",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=015b1c8f-9d5b-4afc-a55c-1a731b5fc72a",
+          "review_required": true
+        },
+        {
+          "api": "openfda",
+          "set_id": "0340ef94-d2b4-47af-a045-d0d031293984",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0340ef94-d2b4-47af-a045-d0d031293984",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q55",
+          "origin": "patient_query",
+          "rank": 5,
+          "score": 0.6531409621238708
+        },
+        {
+          "query": "Q57",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.715802013874054
+        },
+        {
+          "query": "Q58",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.762092113494873
+        }
+      ],
+      "graph_facts": [],
+      "tokens": 53
+    },
+    "T23": {
+      "kind": "label_passage",
+      "chunk_id": "3fed08772012c0ca2448059b88c6d199567bc1d860aa3b09bb19d7d3d02db762",
+      "text": "rin-type anticoagulants, the physician should be cautious when administering Ibuprofen tablets to patients on anticoagulants. The effects of warfarin and NSAIDs on GI bleeding are synergistic, such that the users of both drugs together have a risk of serious GI bleeding higher than users of either drug alone. H-2 Antagonists In studies with human volunteers, co-administration of cimetidine or ranitidine with ibuprofen had no substantive effect on ibuprofen serum concentrations.",
+      "drug": {
+        "name": "Ibuprofen",
+        "source": "DrugBank",
+        "id": "DB01050"
+      },
+      "section": "drug_interactions",
+      "best_score": 0.7205537557601929,
+      "rrf": 0.048139,
+      "labels": [
+        {
+          "api": "dailymed",
+          "set_id": "61210474-052a-4457-e063-6394a90a3c6e",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=61210474-052a-4457-e063-6394a90a3c6e",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q48",
+          "origin": "patient_query",
+          "rank": 3,
+          "score": 0.5859203338623047
+        },
+        {
+          "query": "Q49",
+          "origin": "patient_query",
+          "rank": 3,
+          "score": 0.5819483995437622
+        },
+        {
+          "query": "Q52",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.6966866850852966
+        },
+        {
+          "query": "Q74",
+          "origin": "graph_guided",
+          "rank": 3,
+          "score": 0.5835474133491516
+        },
+        {
+          "query": "Q76",
+          "origin": "graph_guided",
+          "rank": 1,
+          "score": 0.5535942316055298
+        },
+        {
+          "query": "Q78",
+          "origin": "graph_guided",
+          "rank": 1,
+          "score": 0.7205537557601929
+        },
+        {
+          "query": "Q101",
+          "origin": "graph_guided",
+          "rank": 3,
+          "score": 0.42299216985702515
+        },
+        {
+          "query": "Q104",
+          "origin": "graph_guided",
+          "rank": 3,
+          "score": 0.47252482175827026
+        },
+        {
+          "query": "Q116",
+          "origin": "graph_guided",
+          "rank": 1,
+          "score": 0.5235297083854675
+        },
+        {
+          "query": "Q121",
+          "origin": "graph_guided",
+          "rank": 1,
+          "score": 0.5496531128883362
+        },
+        {
+          "query": "Q126",
+          "origin": "graph_guided",
+          "rank": 1,
+          "score": 0.5331202745437622
+        },
+        {
+          "query": "Q133",
+          "origin": "graph_guided",
+          "rank": 2,
+          "score": 0.5082838535308838
+        },
+        {
+          "query": "Q137",
+          "origin": "graph_guided",
+          "rank": 1,
+          "score": 0.5766561031341553
+        },
+        {
+          "query": "Q139",
+          "origin": "graph_guided",
+          "rank": 1,
+          "score": 0.5403655171394348
+        }
+      ],
+      "graph_facts": [
+        {
+          "id": "G7",
+          "terms": [
+            "Warfarin"
+          ]
+        },
+        {
+          "id": "G35",
+          "terms": [
+            "Warfarin"
+          ]
+        },
+        {
+          "id": "G50",
+          "terms": [
+            "Warfarin"
+          ]
+        },
+        {
+          "id": "G60",
+          "terms": [
+            "Warfarin"
+          ]
+        },
+        {
+          "id": "G70",
+          "terms": [
+            "Warfarin"
+          ]
+        },
+        {
+          "id": "G81",
+          "terms": [
+            "Warfarin"
+          ]
+        }
+      ],
+      "tokens": 112
+    },
+    "T24": {
+      "kind": "label_passage",
+      "chunk_id": "4389933693e43f677ce626abc62624fce1b539abc7be3b1cd92d3f1d668cad70",
+      "text": "drug interaction studies of high-dose methotrexate with PPIs have been conducted [see Warnings and Precautions (5.12) ]. Intervention: A temporary withdrawal of omeprazole may be considered in some patients receiving high-dose methotrexate. CYP2C19 Substrates (e.g., clopidogrel, citalopram, cilostazol, phenytoin, diazepam) Clopidogrel Clinical Impact: Concomitant use of omeprazole 80 mg results in reduced plasma concentrations of the active metabolite of clopidogrel and a reduction in platelet inhibition [see Clinical Pharmacology (12.3) ].",
+      "drug": {
+        "name": "Omeprazole",
+        "source": "DrugBank",
+        "id": "DB00338"
+      },
+      "section": "drug_interactions",
+      "best_score": 0.7635778784751892,
+      "rrf": 0.048131,
+      "labels": [
+        {
+          "api": "dailymed",
+          "set_id": "205652e1-7fbc-4b6a-bbd6-2fd346d812df",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=205652e1-7fbc-4b6a-bbd6-2fd346d812df",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q63",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.6867038607597351
+        },
+        {
+          "query": "Q64",
+          "origin": "patient_query",
+          "rank": 3,
+          "score": 0.563635528087616
+        },
+        {
+          "query": "Q65",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.6548791527748108
+        },
+        {
+          "query": "Q80",
+          "origin": "graph_guided",
+          "rank": 1,
+          "score": 0.7635778784751892
+        },
+        {
+          "query": "Q107",
+          "origin": "graph_guided",
+          "rank": 3,
+          "score": 0.6615191102027893
+        },
+        {
+          "query": "Q110",
+          "origin": "graph_guided",
+          "rank": 3,
+          "score": 0.7053065299987793
+        },
+        {
+          "query": "Q113",
+          "origin": "graph_guided",
+          "rank": 3,
+          "score": 0.7163568735122681
+        },
+        {
+          "query": "Q117",
+          "origin": "graph_guided",
+          "rank": 3,
+          "score": 0.7098140120506287
+        },
+        {
+          "query": "Q122",
+          "origin": "graph_guided",
+          "rank": 3,
+          "score": 0.6858809590339661
+        },
+        {
+          "query": "Q127",
+          "origin": "graph_guided",
+          "rank": 3,
+          "score": 0.6712256073951721
+        },
+        {
+          "query": "Q130",
+          "origin": "graph_guided",
+          "rank": 2,
+          "score": 0.6799325346946716
+        }
+      ],
+      "graph_facts": [
+        {
+          "id": "G8",
+          "terms": [
+            "Clopidogrel"
+          ]
+        },
+        {
+          "id": "G32",
+          "terms": [
+            "Clopidogrel"
+          ]
+        },
+        {
+          "id": "G40",
+          "terms": [
+            "Clopidogrel"
+          ]
+        },
+        {
+          "id": "G46",
+          "terms": [
+            "CYP2C19"
+          ]
+        },
+        {
+          "id": "G49",
+          "terms": [
+            "CYP2C19"
+          ]
+        },
+        {
+          "id": "G51",
+          "terms": [
+            "CYP2C19",
+            "Clopidogrel"
+          ]
+        },
+        {
+          "id": "G53",
+          "terms": [
+            "CYP2C19"
+          ]
+        },
+        {
+          "id": "G61",
+          "terms": [
+            "Clopidogrel"
+          ]
+        },
+        {
+          "id": "G71",
+          "terms": [
+            "Clopidogrel"
+          ]
+        },
+        {
+          "id": "G82",
+          "terms": [
+            "Clopidogrel"
+          ]
+        }
+      ],
+      "tokens": 152
+    },
+    "T25": {
+      "kind": "label_passage",
+      "chunk_id": "4e8722aa2f96a8f84f124c1dc04cbae8be50d2ef80e370b106da64b143b57bf1",
+      "text": "rhage, pulmonary phospholipidoisis, pleural effusion, bronchospasm, dyspnea, cough, hemoptysis, wheezing, and hypoxia. Skin and Subcutaneous Tissue Disorders: toxic epidermal necrolysis (sometimes fatal), Stevens-Johnson syndrome, exfoliative dermatitis, erythema multiforme, skin cancer, pruritus, angioedema, and urticaria. Vascular Disorders: vasculitis and flushing.",
+      "drug": {
+        "name": "Amiodarone",
+        "source": "DrugBank",
+        "id": "DB01118"
+      },
+      "section": "adverse_reactions",
+      "best_score": 0.6408187747001648,
+      "rrf": 0.047387,
+      "labels": [
+        {
+          "api": "openfda",
+          "set_id": "0a28ae25-7cc4-4ac0-a2ba-7820fb93e25c",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0a28ae25-7cc4-4ac0-a2ba-7820fb93e25c",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q27",
+          "origin": "patient_query",
+          "rank": 5,
+          "score": 0.5817834734916687
+        },
+        {
+          "query": "Q32",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.6408187747001648
+        },
+        {
+          "query": "Q33",
+          "origin": "patient_query",
+          "rank": 3,
+          "score": 0.6134494543075562
+        }
+      ],
+      "graph_facts": [],
+      "tokens": 114
+    },
+    "T26": {
+      "kind": "label_passage",
+      "chunk_id": "13d6d48572643cb5c932f1e1ebf3504144d0a2cd89e8c31ec8a5c01dc811cdca",
+      "text": "The following serious adverse reactions are described in more detail in other sections of the prescribing information: Pulmonary Toxicity [see Warnings and Precautions (5.2) ] Hepatic Injury [see Warnings and Precautions (5.3) ] Worsened Arrhythmia [see Warnings and Precautions (5.4) ] Visual Impairment and Loss of Vision [see Warnings and Precautions (5.5) ] Thyroid Abnormalities [see Warnings and Precautions (5.6) ] Bradycardia [see Warnings and Precautions (5.7) ] Peripheral Neuropathy [see Warnings and Precautions (5.10) ] Photosensitivity and Skin Discoloration [see Warnings and Precautions (5.11) ]",
+      "drug": {
+        "name": "Amiodarone",
+        "source": "DrugBank",
+        "id": "DB01118"
+      },
+      "section": "adverse_reactions",
+      "best_score": 0.6912494897842407,
+      "rrf": 0.047371,
+      "labels": [
+        {
+          "api": "dailymed",
+          "set_id": "51a88e8e-da02-4b97-9e7e-442fbffd908d",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=51a88e8e-da02-4b97-9e7e-442fbffd908d",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q27",
+          "origin": "patient_query",
+          "rank": 3,
+          "score": 0.6012447476387024
+        },
+        {
+          "query": "Q29",
+          "origin": "patient_query",
+          "rank": 4,
+          "score": 0.6912494897842407
+        },
+        {
+          "query": "Q34",
+          "origin": "patient_query",
+          "rank": 3,
+          "score": 0.6730706095695496
+        }
+      ],
+      "graph_facts": [],
+      "tokens": 145
+    },
+    "T27": {
+      "kind": "label_passage",
+      "chunk_id": "4e16d8255b8e3597d0bfff0b7294effbd2d5cc3b795b2796550d3545cc0f2430",
+      "text": "the following features: prior ischemic stroke, transient ischemic attack, or systemic embolism, or 2 of the following risk factors: age greater than 75 years, moderately or severely impaired left ventricular systolic function and/or heart failure, history of hypertension, or diabetes mellitus), long-term anticoagulation with warfarin is recommended. In patients with non-valvular AF that is persistent or paroxysmal and at an intermediate risk of ischemic stroke (i.e., having 1 of the following risk factors: age greater than 75 years, moderately or severely impaired left ventricular systolic function and/or heart failure, history of hypertension, or diabetes mellitus), long-term anticoag",
+      "drug": {
+        "name": "Warfarin",
+        "source": "DrugBank",
+        "id": "DB00682"
+      },
+      "section": "dosage_and_administration",
+      "best_score": 0.7100391983985901,
+      "rrf": 0.047123,
+      "labels": [
+        {
+          "api": "openfda",
+          "set_id": "0cbce382-9c88-4f58-ae0f-532a841e8f95",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0cbce382-9c88-4f58-ae0f-532a841e8f95",
+          "review_required": true
+        },
+        {
+          "api": "openfda",
+          "set_id": "1244c338-9140-425a-bf2a-9da6b4ac0287",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1244c338-9140-425a-bf2a-9da6b4ac0287",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q5",
+          "origin": "patient_query",
+          "rank": 4,
+          "score": 0.7100391983985901
+        },
+        {
+          "query": "Q9",
+          "origin": "patient_query",
+          "rank": 4,
+          "score": 0.6563756465911865
+        },
+        {
+          "query": "Q10",
+          "origin": "patient_query",
+          "rank": 3,
+          "score": 0.6843461990356445
+        }
+      ],
+      "graph_facts": [],
+      "tokens": 163
+    },
+    "T28": {
+      "kind": "label_passage",
+      "chunk_id": "3dff87f289dd72b218aedb9838edd900ac656a163d53dbad0064262419d989fb",
+      "text": "age 60 or older take other drugs containing prescription or nonprescription NSAIDs [aspirin, ibuprofen, naproxen, or others] Heart attack and stroke warning: NSAIDs, except aspirin, increase the risk of heart attack, heart failure, and stroke. These can be fatal. The risk is higher if you use more than directed or for longer than directed. Do not use if you have ever had an allergic reaction to any other pain reliever/fever reducer right before or after heart surgery Ask a doctor before use if stomach bleeding warning applies to you you have a history of stomach problems, such as heartburn you have high blood pressure, heart disease, liver cirrhosis, kidney disease, asthma, or had a stroke you are taking a diuretic you have",
+      "drug": {
+        "name": "Ibuprofen",
+        "source": "DrugBank",
+        "id": "DB01050"
+      },
+      "section": "warnings",
+      "best_score": 0.7168026566505432,
+      "rrf": 0.046642,
+      "labels": [
+        {
+          "api": "openfda",
+          "set_id": "00653b7c-7099-487e-9a01-e89781c21323",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00653b7c-7099-487e-9a01-e89781c21323",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q43",
+          "origin": "patient_query",
+          "rank": 5,
+          "score": 0.616971492767334
+        },
+        {
+          "query": "Q44",
+          "origin": "patient_query",
+          "rank": 3,
+          "score": 0.7168026566505432
+        },
+        {
+          "query": "Q45",
+          "origin": "patient_query",
+          "rank": 5,
+          "score": 0.5789793729782104
+        }
+      ],
+      "graph_facts": [],
+      "tokens": 165
+    },
+    "T29": {
+      "kind": "label_passage",
+      "chunk_id": "7923ea9d2745b02ae8e7efbeee4950810d6ff45bb2a84b8515e230250187be51",
+      "text": ": The safety and efficacy of amiodarone in the pediatric population have not been established (8.4). See 17 for PATIENT COUNSELING INFORMATION. Revised: 4/2024",
+      "drug": {
+        "name": "Amiodarone",
+        "source": "DrugBank",
+        "id": "DB01118"
+      },
+      "section": "use_in_specific_populations",
+      "best_score": 0.6342926025390625,
+      "rrf": 0.046635,
+      "labels": [
+        {
+          "api": "openfda",
+          "set_id": "0c9ee15a-5741-4aaa-8d80-c7bd2e45822e",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0c9ee15a-5741-4aaa-8d80-c7bd2e45822e",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q33",
+          "origin": "patient_query",
+          "rank": 4,
+          "score": 0.6057445406913757
+        },
+        {
+          "query": "Q37",
+          "origin": "patient_query",
+          "rank": 5,
+          "score": 0.6092796325683594
+        },
+        {
+          "query": "Q38",
+          "origin": "patient_query",
+          "rank": 4,
+          "score": 0.6342926025390625
+        }
+      ],
+      "graph_facts": [],
+      "tokens": 36
+    }
+  },
+  "analysis": {
+    "summary": "Melena, a hemoglobin drop from 12.9 to 9.8 g/dL, and INR 4.6 indicate suspected clinically significant gastrointestinal bleeding requiring immediate evaluation. Ibuprofen added to warfarin and clopidogrel increases bleeding risk, while amiodarone started about seven weeks earlier is a plausible driver of the supratherapeutic INR.",
+    "conflicts": [
+      {
+        "conflict_id": "C1",
+        "title": "Ibuprofen, warfarin, and clopidogrel: suspected gastrointestinal bleeding",
+        "category": "drug_drug_interaction",
+        "drugs": [
+          "ibuprofen",
+          "warfarin",
+          "clopidogrel"
+        ],
+        "patient_findings": [
+          "Age 81 years",
+          "Ibuprofen 400 mg three times daily started 2026-10-20; ecchymoses began 2026-10-30, fatigue 2026-11-01, and melena 2026-11-04",
+          "Hemoglobin 9.8 g/dL on 2026-11-05, down from 12.9 g/dL on 2026-07-14 (usual adult female range approximately 12–16 g/dL)",
+          "INR 4.6 on 2026-11-05 (usual adult range without anticoagulation approximately 0.8–1.2; usual warfarin target for atrial fibrillation 2.0–3.0)",
+          "Platelets 214 × 10^9/L on 2026-11-05 (usual adult range approximately 150–450 × 10^9/L)"
+        ],
+        "pathway": "New ibuprofen can injure GI mucosa and reversibly impair platelet function; clopidogrel adds platelet inhibition and warfarin impairs coagulation, amplified by INR 4.6. The timing and hemoglobin decline support suspected GI blood loss; blood loss plausibly explains fatigue, and impaired hemostasis also explains bruising.",
+        "severity": "high",
+        "severity_rationale": "Melena with a 3.1 g/dL hemoglobin decline and excessive anticoagulation warrants immediate evaluation for ongoing hemorrhage. A normal platelet count does not exclude drug-induced platelet dysfunction.",
+        "evidence_ids": [
+          "T23",
+          "T16",
+          "T19",
+          "T2"
+        ],
+        "evidence_support": "supported",
+        "support_explanation": "T23 explicitly describes synergistic serious GI bleeding with warfarin and NSAIDs; T16 and T19 describe ibuprofen-related GI injury or bleeding and reversible platelet inhibition. T2 identifies bleeding with clopidogrel; its additive contribution to this three-drug regimen is a pharmacologic inference rather than a finding directly tested in the retrieved passages."
+      },
+      {
+        "conflict_id": "C2",
+        "title": "Amiodarone and warfarin: excessive anticoagulation",
+        "category": "drug_drug_interaction",
+        "drugs": [
+          "amiodarone",
+          "warfarin",
+          "omeprazole"
+        ],
+        "patient_findings": [
+          "Amiodarone 200 mg daily started 2026-09-15, about seven weeks before the INR measurement",
+          "Warfarin 5 mg daily listed since 2019; omeprazole 20 mg daily listed since 2020",
+          "INR 4.6 on 2026-11-05 (usual adult range without anticoagulation approximately 0.8–1.2; usual warfarin target for atrial fibrillation 2.0–3.0)",
+          "Melena, ecchymoses, and hemoglobin 9.8 g/dL versus baseline 12.9 g/dL"
+        ],
+        "pathway": "Amiodarone inhibits warfarin metabolism; the interaction can build over several weeks, raising INR and worsening the bleeding risk in C1. Long-standing omeprazole may also contribute to INR elevation but is a weaker temporal explanation for the current episode.",
+        "severity": "high",
+        "severity_rationale": "INR 4.6 in the setting of suspected active bleeding is immediately consequential. Amiodarone's interaction can persist because of its long half-life.",
+        "evidence_ids": [
+          "T8",
+          "T7"
+        ],
+        "evidence_support": "partially_supported",
+        "support_explanation": "T8 describes amiodarone's long half-life and persistence of interactions but does not identify warfarin or the metabolic mechanism; that specific interaction and its delayed buildup come from general pharmacology. T7 links concomitant omeprazole and warfarin to INR elevation and bleeding; it does not establish omeprazole's contribution in this patient."
+      },
+      {
+        "conflict_id": "C3",
+        "title": "Omeprazole may reduce clopidogrel activation",
+        "category": "drug_drug_interaction",
+        "drugs": [
+          "omeprazole",
+          "clopidogrel"
+        ],
+        "patient_findings": [
+          "Omeprazole 20 mg daily and clopidogrel 75 mg daily",
+          "Coronary artery disease; coronary stent placed June 2025, about 17 months before review",
+          "No ischemic symptoms or events documented"
+        ],
+        "pathway": "Omeprazole inhibits CYP2C19, potentially reducing formation of clopidogrel's active metabolite and weakening platelet inhibition. This is a potential loss of antiplatelet efficacy, not an explanation for the current bleeding.",
+        "severity": "moderate",
+        "severity_rationale": "Potentially important if clopidogrel remains indicated. After the acute bleeding issue is addressed, both the ongoing post-stent antiplatelet indication and the choice of acid suppression merit review.",
+        "evidence_ids": [
+          "T24"
+        ],
+        "evidence_support": "partially_supported",
+        "support_explanation": "T24 reports reduced clopidogrel active metabolite and platelet inhibition with omeprazole 80 mg. CYP2C19 inhibition and concern at this patient's 20 mg dose draw on general pharmacology; the retrieved passage does not quantify the effect at 20 mg or establish a clinical ischemic outcome."
+      },
+      {
+        "conflict_id": "C4",
+        "title": "Ibuprofen: cardiovascular and renal risk in an older adult with coronary disease",
+        "category": "drug_condition",
+        "drugs": [
+          "ibuprofen"
+        ],
+        "patient_findings": [
+          "Age 81 years, female, weight 58 kg",
+          "Coronary artery disease with prior coronary stent",
+          "Ibuprofen 400 mg three times daily since 2026-10-20",
+          "Serum creatinine 1.0 mg/dL on 2026-11-05; Cockcroft–Gault estimated creatinine clearance approximately 40 mL/min"
+        ],
+        "pathway": "Systemic NSAID exposure increases cardiovascular risk in a patient with established coronary disease. Ibuprofen can also reduce renal perfusion; estimated clearance suggests limited renal reserve despite a creatinine of 1.0 mg/dL, with additional vulnerability if bleeding has caused volume depletion.",
+        "severity": "moderate",
+        "severity_rationale": "These are clinically relevant risks apart from the acute bleed, but no acute kidney injury or cardiovascular event is established in this record.",
+        "evidence_ids": [
+          "T28",
+          "T17"
+        ],
+        "evidence_support": "partially_supported",
+        "support_explanation": "T28 warns of myocardial infarction, stroke, and heart failure with NSAIDs and flags heart disease for caution; T17 lists renal adverse reactions. The clearance estimate, renal perfusion mechanism, and possible effect of volume depletion are based on general clinical pharmacology."
+      }
+    ],
+    "not_conflicts": [
+      "Warfarin for atrial fibrillation stroke prevention and clopidogrel for the prior coronary stent serve distinct purposes and are not duplicate therapy. Their additive bleeding risk is included in C1; the stent history alone does not establish a need for continued combination therapy.",
+      "Amiodarone is being used for atrial fibrillation rhythm control. T18 lists ventricular arrhythmia indications; off-label use for atrial fibrillation is not by itself a conflict.",
+      "The OTC omeprazole warning about black stools (T10) flags the need to evaluate possible bleeding; it does not establish that omeprazole caused the melena or that supervised acid suppression is contraindicated.",
+      "No prescribing cascade is apparent: ibuprofen was started for established knee osteoarthritis and omeprazole for established reflux, before the current symptoms."
+    ],
+    "evidence_gaps": [
+      "All five medications had indexed label text, but this run retrieved only label passages; no graph facts were retrieved. No patient terms were unmapped. The budget included 29 passages and omitted 132 lower-ranked items.",
+      "The retrieved passages do not directly describe the amiodarone–warfarin interaction, quantify the omeprazole–clopidogrel interaction at 20 mg, or establish the appropriate duration of post-stent clopidogrel for this patient.",
+      "No pre-amiodarone or serial INR values, recent warfarin dose history beyond the listed regimen, vital signs, or GI source evaluation are provided. The relative drug contributions, bleeding source, and hemodynamic status cannot be determined.",
+      "No baseline creatinine or measured or reported eGFR is available. The creatinine clearance is an estimate from a single value and does not establish chronic kidney disease or acute kidney injury.",
+      "The indication for stenting, procedural details, and ischemic history are insufficient to determine the current benefit of continuing clopidogrel with anticoagulation."
+    ]
+  },
+  "recommendations": {
+    "recommendations": [
+      {
+        "conflict_id": "C1",
+        "action": "discontinue",
+        "recommendation": "Stop ibuprofen 400 mg three times daily and arrange emergency evaluation today: at age 81, three days of melena and a hemoglobin fall from 12.9 to 9.8 g/dL (usual adult female range about 12–16 g/dL) suggest significant GI bleeding. Coordinate any interruption of clopidogrel 75 mg daily with the acute-care and cardiology teams: interruption can increase stent thrombosis or myocardial infarction risk, but if cardiology confirms stable coronary disease and no high-risk stent features at 17 months, resumed oral anticoagulation alone may be appropriate without a replacement antiplatelet.",
+        "alternatives": [
+          {
+            "option": "Physical therapy–guided knee exercise or a cane, once medically stable",
+            "rationale": "Can improve knee function without adding bleeding, renal, cardiovascular, or drug-interaction risk.",
+            "cautions": "Defer exertional therapy until bleeding and anemia are stabilized; assess gait and fit any walking aid."
+          }
+        ],
+        "monitoring": [
+          "Assess hemodynamics immediately; repeat CBC and INR on arrival and follow serially according to bleeding and clinical status.",
+          "Arrange urgent GI assessment for source control; monitor for ongoing melena, further hemoglobin decline, or instability.",
+          "During admission, confirm the stent indication and procedural history and document whether and when clopidogrel should resume."
+        ],
+        "urgency": "urgent",
+        "evidence_ids": [
+          "T23",
+          "T16",
+          "T19",
+          "T2"
+        ],
+        "basis": "both"
+      },
+      {
+        "conflict_id": "C2",
+        "action": "reduce_dose",
+        "recommendation": "Hold warfarin 5 mg daily during emergency assessment for active bleeding with INR 4.6 (usual adult INR off anticoagulation about 0.8–1.2; AF treatment target 2.0–3.0), and consider four-factor prothrombin complex concentrate plus IV vitamin K if bleeding is life-threatening or remains uncontrolled. Interruption removes AF stroke protection, so plan to resume anticoagulation once hemostasis is secure; if warfarin is resumed while amiodarone 200 mg daily continues, use a lower INR-guided maintenance dose rather than returning automatically to 5 mg daily.",
+        "alternatives": [],
+        "monitoring": [
+          "Repeat INR immediately and follow serially during active bleeding and after any reversal.",
+          "Recheck INR within 2–3 days after restarting or changing warfarin, then frequently until stable; continue closer follow-up for several weeks after any amiodarone change because its interaction can persist."
+        ],
+        "urgency": "urgent",
+        "evidence_ids": [
+          "T8",
+          "T7",
+          "T13"
+        ],
+        "basis": "both"
+      },
+      {
+        "conflict_id": "C3",
+        "action": "substitute",
+        "recommendation": "Do not interrupt clinically indicated acid suppression during the bleed; once the acute GI regimen is set, replace omeprazole 20 mg daily with pantoprazole if clopidogrel 75 mg daily remains necessary. If cardiology retires clopidogrel, this interaction is resolved and does not itself require a PPI switch.",
+        "alternatives": [
+          {
+            "option": "Pantoprazole 40 mg orally once daily before breakfast when once-daily oral therapy is appropriate",
+            "rationale": "Maintains acid suppression for GERD or indicated gastroprotection, has less potential to inhibit clopidogrel activation, and requires no renal dose adjustment at an estimated creatinine clearance of about 40 mL/min.",
+            "cautions": "This is a maintenance option, not an acute bleeding regimen; tailor dose and duration to GI findings and monitor INR when warfarin is resumed or the PPI is changed."
+          }
+        ],
+        "monitoring": [
+          "Confirm the antiplatelet and PPI plan before discharge; review reflux symptoms and ongoing gastroprotection needs at follow-up.",
+          "If warfarin is being taken when the PPI changes, recheck INR within several days through the anticoagulation service."
+        ],
+        "urgency": "soon",
+        "evidence_ids": [
+          "T24",
+          "T7"
+        ],
+        "basis": "both"
+      },
+      {
+        "conflict_id": "C4",
+        "action": "monitor",
+        "recommendation": "The ibuprofen discontinuation in C1 also addresses C4; avoid restarting systemic NSAIDs given established coronary disease and estimated Cockcroft–Gault creatinine clearance of about 40 mL/min at age 81 and 58 kg. Assess for renal injury during the bleeding evaluation, since volume loss could further reduce renal perfusion.",
+        "alternatives": [],
+        "monitoring": [
+          "Check creatinine, electrolytes, volume status, and urine output during acute evaluation; trend renal function over the next 24–48 hours if bleeding, hypovolemia, or renal abnormalities persist.",
+          "Compare with prior creatinine if available and reassess kidney function after recovery if it has not returned to baseline."
+        ],
+        "urgency": "urgent",
+        "evidence_ids": [
+          "T28",
+          "T17"
+        ],
+        "basis": "both"
+      }
+    ],
+    "overall_plan": "Today, prioritize emergency evaluation and control of suspected GI bleeding, stop ibuprofen once to address C1 and C4, and hold warfarin while the acute team assesses the need for reversal. Before discharge, document when to restore AF stroke protection, how warfarin will be retitrated if used, and whether clopidogrel still provides enough post-stent benefit to justify its bleeding risk. If clopidogrel remains indicated, favor pantoprazole for ongoing acid suppression once the acute GI regimen is set. The delayed amiodarone–warfarin interaction, reversal and restart decisions, post-stent treatment strategy, and pantoprazole selection rely on general clinical knowledge; the retrieved labels support specific risks but do not establish those decisions.",
+    "questions_for_clinician": [
+      "Is bleeding ongoing or hemodynamically significant, what source is identified, and when is hemostasis secure enough to resume anticoagulation?",
+      "What warfarin doses was she actually taking, what were her INR values before and after amiodarone initiation, and were there other recent medication, supplement, diet, or illness changes?",
+      "Was the June 2025 stent placed for an acute coronary syndrome or stable disease, and are there complex PCI features, prior stent thrombosis, or recurrent ischemia that warrant continuing clopidogrel with anticoagulation?",
+      "Is amiodarone 200 mg daily still needed for rhythm control, and who will manage INR checks if it is continued, reduced, or stopped?",
+      "What is her baseline renal function, what acid suppression will the GI findings warrant, and what non-NSAID knee measures are feasible after stabilization?"
+    ]
+  },
+  "citation_check": {
+    "citations": 20,
+    "valid": 20,
+    "unknown_handles": [],
+    "conflicts_without_evidence": []
+  },
+  "usage": {
+    "analysis": {
+      "input_tokens": 6603,
+      "output_tokens": 2298,
+      "total_tokens": 8901,
+      "input_token_details": {
+        "audio": 0,
+        "cache_read": 1198,
+        "cache_creation": 5402
+      },
+      "output_token_details": {
+        "audio": 0,
+        "reasoning": 196
+      }
+    },
+    "recommendations": {
+      "input_tokens": 8166,
+      "output_tokens": 1739,
+      "total_tokens": 9905,
+      "input_token_details": {
+        "audio": 0,
+        "cache_read": 1043,
+        "cache_creation": 7120
+      },
+      "output_token_details": {
+        "audio": 0,
+        "reasoning": 210
+      }
+    }
+  }
+}

@@ -1,0 +1,339 @@
+================================================================================================
+MEDICATION CONFLICT REPORT
+Research prototype output about a fictional patient, for review by a clinician. It is not
+medical advice. Retrieved evidence is a set of candidates, not a verdict, and the model can be
+wrong.
+================================================================================================
+Patient     DP001, 82 years, female
+Generated   2026-12-04T18:52:24+00:00
+Model       gpt-6.2-sol (OpenAI API, via LangChain)
+Evidence    combined arm: 47 items, 2996 of 3000 tokens, Neo4j dataset 'dummy', graph facts capped at 40%
+
+SUMMARY
+Metoclopramide is the priority for prompt review: tremor and bradykinesia began after it was
+started and before the Parkinson disease diagnosis, and continued dopamine blockade can worsen
+parkinsonism and oppose levodopa. Amlodipine-related ankle edema may have prompted a furosemide
+prescribing cascade; the edema persists, and furosemide is a plausible contributor to potassium
+of 3.3 mmol/L.
+
+MEDICATIONS
+- Amlodipine 10 mg oral once daily, since 2025-03-10, for hypertension
+- Furosemide 20 mg oral once daily, since 2025-07-02, for ankle swelling
+- Metoclopramide 10 mg oral three times daily before meals, since 2025-09-15, for gastroparesis
+- Levodopa 100 mg (as carbidopa/levodopa 25/100 mg) oral three times daily, since 2026-02-20,
+for Parkinson disease
+- Levothyroxine 75 mcg oral once daily before breakfast, since 2010-05-01, for hypothyroidism
+
+POTENTIAL CONFLICTS (4)
+
+[C1] Metoclopramide-associated parkinsonism and opposition to levodopa
+     HIGH severity, prescribing cascade
+     Drugs: metoclopramide, carbidopa/levodopa
+     Findings: Metoclopramide 10 mg three times daily started 2025-09-15 for gastroparesis and
+     has continued for about 14 months.; Right-hand resting tremor began 2025-12-05;
+     bradykinesia with slower walking and chair rise began 2026-01-10.; Parkinson disease was
+     diagnosed in February 2026; carbidopa/levodopa 25/100 mg three times daily started
+     2026-02-20.; Age 82 years, weight 61 kg, serum creatinine 1.1 mg/dL; estimated
+     Cockcroft–Gault creatinine clearance about 38 mL/min using recorded weight.
+     Pathway: Metoclopramide blocks central dopamine receptors → may induce or unmask
+     parkinsonism → the resulting motor symptoms may have contributed to the Parkinson disease
+     diagnosis and levodopa initiation. Continued blockade can worsen motor control despite any
+     increase in levodopa absorption from faster gastric emptying. Reduced renal clearance can
+     increase metoclopramide exposure, and prolonged use adds a separate risk of tardive
+     dyskinesia.
+     Why this severity: Ongoing dopamine blockade in an 82-year-old with impaired walking and
+     chair rise creates a near-term risk of falls and functional decline. Prompt clinician
+     review is warranted whether the parkinsonism is drug-induced or reflects underlying
+     Parkinson disease.
+     Evidence (supported): T60 and T75 describe metoclopramide-associated tremor and
+     bradykinesia, the typical onset window, and possible worsening of preexisting Parkinson
+     disease; T57 directly describes opposition to levodopa's clinical effect. G22 identifies
+     the cascade pattern, not proof of causation: asymmetric resting tremor also fits idiopathic
+     Parkinson disease. The renal exposure and duration-related risk are based on general
+     pharmacology; T78 describes tardive dyskinesia but does not provide dosing or duration
+     limits.
+       G14  PrimeKG: Metoclopramide -[contraindicated in]-> Parkinson disease (kg.csv row
+       383192)
+       G22  PrimeKG: Metoclopramide -[side effect]-> Agitation, Akinesia, Anxiety, Bradykinesia,
+       Dyskinesia, Hallucinations, Mask-like facies, Nausea, Rigidity, Tremor; Parkinson disease
+       -[has feature]-> Agitation, Akinesia, Anxiety, Bradykinesia, Dyskinesia, Hallucinations,
+       Mask-like facies, Nausea, Rigidity, Tremor; Levodopa -[indicated for]-> Parkinson disease
+       (kg.csv row 347627, kg.csv row 3097367, kg.csv row 3097369, kg.csv row 3098403, kg.csv
+       row 3098404, kg.csv row 3108006, kg.csv row 3108007, kg.csv row 3112924, kg.csv row
+       3112931, kg.csv row 3177883, kg.csv row 3177892, kg.csv row 3374449, kg.csv row 3374461,
+       kg.csv row 3374471, kg.csv row 3374472, kg.csv row 3374480, kg.csv row 3374486, kg.csv
+       row 3374487, kg.csv row 3374493, kg.csv row 3374497, kg.csv row 3374498)
+       G26  PrimeKG: Parkinson disease -[has feature]-> Bradykinesia (kg.csv row 3097367)
+       G27  PrimeKG: Parkinson disease -[has feature]-> Tremor (kg.csv row 3108007)
+       T60  Metoclopramide label, adverse reactions: "% or higher in pediatric patients and
+       adult patients less than 30 years of age who have not had prophylactic administration of
+       diphenhydramine. Symptoms include involuntary movements of limbs, facial grimacing,..."
+       T75  Metoclopramide label, warnings: "these symptoms should occur, inject 50 mg
+       diphenhydramine hydrochloride intramuscularly, and they usually will subside. Benztropine
+       mesylate, 1 to 2 mg intramuscularly, may also be used to reverse these reactions...."
+       T57  Levodopa label, drug interactions: "salts can form chelates with levodopa and
+       carbidopa and consequently reduce the bioavailability of carbidopa and levodopa. Although
+       metoclopramide may increase the bioavailability of levodopa by increasing gastric..."
+       T78  Metoclopramide label, adverse reactions: "(tetanus-like reactions), and, rarely,
+       stridor and dyspnea possibly due to laryngospasm; ordinarily these symptoms are readily
+       reversed by diphenhydramine (see WARNINGS ). Parkinsonian-like symptoms may include..."
+
+[C2] Furosemide-associated hypokalemia
+     MODERATE severity, side effect explains symptom
+     Drugs: furosemide
+     Findings: Furosemide 20 mg daily since 2025-07-02.; Potassium 3.3 mmol/L on 2026-11-10
+     (usual adult reference range 3.5–5.0 mmol/L).; Age 82 years; serum creatinine 1.1 mg/dL and
+     estimated creatinine clearance about 38 mL/min.
+     Pathway: Loop diuresis increases urinary potassium loss → furosemide may contribute to
+     potassium of 3.3 mmol/L → persistent or worsening depletion can increase weakness and
+     arrhythmia risk.
+     Why this severity: There is documented hypokalemia during ongoing exposure, warranting
+     timely reassessment. The record does not establish the potassium trend or an associated
+     arrhythmia.
+     Evidence (not in retrieved evidence): The link between loop diuresis and renal potassium
+     loss is based on general pharmacology. The retrieved furosemide excerpt does not state that
+     link, and the record does not establish furosemide as the sole cause.
+
+[C3] Amlodipine-related ankle edema may have prompted furosemide
+     MODERATE severity, prescribing cascade
+     Drugs: amlodipine, furosemide
+     Findings: Amlodipine 10 mg daily started 2025-03-10.; Mild bilateral ankle swelling began
+     2025-05-20, worsens in the evening, and is still present.; Furosemide 20 mg daily started
+     2025-07-02 specifically for ankle swelling.
+     Pathway: Amlodipine dilates precapillary arterioles → capillary pressure rises and
+     dependent ankle edema develops → furosemide is added for swelling, but diuresis does not
+     directly correct the capillary pressure mechanism.
+     Why this severity: The sequence and dependent edema pattern fit a prescribing cascade.
+     Swelling persists, and continued diuretic exposure carries the documented electrolyte
+     concern in C2.
+     Evidence (not in retrieved evidence): Dose-related amlodipine edema and its limited
+     response to diuresis are based on general pharmacology; the retrieved passages do not state
+     either link. The timing supports but does not prove the cascade, and other causes of
+     bilateral edema have not been excluded.
+
+[C4] Metoclopramide may raise blood pressure in treated hypertension
+     LOW severity, drug condition
+     Drugs: metoclopramide
+     Findings: Hypertension since 2008.; Metoclopramide 10 mg three times daily since
+     2025-09-15.; Seated systolic blood pressure 124 mmHg on 2026-11-10.
+     Pathway: Metoclopramide can raise blood pressure → preexisting hypertension makes this a
+     prescribing precaution, although the available seated reading does not show an adverse
+     effect.
+     Why this severity: This is a precaution rather than documented loss of blood pressure
+     control.
+     Evidence (partially supported): G15 flags the drug-condition pair but gives no mechanism or
+     clinical context. The pressor effect is based on general pharmacology; the retrieved label
+     excerpts do not establish a formal contraindication for this patient.
+       G15  PrimeKG: Metoclopramide -[contraindicated in]-> hypertensive disorder (kg.csv row
+       347230)
+
+RECOMMENDATIONS
+
+[C1] DISCONTINUE, urgent
+     Consider stopping metoclopramide 10 mg three times daily today: tremor and bradykinesia
+     began after initiation, and at age 82 with estimated creatinine clearance of about 38
+     mL/min, reduced clearance may increase exposure. Keep carbidopa/levodopa 25/100 mg three
+     times daily unchanged initially; reassess the diagnosis and levodopa need after observing
+     her course off metoclopramide.
+     Alternatives:
+       - Dietitian-guided small, frequent, low-fat, small-particle meals without immediate drug
+       replacement: If oral intake is adequate, this can help manage gastroparesis without
+       opposing levodopa or adding a drug interaction. Caution: Preserve calorie and protein
+       intake and keep levodopa timing consistent; arrange prompt gastroenterology review if
+       vomiting or poor intake limits hydration or medication retention.
+     Monitoring: Document tremor, bradykinesia, gait, falls, and any involuntary mouth or tongue
+     movements at withdrawal; reassess in 1–2 weeks and again at 2–3 months.; Check nausea,
+     vomiting, oral intake, and hydration within several days. Persistent asymmetric motor
+     findings warrant neurology reassessment for underlying Parkinson disease.
+     Basis: both (T57, T60, T75, T78, T22, G22, G26, G27)
+
+[C2] DISCONTINUE, urgent
+     Review volume status today and consider stopping furosemide 20 mg daily if it is still used
+     only for ankle swelling and there is no evidence of systemic congestion; potassium was 3.3
+     mmol/L eight days ago (usual adult range 3.5–5.0 mmol/L). With estimated creatinine
+     clearance of about 38 mL/min, use the repeat potassium and renal results to guide any
+     replacement rather than adding a standing supplement.
+     Alternatives:
+       - No replacement diuretic; use leg elevation for mild dependent swelling while addressing
+       amlodipine in C3: Avoids further diuretic-related potassium loss and addresses symptoms
+       without adding a medication. Caution: Not a substitute for diuresis if systemic
+       congestion is found; new dyspnea or rapid weight gain warrants prompt reassessment.
+     Monitoring: Repeat potassium, magnesium, and creatinine today. Obtain an ECG if there are
+     palpitations, syncope, significant weakness, or a substantially lower repeat potassium.;
+     Recheck electrolytes and renal function within several days of withdrawing furosemide or
+     starting potassium replacement, sooner if the repeat result warrants. Follow weight, edema,
+     and dyspnea after withdrawal.
+     Basis: general clinical knowledge
+
+[C3] REDUCE DOSE, soon
+     If the exam supports dependent edema and seated and standing pressures allow, consider
+     reducing amlodipine from 10 mg to 5 mg once daily within days; the last seated systolic
+     pressure was 124 mmHg. This addresses the suspected cause of the edema and supports the
+     furosemide withdrawal in C2 rather than restarting diuresis solely for ankle swelling.
+     Monitoring: Check seated and standing blood pressure before the change and review readings,
+     dizziness, and falls over the next 1–2 weeks.; Reassess ankle swelling in 1–2 weeks; if it
+     persists or worsens, evaluate other causes rather than assuming it is medication-related.
+     Basis: general clinical knowledge
+
+[C4] NO CHANGE, routine
+     Make no separate antihypertensive change for the metoclopramide warning: the recorded
+     seated systolic pressure of 124 mmHg does not show a pressor effect. Stopping
+     metoclopramide under C1 also removes this potential risk; any amlodipine reduction is for
+     edema under C3.
+     Monitoring: Use the seated and standing blood pressure checks in C3 after medication
+     changes; no separate monitoring schedule is needed for this precaution.
+     Basis: both (G15)
+
+OVERALL PLAN
+Today, prioritize metoclopramide withdrawal for C1, which also resolves C4, while maintaining
+the current carbidopa/levodopa regimen and planning for gastroparesis symptoms. Also today,
+repeat electrolytes and renal function and assess whether furosemide can be stopped safely for
+C2. Within days, consider reducing amlodipine for C3 if blood pressure and volume status allow,
+then follow edema, standing blood pressure, and motor function before making further changes.
+
+QUESTIONS FOR THE CLINICIAN
+- How severe is gastroparesis now, how much benefit has metoclopramide provided, and can she
+maintain nutrition, hydration, and oral medications without it?
+- Were there motor signs before metoclopramide, has carbidopa/levodopa clearly helped, and have
+falls or involuntary mouth or tongue movements occurred?
+- Is furosemide still used only for ankle swelling, or is there evidence of heart failure or
+another cause of systemic congestion that requires diuresis?
+- What are the repeat potassium, magnesium, and creatinine, and are poor intake,
+gastrointestinal losses, or other medicines contributing?
+- What are her home and standing blood pressures, and is there dizziness or a fall history that
+should guide amlodipine dosing?
+
+CHECKED AND NOT CONSIDERED CONFLICTS
+- Amlodipine for hypertension, levothyroxine for hypothyroidism, metoclopramide for
+gastroparesis, and carbidopa/levodopa for the recorded Parkinson disease diagnosis are
+indications, not conflicts in themselves.
+- Amlodipine is a weaker explanation for the motor presentation: G19 and T4 report tremor with
+uncertain causality, but do not explain the combination of asymmetric resting tremor and
+bradykinesia. Levothyroxine excess is also unlikely: dosing is longstanding and TSH is 2.4 mIU/L
+(usual adult reference range about 0.4–4.0 mIU/L), despite the tremor association in G20.
+- Orthostatic hypotension is not established. Carbidopa/levodopa, amlodipine, and furosemide can
+add to postural blood pressure lowering by general pharmacology, but only a seated systolic
+pressure of 124 mmHg is available, and no orthostatic symptoms are recorded. The hierarchy
+matches in G16 and G17 do not establish the condition.
+- G8 and G12 alone do not establish that treated hypothyroidism makes amlodipine unsafe or that
+controlled hypertension makes replacement-dose levothyroxine unsafe. The other graph-only
+interaction and shared-protein flags lack a patient-specific clinical signal.
+
+EVIDENCE GAPS AND COVERAGE
+- All listed medication entries had indexed label text and some graph coverage, and no patient
+terms were unmapped. Only 47 items fit the evidence budget; 164 lower-ranked items were omitted,
+and the coverage note did not list a levodopa side-effect graph count.
+- The retrieved excerpts do not provide metoclopramide renal dosing or maximum treatment
+duration, or directly document amlodipine-related edema or furosemide-related potassium loss. T5
+is off-topic and was not used.
+- No pretreatment neurologic examination, response to levodopa, or course off metoclopramide is
+available to distinguish drug-induced parkinsonism from underlying Parkinson disease.
+- No repeat potassium, magnesium, baseline renal trend, standing blood pressure, or edema workup
+is supplied.
+Medications:
+- Amlodipine: label text indexed; graph: contraindication 51, drug drug 13, drug effect 86, drug
+protein 14, indication 7
+- Furosemide: label text indexed; graph: contraindication 24, drug drug 14, drug effect 71, drug
+protein 13, indication 3, off label use 3
+- Metoclopramide: label text indexed; graph: contraindication 27, drug drug 20, drug effect 57,
+drug protein 9, indication 3
+- Levodopa: label text indexed; graph: contraindication 40, drug drug 10, drug protein 11,
+indication 10, off label use 1
+- Levothyroxine: label text indexed; graph: contraindication 50, drug drug 11, drug effect 44,
+drug protein 18, indication 15
+Patient terms not mapped to PrimeKG (no graph lookup; label text was still searched by their
+wording): none
+Evidence budget: 47 items (2996 tokens) fit; 164 lower-ranked items were left out.
+
+CITATION CHECK
+18 of 18 citations point to evidence the model was given. Conflicts with no valid citation: C2,
+C3.
+
+EVIDENCE GIVEN TO THE MODEL
+  G1  PrimeKG lists a drug-drug interaction (synergistic interaction) between Furosemide and
+  Amlodipine.
+  G2  PrimeKG lists a drug-drug interaction (synergistic interaction) between Furosemide and
+  Levothyroxine.
+  G3  PrimeKG lists a drug-drug interaction (synergistic interaction) between Furosemide and
+  Metoclopramide.
+  G4  PrimeKG lists a drug-drug interaction (synergistic interaction) between Levodopa and
+  Amlodipine.
+  G5  PrimeKG lists a drug-drug interaction (synergistic interaction) between Levodopa and
+  Furosemide.
+  G6  PrimeKG lists a drug-drug interaction (synergistic interaction) between Levodopa and
+  Metoclopramide.
+  G7  PrimeKG lists a drug-drug interaction (synergistic interaction) between Levothyroxine and
+  Metoclopramide.
+  G8  PrimeKG lists Amlodipine as contraindicated in hypothyroidism, which matches the patient's
+  condition "Hypothyroidism".
+  G12  PrimeKG lists Levothyroxine as contraindicated in hypertensive disorder, which matches
+  the patient's condition "Hypertensive disorder".
+  G14  PrimeKG lists Metoclopramide as contraindicated in Parkinson disease, which matches the
+  patient's condition "Parkinson disease".
+  G15  PrimeKG lists Metoclopramide as contraindicated in hypertensive disorder, which matches
+  the patient's condition "Hypertensive disorder".
+  G18  PrimeKG lists Bradykinesia as a side effect of Metoclopramide, which matches the
+  patient's symptom "Bradykinesia".
+  G19  PrimeKG lists Tremor as a side effect of Amlodipine, which matches the patient's symptom
+  "Tremor".
+  G20  PrimeKG lists Tremor as a side effect of Levothyroxine, which matches the patient's
+  symptom "Tremor".
+  G21  PrimeKG lists Tremor as a side effect of Metoclopramide, which matches the patient's
+  symptom "Tremor".
+  G22  Prescribing-cascade pattern: PrimeKG lists Agitation, Akinesia, Anxiety, Bradykinesia,
+  Dyskinesia, Hallucinations, Mask-like facies, Nausea, Rigidity, Tremor as side effects of
+  Metoclopramide; Parkinson disease has them as a feature, and Levodopa is indicated for
+  Parkinson disease. Started: Metoclopramide 2025-09-15, Levodopa 2026-02-20.
+  G23  Prescribing-cascade pattern: PrimeKG lists Agitation, Anxiety, Apathy, Diplopia,
+  Dysphagia, Nausea, Tremor as side effects of Amlodipine; Parkinson disease has them as a
+  feature, and Levodopa is indicated for Parkinson disease. Started: Amlodipine 2025-03-10,
+  Levodopa 2026-02-20.
+  G24  Prescribing-cascade pattern: PrimeKG lists Agitation, Anxiety, Dysphagia, Nausea, Tremor
+  as side effects of Levothyroxine; Parkinson disease has them as a feature, and Levodopa is
+  indicated for Parkinson disease. Started: Levothyroxine 2010-05-01, Levodopa 2026-02-20.
+  G25  Prescribing-cascade pattern: PrimeKG lists Agitation, Apathy, Nausea as side effects of
+  Furosemide; Parkinson disease has them as a feature, and Levodopa is indicated for Parkinson
+  disease. Started: Furosemide 2025-07-02, Levodopa 2026-02-20.
+  G16  PrimeKG lists Furosemide as contraindicated in orthostatic hypotension; orthostatic
+  hypotension is one hierarchy step from Parkinson disease, which the patient's condition
+  "Parkinson disease" maps to.
+  G17  PrimeKG lists Levodopa as contraindicated in orthostatic hypotension; orthostatic
+  hypotension is one hierarchy step from Parkinson disease, which the patient's condition
+  "Parkinson disease" maps to.
+  G26  PrimeKG lists Bradykinesia as a feature of Parkinson disease (the patient's condition
+  "Parkinson disease"), a possible alternative explanation for the patient's symptom
+  "Bradykinesia".
+  G27  PrimeKG lists Tremor as a feature of Parkinson disease (the patient's condition
+  "Parkinson disease"), a possible alternative explanation for the patient's symptom "Tremor".
+  G28  PrimeKG lists ABCB1 for both Levothyroxine (enzyme, transporter) and Amlodipine
+  (transporter).
+  G29  PrimeKG lists ABCB1 for both Levothyroxine (enzyme, transporter) and Metoclopramide
+  (transporter).
+  G30  PrimeKG lists ABCB1 for both Metoclopramide (transporter) and Amlodipine (transporter).
+  G31  PrimeKG lists ALB for both Furosemide (carrier) and Levothyroxine (carrier).
+  G32  PrimeKG lists ALB for both Levodopa (carrier) and Furosemide (carrier).
+  G33  PrimeKG lists ALB for both Levodopa (carrier) and Levothyroxine (carrier).
+  G34  PrimeKG lists CYP2C8 for both Levothyroxine (enzyme) and Amlodipine (enzyme).
+  G35  PrimeKG lists CYP2D6 for both Metoclopramide (enzyme) and Amlodipine (enzyme).
+  T57  Levodopa label, drug interactions
+  T184  Levodopa label, precautions
+  T75  Metoclopramide label, warnings
+  T60  Metoclopramide label, adverse reactions
+  T78  Metoclopramide label, adverse reactions
+  T4  Amlodipine label, adverse reactions
+  T2  Amlodipine label, adverse reactions
+  T22  Levodopa label, dosage and administration
+  T76  Levodopa label, precautions
+  T143  Levothyroxine label, adverse reactions
+  T30  Levodopa label, precautions
+  T45  Levodopa label, drug interactions
+  T1  Levothyroxine label, boxed warning
+  T3  Furosemide label, adverse reactions
+  T5  Furosemide label, purpose
+  T6  Amlodipine label, adverse reactions
+
+================================================================================================
+Research prototype output about a fictional patient, for review by a clinician. It is not
+medical advice. Retrieved evidence is a set of candidates, not a verdict, and the model can be
+wrong.
+================================================================================================

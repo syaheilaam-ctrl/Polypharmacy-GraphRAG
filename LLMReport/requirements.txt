@@ -1,0 +1,7 @@
+# Install from the repository root:  python -m pip install -r LLMReport/requirements.txt
+-r ../DataMapping/requirements.txt
+-r ../TextRetrieval/requirements.txt
+langchain-core>=1.0,<2
+langchain-openai>=1.0,<2
+python-dotenv>=1.0
+pydantic>=2.7,<3

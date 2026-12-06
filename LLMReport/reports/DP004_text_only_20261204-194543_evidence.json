@@ -1,0 +1,2111 @@
+{
+  "package": {
+    "items": [
+      "T1",
+      "T2",
+      "T3",
+      "T4",
+      "T5",
+      "T6",
+      "T7",
+      "T8",
+      "T9",
+      "T10",
+      "T11",
+      "T12",
+      "T13",
+      "T14",
+      "T15",
+      "T16",
+      "T17",
+      "T18",
+      "T19",
+      "T20",
+      "T21",
+      "T22"
+    ],
+    "tokens": 2993,
+    "omitted": 207
+  },
+  "evidence": {
+    "T1": {
+      "kind": "label_passage",
+      "chunk_id": "b8e39630afc29f930d9e3dd78e99b8d04e64aec581d02736df32e88311150678",
+      "text": "or intercurrent illness. The following analysis summarizes experience during the first 12 weeks of therapy with clarithromycin tablets. Data are reported separately for trial 1 (randomized, double-blind) and trial 2 (open‑labeled, compassionate use) and also combined. Adverse reactions were reported less frequently in trial 2, which may be due in part to differences in monitoring between the two studies. In adult patients receiving clarithromycin tablets 500 mg twice a day, the most frequently reported adverse reactions, considered possibly or possibly related to study drug, with an incidence of 5% or greater, are listed below ( Table 6 ).",
+      "drug": {
+        "name": "Clarithromycin",
+        "source": "DrugBank",
+        "id": "DB01211"
+      },
+      "section": "adverse_reactions",
+      "best_score": 0.8116984367370605,
+      "rrf": 0.162381,
+      "labels": [
+        {
+          "api": "openfda",
+          "set_id": "0be243c6-de02-45dd-8210-cab1bbc8dfa7",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0be243c6-de02-45dd-8210-cab1bbc8dfa7",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q76",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.8116984367370605
+        },
+        {
+          "query": "Q77",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.7809052467346191
+        },
+        {
+          "query": "Q80",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.707696259021759
+        },
+        {
+          "query": "Q81",
+          "origin": "patient_query",
+          "rank": 3,
+          "score": 0.6663608551025391
+        },
+        {
+          "query": "Q82",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.7201641798019409
+        },
+        {
+          "query": "Q83",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.6621341705322266
+        },
+        {
+          "query": "Q84",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.6871934533119202
+        },
+        {
+          "query": "Q86",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.6712971925735474
+        },
+        {
+          "query": "Q87",
+          "origin": "patient_query",
+          "rank": 4,
+          "score": 0.7431526184082031
+        },
+        {
+          "query": "Q88",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.6803081035614014
+        },
+        {
+          "query": "Q120",
+          "origin": "graph_guided",
+          "rank": 1,
+          "score": 0.7809052467346191
+        },
+        {
+          "query": "Q128",
+          "origin": "graph_guided",
+          "rank": 1,
+          "score": 0.707696259021759
+        },
+        {
+          "query": "Q132",
+          "origin": "graph_guided",
+          "rank": 1,
+          "score": 0.8116984367370605
+        }
+      ],
+      "graph_facts": [],
+      "tokens": 135
+    },
+    "T2": {
+      "kind": "label_passage",
+      "chunk_id": "2cf71765aa56d1dc5063f059512eaa9afd26bde9559ed409b1fc426ec8c04d0f",
+      "text": "and Vomiting 1. Reported in greater than or equal to 5% of patients treated with ondansetron and at a rate that exceeded placebo. Adverse Reaction Ondansetron 16 mg as a Single Dose (n = 550) Placebo (n = 531) Headache 49 (9%) 27 (5%) Hypoxia 49 (9%) 35 (7%) Pyrexia 45 (8%) 34 (6%) Dizziness 36 (7%) 34 (6%) Gynecological disorder 36 (7%) 33 (6%) Anxiety/Agitation 33 (6%) 29 (5%) Urinary retention 28 (5%) 18 (3%) Pruritus 27 (5%) 20 (4%) 6.2 Post",
+      "drug": {
+        "name": "Ondansetron",
+        "source": "DrugBank",
+        "id": "DB00904"
+      },
+      "section": "adverse_reactions",
+      "best_score": 0.8108439445495605,
+      "rrf": 0.159587,
+      "labels": [
+        {
+          "api": "openfda",
+          "set_id": "00b17a8e-9d38-a8d4-e063-6294a90a153e",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00b17a8e-9d38-a8d4-e063-6294a90a153e",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q62",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.8108439445495605
+        },
+        {
+          "query": "Q63",
+          "origin": "patient_query",
+          "rank": 4,
+          "score": 0.696727454662323
+        },
+        {
+          "query": "Q65",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.7250807285308838
+        },
+        {
+          "query": "Q66",
+          "origin": "patient_query",
+          "rank": 4,
+          "score": 0.7167981863021851
+        },
+        {
+          "query": "Q67",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.7620697021484375
+        },
+        {
+          "query": "Q68",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.7274298071861267
+        },
+        {
+          "query": "Q69",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.7302834391593933
+        },
+        {
+          "query": "Q70",
+          "origin": "patient_query",
+          "rank": 5,
+          "score": 0.7221680879592896
+        },
+        {
+          "query": "Q71",
+          "origin": "patient_query",
+          "rank": 5,
+          "score": 0.6581751704216003
+        },
+        {
+          "query": "Q73",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.7561558485031128
+        },
+        {
+          "query": "Q122",
+          "origin": "graph_guided",
+          "rank": 2,
+          "score": 0.8108439445495605
+        },
+        {
+          "query": "Q144",
+          "origin": "graph_guided",
+          "rank": 3,
+          "score": 0.7995678782463074
+        }
+      ],
+      "graph_facts": [
+        {
+          "id": "G29",
+          "terms": [
+            "Agitation"
+          ]
+        }
+      ],
+      "tokens": 164
+    },
+    "T3": {
+      "kind": "label_passage",
+      "chunk_id": "019801bcdd425c7a56b474d7016f2d029bd1bcd5f447d9b0127ceb382cd21f57",
+      "text": "and Precautions ()] • Serotonin Syndrome [see Warnings and Precautions ()] • Seizures [see Warnings and Precautions ( 5.10 )] • Suicide [see Warnings and Precautions ()] • Adrenal Insufficiency [see Warnings and Precautions ()] • Severe Hypotension [see Warnings and Precautions ()] • Gastrointestinal Adverse Reactions [see Warnings and Precautions ()] • Hypersensitivity Reactions [see Warnings and Precautions ()] • Withdrawal [see Warnings and Precautions ()]",
+      "drug": {
+        "name": "Tramadol",
+        "source": "DrugBank",
+        "id": "DB00193"
+      },
+      "section": "adverse_reactions",
+      "best_score": 0.8211313486099243,
+      "rrf": 0.158282,
+      "labels": [
+        {
+          "api": "dailymed",
+          "set_id": "c30f6e9e-8014-40fc-9615-a6b8654137c1",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c30f6e9e-8014-40fc-9615-a6b8654137c1",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q46",
+          "origin": "patient_query",
+          "rank": 4,
+          "score": 0.7998695969581604
+        },
+        {
+          "query": "Q47",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.8211313486099243
+        },
+        {
+          "query": "Q48",
+          "origin": "patient_query",
+          "rank": 4,
+          "score": 0.7521231770515442
+        },
+        {
+          "query": "Q49",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.7267674803733826
+        },
+        {
+          "query": "Q51",
+          "origin": "patient_query",
+          "rank": 3,
+          "score": 0.8081784844398499
+        },
+        {
+          "query": "Q52",
+          "origin": "patient_query",
+          "rank": 5,
+          "score": 0.7813509702682495
+        },
+        {
+          "query": "Q53",
+          "origin": "patient_query",
+          "rank": 4,
+          "score": 0.7252651453018188
+        },
+        {
+          "query": "Q56",
+          "origin": "patient_query",
+          "rank": 3,
+          "score": 0.6869925260543823
+        },
+        {
+          "query": "Q57",
+          "origin": "patient_query",
+          "rank": 4,
+          "score": 0.6768493056297302
+        },
+        {
+          "query": "Q58",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.7477595210075378
+        },
+        {
+          "query": "Q124",
+          "origin": "graph_guided",
+          "rank": 1,
+          "score": 0.8211313486099243
+        },
+        {
+          "query": "Q127",
+          "origin": "graph_guided",
+          "rank": 2,
+          "score": 0.7267674803733826
+        }
+      ],
+      "graph_facts": [],
+      "tokens": 111
+    },
+    "T4": {
+      "kind": "label_passage",
+      "chunk_id": "710fa393d266ad92fa1d42e45b50421d0013d6d442b1d72a092561e788010c35",
+      "text": "in Syndrome [see Warnings and Precautions ( 5.8 )] • Seizures [see Warnings and Precautions ( 5.9 )] • Suicide [see Warnings and Precautions ( 5.10 )] • Adrenal Insufficiency [see Warnings and Precautions ( 5.11 )] • Severe Hypotension [see Warnings and Precautions ( 5.13 )] • Gastrointestinal Adverse Reactions [see Warnings and Precautions ( 5.15 )] • Hypersensitivity Reactions [see Warnings and Precautions( 5.16 )] • Withdrawal [see Warnings and Precautions ( 5.17 )] Most common adverse reactions (≥10% and ≥2 x placebo rate): Dizziness, constipation, nausea, headache, somnolence, flushing, pruritus, vomiting",
+      "drug": {
+        "name": "Tramadol",
+        "source": "DrugBank",
+        "id": "DB00193"
+      },
+      "section": "adverse_reactions",
+      "best_score": 0.8384912014007568,
+      "rrf": 0.143426,
+      "labels": [
+        {
+          "api": "openfda",
+          "set_id": "00b7f61b-5173-43e6-a3f9-d2efbda40c19",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00b7f61b-5173-43e6-a3f9-d2efbda40c19",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q46",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.8384912014007568
+        },
+        {
+          "query": "Q47",
+          "origin": "patient_query",
+          "rank": 3,
+          "score": 0.808310329914093
+        },
+        {
+          "query": "Q48",
+          "origin": "patient_query",
+          "rank": 5,
+          "score": 0.7509809136390686
+        },
+        {
+          "query": "Q49",
+          "origin": "patient_query",
+          "rank": 4,
+          "score": 0.7184087634086609
+        },
+        {
+          "query": "Q50",
+          "origin": "patient_query",
+          "rank": 4,
+          "score": 0.7155356407165527
+        },
+        {
+          "query": "Q52",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.801582932472229
+        },
+        {
+          "query": "Q54",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.7449528574943542
+        },
+        {
+          "query": "Q56",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.6890764832496643
+        },
+        {
+          "query": "Q58",
+          "origin": "patient_query",
+          "rank": 3,
+          "score": 0.7458745837211609
+        },
+        {
+          "query": "Q124",
+          "origin": "graph_guided",
+          "rank": 3,
+          "score": 0.808310329914093
+        },
+        {
+          "query": "Q136",
+          "origin": "graph_guided",
+          "rank": 1,
+          "score": 0.8384912014007568
+        }
+      ],
+      "graph_facts": [
+        {
+          "id": "G43",
+          "terms": [
+            "Nausea"
+          ]
+        }
+      ],
+      "tokens": 165
+    },
+    "T5": {
+      "kind": "label_passage",
+      "chunk_id": "32860c3f15b0241945e9815d94daf836ec96c8da4a88573b553cb7a5487719cc",
+      "text": "disease or intercurrent illness. The following analysis summarizes experience during the first 12 weeks of therapy with clarithromycin. Data are reported separately for trial 1 (randomized, double-blind) and trial 2 (open-labeled, compassionate use) and also combined. Adverse reactions were reported less frequently in trial 2, which may be due in part to differences in monitoring between the two studies. In adult patients receiving clarithromycin 500 mg twice a day, the most frequently reported adverse reactions, considered possibly or possibly related to study drug, with an incidence of 5% or greater, are listed below (Table 6).",
+      "drug": {
+        "name": "Clarithromycin",
+        "source": "DrugBank",
+        "id": "DB01211"
+      },
+      "section": "adverse_reactions",
+      "best_score": 0.7897112965583801,
+      "rrf": 0.143168,
+      "labels": [
+        {
+          "api": "dailymed",
+          "set_id": "1cb8a78a-0f07-49e8-a23e-a77628006209",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1cb8a78a-0f07-49e8-a23e-a77628006209",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q76",
+          "origin": "patient_query",
+          "rank": 4,
+          "score": 0.7897112965583801
+        },
+        {
+          "query": "Q77",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.7562277913093567
+        },
+        {
+          "query": "Q80",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.6946437954902649
+        },
+        {
+          "query": "Q81",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.6665066480636597
+        },
+        {
+          "query": "Q82",
+          "origin": "patient_query",
+          "rank": 5,
+          "score": 0.7083100080490112
+        },
+        {
+          "query": "Q84",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.6805146336555481
+        },
+        {
+          "query": "Q86",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.6620067954063416
+        },
+        {
+          "query": "Q87",
+          "origin": "patient_query",
+          "rank": 5,
+          "score": 0.7367432117462158
+        },
+        {
+          "query": "Q88",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.6679719090461731
+        },
+        {
+          "query": "Q120",
+          "origin": "graph_guided",
+          "rank": 2,
+          "score": 0.7562277913093567
+        },
+        {
+          "query": "Q128",
+          "origin": "graph_guided",
+          "rank": 2,
+          "score": 0.6946437954902649
+        }
+      ],
+      "graph_facts": [],
+      "tokens": 134
+    },
+    "T6": {
+      "kind": "label_passage",
+      "chunk_id": "b2c3749e9eb16f417a8c13c95fd9d0d927eb00b356832bf56e9039ca216620c1",
+      "text": "disorders Headache 5.4 6.0 5.9 5.8 Gastrointestinal system disorders Diarrhea 2.2 5.0 3.7 2.8 Infections and infestations Influenza 0.8 1.0 1.9 2.3 Upper respiratory tract infection 2.7 5.0 5.0 3.6 Musculoskeletal and connective tissue disorders Myalgia 2.4 2.3 2.6 3.6 Pain in extremity 1.3 3.0 2.0 2.3 1.",
+      "drug": {
+        "name": "Simvastatin",
+        "source": "DrugBank",
+        "id": "DB00641"
+      },
+      "section": "adverse_reactions",
+      "best_score": 0.831346869468689,
+      "rrf": 0.129594,
+      "labels": [
+        {
+          "api": "openfda",
+          "set_id": "023ca87a-1b04-8c17-dc4f-e2758b0771e2",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=023ca87a-1b04-8c17-dc4f-e2758b0771e2",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q17",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.7704359292984009
+        },
+        {
+          "query": "Q18",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.6631636619567871
+        },
+        {
+          "query": "Q20",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.831346869468689
+        },
+        {
+          "query": "Q21",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.6793698072433472
+        },
+        {
+          "query": "Q24",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.7294270992279053
+        },
+        {
+          "query": "Q25",
+          "origin": "patient_query",
+          "rank": 3,
+          "score": 0.7240481376647949
+        },
+        {
+          "query": "Q27",
+          "origin": "patient_query",
+          "rank": 4,
+          "score": 0.6825731992721558
+        },
+        {
+          "query": "Q28",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.7182585597038269
+        },
+        {
+          "query": "Q130",
+          "origin": "graph_guided",
+          "rank": 1,
+          "score": 0.831346869468689
+        },
+        {
+          "query": "Q141",
+          "origin": "graph_guided",
+          "rank": 2,
+          "score": 0.6631636619567871
+        }
+      ],
+      "graph_facts": [
+        {
+          "id": "G37",
+          "terms": [
+            "Myalgia"
+          ]
+        }
+      ],
+      "tokens": 114
+    },
+    "T7": {
+      "kind": "label_passage",
+      "chunk_id": "38003b1d75763244b9a449e413f83d6b15255ceb7516bc369dda43176d7d3a7a",
+      "text": "-844-874-7464 or FDA at 1-800-FDA-1088 or www.fda.gov/medwatch . 6.1 Clinical Trials Experience Because clinical trials are conducted under widely varying conditions, adverse reaction rates observed in the clinical trials of a drug cannot be directly compared with rates in the clinical trials of another drug and may not reflect the rates observed in practice. The following adverse reactions have been reported in clinical trials of patients treated with ondansetron, the active ingredient of ondansetron tablets. A causal relationship to therapy with ondansetron was unclear in many cases.",
+      "drug": {
+        "name": "Ondansetron",
+        "source": "DrugBank",
+        "id": "DB00904"
+      },
+      "section": "adverse_reactions",
+      "best_score": 0.8047021627426147,
+      "rrf": 0.127528,
+      "labels": [
+        {
+          "api": "openfda",
+          "set_id": "00b17a8e-9d38-a8d4-e063-6294a90a153e",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00b17a8e-9d38-a8d4-e063-6294a90a153e",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q62",
+          "origin": "patient_query",
+          "rank": 5,
+          "score": 0.775385856628418
+        },
+        {
+          "query": "Q63",
+          "origin": "patient_query",
+          "rank": 3,
+          "score": 0.6981186270713806
+        },
+        {
+          "query": "Q65",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.7262846827507019
+        },
+        {
+          "query": "Q67",
+          "origin": "patient_query",
+          "rank": 3,
+          "score": 0.7619413733482361
+        },
+        {
+          "query": "Q69",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.7260221242904663
+        },
+        {
+          "query": "Q70",
+          "origin": "patient_query",
+          "rank": 3,
+          "score": 0.7395932674407959
+        },
+        {
+          "query": "Q71",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.6665301322937012
+        },
+        {
+          "query": "Q73",
+          "origin": "patient_query",
+          "rank": 3,
+          "score": 0.7333554625511169
+        },
+        {
+          "query": "Q139",
+          "origin": "graph_guided",
+          "rank": 3,
+          "score": 0.6981186270713806
+        },
+        {
+          "query": "Q144",
+          "origin": "graph_guided",
+          "rank": 1,
+          "score": 0.8047021627426147
+        }
+      ],
+      "graph_facts": [],
+      "tokens": 125
+    },
+    "T8": {
+      "kind": "label_passage",
+      "chunk_id": "3f19a961849d6682cf7f529bc173088935b0eaa4c42e3eb27519a9a72fe0b6bd",
+      "text": "Precautions (5.8) ] Seizures [see Warnings and Precautions (5.9) ] Suicide [see Warnings and Precautions (5.10) ] Adrenal Insufficiency [see Warnings and Precautions (5.11) ] Severe Hypotension [see Warnings and Precautions (5.13) ] Gastrointestinal Adverse Reactions [see Warnings and Precautions (5.15) ] Hypersensitivity Reactions [see Warnings and Precautions (5.16) ] Withdrawal [see Warnings and Precautions (5.17) ]",
+      "drug": {
+        "name": "Tramadol",
+        "source": "DrugBank",
+        "id": "DB00193"
+      },
+      "section": "adverse_reactions",
+      "best_score": 0.8077929019927979,
+      "rrf": 0.127336,
+      "labels": [
+        {
+          "api": "dailymed",
+          "set_id": "9f0e33bd-65f8-446a-886f-e7e16a142ce5",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9f0e33bd-65f8-446a-886f-e7e16a142ce5",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q46",
+          "origin": "patient_query",
+          "rank": 3,
+          "score": 0.8077929019927979
+        },
+        {
+          "query": "Q47",
+          "origin": "patient_query",
+          "rank": 5,
+          "score": 0.7991870641708374
+        },
+        {
+          "query": "Q49",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.7489623427391052
+        },
+        {
+          "query": "Q52",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.7992935180664062
+        },
+        {
+          "query": "Q54",
+          "origin": "patient_query",
+          "rank": 5,
+          "score": 0.7291199564933777
+        },
+        {
+          "query": "Q56",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.6891145706176758
+        },
+        {
+          "query": "Q58",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.7490625381469727
+        },
+        {
+          "query": "Q59",
+          "origin": "patient_query",
+          "rank": 5,
+          "score": 0.6629233956336975
+        },
+        {
+          "query": "Q127",
+          "origin": "graph_guided",
+          "rank": 1,
+          "score": 0.7489623427391052
+        },
+        {
+          "query": "Q136",
+          "origin": "graph_guided",
+          "rank": 3,
+          "score": 0.8077929019927979
+        }
+      ],
+      "graph_facts": [],
+      "tokens": 111
+    },
+    "T9": {
+      "kind": "label_passage",
+      "chunk_id": "2e3e709d5d044729adb91c9aba7360b1a776ec2a9f4677d7e67c1fffcaecc89d",
+      "text": "ia and Allodynia [see Warnings and Precautions ( 5.8 )] Serotonin Syndrome [see Warnings and Precautions ( 5.9 )] Seizures [see Warnings and Precautions ( 5.10 )] Suicide [see Warnings and Precautions ( 5.11 )] Adrenal Insufficiency [see Warnings and Precautions ( 5.13 )] Severe Hypotension [see Warnings and Precautions ( 5.14 )] Gastrointestinal Adverse Reactions [see Warnings and Precautions ( 5.16 )] Hypersensitivity Reactions [see Warnings and Precautions ( 5.17 )] Withdrawal [see Warnings and Precautions ( 5.18 )]",
+      "drug": {
+        "name": "Tramadol",
+        "source": "DrugBank",
+        "id": "DB00193"
+      },
+      "section": "adverse_reactions",
+      "best_score": 0.814867377281189,
+      "rrf": 0.126047,
+      "labels": [
+        {
+          "api": "dailymed",
+          "set_id": "ccb3e0f9-57db-40bc-84d2-b66a827a5b96",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ccb3e0f9-57db-40bc-84d2-b66a827a5b96",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q46",
+          "origin": "patient_query",
+          "rank": 5,
+          "score": 0.7948306202888489
+        },
+        {
+          "query": "Q47",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.814867377281189
+        },
+        {
+          "query": "Q48",
+          "origin": "patient_query",
+          "rank": 3,
+          "score": 0.7552811503410339
+        },
+        {
+          "query": "Q49",
+          "origin": "patient_query",
+          "rank": 3,
+          "score": 0.7254398465156555
+        },
+        {
+          "query": "Q53",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.7336572408676147
+        },
+        {
+          "query": "Q56",
+          "origin": "patient_query",
+          "rank": 5,
+          "score": 0.6766449213027954
+        },
+        {
+          "query": "Q57",
+          "origin": "patient_query",
+          "rank": 5,
+          "score": 0.674328625202179
+        },
+        {
+          "query": "Q58",
+          "origin": "patient_query",
+          "rank": 4,
+          "score": 0.735929548740387
+        },
+        {
+          "query": "Q124",
+          "origin": "graph_guided",
+          "rank": 2,
+          "score": 0.814867377281189
+        },
+        {
+          "query": "Q127",
+          "origin": "graph_guided",
+          "rank": 3,
+          "score": 0.7254398465156555
+        },
+        {
+          "query": "Q142",
+          "origin": "graph_guided",
+          "rank": 3,
+          "score": 0.7552811503410339
+        }
+      ],
+      "graph_facts": [],
+      "tokens": 136
+    },
+    "T10": {
+      "kind": "label_passage",
+      "chunk_id": "f8dd1a8b10f27be9c079dc9b4c8fe0db5924f70816de94576d612d8f008fe1be",
+      "text": "especially when used in combination with other medications (e.g., opioid analgesics), alcohol, and/or illicit substances. Inform patients about the signs and symptoms of benzodiazepine abuse, misuse, and addiction; to seek medical help if they develop these signs and/or symptoms; and on the proper disposal of unused drug (see and DRUG ABUSE AND DEPENDENCE ). Withdrawal Reactions Inform patients that the continued use of lorazepam may lead to clinically significant physical dependence and that abrupt discontinuation or rapid dosage reduction of lorazepam may precipitate acute withdrawal reactions, which can be life-threatening.",
+      "drug": {
+        "name": "Lorazepam",
+        "source": "DrugBank",
+        "id": "DB00186"
+      },
+      "section": "precautions",
+      "best_score": 0.7895728349685669,
+      "rrf": 0.113721,
+      "labels": [
+        {
+          "api": "openfda",
+          "set_id": "00960fbd-a5da-408b-9867-62982f20906f",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00960fbd-a5da-408b-9867-62982f20906f",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q31",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.7588762044906616
+        },
+        {
+          "query": "Q32",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.7799187898635864
+        },
+        {
+          "query": "Q35",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.6700356006622314
+        },
+        {
+          "query": "Q37",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.7230948209762573
+        },
+        {
+          "query": "Q39",
+          "origin": "patient_query",
+          "rank": 4,
+          "score": 0.6284632682800293
+        },
+        {
+          "query": "Q40",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.7030307054519653
+        },
+        {
+          "query": "Q43",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.6651387214660645
+        },
+        {
+          "query": "Q93",
+          "origin": "graph_guided",
+          "rank": 1,
+          "score": 0.5957348346710205
+        },
+        {
+          "query": "Q121",
+          "origin": "graph_guided",
+          "rank": 1,
+          "score": 0.7799187898635864
+        },
+        {
+          "query": "Q133",
+          "origin": "graph_guided",
+          "rank": 2,
+          "score": 0.7588762044906616
+        },
+        {
+          "query": "Q143",
+          "origin": "graph_guided",
+          "rank": 1,
+          "score": 0.7895728349685669
+        }
+      ],
+      "graph_facts": [],
+      "tokens": 136
+    },
+    "T11": {
+      "kind": "label_passage",
+      "chunk_id": "1eb0283384e7a6d7f90090d3ea922ea67cea259ffca098ec34f0ca6cbf7ef403",
+      "text": "the first year and then notably decreased during the subsequent years of treatment. In this trial, patients were carefully monitored and some interacting medicinal products were excluded. Other adverse reactions reported with simvastatin in placebo-controlled clinical studies, regardless of causality assessment: Cardiac disorders: atrial fibrillation; Ear and labyrinth disorders: vertigo; Gastrointestinal disorders: abdominal pain, constipation, dyspepsia, flatulence, gastritis; Skin and subcutaneous tissue disorders: eczema, rash; Endocrine disorders: diabetes mellitus; Infections and infestations: bronchitis, sinusitis, urinary tract infections; Body as a whole – general disorders: asthenia, edema/swelling; Psychiatric disorders: insomnia",
+      "drug": {
+        "name": "Simvastatin",
+        "source": "DrugBank",
+        "id": "DB00641"
+      },
+      "section": "adverse_reactions",
+      "best_score": 0.780883252620697,
+      "rrf": 0.112168,
+      "labels": [
+        {
+          "api": "openfda",
+          "set_id": "023ca87a-1b04-8c17-dc4f-e2758b0771e2",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=023ca87a-1b04-8c17-dc4f-e2758b0771e2",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q16",
+          "origin": "patient_query",
+          "rank": 4,
+          "score": 0.780883252620697
+        },
+        {
+          "query": "Q18",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.680980920791626
+        },
+        {
+          "query": "Q19",
+          "origin": "patient_query",
+          "rank": 3,
+          "score": 0.6818678379058838
+        },
+        {
+          "query": "Q21",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.6748256683349609
+        },
+        {
+          "query": "Q23",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.7474949359893799
+        },
+        {
+          "query": "Q25",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.7314502000808716
+        },
+        {
+          "query": "Q30",
+          "origin": "patient_query",
+          "rank": 4,
+          "score": 0.6539813280105591
+        },
+        {
+          "query": "Q141",
+          "origin": "graph_guided",
+          "rank": 1,
+          "score": 0.680980920791626
+        }
+      ],
+      "graph_facts": [],
+      "tokens": 164
+    },
+    "T12": {
+      "kind": "label_passage",
+      "chunk_id": "3e40c6ae66d4ad09a88c5b6cffa35f1e999107fb556f80eb30c053b0676c3471",
+      "text": "especially when used in combination with other medications (e.g., opioid analgesics), alcohol, and/or illicit substances. Inform patients about the signs and symptoms of benzodiazepine abuse, misuse, and addiction; to seek medical help if they develop these signs and/or symptoms; and on the proper disposal of unused drug (see WARNINGS: Abuse Misuse, and Addiction and DRUG ABUSE AND DEPENDENCE ). Withdrawal Reactions Inform patients that the continued use of lorazepam may lead to clinically significant physical dependence and that abrupt discontinuation or rapid dosage reduction of lorazepam may precipitate acute withdrawal reactions, which can be life-threatening.",
+      "drug": {
+        "name": "Lorazepam",
+        "source": "DrugBank",
+        "id": "DB00186"
+      },
+      "section": "precautions",
+      "best_score": 0.7881028056144714,
+      "rrf": 0.112167,
+      "labels": [
+        {
+          "api": "openfda",
+          "set_id": "0418ad09-3069-4381-9a8f-e41b234fdac6",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0418ad09-3069-4381-9a8f-e41b234fdac6",
+          "review_required": true
+        },
+        {
+          "api": "openfda",
+          "set_id": "0681c8db-ff09-4258-a5e0-76a26b0ea0af",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0681c8db-ff09-4258-a5e0-76a26b0ea0af",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q31",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.7612898349761963
+        },
+        {
+          "query": "Q32",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.7797316908836365
+        },
+        {
+          "query": "Q35",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.6625093817710876
+        },
+        {
+          "query": "Q37",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.7199077010154724
+        },
+        {
+          "query": "Q39",
+          "origin": "patient_query",
+          "rank": 5,
+          "score": 0.6255338191986084
+        },
+        {
+          "query": "Q40",
+          "origin": "patient_query",
+          "rank": 3,
+          "score": 0.6969245076179504
+        },
+        {
+          "query": "Q43",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.6647672653198242
+        },
+        {
+          "query": "Q93",
+          "origin": "graph_guided",
+          "rank": 2,
+          "score": 0.5942208766937256
+        },
+        {
+          "query": "Q121",
+          "origin": "graph_guided",
+          "rank": 2,
+          "score": 0.7797316908836365
+        },
+        {
+          "query": "Q133",
+          "origin": "graph_guided",
+          "rank": 1,
+          "score": 0.7612898349761963
+        },
+        {
+          "query": "Q143",
+          "origin": "graph_guided",
+          "rank": 2,
+          "score": 0.7881028056144714
+        }
+      ],
+      "graph_facts": [],
+      "tokens": 144
+    },
+    "T13": {
+      "kind": "label_passage",
+      "chunk_id": "8a0f2ec02b385977590b57e85b65bc3135c661043025c6220e1631b36f539dca",
+      "text": "lemia; major surgery; trauma; severe metabolic, endocrine, or electrolyte disorders; or uncontrolled epilepsy. Inform patients of the risk of myopathy and rhabdomyolysis when starting or increasing the simvastatin dosage and advise patients receiving an 80 mg daily dosage of simvastatin tablet USP of the increased risk of myopathy and rhabdomyolysis. Instruct patients to promptly report any unexplained muscle pain, tenderness or weakness, particularly if accompanied by malaise or fever.",
+      "drug": {
+        "name": "Simvastatin",
+        "source": "DrugBank",
+        "id": "DB00641"
+      },
+      "section": "warnings_and_cautions",
+      "best_score": 0.7604721784591675,
+      "rrf": 0.095278,
+      "labels": [
+        {
+          "api": "openfda",
+          "set_id": "00896fff-081d-4553-be8c-1999a8a73dda",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00896fff-081d-4553-be8c-1999a8a73dda",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q20",
+          "origin": "patient_query",
+          "rank": 5,
+          "score": 0.7604721784591675
+        },
+        {
+          "query": "Q21",
+          "origin": "patient_query",
+          "rank": 3,
+          "score": 0.6643900871276855
+        },
+        {
+          "query": "Q23",
+          "origin": "patient_query",
+          "rank": 4,
+          "score": 0.6638282537460327
+        },
+        {
+          "query": "Q24",
+          "origin": "patient_query",
+          "rank": 3,
+          "score": 0.6973759531974792
+        },
+        {
+          "query": "Q26",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.6970248818397522
+        },
+        {
+          "query": "Q27",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.6873933672904968
+        },
+        {
+          "query": "Q116",
+          "origin": "graph_guided",
+          "rank": 1,
+          "score": 0.6269184350967407
+        }
+      ],
+      "graph_facts": [],
+      "tokens": 117
+    },
+    "T14": {
+      "kind": "label_passage",
+      "chunk_id": "441a8f92fae2acd52f24f5840935540aa6ba5d2aa33a68b07f99712dbcd35b8a",
+      "text": "(n = 550) Placebo (n = 531) Headache 49 (9%) 27 (5%) Hypoxia 49 (9%) 35 (7%) Pyrexia 45 (8%) 34 (6%) Dizziness 36 (7%) 34 (6%) Gynecological disorder 36 (7%) 33 (6%) Anxiety/Agitation 33 (6%) 29 (5%) Urinary retention 28 (5%) 18 (3%) Pruritus 27 (5%) 20 (4%) a Reported in greater than or equal to 5% of patients treated with ondansetron and at a rate that exceeded placebo.",
+      "drug": {
+        "name": "Ondansetron",
+        "source": "DrugBank",
+        "id": "DB00904"
+      },
+      "section": "adverse_reactions",
+      "best_score": 0.7855152487754822,
+      "rrf": 0.09527,
+      "labels": [
+        {
+          "api": "openfda",
+          "set_id": "00327696-c496-4c83-a63e-9e29fd6246d4",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00327696-c496-4c83-a63e-9e29fd6246d4",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q62",
+          "origin": "patient_query",
+          "rank": 3,
+          "score": 0.7855152487754822
+        },
+        {
+          "query": "Q65",
+          "origin": "patient_query",
+          "rank": 3,
+          "score": 0.721668541431427
+        },
+        {
+          "query": "Q66",
+          "origin": "patient_query",
+          "rank": 5,
+          "score": 0.7088671922683716
+        },
+        {
+          "query": "Q67",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.7624385952949524
+        },
+        {
+          "query": "Q68",
+          "origin": "patient_query",
+          "rank": 3,
+          "score": 0.7152326107025146
+        },
+        {
+          "query": "Q69",
+          "origin": "patient_query",
+          "rank": 3,
+          "score": 0.7258508205413818
+        },
+        {
+          "query": "Q122",
+          "origin": "graph_guided",
+          "rank": 3,
+          "score": 0.7855152487754822
+        }
+      ],
+      "graph_facts": [
+        {
+          "id": "G29",
+          "terms": [
+            "Agitation"
+          ]
+        }
+      ],
+      "tokens": 145
+    },
+    "T15": {
+      "kind": "label_passage",
+      "chunk_id": "ef4164f7fe7bd7a12c2f5c2e552fc74cc9fbec9233c36509c612fe0319bb09a8",
+      "text": "nia, irritability, hostility, aggressiveness, impulsivity, akathisia (psychomotor restlessness), hypomania, mania, other unusual changes in behavior, worsening of depression, and suicidal ideation, especially early during antidepressant treatment and when the dose is adjusted up or down. Families and caregivers of patients should be advised to look for the emergence of such symptoms on a day-to-day basis, since changes may be abrupt. Such symptoms should be reported to the patient's prescriber or health professional, especially if they are severe, abrupt in onset, or were not part of the patient's presenting symptoms.",
+      "drug": {
+        "name": "Sertraline",
+        "source": "DrugBank",
+        "id": "DB01104"
+      },
+      "section": "precautions",
+      "best_score": 0.8184285163879395,
+      "rrf": 0.094526,
+      "labels": [
+        {
+          "api": "openfda",
+          "set_id": "00179766-980b-44b0-99d3-1fee2bb27e37",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00179766-980b-44b0-99d3-1fee2bb27e37",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q1",
+          "origin": "patient_query",
+          "rank": 5,
+          "score": 0.7526988983154297
+        },
+        {
+          "query": "Q2",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.8184285163879395
+        },
+        {
+          "query": "Q3",
+          "origin": "patient_query",
+          "rank": 3,
+          "score": 0.7231713533401489
+        },
+        {
+          "query": "Q5",
+          "origin": "patient_query",
+          "rank": 4,
+          "score": 0.656282901763916
+        },
+        {
+          "query": "Q8",
+          "origin": "patient_query",
+          "rank": 4,
+          "score": 0.7129529714584351
+        },
+        {
+          "query": "Q13",
+          "origin": "patient_query",
+          "rank": 4,
+          "score": 0.6745855808258057
+        },
+        {
+          "query": "Q123",
+          "origin": "graph_guided",
+          "rank": 1,
+          "score": 0.8184285163879395
+        },
+        {
+          "query": "Q140",
+          "origin": "graph_guided",
+          "rank": 1,
+          "score": 0.7231713533401489
+        }
+      ],
+      "graph_facts": [],
+      "tokens": 140
+    },
+    "T16": {
+      "kind": "label_passage",
+      "chunk_id": "518023644839f1efc09f79368fd26096ca7099fa5a86c03bfe78d4319084e022",
+      "text": "(888) 721-7115 or FDA at 1-800-FDA-1088 or www.fda.gov/medwatch. 6.1 Clinical Trials Experience Because clinical trials are conducted under widely varying conditions, adverse reaction rates observed in the clinical trials of a drug cannot be directly compared with rates in the clinical trials of another drug and may not reflect the rates observed in practice. The following adverse reactions have been reported in clinical trials of patients treated with ondansetron, the active ingredient of ondansetron. A causal relationship to therapy with ondansetron was unclear in many cases.",
+      "drug": {
+        "name": "Ondansetron",
+        "source": "DrugBank",
+        "id": "DB00904"
+      },
+      "section": "adverse_reactions",
+      "best_score": 0.8019054532051086,
+      "rrf": 0.094045,
+      "labels": [
+        {
+          "api": "openfda",
+          "set_id": "02ddd5f5-76d3-4f1c-9af3-d39e05a19c29",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=02ddd5f5-76d3-4f1c-9af3-d39e05a19c29",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q63",
+          "origin": "patient_query",
+          "rank": 5,
+          "score": 0.6952849626541138
+        },
+        {
+          "query": "Q65",
+          "origin": "patient_query",
+          "rank": 5,
+          "score": 0.718426525592804
+        },
+        {
+          "query": "Q69",
+          "origin": "patient_query",
+          "rank": 5,
+          "score": 0.7217524647712708
+        },
+        {
+          "query": "Q70",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.7440087199211121
+        },
+        {
+          "query": "Q71",
+          "origin": "patient_query",
+          "rank": 3,
+          "score": 0.662197470664978
+        },
+        {
+          "query": "Q73",
+          "origin": "patient_query",
+          "rank": 4,
+          "score": 0.7327347993850708
+        },
+        {
+          "query": "Q144",
+          "origin": "graph_guided",
+          "rank": 2,
+          "score": 0.8019054532051086
+        }
+      ],
+      "graph_facts": [],
+      "tokens": 124
+    },
+    "T17": {
+      "kind": "label_passage",
+      "chunk_id": "670afc153afc5ad41d1a59641524efa281ed91477e7c8205c2bb1245195f1c18",
+      "text": "flushing, hyperthermia), neuromuscular symptoms (e.g., tremor, rigidity, myoclonus, hyperreflexia, incoordination), seizures, with or without gastrointestinal symptoms (e.g., nausea, vomiting, diarrhea). Patients should be monitored for the emergence of serotonin syndrome, especially with concomitant use of ondansetron and other serotonergic drugs. If symptoms of serotonin syndrome occur, discontinue ondansetron and initiate supportive treatment.",
+      "drug": {
+        "name": "Ondansetron",
+        "source": "DrugBank",
+        "id": "DB00904"
+      },
+      "section": "warnings_and_cautions",
+      "best_score": 0.8225557804107666,
+      "rrf": 0.080934,
+      "labels": [
+        {
+          "api": "openfda",
+          "set_id": "00327696-c496-4c83-a63e-9e29fd6246d4",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00327696-c496-4c83-a63e-9e29fd6246d4",
+          "review_required": true
+        },
+        {
+          "api": "openfda",
+          "set_id": "00b17a8e-9d38-a8d4-e063-6294a90a153e",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00b17a8e-9d38-a8d4-e063-6294a90a153e",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q62",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.8225557804107666
+        },
+        {
+          "query": "Q63",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.7703436017036438
+        },
+        {
+          "query": "Q66",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.7311868667602539
+        },
+        {
+          "query": "Q68",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.7157437801361084
+        },
+        {
+          "query": "Q75",
+          "origin": "patient_query",
+          "rank": 4,
+          "score": 0.702195405960083
+        },
+        {
+          "query": "Q99",
+          "origin": "graph_guided",
+          "rank": 1,
+          "score": 0.6798377633094788
+        },
+        {
+          "query": "Q122",
+          "origin": "graph_guided",
+          "rank": 1,
+          "score": 0.8225557804107666
+        },
+        {
+          "query": "Q139",
+          "origin": "graph_guided",
+          "rank": 1,
+          "score": 0.7703436017036438
+        }
+      ],
+      "graph_facts": [
+        {
+          "id": "G46",
+          "terms": [
+            "Tremor"
+          ]
+        }
+      ],
+      "tokens": 119
+    },
+    "T18": {
+      "kind": "label_passage",
+      "chunk_id": "993814aa06706ac5d191fec53eefeca937c9cd544434cc3f5f5fc74375d96400",
+      "text": ", menorrhagia, balanoposthitis, breast enlargement, atrophic vaginitis, acute female mastitis. Respiratory System Disorders – Frequent: rhinitis; Infrequent: coughing, dyspnea, upper respiratory tract infection, epistaxis, bronchospasm, sinusitis; Rare: hyperventilation, bradypnea, stridor, apnea, bronchitis, hemoptysis, hypoventilation, laryngismus, laryngitis.",
+      "drug": {
+        "name": "Sertraline",
+        "source": "DrugBank",
+        "id": "DB01104"
+      },
+      "section": "adverse_reactions",
+      "best_score": 0.8052311539649963,
+      "rrf": 0.080438,
+      "labels": [
+        {
+          "api": "openfda",
+          "set_id": "00179766-980b-44b0-99d3-1fee2bb27e37",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00179766-980b-44b0-99d3-1fee2bb27e37",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q5",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.6978822946548462
+        },
+        {
+          "query": "Q9",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.666522741317749
+        },
+        {
+          "query": "Q10",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.8052311539649963
+        },
+        {
+          "query": "Q11",
+          "origin": "patient_query",
+          "rank": 3,
+          "score": 0.5915395021438599
+        },
+        {
+          "query": "Q13",
+          "origin": "patient_query",
+          "rank": 5,
+          "score": 0.6721721291542053
+        },
+        {
+          "query": "Q129",
+          "origin": "graph_guided",
+          "rank": 1,
+          "score": 0.6978822946548462
+        }
+      ],
+      "graph_facts": [],
+      "tokens": 114
+    },
+    "T19": {
+      "kind": "label_passage",
+      "chunk_id": "833b2b4bc7bd4209e200c0bbd99eac40d7c9561ea8270096527ed331b1b2e8c0",
+      "text": "plopiaandblurredvision),dysarthria/slurred speech,change in libido,impotence,decreasedorgasm;headache,coma;respiratorydepression,apnea,worsening of sleepapnea,worsening of obstructivepulmonarydisease;gastrointestinalsymptoms includingnausea,change in appetite,constipation,jaundice,increase in bilirubin,increase in liver transaminases,increase in alkalinephosphatase;hypersensitivityreactions,anaphylactoidreactions;dermatologicalsymptoms,allergicskinreactions,alopecia;syndrome of inappropriateantidiuretic hormone(SIADH),hyp",
+      "drug": {
+        "name": "Lorazepam",
+        "source": "DrugBank",
+        "id": "DB00186"
+      },
+      "section": "adverse_reactions",
+      "best_score": 0.6529264450073242,
+      "rrf": 0.079157,
+      "labels": [
+        {
+          "api": "openfda",
+          "set_id": "0418ad09-3069-4381-9a8f-e41b234fdac6",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0418ad09-3069-4381-9a8f-e41b234fdac6",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q34",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.6358296275138855
+        },
+        {
+          "query": "Q35",
+          "origin": "patient_query",
+          "rank": 4,
+          "score": 0.6529264450073242
+        },
+        {
+          "query": "Q41",
+          "origin": "patient_query",
+          "rank": 5,
+          "score": 0.6120485663414001
+        },
+        {
+          "query": "Q43",
+          "origin": "patient_query",
+          "rank": 4,
+          "score": 0.6496387124061584
+        },
+        {
+          "query": "Q44",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.5848489999771118
+        }
+      ],
+      "graph_facts": [],
+      "tokens": 164
+    },
+    "T20": {
+      "kind": "label_passage",
+      "chunk_id": "7b13b4001b2c8e5745b0d8acd418eaa8f7566dcf2dcb067fceb3bfe53c2f486b",
+      "text": "Hyperalgesia and Allodynia [See Warnings and Precautions (5.8)] Serotonin Syndrome [see Warnings and Precautions (5.9)] Seizures [see Warnings and Precautions (5.10)] Suicide [see Warnings and Precautions (5.11)] Adrenal Insufficiency [see Warnings and Precautions (5.13)] Severe Hypotension [see Warnings and Precautions (5.14)] Gastrointestinal Adverse Reactions [see Warnings and Precautions (5.16)] Hypersensitivity Reactions [see Warnings and Precautions (5.17)] Withdrawal [see Warnings and Precautions (5.18)] Most common adverse reactions (≥10% and ≥2 x placebo rate): Dizziness, constipation, nausea",
+      "drug": {
+        "name": "Tramadol",
+        "source": "DrugBank",
+        "id": "DB00193"
+      },
+      "section": "adverse_reactions",
+      "best_score": 0.8298299908638,
+      "rrf": 0.078885,
+      "labels": [
+        {
+          "api": "openfda",
+          "set_id": "004de5a4-80f8-4040-a6ea-be5e99352a36",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=004de5a4-80f8-4040-a6ea-be5e99352a36",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q46",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.8298299908638
+        },
+        {
+          "query": "Q47",
+          "origin": "patient_query",
+          "rank": 4,
+          "score": 0.8058685064315796
+        },
+        {
+          "query": "Q52",
+          "origin": "patient_query",
+          "rank": 3,
+          "score": 0.7950129508972168
+        },
+        {
+          "query": "Q53",
+          "origin": "patient_query",
+          "rank": 3,
+          "score": 0.7256180047988892
+        },
+        {
+          "query": "Q58",
+          "origin": "patient_query",
+          "rank": 5,
+          "score": 0.7228986024856567
+        },
+        {
+          "query": "Q136",
+          "origin": "graph_guided",
+          "rank": 2,
+          "score": 0.8298299908638
+        }
+      ],
+      "graph_facts": [
+        {
+          "id": "G43",
+          "terms": [
+            "Nausea"
+          ]
+        }
+      ],
+      "tokens": 165
+    },
+    "T21": {
+      "kind": "label_passage",
+      "chunk_id": "353a92b461a332bbeb323ca072d9939572e87518b0bf0465c595b476895c85d8",
+      "text": "s prescriber or health professional, especially if they are severe, abrupt in onset, or were not part of the patient's presenting symptoms. Symptoms such as these may be associated with an increased risk for suicidal thinking and behavior and indicate a need for very close monitoring and possibly changes in the medication. Patients should be cautioned about the risk of serotonin syndrome with the concomitant use of SNRIs and SSRIs, including Sertraline hydrochloride, and triptans, tramadol, or other serotonergic agents.",
+      "drug": {
+        "name": "Sertraline",
+        "source": "DrugBank",
+        "id": "DB01104"
+      },
+      "section": "precautions",
+      "best_score": 0.7737189531326294,
+      "rrf": 0.078885,
+      "labels": [
+        {
+          "api": "openfda",
+          "set_id": "00179766-980b-44b0-99d3-1fee2bb27e37",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00179766-980b-44b0-99d3-1fee2bb27e37",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q2",
+          "origin": "patient_query",
+          "rank": 4,
+          "score": 0.7737189531326294
+        },
+        {
+          "query": "Q5",
+          "origin": "patient_query",
+          "rank": 5,
+          "score": 0.6559758186340332
+        },
+        {
+          "query": "Q8",
+          "origin": "patient_query",
+          "rank": 3,
+          "score": 0.7160595655441284
+        },
+        {
+          "query": "Q9",
+          "origin": "patient_query",
+          "rank": 3,
+          "score": 0.6501609086990356
+        },
+        {
+          "query": "Q10",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.7176188826560974
+        },
+        {
+          "query": "Q114",
+          "origin": "graph_guided",
+          "rank": 1,
+          "score": 0.6747502088546753
+        }
+      ],
+      "graph_facts": [
+        {
+          "id": "G12",
+          "terms": [
+            "Tramadol"
+          ]
+        },
+        {
+          "id": "G57",
+          "terms": [
+            "Tramadol"
+          ]
+        },
+        {
+          "id": "G67",
+          "terms": [
+            "Tramadol"
+          ]
+        },
+        {
+          "id": "G83",
+          "terms": [
+            "Tramadol"
+          ]
+        },
+        {
+          "id": "G89",
+          "terms": [
+            "Tramadol"
+          ]
+        },
+        {
+          "id": "G90",
+          "terms": [
+            "Tramadol"
+          ]
+        }
+      ],
+      "tokens": 115
+    },
+    "T22": {
+      "kind": "label_passage",
+      "chunk_id": "8b4106507fc335956fc1f7e7d176f409653193cf615e1b8d8fc855e59f0e9c4c",
+      "text": "those events possibly or probably related to study drug and excludes concurrent conditions b 2% or greater Adverse Reaction Incidence Rates for either treatment group c Significant higher incidence compared to the placebo-treated group Discontinuation due to adverse reactions occurred in 18% of patients receiving clarithromycin compared to 17% of patients receiving placebo in this trial. Primary reasons for discontinuation in clarithromycin treated patients include headache, nausea, vomiting, depression, and taste perversion. Changes in Laboratory Values Selected laboratory adverse experiences that were reported during therapy in greater than 2 % of adult patients treated with clarithromycin in a randomized double-blind clinical trial involving 682 patients are presented in Table 5.",
+      "drug": {
+        "name": "Clarithromycin",
+        "source": "DrugBank",
+        "id": "DB01211"
+      },
+      "section": "adverse_reactions",
+      "best_score": 0.7880114316940308,
+      "rrf": 0.078172,
+      "labels": [
+        {
+          "api": "openfda",
+          "set_id": "0c4db97f-f4c9-4cac-9f12-9db1d967ebeb",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0c4db97f-f4c9-4cac-9f12-9db1d967ebeb",
+          "review_required": true
+        },
+        {
+          "api": "openfda",
+          "set_id": "0c7d8391-50ef-4827-abe6-e0fc0c2f1636",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0c7d8391-50ef-4827-abe6-e0fc0c2f1636",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q76",
+          "origin": "patient_query",
+          "rank": 5,
+          "score": 0.7880114316940308
+        },
+        {
+          "query": "Q77",
+          "origin": "patient_query",
+          "rank": 4,
+          "score": 0.7444931864738464
+        },
+        {
+          "query": "Q81",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.6691763401031494
+        },
+        {
+          "query": "Q83",
+          "origin": "patient_query",
+          "rank": 5,
+          "score": 0.6585363149642944
+        },
+        {
+          "query": "Q84",
+          "origin": "patient_query",
+          "rank": 5,
+          "score": 0.6500270366668701
+        }
+      ],
+      "graph_facts": [
+        {
+          "id": "G39",
+          "terms": [
+            "Nausea"
+          ]
+        }
+      ],
+      "tokens": 151
+    }
+  },
+  "coverage": {
+    "graph": {
+      "medications": [
+        {
+          "name": "Sertraline",
+          "mapping_status": "mapped",
+          "primekg": {
+            "source": "DrugBank",
+            "id": "DB01104",
+            "name": "Sertraline"
+          },
+          "in_graph": true,
+          "graph_targets_by_relation": {
+            "CONTRAINDICATION": 10,
+            "DRUG_DRUG": 14,
+            "DRUG_EFFECT": 188,
+            "DRUG_PROTEIN": 16,
+            "HAS_LABEL": 6,
+            "INDICATION": 7,
+            "OFF_LABEL_USE": 3
+          }
+        },
+        {
+          "name": "Simvastatin",
+          "mapping_status": "mapped",
+          "primekg": {
+            "source": "DrugBank",
+            "id": "DB00641",
+            "name": "Simvastatin"
+          },
+          "in_graph": true,
+          "graph_targets_by_relation": {
+            "CONTRAINDICATION": 25,
+            "DRUG_DRUG": 16,
+            "DRUG_EFFECT": 64,
+            "DRUG_PROTEIN": 20,
+            "HAS_LABEL": 6,
+            "INDICATION": 12
+          }
+        },
+        {
+          "name": "Lorazepam",
+          "mapping_status": "mapped",
+          "primekg": {
+            "source": "DrugBank",
+            "id": "DB00186",
+            "name": "Lorazepam"
+          },
+          "in_graph": true,
+          "graph_targets_by_relation": {
+            "CONTRAINDICATION": 23,
+            "DRUG_DRUG": 16,
+            "DRUG_EFFECT": 64,
+            "DRUG_PROTEIN": 18,
+            "HAS_LABEL": 6,
+            "INDICATION": 8,
+            "OFF_LABEL_USE": 7
+          }
+        },
+        {
+          "name": "Tramadol",
+          "mapping_status": "mapped",
+          "primekg": {
+            "source": "DrugBank",
+            "id": "DB00193",
+            "name": "Tramadol"
+          },
+          "in_graph": true,
+          "graph_targets_by_relation": {
+            "CONTRAINDICATION": 25,
+            "DRUG_DRUG": 18,
+            "DRUG_EFFECT": 203,
+            "DRUG_PROTEIN": 26,
+            "HAS_LABEL": 6,
+            "INDICATION": 3,
+            "OFF_LABEL_USE": 3
+          }
+        },
+        {
+          "name": "Ondansetron",
+          "mapping_status": "mapped",
+          "primekg": {
+            "source": "DrugBank",
+            "id": "DB00904",
+            "name": "Ondansetron"
+          },
+          "in_graph": true,
+          "graph_targets_by_relation": {
+            "CONTRAINDICATION": 8,
+            "DRUG_DRUG": 14,
+            "DRUG_EFFECT": 54,
+            "DRUG_PROTEIN": 12,
+            "HAS_LABEL": 6,
+            "OFF_LABEL_USE": 1
+          }
+        },
+        {
+          "name": "Clarithromycin",
+          "mapping_status": "mapped",
+          "primekg": {
+            "source": "DrugBank",
+            "id": "DB01211",
+            "name": "Clarithromycin"
+          },
+          "in_graph": true,
+          "graph_targets_by_relation": {
+            "CONTRAINDICATION": 26,
+            "DRUG_DRUG": 12,
+            "DRUG_EFFECT": 88,
+            "DRUG_PROTEIN": 8,
+            "HAS_LABEL": 6,
+            "INDICATION": 9,
+            "OFF_LABEL_USE": 7
+          }
+        }
+      ],
+      "symptoms": [
+        {
+          "name": "Nausea",
+          "mapping_status": "mapped",
+          "primekg": {
+            "source": "HPO",
+            "id": "2018",
+            "name": "Nausea"
+          },
+          "in_graph": true
+        },
+        {
+          "name": "Agitation",
+          "mapping_status": "mapped",
+          "primekg": {
+            "source": "HPO",
+            "id": "713",
+            "name": "Agitation"
+          },
+          "in_graph": true
+        },
+        {
+          "name": "Tremor",
+          "mapping_status": "mapped",
+          "primekg": {
+            "source": "HPO",
+            "id": "1337",
+            "name": "Tremor"
+          },
+          "in_graph": true
+        },
+        {
+          "name": "Hyperhidrosis",
+          "mapping_status": "mapped",
+          "primekg": {
+            "source": "HPO",
+            "id": "975",
+            "name": "Hyperhidrosis"
+          },
+          "in_graph": true
+        },
+        {
+          "name": "Myalgia",
+          "mapping_status": "mapped",
+          "primekg": {
+            "source": "HPO",
+            "id": "3326",
+            "name": "Myalgia"
+          },
+          "in_graph": true
+        }
+      ],
+      "conditions": [
+        {
+          "name": "Major depressive disorder",
+          "mapping_status": "mapped",
+          "primekg": {
+            "source": "MONDO_grouped",
+            "id": "2009_12050_12100",
+            "name": "major depressive disorder"
+          },
+          "in_graph": true
+        },
+        {
+          "name": "Hyperlipidemia",
+          "mapping_status": "mapped",
+          "primekg": {
+            "source": "MONDO_grouped",
+            "id": "21187_11237_11470",
+            "name": "hyperlipidemia"
+          },
+          "in_graph": true
+        },
+        {
+          "name": "Insomnia",
+          "mapping_status": "mapped",
+          "primekg": {
+            "source": "MONDO",
+            "id": "13600",
+            "name": "insomnia (disease)"
+          },
+          "in_graph": true
+        },
+        {
+          "name": "Low back pain",
+          "mapping_status": "unmapped",
+          "in_graph": null
+        },
+        {
+          "name": "Pneumonia",
+          "mapping_status": "mapped",
+          "primekg": {
+            "source": "MONDO",
+            "id": "5249",
+            "name": "pneumonia"
+          },
+          "in_graph": true
+        }
+      ]
+    },
+    "text": [
+      {
+        "drug_name": "Sertraline",
+        "drug_source": "DrugBank",
+        "drug_id": "DB01104",
+        "status": "indexed"
+      },
+      {
+        "drug_name": "Simvastatin",
+        "drug_source": "DrugBank",
+        "drug_id": "DB00641",
+        "status": "indexed"
+      },
+      {
+        "drug_name": "Lorazepam",
+        "drug_source": "DrugBank",
+        "drug_id": "DB00186",
+        "status": "indexed"
+      },
+      {
+        "drug_name": "Tramadol",
+        "drug_source": "DrugBank",
+        "drug_id": "DB00193",
+        "status": "indexed"
+      },
+      {
+        "drug_name": "Ondansetron",
+        "drug_source": "DrugBank",
+        "drug_id": "DB00904",
+        "status": "indexed"
+      },
+      {
+        "drug_name": "Clarithromycin",
+        "drug_source": "DrugBank",
+        "drug_id": "DB01211",
+        "status": "indexed"
+      }
+    ]
+  }
+}

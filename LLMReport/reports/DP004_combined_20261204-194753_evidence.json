@@ -1,0 +1,3660 @@
+{
+  "package": {
+    "items": [
+      "G1",
+      "G2",
+      "G3",
+      "G4",
+      "G5",
+      "G6",
+      "G7",
+      "G8",
+      "G9",
+      "G10",
+      "G11",
+      "G12",
+      "G13",
+      "G15",
+      "G27",
+      "G28",
+      "G29",
+      "G30",
+      "G31",
+      "G32",
+      "G33",
+      "G34",
+      "G35",
+      "G36",
+      "G37",
+      "G38",
+      "G39",
+      "G40",
+      "G41",
+      "G42",
+      "G43",
+      "G44",
+      "G45",
+      "G46",
+      "G47",
+      "G48",
+      "G49",
+      "G17",
+      "G18",
+      "G25",
+      "T261",
+      "T265",
+      "T247",
+      "T250",
+      "T76",
+      "T100",
+      "T21",
+      "T56",
+      "T99",
+      "T2",
+      "T14",
+      "T65"
+    ],
+    "tokens": 2965,
+    "omitted": 274
+  },
+  "evidence": {
+    "G1": {
+      "id": "G1",
+      "template": "drug_interaction",
+      "match": "exact",
+      "statement": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Clarithromycin and Simvastatin.",
+      "drugs": [
+        {
+          "name": "Clarithromycin",
+          "source": "DrugBank",
+          "id": "DB01211"
+        },
+        {
+          "name": "Simvastatin",
+          "source": "DrugBank",
+          "id": "DB00641"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Clarithromycin"
+        },
+        {
+          "category": "medication",
+          "name": "Simvastatin"
+        }
+      ],
+      "graph_nodes": [],
+      "path": [
+        [
+          "Clarithromycin",
+          "synergistic interaction",
+          "Simvastatin"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 1810597
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 1852980
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Clarithromycin and Simvastatin.",
+      "label_passages": [
+        {
+          "id": "T69",
+          "terms": [
+            "Simvastatin"
+          ]
+        },
+        {
+          "id": "T95",
+          "terms": [
+            "Clarithromycin"
+          ]
+        },
+        {
+          "id": "T96",
+          "terms": [
+            "Simvastatin"
+          ]
+        },
+        {
+          "id": "T132",
+          "terms": [
+            "Simvastatin"
+          ]
+        },
+        {
+          "id": "T163",
+          "terms": [
+            "Simvastatin"
+          ]
+        },
+        {
+          "id": "T261",
+          "terms": [
+            "Simvastatin"
+          ]
+        },
+        {
+          "id": "T265",
+          "terms": [
+            "Simvastatin"
+          ]
+        },
+        {
+          "id": "T282",
+          "terms": [
+            "Clarithromycin"
+          ]
+        },
+        {
+          "id": "T286",
+          "terms": [
+            "Clarithromycin"
+          ]
+        },
+        {
+          "id": "T287",
+          "terms": [
+            "Clarithromycin"
+          ]
+        }
+      ],
+      "tokens": 29
+    },
+    "G2": {
+      "id": "G2",
+      "template": "drug_interaction",
+      "match": "exact",
+      "statement": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Lorazepam and Clarithromycin.",
+      "drugs": [
+        {
+          "name": "Lorazepam",
+          "source": "DrugBank",
+          "id": "DB00186"
+        },
+        {
+          "name": "Clarithromycin",
+          "source": "DrugBank",
+          "id": "DB01211"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Lorazepam"
+        },
+        {
+          "category": "medication",
+          "name": "Clarithromycin"
+        }
+      ],
+      "graph_nodes": [],
+      "path": [
+        [
+          "Lorazepam",
+          "synergistic interaction",
+          "Clarithromycin"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 1697996
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 1810429
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Lorazepam and Clarithromycin.",
+      "label_passages": [
+        {
+          "id": "T247",
+          "terms": [
+            "Lorazepam"
+          ]
+        },
+        {
+          "id": "T250",
+          "terms": [
+            "Lorazepam"
+          ]
+        },
+        {
+          "id": "T269",
+          "terms": [
+            "Lorazepam"
+          ]
+        }
+      ],
+      "tokens": 29
+    },
+    "G3": {
+      "id": "G3",
+      "template": "drug_interaction",
+      "match": "exact",
+      "statement": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Lorazepam and Sertraline.",
+      "drugs": [
+        {
+          "name": "Lorazepam",
+          "source": "DrugBank",
+          "id": "DB00186"
+        },
+        {
+          "name": "Sertraline",
+          "source": "DrugBank",
+          "id": "DB01104"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Lorazepam"
+        },
+        {
+          "category": "medication",
+          "name": "Sertraline"
+        }
+      ],
+      "graph_nodes": [],
+      "path": [
+        [
+          "Lorazepam",
+          "synergistic interaction",
+          "Sertraline"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 981564
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 1697939
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Lorazepam and Sertraline.",
+      "label_passages": [],
+      "tokens": 26
+    },
+    "G4": {
+      "id": "G4",
+      "template": "drug_interaction",
+      "match": "exact",
+      "statement": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Ondansetron and Clarithromycin.",
+      "drugs": [
+        {
+          "name": "Ondansetron",
+          "source": "DrugBank",
+          "id": "DB00904"
+        },
+        {
+          "name": "Clarithromycin",
+          "source": "DrugBank",
+          "id": "DB01211"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Ondansetron"
+        },
+        {
+          "category": "medication",
+          "name": "Clarithromycin"
+        }
+      ],
+      "graph_nodes": [],
+      "path": [
+        [
+          "Ondansetron",
+          "synergistic interaction",
+          "Clarithromycin"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 1475392
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 1810678
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Ondansetron and Clarithromycin.",
+      "label_passages": [],
+      "tokens": 29
+    },
+    "G5": {
+      "id": "G5",
+      "template": "drug_interaction",
+      "match": "exact",
+      "statement": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Ondansetron and Lorazepam.",
+      "drugs": [
+        {
+          "name": "Ondansetron",
+          "source": "DrugBank",
+          "id": "DB00904"
+        },
+        {
+          "name": "Lorazepam",
+          "source": "DrugBank",
+          "id": "DB00186"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Ondansetron"
+        },
+        {
+          "category": "medication",
+          "name": "Lorazepam"
+        }
+      ],
+      "graph_nodes": [],
+      "path": [
+        [
+          "Ondansetron",
+          "synergistic interaction",
+          "Lorazepam"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 1474851
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 1697823
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Ondansetron and Lorazepam.",
+      "label_passages": [],
+      "tokens": 27
+    },
+    "G6": {
+      "id": "G6",
+      "template": "drug_interaction",
+      "match": "exact",
+      "statement": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Ondansetron and Sertraline.",
+      "drugs": [
+        {
+          "name": "Ondansetron",
+          "source": "DrugBank",
+          "id": "DB00904"
+        },
+        {
+          "name": "Sertraline",
+          "source": "DrugBank",
+          "id": "DB01104"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Ondansetron"
+        },
+        {
+          "category": "medication",
+          "name": "Sertraline"
+        }
+      ],
+      "graph_nodes": [],
+      "path": [
+        [
+          "Ondansetron",
+          "synergistic interaction",
+          "Sertraline"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 981915
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 1475333
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Ondansetron and Sertraline.",
+      "label_passages": [],
+      "tokens": 26
+    },
+    "G7": {
+      "id": "G7",
+      "template": "drug_interaction",
+      "match": "exact",
+      "statement": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Ondansetron and Simvastatin.",
+      "drugs": [
+        {
+          "name": "Ondansetron",
+          "source": "DrugBank",
+          "id": "DB00904"
+        },
+        {
+          "name": "Simvastatin",
+          "source": "DrugBank",
+          "id": "DB00641"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Ondansetron"
+        },
+        {
+          "category": "medication",
+          "name": "Simvastatin"
+        }
+      ],
+      "graph_nodes": [],
+      "path": [
+        [
+          "Ondansetron",
+          "synergistic interaction",
+          "Simvastatin"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 1475096
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 1852853
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Ondansetron and Simvastatin.",
+      "label_passages": [],
+      "tokens": 27
+    },
+    "G8": {
+      "id": "G8",
+      "template": "drug_interaction",
+      "match": "exact",
+      "statement": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Ondansetron and Tramadol.",
+      "drugs": [
+        {
+          "name": "Ondansetron",
+          "source": "DrugBank",
+          "id": "DB00904"
+        },
+        {
+          "name": "Tramadol",
+          "source": "DrugBank",
+          "id": "DB00193"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Ondansetron"
+        },
+        {
+          "category": "medication",
+          "name": "Tramadol"
+        }
+      ],
+      "graph_nodes": [],
+      "path": [
+        [
+          "Ondansetron",
+          "synergistic interaction",
+          "Tramadol"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 1334236
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 1474856
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Ondansetron and Tramadol.",
+      "label_passages": [
+        {
+          "id": "T76",
+          "terms": [
+            "Tramadol"
+          ]
+        },
+        {
+          "id": "T100",
+          "terms": [
+            "Tramadol"
+          ]
+        },
+        {
+          "id": "T123",
+          "terms": [
+            "Tramadol"
+          ]
+        },
+        {
+          "id": "T136",
+          "terms": [
+            "Tramadol"
+          ]
+        },
+        {
+          "id": "T150",
+          "terms": [
+            "Tramadol"
+          ]
+        },
+        {
+          "id": "T212",
+          "terms": [
+            "Tramadol"
+          ]
+        }
+      ],
+      "tokens": 26
+    },
+    "G9": {
+      "id": "G9",
+      "template": "drug_interaction",
+      "match": "exact",
+      "statement": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Sertraline and Simvastatin.",
+      "drugs": [
+        {
+          "name": "Sertraline",
+          "source": "DrugBank",
+          "id": "DB01104"
+        },
+        {
+          "name": "Simvastatin",
+          "source": "DrugBank",
+          "id": "DB00641"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Sertraline"
+        },
+        {
+          "category": "medication",
+          "name": "Simvastatin"
+        }
+      ],
+      "graph_nodes": [],
+      "path": [
+        [
+          "Sertraline",
+          "synergistic interaction",
+          "Simvastatin"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 981796
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 1852939
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Sertraline and Simvastatin.",
+      "label_passages": [],
+      "tokens": 26
+    },
+    "G10": {
+      "id": "G10",
+      "template": "drug_interaction",
+      "match": "exact",
+      "statement": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Tramadol and Clarithromycin.",
+      "drugs": [
+        {
+          "name": "Tramadol",
+          "source": "DrugBank",
+          "id": "DB00193"
+        },
+        {
+          "name": "Clarithromycin",
+          "source": "DrugBank",
+          "id": "DB01211"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Tramadol"
+        },
+        {
+          "category": "medication",
+          "name": "Clarithromycin"
+        }
+      ],
+      "graph_nodes": [],
+      "path": [
+        [
+          "Tramadol",
+          "synergistic interaction",
+          "Clarithromycin"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 1334435
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 1810433
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Tramadol and Clarithromycin.",
+      "label_passages": [],
+      "tokens": 28
+    },
+    "G11": {
+      "id": "G11",
+      "template": "drug_interaction",
+      "match": "exact",
+      "statement": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Tramadol and Lorazepam.",
+      "drugs": [
+        {
+          "name": "Tramadol",
+          "source": "DrugBank",
+          "id": "DB00193"
+        },
+        {
+          "name": "Lorazepam",
+          "source": "DrugBank",
+          "id": "DB00186"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Tramadol"
+        },
+        {
+          "category": "medication",
+          "name": "Lorazepam"
+        }
+      ],
+      "graph_nodes": [],
+      "path": [
+        [
+          "Tramadol",
+          "synergistic interaction",
+          "Lorazepam"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 1333746
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 1697375
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Tramadol and Lorazepam.",
+      "label_passages": [],
+      "tokens": 26
+    },
+    "G12": {
+      "id": "G12",
+      "template": "drug_interaction",
+      "match": "exact",
+      "statement": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Tramadol and Sertraline.",
+      "drugs": [
+        {
+          "name": "Tramadol",
+          "source": "DrugBank",
+          "id": "DB00193"
+        },
+        {
+          "name": "Sertraline",
+          "source": "DrugBank",
+          "id": "DB01104"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Tramadol"
+        },
+        {
+          "category": "medication",
+          "name": "Sertraline"
+        }
+      ],
+      "graph_nodes": [],
+      "path": [
+        [
+          "Tramadol",
+          "synergistic interaction",
+          "Sertraline"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 981569
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 1334365
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Tramadol and Sertraline.",
+      "label_passages": [
+        {
+          "id": "T21",
+          "terms": [
+            "Tramadol"
+          ]
+        }
+      ],
+      "tokens": 25
+    },
+    "G13": {
+      "id": "G13",
+      "template": "drug_interaction",
+      "match": "exact",
+      "statement": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Tramadol and Simvastatin.",
+      "drugs": [
+        {
+          "name": "Tramadol",
+          "source": "DrugBank",
+          "id": "DB00193"
+        },
+        {
+          "name": "Simvastatin",
+          "source": "DrugBank",
+          "id": "DB00641"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "medication",
+          "name": "Tramadol"
+        },
+        {
+          "category": "medication",
+          "name": "Simvastatin"
+        }
+      ],
+      "graph_nodes": [],
+      "path": [
+        [
+          "Tramadol",
+          "synergistic interaction",
+          "Simvastatin"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 1334060
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 1852567
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists a drug-drug interaction (synergistic interaction) between Tramadol and Simvastatin.",
+      "label_passages": [],
+      "tokens": 26
+    },
+    "G15": {
+      "id": "G15",
+      "template": "drug_condition",
+      "match": "exact",
+      "statement": "PrimeKG lists Tramadol as contraindicated in hyperlipidemia, which matches the patient's condition \"Hyperlipidemia\".",
+      "drugs": [
+        {
+          "name": "Tramadol",
+          "source": "DrugBank",
+          "id": "DB00193"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "condition",
+          "name": "Hyperlipidemia"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "hyperlipidemia",
+          "source": "MONDO_grouped",
+          "id": "21187_11237_11470"
+        }
+      ],
+      "path": [
+        [
+          "Tramadol",
+          "contraindicated in",
+          "hyperlipidemia"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 363700
+        }
+      ],
+      "relation": "contraindication",
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Tramadol as contraindicated in hyperlipidemia, which matches the patient's condition \"Hyperlipidemia\".",
+      "label_passages": [],
+      "tokens": 31
+    },
+    "G27": {
+      "id": "G27",
+      "template": "side_effect",
+      "match": "exact",
+      "statement": "PrimeKG lists Agitation as a side effect of Clarithromycin, which matches the patient's symptom \"Agitation\".",
+      "drugs": [
+        {
+          "name": "Clarithromycin",
+          "source": "DrugBank",
+          "id": "DB01211"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "symptom",
+          "name": "Agitation"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "Agitation",
+          "source": "HPO",
+          "id": "713"
+        }
+      ],
+      "path": [
+        [
+          "Clarithromycin",
+          "side effect",
+          "Agitation"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3396166
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Agitation as a side effect of Clarithromycin, which matches the patient's symptom \"Agitation\".",
+      "label_passages": [],
+      "tokens": 30
+    },
+    "G28": {
+      "id": "G28",
+      "template": "side_effect",
+      "match": "exact",
+      "statement": "PrimeKG lists Agitation as a side effect of Lorazepam, which matches the patient's symptom \"Agitation\".",
+      "drugs": [
+        {
+          "name": "Lorazepam",
+          "source": "DrugBank",
+          "id": "DB00186"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "symptom",
+          "name": "Agitation"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "Agitation",
+          "source": "HPO",
+          "id": "713"
+        }
+      ],
+      "path": [
+        [
+          "Lorazepam",
+          "side effect",
+          "Agitation"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3372429
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Agitation as a side effect of Lorazepam, which matches the patient's symptom \"Agitation\".",
+      "label_passages": [
+        {
+          "id": "T56",
+          "terms": [
+            "Agitation"
+          ]
+        },
+        {
+          "id": "T99",
+          "terms": [
+            "Agitation"
+          ]
+        }
+      ],
+      "tokens": 28
+    },
+    "G29": {
+      "id": "G29",
+      "template": "side_effect",
+      "match": "exact",
+      "statement": "PrimeKG lists Agitation as a side effect of Ondansetron, which matches the patient's symptom \"Agitation\".",
+      "drugs": [
+        {
+          "name": "Ondansetron",
+          "source": "DrugBank",
+          "id": "DB00904"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "symptom",
+          "name": "Agitation"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "Agitation",
+          "source": "HPO",
+          "id": "713"
+        }
+      ],
+      "path": [
+        [
+          "Ondansetron",
+          "side effect",
+          "Agitation"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3378465
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Agitation as a side effect of Ondansetron, which matches the patient's symptom \"Agitation\".",
+      "label_passages": [
+        {
+          "id": "T2",
+          "terms": [
+            "Agitation"
+          ]
+        },
+        {
+          "id": "T14",
+          "terms": [
+            "Agitation"
+          ]
+        },
+        {
+          "id": "T23",
+          "terms": [
+            "Agitation"
+          ]
+        }
+      ],
+      "tokens": 28
+    },
+    "G30": {
+      "id": "G30",
+      "template": "side_effect",
+      "match": "exact",
+      "statement": "PrimeKG lists Agitation as a side effect of Sertraline, which matches the patient's symptom \"Agitation\".",
+      "drugs": [
+        {
+          "name": "Sertraline",
+          "source": "DrugBank",
+          "id": "DB01104"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "symptom",
+          "name": "Agitation"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "Agitation",
+          "source": "HPO",
+          "id": "713"
+        }
+      ],
+      "path": [
+        [
+          "Sertraline",
+          "side effect",
+          "Agitation"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3385231
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Agitation as a side effect of Sertraline, which matches the patient's symptom \"Agitation\".",
+      "label_passages": [
+        {
+          "id": "T36",
+          "terms": [
+            "Agitation"
+          ]
+        },
+        {
+          "id": "T65",
+          "terms": [
+            "Agitation"
+          ]
+        },
+        {
+          "id": "T110",
+          "terms": [
+            "Agitation"
+          ]
+        },
+        {
+          "id": "T122",
+          "terms": [
+            "Agitation"
+          ]
+        },
+        {
+          "id": "T145",
+          "terms": [
+            "Agitation"
+          ]
+        },
+        {
+          "id": "T183",
+          "terms": [
+            "Agitation"
+          ]
+        },
+        {
+          "id": "T211",
+          "terms": [
+            "Agitation"
+          ]
+        }
+      ],
+      "tokens": 27
+    },
+    "G31": {
+      "id": "G31",
+      "template": "side_effect",
+      "match": "exact",
+      "statement": "PrimeKG lists Agitation as a side effect of Tramadol, which matches the patient's symptom \"Agitation\".",
+      "drugs": [
+        {
+          "name": "Tramadol",
+          "source": "DrugBank",
+          "id": "DB00193"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "symptom",
+          "name": "Agitation"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "Agitation",
+          "source": "HPO",
+          "id": "713"
+        }
+      ],
+      "path": [
+        [
+          "Tramadol",
+          "side effect",
+          "Agitation"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3388989
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Agitation as a side effect of Tramadol, which matches the patient's symptom \"Agitation\".",
+      "label_passages": [
+        {
+          "id": "T49",
+          "terms": [
+            "Agitation"
+          ]
+        },
+        {
+          "id": "T109",
+          "terms": [
+            "Agitation"
+          ]
+        }
+      ],
+      "tokens": 27
+    },
+    "G32": {
+      "id": "G32",
+      "template": "side_effect",
+      "match": "exact",
+      "statement": "PrimeKG lists Hyperhidrosis as a side effect of Clarithromycin, which matches the patient's symptom \"Hyperhidrosis\".",
+      "drugs": [
+        {
+          "name": "Clarithromycin",
+          "source": "DrugBank",
+          "id": "DB01211"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "symptom",
+          "name": "Hyperhidrosis"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "Hyperhidrosis",
+          "source": "HPO",
+          "id": "975"
+        }
+      ],
+      "path": [
+        [
+          "Clarithromycin",
+          "side effect",
+          "Hyperhidrosis"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3396121
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Hyperhidrosis as a side effect of Clarithromycin, which matches the patient's symptom \"Hyperhidrosis\".",
+      "label_passages": [
+        {
+          "id": "T50",
+          "terms": [
+            "Hyperhidrosis"
+          ]
+        }
+      ],
+      "tokens": 34
+    },
+    "G33": {
+      "id": "G33",
+      "template": "side_effect",
+      "match": "exact",
+      "statement": "PrimeKG lists Hyperhidrosis as a side effect of Sertraline, which matches the patient's symptom \"Hyperhidrosis\".",
+      "drugs": [
+        {
+          "name": "Sertraline",
+          "source": "DrugBank",
+          "id": "DB01104"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "symptom",
+          "name": "Hyperhidrosis"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "Hyperhidrosis",
+          "source": "HPO",
+          "id": "975"
+        }
+      ],
+      "path": [
+        [
+          "Sertraline",
+          "side effect",
+          "Hyperhidrosis"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3385210
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Hyperhidrosis as a side effect of Sertraline, which matches the patient's symptom \"Hyperhidrosis\".",
+      "label_passages": [
+        {
+          "id": "T81",
+          "terms": [
+            "Hyperhidrosis"
+          ]
+        },
+        {
+          "id": "T110",
+          "terms": [
+            "Hyperhidrosis"
+          ]
+        },
+        {
+          "id": "T117",
+          "terms": [
+            "Hyperhidrosis"
+          ]
+        },
+        {
+          "id": "T178",
+          "terms": [
+            "Hyperhidrosis"
+          ]
+        },
+        {
+          "id": "T183",
+          "terms": [
+            "Hyperhidrosis"
+          ]
+        }
+      ],
+      "tokens": 31
+    },
+    "G34": {
+      "id": "G34",
+      "template": "side_effect",
+      "match": "exact",
+      "statement": "PrimeKG lists Hyperhidrosis as a side effect of Tramadol, which matches the patient's symptom \"Hyperhidrosis\".",
+      "drugs": [
+        {
+          "name": "Tramadol",
+          "source": "DrugBank",
+          "id": "DB00193"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "symptom",
+          "name": "Hyperhidrosis"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "Hyperhidrosis",
+          "source": "HPO",
+          "id": "975"
+        }
+      ],
+      "path": [
+        [
+          "Tramadol",
+          "side effect",
+          "Hyperhidrosis"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3388972
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Hyperhidrosis as a side effect of Tramadol, which matches the patient's symptom \"Hyperhidrosis\".",
+      "label_passages": [],
+      "tokens": 31
+    },
+    "G35": {
+      "id": "G35",
+      "template": "side_effect",
+      "match": "exact",
+      "statement": "PrimeKG lists Myalgia as a side effect of Clarithromycin, which matches the patient's symptom \"Myalgia\".",
+      "drugs": [
+        {
+          "name": "Clarithromycin",
+          "source": "DrugBank",
+          "id": "DB01211"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "symptom",
+          "name": "Myalgia"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "Myalgia",
+          "source": "HPO",
+          "id": "3326"
+        }
+      ],
+      "path": [
+        [
+          "Clarithromycin",
+          "side effect",
+          "Myalgia"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3396160
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Myalgia as a side effect of Clarithromycin, which matches the patient's symptom \"Myalgia\".",
+      "label_passages": [
+        {
+          "id": "T51",
+          "terms": [
+            "Myalgia"
+          ]
+        },
+        {
+          "id": "T193",
+          "terms": [
+            "Myalgia"
+          ]
+        }
+      ],
+      "tokens": 34
+    },
+    "G36": {
+      "id": "G36",
+      "template": "side_effect",
+      "match": "exact",
+      "statement": "PrimeKG lists Myalgia as a side effect of Sertraline, which matches the patient's symptom \"Myalgia\".",
+      "drugs": [
+        {
+          "name": "Sertraline",
+          "source": "DrugBank",
+          "id": "DB01104"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "symptom",
+          "name": "Myalgia"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "Myalgia",
+          "source": "HPO",
+          "id": "3326"
+        }
+      ],
+      "path": [
+        [
+          "Sertraline",
+          "side effect",
+          "Myalgia"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3385252
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Myalgia as a side effect of Sertraline, which matches the patient's symptom \"Myalgia\".",
+      "label_passages": [
+        {
+          "id": "T128",
+          "terms": [
+            "Myalgia"
+          ]
+        }
+      ],
+      "tokens": 31
+    },
+    "G37": {
+      "id": "G37",
+      "template": "side_effect",
+      "match": "exact",
+      "statement": "PrimeKG lists Myalgia as a side effect of Simvastatin, which matches the patient's symptom \"Myalgia\".",
+      "drugs": [
+        {
+          "name": "Simvastatin",
+          "source": "DrugBank",
+          "id": "DB00641"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "symptom",
+          "name": "Myalgia"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "Myalgia",
+          "source": "HPO",
+          "id": "3326"
+        }
+      ],
+      "path": [
+        [
+          "Simvastatin",
+          "side effect",
+          "Myalgia"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3395982
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Myalgia as a side effect of Simvastatin, which matches the patient's symptom \"Myalgia\".",
+      "label_passages": [
+        {
+          "id": "T6",
+          "terms": [
+            "Myalgia"
+          ]
+        },
+        {
+          "id": "T25",
+          "terms": [
+            "Myalgia"
+          ]
+        },
+        {
+          "id": "T43",
+          "terms": [
+            "Myalgia"
+          ]
+        },
+        {
+          "id": "T106",
+          "terms": [
+            "Myalgia"
+          ]
+        },
+        {
+          "id": "T120",
+          "terms": [
+            "Myalgia"
+          ]
+        },
+        {
+          "id": "T127",
+          "terms": [
+            "Myalgia"
+          ]
+        },
+        {
+          "id": "T153",
+          "terms": [
+            "Myalgia"
+          ]
+        },
+        {
+          "id": "T176",
+          "terms": [
+            "Myalgia"
+          ]
+        },
+        {
+          "id": "T216",
+          "terms": [
+            "Myalgia"
+          ]
+        }
+      ],
+      "tokens": 32
+    },
+    "G38": {
+      "id": "G38",
+      "template": "side_effect",
+      "match": "exact",
+      "statement": "PrimeKG lists Myalgia as a side effect of Tramadol, which matches the patient's symptom \"Myalgia\".",
+      "drugs": [
+        {
+          "name": "Tramadol",
+          "source": "DrugBank",
+          "id": "DB00193"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "symptom",
+          "name": "Myalgia"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "Myalgia",
+          "source": "HPO",
+          "id": "3326"
+        }
+      ],
+      "path": [
+        [
+          "Tramadol",
+          "side effect",
+          "Myalgia"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3389014
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Myalgia as a side effect of Tramadol, which matches the patient's symptom \"Myalgia\".",
+      "label_passages": [
+        {
+          "id": "T124",
+          "terms": [
+            "Myalgia"
+          ]
+        }
+      ],
+      "tokens": 31
+    },
+    "G39": {
+      "id": "G39",
+      "template": "side_effect",
+      "match": "exact",
+      "statement": "PrimeKG lists Nausea as a side effect of Clarithromycin, which matches the patient's symptom \"Nausea\".",
+      "drugs": [
+        {
+          "name": "Clarithromycin",
+          "source": "DrugBank",
+          "id": "DB01211"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "symptom",
+          "name": "Nausea"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "Nausea",
+          "source": "HPO",
+          "id": "2018"
+        }
+      ],
+      "path": [
+        [
+          "Clarithromycin",
+          "side effect",
+          "Nausea"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3396126
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Nausea as a side effect of Clarithromycin, which matches the patient's symptom \"Nausea\".",
+      "label_passages": [
+        {
+          "id": "T22",
+          "terms": [
+            "Nausea"
+          ]
+        },
+        {
+          "id": "T60",
+          "terms": [
+            "Nausea"
+          ]
+        },
+        {
+          "id": "T139",
+          "terms": [
+            "Nausea"
+          ]
+        },
+        {
+          "id": "T146",
+          "terms": [
+            "Nausea"
+          ]
+        },
+        {
+          "id": "T194",
+          "terms": [
+            "Nausea"
+          ]
+        },
+        {
+          "id": "T220",
+          "terms": [
+            "Nausea"
+          ]
+        }
+      ],
+      "tokens": 30
+    },
+    "G40": {
+      "id": "G40",
+      "template": "side_effect",
+      "match": "exact",
+      "statement": "PrimeKG lists Nausea as a side effect of Lorazepam, which matches the patient's symptom \"Nausea\".",
+      "drugs": [
+        {
+          "name": "Lorazepam",
+          "source": "DrugBank",
+          "id": "DB00186"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "symptom",
+          "name": "Nausea"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "Nausea",
+          "source": "HPO",
+          "id": "2018"
+        }
+      ],
+      "path": [
+        [
+          "Lorazepam",
+          "side effect",
+          "Nausea"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3372415
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Nausea as a side effect of Lorazepam, which matches the patient's symptom \"Nausea\".",
+      "label_passages": [
+        {
+          "id": "T31",
+          "terms": [
+            "Nausea"
+          ]
+        },
+        {
+          "id": "T67",
+          "terms": [
+            "Nausea"
+          ]
+        },
+        {
+          "id": "T74",
+          "terms": [
+            "Nausea"
+          ]
+        }
+      ],
+      "tokens": 28
+    },
+    "G41": {
+      "id": "G41",
+      "template": "side_effect",
+      "match": "exact",
+      "statement": "PrimeKG lists Nausea as a side effect of Sertraline, which matches the patient's symptom \"Nausea\".",
+      "drugs": [
+        {
+          "name": "Sertraline",
+          "source": "DrugBank",
+          "id": "DB01104"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "symptom",
+          "name": "Nausea"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "Nausea",
+          "source": "HPO",
+          "id": "2018"
+        }
+      ],
+      "path": [
+        [
+          "Sertraline",
+          "side effect",
+          "Nausea"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3385179
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Nausea as a side effect of Sertraline, which matches the patient's symptom \"Nausea\".",
+      "label_passages": [
+        {
+          "id": "T47",
+          "terms": [
+            "Nausea"
+          ]
+        },
+        {
+          "id": "T71",
+          "terms": [
+            "Nausea"
+          ]
+        },
+        {
+          "id": "T122",
+          "terms": [
+            "Nausea"
+          ]
+        },
+        {
+          "id": "T145",
+          "terms": [
+            "Nausea"
+          ]
+        },
+        {
+          "id": "T178",
+          "terms": [
+            "Nausea"
+          ]
+        },
+        {
+          "id": "T211",
+          "terms": [
+            "Nausea"
+          ]
+        }
+      ],
+      "tokens": 27
+    },
+    "G42": {
+      "id": "G42",
+      "template": "side_effect",
+      "match": "exact",
+      "statement": "PrimeKG lists Nausea as a side effect of Simvastatin, which matches the patient's symptom \"Nausea\".",
+      "drugs": [
+        {
+          "name": "Simvastatin",
+          "source": "DrugBank",
+          "id": "DB00641"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "symptom",
+          "name": "Nausea"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "Nausea",
+          "source": "HPO",
+          "id": "2018"
+        }
+      ],
+      "path": [
+        [
+          "Simvastatin",
+          "side effect",
+          "Nausea"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3395958
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Nausea as a side effect of Simvastatin, which matches the patient's symptom \"Nausea\".",
+      "label_passages": [
+        {
+          "id": "T25",
+          "terms": [
+            "Nausea"
+          ]
+        },
+        {
+          "id": "T40",
+          "terms": [
+            "Nausea"
+          ]
+        },
+        {
+          "id": "T86",
+          "terms": [
+            "Nausea"
+          ]
+        },
+        {
+          "id": "T107",
+          "terms": [
+            "Nausea"
+          ]
+        },
+        {
+          "id": "T138",
+          "terms": [
+            "Nausea"
+          ]
+        },
+        {
+          "id": "T203",
+          "terms": [
+            "Nausea"
+          ]
+        },
+        {
+          "id": "T216",
+          "terms": [
+            "Nausea"
+          ]
+        }
+      ],
+      "tokens": 28
+    },
+    "G43": {
+      "id": "G43",
+      "template": "side_effect",
+      "match": "exact",
+      "statement": "PrimeKG lists Nausea as a side effect of Tramadol, which matches the patient's symptom \"Nausea\".",
+      "drugs": [
+        {
+          "name": "Tramadol",
+          "source": "DrugBank",
+          "id": "DB00193"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "symptom",
+          "name": "Nausea"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "Nausea",
+          "source": "HPO",
+          "id": "2018"
+        }
+      ],
+      "path": [
+        [
+          "Tramadol",
+          "side effect",
+          "Nausea"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3388942
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Nausea as a side effect of Tramadol, which matches the patient's symptom \"Nausea\".",
+      "label_passages": [
+        {
+          "id": "T4",
+          "terms": [
+            "Nausea"
+          ]
+        },
+        {
+          "id": "T20",
+          "terms": [
+            "Nausea"
+          ]
+        }
+      ],
+      "tokens": 27
+    },
+    "G44": {
+      "id": "G44",
+      "template": "side_effect",
+      "match": "exact",
+      "statement": "PrimeKG lists Tremor as a side effect of Clarithromycin, which matches the patient's symptom \"Tremor\".",
+      "drugs": [
+        {
+          "name": "Clarithromycin",
+          "source": "DrugBank",
+          "id": "DB01211"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "symptom",
+          "name": "Tremor"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "Tremor",
+          "source": "HPO",
+          "id": "1337"
+        }
+      ],
+      "path": [
+        [
+          "Clarithromycin",
+          "side effect",
+          "Tremor"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3396143
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Tremor as a side effect of Clarithromycin, which matches the patient's symptom \"Tremor\".",
+      "label_passages": [
+        {
+          "id": "T50",
+          "terms": [
+            "Tremor"
+          ]
+        },
+        {
+          "id": "T51",
+          "terms": [
+            "Tremor"
+          ]
+        },
+        {
+          "id": "T193",
+          "terms": [
+            "Tremor"
+          ]
+        }
+      ],
+      "tokens": 30
+    },
+    "G45": {
+      "id": "G45",
+      "template": "side_effect",
+      "match": "exact",
+      "statement": "PrimeKG lists Tremor as a side effect of Lorazepam, which matches the patient's symptom \"Tremor\".",
+      "drugs": [
+        {
+          "name": "Lorazepam",
+          "source": "DrugBank",
+          "id": "DB00186"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "symptom",
+          "name": "Tremor"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "Tremor",
+          "source": "HPO",
+          "id": "1337"
+        }
+      ],
+      "path": [
+        [
+          "Lorazepam",
+          "side effect",
+          "Tremor"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3372424
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Tremor as a side effect of Lorazepam, which matches the patient's symptom \"Tremor\".",
+      "label_passages": [
+        {
+          "id": "T67",
+          "terms": [
+            "Tremor"
+          ]
+        },
+        {
+          "id": "T90",
+          "terms": [
+            "Tremor"
+          ]
+        },
+        {
+          "id": "T115",
+          "terms": [
+            "Tremor"
+          ]
+        },
+        {
+          "id": "T151",
+          "terms": [
+            "Tremor"
+          ]
+        }
+      ],
+      "tokens": 28
+    },
+    "G46": {
+      "id": "G46",
+      "template": "side_effect",
+      "match": "exact",
+      "statement": "PrimeKG lists Tremor as a side effect of Ondansetron, which matches the patient's symptom \"Tremor\".",
+      "drugs": [
+        {
+          "name": "Ondansetron",
+          "source": "DrugBank",
+          "id": "DB00904"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "symptom",
+          "name": "Tremor"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "Tremor",
+          "source": "HPO",
+          "id": "1337"
+        }
+      ],
+      "path": [
+        [
+          "Ondansetron",
+          "side effect",
+          "Tremor"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3378460
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Tremor as a side effect of Ondansetron, which matches the patient's symptom \"Tremor\".",
+      "label_passages": [
+        {
+          "id": "T17",
+          "terms": [
+            "Tremor"
+          ]
+        },
+        {
+          "id": "T111",
+          "terms": [
+            "Tremor"
+          ]
+        }
+      ],
+      "tokens": 28
+    },
+    "G47": {
+      "id": "G47",
+      "template": "side_effect",
+      "match": "exact",
+      "statement": "PrimeKG lists Tremor as a side effect of Sertraline, which matches the patient's symptom \"Tremor\".",
+      "drugs": [
+        {
+          "name": "Sertraline",
+          "source": "DrugBank",
+          "id": "DB01104"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "symptom",
+          "name": "Tremor"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "Tremor",
+          "source": "HPO",
+          "id": "1337"
+        }
+      ],
+      "path": [
+        [
+          "Sertraline",
+          "side effect",
+          "Tremor"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3385216
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Tremor as a side effect of Sertraline, which matches the patient's symptom \"Tremor\".",
+      "label_passages": [
+        {
+          "id": "T88",
+          "terms": [
+            "Tremor"
+          ]
+        },
+        {
+          "id": "T110",
+          "terms": [
+            "Tremor"
+          ]
+        },
+        {
+          "id": "T119",
+          "terms": [
+            "Tremor"
+          ]
+        },
+        {
+          "id": "T145",
+          "terms": [
+            "Tremor"
+          ]
+        },
+        {
+          "id": "T178",
+          "terms": [
+            "Tremor"
+          ]
+        },
+        {
+          "id": "T183",
+          "terms": [
+            "Tremor"
+          ]
+        },
+        {
+          "id": "T211",
+          "terms": [
+            "Tremor"
+          ]
+        }
+      ],
+      "tokens": 27
+    },
+    "G48": {
+      "id": "G48",
+      "template": "side_effect",
+      "match": "exact",
+      "statement": "PrimeKG lists Tremor as a side effect of Simvastatin, which matches the patient's symptom \"Tremor\".",
+      "drugs": [
+        {
+          "name": "Simvastatin",
+          "source": "DrugBank",
+          "id": "DB00641"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "symptom",
+          "name": "Tremor"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "Tremor",
+          "source": "HPO",
+          "id": "1337"
+        }
+      ],
+      "path": [
+        [
+          "Simvastatin",
+          "side effect",
+          "Tremor"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3395971
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Tremor as a side effect of Simvastatin, which matches the patient's symptom \"Tremor\".",
+      "label_passages": [],
+      "tokens": 28
+    },
+    "G49": {
+      "id": "G49",
+      "template": "side_effect",
+      "match": "exact",
+      "statement": "PrimeKG lists Tremor as a side effect of Tramadol, which matches the patient's symptom \"Tremor\".",
+      "drugs": [
+        {
+          "name": "Tramadol",
+          "source": "DrugBank",
+          "id": "DB00193"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "symptom",
+          "name": "Tremor"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "Tremor",
+          "source": "HPO",
+          "id": "1337"
+        }
+      ],
+      "path": [
+        [
+          "Tramadol",
+          "side effect",
+          "Tremor"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 3388980
+        }
+      ],
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Tremor as a side effect of Tramadol, which matches the patient's symptom \"Tremor\".",
+      "label_passages": [
+        {
+          "id": "T49",
+          "terms": [
+            "Tremor"
+          ]
+        },
+        {
+          "id": "T109",
+          "terms": [
+            "Tremor"
+          ]
+        }
+      ],
+      "tokens": 27
+    },
+    "G17": {
+      "id": "G17",
+      "template": "drug_condition",
+      "match": "hierarchy_1hop",
+      "statement": "PrimeKG lists Lorazepam as contraindicated in anxiety disorder; anxiety disorder is one hierarchy step from insomnia (disease), which the patient's condition \"Insomnia\" maps to.",
+      "drugs": [
+        {
+          "name": "Lorazepam",
+          "source": "DrugBank",
+          "id": "DB00186"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "condition",
+          "name": "Insomnia"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "anxiety disorder",
+          "source": "MONDO_grouped",
+          "id": "8187_2050_5618_5451_5371_100081_5383_1942_1098_3265_11924_12384"
+        },
+        {
+          "name": "insomnia (disease)",
+          "source": "MONDO",
+          "id": "13600"
+        }
+      ],
+      "path": [
+        [
+          "Lorazepam",
+          "contraindicated in",
+          "anxiety disorder"
+        ],
+        [
+          "anxiety disorder",
+          "parent-child",
+          "insomnia (disease)"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 349509
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 6048867
+        }
+      ],
+      "relation": "contraindication",
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Lorazepam as contraindicated in anxiety disorder; anxiety disorder is one hierarchy step from insomnia (disease), which the patient's condition \"Insomnia\" maps to.",
+      "label_passages": [],
+      "tokens": 44
+    },
+    "G18": {
+      "id": "G18",
+      "template": "drug_condition",
+      "match": "hierarchy_1hop",
+      "statement": "PrimeKG lists Lorazepam as contraindicated in anxiety disorder; anxiety disorder is one hierarchy step from major depressive disorder, which the patient's condition \"Major depressive disorder\" maps to.",
+      "drugs": [
+        {
+          "name": "Lorazepam",
+          "source": "DrugBank",
+          "id": "DB00186"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "condition",
+          "name": "Major depressive disorder"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "anxiety disorder",
+          "source": "MONDO_grouped",
+          "id": "8187_2050_5618_5451_5371_100081_5383_1942_1098_3265_11924_12384"
+        },
+        {
+          "name": "major depressive disorder",
+          "source": "MONDO_grouped",
+          "id": "2009_12050_12100"
+        }
+      ],
+      "path": [
+        [
+          "Lorazepam",
+          "contraindicated in",
+          "anxiety disorder"
+        ],
+        [
+          "anxiety disorder",
+          "parent-child",
+          "major depressive disorder"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 349509
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 6032358
+        }
+      ],
+      "relation": "contraindication",
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Lorazepam as contraindicated in anxiety disorder; anxiety disorder is one hierarchy step from major depressive disorder, which the patient's condition \"Major depressive disorder\" maps to.",
+      "label_passages": [],
+      "tokens": 43
+    },
+    "G25": {
+      "id": "G25",
+      "template": "drug_condition",
+      "match": "hierarchy_1hop",
+      "statement": "PrimeKG lists Tramadol as contraindicated in anxiety disorder; anxiety disorder is one hierarchy step from insomnia (disease), which the patient's condition \"Insomnia\" maps to.",
+      "drugs": [
+        {
+          "name": "Tramadol",
+          "source": "DrugBank",
+          "id": "DB00193"
+        }
+      ],
+      "patient_terms": [
+        {
+          "category": "condition",
+          "name": "Insomnia"
+        }
+      ],
+      "graph_nodes": [
+        {
+          "name": "anxiety disorder",
+          "source": "MONDO_grouped",
+          "id": "8187_2050_5618_5451_5371_100081_5383_1942_1098_3265_11924_12384"
+        },
+        {
+          "name": "insomnia (disease)",
+          "source": "MONDO",
+          "id": "13600"
+        }
+      ],
+      "path": [
+        [
+          "Tramadol",
+          "contraindicated in",
+          "anxiety disorder"
+        ],
+        [
+          "anxiety disorder",
+          "parent-child",
+          "insomnia (disease)"
+        ]
+      ],
+      "provenance": [
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 349908
+        },
+        {
+          "kg_file": "kg.csv",
+          "kg_row": 6048867
+        }
+      ],
+      "relation": "contraindication",
+      "kind": "graph_fact",
+      "text": "PrimeKG lists Tramadol as contraindicated in anxiety disorder; anxiety disorder is one hierarchy step from insomnia (disease), which the patient's condition \"Insomnia\" maps to.",
+      "label_passages": [],
+      "tokens": 43
+    },
+    "T261": {
+      "kind": "label_passage",
+      "chunk_id": "1fd5477b2923a418b6bd45a8b6a4c1fa97c5fb1eab3f9e01cbfbf346572c2d8e",
+      "text": "]. If treatment with clarithromycin cannot be avoided, therapy with lomitapide must be suspended during the course of treatment. HMG-CoA Reductase Inhibitors (statins): Concomitant use of clarithromycin tablets with lovastatin or simvastatin is contraindicated [see Contraindications ( 4.5 )] as these statins are extensively metabolized by CYP3A4, and concomitant treatment with clarithromycin increases their plasma concentration, which increases the risk of myopathy, including rhabdomyolysis. Cases of rhabdomyolysis have been reported in patients taking clarithromycin concomitantly with these statins.",
+      "drug": {
+        "name": "Clarithromycin",
+        "source": "DrugBank",
+        "id": "DB01211"
+      },
+      "section": "warnings_and_cautions",
+      "best_score": 0.7182217240333557,
+      "rrf": 0.0,
+      "labels": [
+        {
+          "api": "openfda",
+          "set_id": "0be243c6-de02-45dd-8210-cab1bbc8dfa7",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0be243c6-de02-45dd-8210-cab1bbc8dfa7",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q91",
+          "origin": "graph_guided",
+          "rank": 1,
+          "score": 0.7182217240333557
+        }
+      ],
+      "graph_facts": [
+        {
+          "id": "G1",
+          "terms": [
+            "Simvastatin"
+          ]
+        },
+        {
+          "id": "G52",
+          "terms": [
+            "Simvastatin"
+          ]
+        },
+        {
+          "id": "G55",
+          "terms": [
+            "Simvastatin"
+          ]
+        },
+        {
+          "id": "G70",
+          "terms": [
+            "CYP3A4",
+            "Simvastatin"
+          ]
+        },
+        {
+          "id": "G71",
+          "terms": [
+            "CYP3A4"
+          ]
+        },
+        {
+          "id": "G74",
+          "terms": [
+            "CYP3A4"
+          ]
+        },
+        {
+          "id": "G79",
+          "terms": [
+            "CYP3A4"
+          ]
+        },
+        {
+          "id": "G81",
+          "terms": [
+            "CYP3A4"
+          ]
+        },
+        {
+          "id": "G85",
+          "terms": [
+            "Simvastatin"
+          ]
+        },
+        {
+          "id": "G91",
+          "terms": [
+            "Simvastatin"
+          ]
+        },
+        {
+          "id": "G92",
+          "terms": [
+            "Simvastatin"
+          ]
+        }
+      ],
+      "tokens": 160
+    },
+    "T265": {
+      "kind": "label_passage",
+      "chunk_id": "e017875fcacdb9ec4c9d0f6109254cbb5f1ea7152426bb4b5aa1ad9fd6170b8b",
+      "text": "] . If treatment with clarithromycin cannot be avoided, therapy with lomitapide must be suspended during the course of treatment. HMG-CoA Reductase Inhibitors (statins): Concomitant use of clarithromycin with lovastatin or simvastatin is contraindicated [see Contraindications (4.5) ] as these statins are extensively metabolized by CYP3A4, and concomitant treatment with clarithromycin increases their plasma concentration, which increases the risk of myopathy, including rhabdomyolysis. Cases of rhabdomyolysis have been reported in patients taking clarithromycin concomitantly with these statins.",
+      "drug": {
+        "name": "Clarithromycin",
+        "source": "DrugBank",
+        "id": "DB01211"
+      },
+      "section": "warnings_and_cautions",
+      "best_score": 0.7142167687416077,
+      "rrf": 0.0,
+      "labels": [
+        {
+          "api": "dailymed",
+          "set_id": "1cb8a78a-0f07-49e8-a23e-a77628006209",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1cb8a78a-0f07-49e8-a23e-a77628006209",
+          "review_required": true
+        },
+        {
+          "api": "dailymed",
+          "set_id": "1d328f5d-73c1-4df7-a3df-71d0e0221181",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1d328f5d-73c1-4df7-a3df-71d0e0221181",
+          "review_required": true
+        },
+        {
+          "api": "openfda",
+          "set_id": "0c4db97f-f4c9-4cac-9f12-9db1d967ebeb",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0c4db97f-f4c9-4cac-9f12-9db1d967ebeb",
+          "review_required": true
+        },
+        {
+          "api": "openfda",
+          "set_id": "0c7d8391-50ef-4827-abe6-e0fc0c2f1636",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0c7d8391-50ef-4827-abe6-e0fc0c2f1636",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q91",
+          "origin": "graph_guided",
+          "rank": 2,
+          "score": 0.7142167687416077
+        }
+      ],
+      "graph_facts": [
+        {
+          "id": "G1",
+          "terms": [
+            "Simvastatin"
+          ]
+        },
+        {
+          "id": "G52",
+          "terms": [
+            "Simvastatin"
+          ]
+        },
+        {
+          "id": "G55",
+          "terms": [
+            "Simvastatin"
+          ]
+        },
+        {
+          "id": "G70",
+          "terms": [
+            "CYP3A4",
+            "Simvastatin"
+          ]
+        },
+        {
+          "id": "G71",
+          "terms": [
+            "CYP3A4"
+          ]
+        },
+        {
+          "id": "G74",
+          "terms": [
+            "CYP3A4"
+          ]
+        },
+        {
+          "id": "G79",
+          "terms": [
+            "CYP3A4"
+          ]
+        },
+        {
+          "id": "G81",
+          "terms": [
+            "CYP3A4"
+          ]
+        },
+        {
+          "id": "G85",
+          "terms": [
+            "Simvastatin"
+          ]
+        },
+        {
+          "id": "G91",
+          "terms": [
+            "Simvastatin"
+          ]
+        },
+        {
+          "id": "G92",
+          "terms": [
+            "Simvastatin"
+          ]
+        }
+      ],
+      "tokens": 159
+    },
+    "T247": {
+      "kind": "label_passage",
+      "chunk_id": "558286930ef7a1a524cda8ba4f592507f08c77d41f7c6c44828ac058bb0829d1",
+      "text": "t use of clarithromycin and triazolam. Monitoring the patient for increased CNS pharmacological effects is suggested. In postmarketing experience, erythromycin has been reported to decrease the clearance of triazolam and midazolam, and thus, may increase the pharmacologic effect of these benzodiazepines. Temazepam, Nitrazepam, Lorazepam : For benzodiazepines which are not metabolized by CYP3A (e.g., temazepam, nitrazepam, lorazepam), a clinically important interaction with clarithromycin is unlikely.",
+      "drug": {
+        "name": "Clarithromycin",
+        "source": "DrugBank",
+        "id": "DB01211"
+      },
+      "section": "drug_interactions",
+      "best_score": 0.7704888582229614,
+      "rrf": 0.0,
+      "labels": [
+        {
+          "api": "dailymed",
+          "set_id": "ba216276-b0bd-420a-9e0d-090bdfcc2460",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ba216276-b0bd-420a-9e0d-090bdfcc2460",
+          "review_required": true
+        },
+        {
+          "api": "openfda",
+          "set_id": "0c4db97f-f4c9-4cac-9f12-9db1d967ebeb",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0c4db97f-f4c9-4cac-9f12-9db1d967ebeb",
+          "review_required": true
+        },
+        {
+          "api": "openfda",
+          "set_id": "0c7d8391-50ef-4827-abe6-e0fc0c2f1636",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0c7d8391-50ef-4827-abe6-e0fc0c2f1636",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q94",
+          "origin": "graph_guided",
+          "rank": 1,
+          "score": 0.7704888582229614
+        }
+      ],
+      "graph_facts": [
+        {
+          "id": "G2",
+          "terms": [
+            "Lorazepam"
+          ]
+        },
+        {
+          "id": "G71",
+          "terms": [
+            "Lorazepam"
+          ]
+        }
+      ],
+      "tokens": 153
+    },
+    "T250": {
+      "kind": "label_passage",
+      "chunk_id": "e20b86900fb545103800d8a1976742e069000f666220dd3d137c13b4a8275663",
+      "text": "t use of clarithromycin and triazolam. Monitoring the patient for increased CNS pharmacological effects is suggested. In postmarketing experience, erythromycin has been reported to decrease the clearance of triazolam and midazolam, and thus, may increase the pharmacologic effect of these benzodiazepines. Temazepam Nitrazepam Lorazepam No Dose Adjustment Temazepam, Nitrazepam, Lorazepam: For benzodiazepines which are not metabolized by CYP3A (e.g., temazepam, nitrazepam, lorazepam), a clinically important interaction with cl",
+      "drug": {
+        "name": "Clarithromycin",
+        "source": "DrugBank",
+        "id": "DB01211"
+      },
+      "section": "drug_interactions",
+      "best_score": 0.7603152394294739,
+      "rrf": 0.0,
+      "labels": [
+        {
+          "api": "dailymed",
+          "set_id": "1cb8a78a-0f07-49e8-a23e-a77628006209",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1cb8a78a-0f07-49e8-a23e-a77628006209",
+          "review_required": true
+        },
+        {
+          "api": "dailymed",
+          "set_id": "1d328f5d-73c1-4df7-a3df-71d0e0221181",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1d328f5d-73c1-4df7-a3df-71d0e0221181",
+          "review_required": true
+        },
+        {
+          "api": "openfda",
+          "set_id": "0be243c6-de02-45dd-8210-cab1bbc8dfa7",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0be243c6-de02-45dd-8210-cab1bbc8dfa7",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q94",
+          "origin": "graph_guided",
+          "rank": 2,
+          "score": 0.7603152394294739
+        }
+      ],
+      "graph_facts": [
+        {
+          "id": "G2",
+          "terms": [
+            "Lorazepam"
+          ]
+        },
+        {
+          "id": "G71",
+          "terms": [
+            "Lorazepam"
+          ]
+        }
+      ],
+      "tokens": 162
+    },
+    "T76": {
+      "kind": "label_passage",
+      "chunk_id": "3df54d0f6dc4f8573e0e53e8a602a09a59c9351bb58e427c64607a71b7868580",
+      "text": "zepine, and rifampin), the clearance of ondansetron was significantly increased and ondansetron blood concentrations were decreased. However, on the basis of available data, no dosage adjustment for ondansetron is recommended for patients on these drugs [see Clinical Pharmacology ( 12.3 )] . 7.3 Tramadol Although no pharmacokinetic drug interaction between ondansetron and tramadol has been observed, data from 2 small trials indicate that when used together, ondansetron may increase patient-controlled administration of tramadol. Monitor patients to ensure adequate pain control when ondansetron is administered with tramadol.",
+      "drug": {
+        "name": "Ondansetron",
+        "source": "DrugBank",
+        "id": "DB00904"
+      },
+      "section": "drug_interactions",
+      "best_score": 0.8388151526451111,
+      "rrf": 0.016393,
+      "labels": [
+        {
+          "api": "openfda",
+          "set_id": "02ddd5f5-76d3-4f1c-9af3-d39e05a19c29",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=02ddd5f5-76d3-4f1c-9af3-d39e05a19c29",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q75",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.7202048301696777
+        },
+        {
+          "query": "Q105",
+          "origin": "graph_guided",
+          "rank": 1,
+          "score": 0.8388151526451111
+        }
+      ],
+      "graph_facts": [
+        {
+          "id": "G8",
+          "terms": [
+            "Tramadol"
+          ]
+        },
+        {
+          "id": "G51",
+          "terms": [
+            "Pain"
+          ]
+        },
+        {
+          "id": "G65",
+          "terms": [
+            "Tramadol"
+          ]
+        },
+        {
+          "id": "G78",
+          "terms": [
+            "Tramadol"
+          ]
+        },
+        {
+          "id": "G88",
+          "terms": [
+            "Tramadol"
+          ]
+        }
+      ],
+      "tokens": 142
+    },
+    "T100": {
+      "kind": "label_passage",
+      "chunk_id": "a45a6d8eb26b2d3c4b0179972a45b6f83b3dfa7d925ac8929cdfb73b705c6f5c",
+      "text": "zepine, and rifampin), the clearance of ondansetron was significantly increased and ondansetron blood concentrations were decreased. However, on the basis of available data, no dosage adjustment for ondansetron is recommended for patients on these drugs [see Clinical Pharmacology (12.3) ] . 7.3 Tramadol Although no pharmacokinetic drug interaction between ondansetron and tramadol has been observed, data from 2 small trials indicate that when used together, ondansetron may increase patient-controlled administration of tramadol. Monitor patients to ensure adequate pain control when ondansetron is administered with tramadol.",
+      "drug": {
+        "name": "Ondansetron",
+        "source": "DrugBank",
+        "id": "DB00904"
+      },
+      "section": "drug_interactions",
+      "best_score": 0.8388151526451111,
+      "rrf": 0.016129,
+      "labels": [
+        {
+          "api": "openfda",
+          "set_id": "00b17a8e-9d38-a8d4-e063-6294a90a153e",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00b17a8e-9d38-a8d4-e063-6294a90a153e",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q75",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.7202048301696777
+        },
+        {
+          "query": "Q105",
+          "origin": "graph_guided",
+          "rank": 2,
+          "score": 0.8388151526451111
+        }
+      ],
+      "graph_facts": [
+        {
+          "id": "G8",
+          "terms": [
+            "Tramadol"
+          ]
+        },
+        {
+          "id": "G51",
+          "terms": [
+            "Pain"
+          ]
+        },
+        {
+          "id": "G65",
+          "terms": [
+            "Tramadol"
+          ]
+        },
+        {
+          "id": "G78",
+          "terms": [
+            "Tramadol"
+          ]
+        },
+        {
+          "id": "G88",
+          "terms": [
+            "Tramadol"
+          ]
+        }
+      ],
+      "tokens": 142
+    },
+    "T21": {
+      "kind": "label_passage",
+      "chunk_id": "353a92b461a332bbeb323ca072d9939572e87518b0bf0465c595b476895c85d8",
+      "text": "s prescriber or health professional, especially if they are severe, abrupt in onset, or were not part of the patient's presenting symptoms. Symptoms such as these may be associated with an increased risk for suicidal thinking and behavior and indicate a need for very close monitoring and possibly changes in the medication. Patients should be cautioned about the risk of serotonin syndrome with the concomitant use of SNRIs and SSRIs, including Sertraline hydrochloride, and triptans, tramadol, or other serotonergic agents.",
+      "drug": {
+        "name": "Sertraline",
+        "source": "DrugBank",
+        "id": "DB01104"
+      },
+      "section": "precautions",
+      "best_score": 0.7737189531326294,
+      "rrf": 0.078885,
+      "labels": [
+        {
+          "api": "openfda",
+          "set_id": "00179766-980b-44b0-99d3-1fee2bb27e37",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00179766-980b-44b0-99d3-1fee2bb27e37",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q2",
+          "origin": "patient_query",
+          "rank": 4,
+          "score": 0.7737189531326294
+        },
+        {
+          "query": "Q5",
+          "origin": "patient_query",
+          "rank": 5,
+          "score": 0.6559758186340332
+        },
+        {
+          "query": "Q8",
+          "origin": "patient_query",
+          "rank": 3,
+          "score": 0.7160595655441284
+        },
+        {
+          "query": "Q9",
+          "origin": "patient_query",
+          "rank": 3,
+          "score": 0.6501609086990356
+        },
+        {
+          "query": "Q10",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.7176188826560974
+        },
+        {
+          "query": "Q114",
+          "origin": "graph_guided",
+          "rank": 1,
+          "score": 0.6747502088546753
+        }
+      ],
+      "graph_facts": [
+        {
+          "id": "G12",
+          "terms": [
+            "Tramadol"
+          ]
+        },
+        {
+          "id": "G57",
+          "terms": [
+            "Tramadol"
+          ]
+        },
+        {
+          "id": "G67",
+          "terms": [
+            "Tramadol"
+          ]
+        },
+        {
+          "id": "G83",
+          "terms": [
+            "Tramadol"
+          ]
+        },
+        {
+          "id": "G89",
+          "terms": [
+            "Tramadol"
+          ]
+        },
+        {
+          "id": "G90",
+          "terms": [
+            "Tramadol"
+          ]
+        }
+      ],
+      "tokens": 115
+    },
+    "T56": {
+      "kind": "label_passage",
+      "chunk_id": "6fb063ffe47ecc69388d46fc14b6e310c776d9152d197e397bd1a8a8207e32f1",
+      "text": "ologicalsymptoms,allergicskinreactions,alopecia;syndrome of inappropriateantidiuretic hormone(SIADH),hyponatremia;thrombocytopenia,agranulocytosis,pancytopenia;hypothermia;andautonomicmanifestations. Paradoxicalreactions,includinganxiety,excitation,agitation,hostility,aggression,rage,sleepdisturbances/insomnia,sexualarousal,andhallucinationsmayoccur.Small decreases in blood pressure andhypotensionmayoccur but areusually not clinicallysignificant,probablybeingrelated to therelief of anxietyproducedbylorazepam.",
+      "drug": {
+        "name": "Lorazepam",
+        "source": "DrugBank",
+        "id": "DB00186"
+      },
+      "section": "adverse_reactions",
+      "best_score": 0.6882579326629639,
+      "rrf": 0.031778,
+      "labels": [
+        {
+          "api": "openfda",
+          "set_id": "0418ad09-3069-4381-9a8f-e41b234fdac6",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0418ad09-3069-4381-9a8f-e41b234fdac6",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q33",
+          "origin": "patient_query",
+          "rank": 5,
+          "score": 0.6882579326629639
+        },
+        {
+          "query": "Q34",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.6408011317253113
+        }
+      ],
+      "graph_facts": [
+        {
+          "id": "G14",
+          "terms": [
+            "Insomnia",
+            "insomnia (disease)"
+          ]
+        },
+        {
+          "id": "G28",
+          "terms": [
+            "Agitation"
+          ]
+        }
+      ],
+      "tokens": 159
+    },
+    "T99": {
+      "kind": "label_passage",
+      "chunk_id": "2f674ff2ff0637437ad31cdc67603cfe21ed7d4edc68e1fcd225645165040200",
+      "text": ", excitation, agitation, hostility, aggression, rage, sleep disturbances/insomnia, sexual arousal, and hallucinations may occur. Small decreases in blood pressure and hypotension may occur but are usually not clinically significant, probably being related to the relief of anxiety produced by lorazepam. To report SUSPECTED ADVERSE REACTIONS, contact Aurobindo Pharma USA, Inc. at 1-866-850-2876 or FDA at 1-800-FDA-1088 or www.fda.gov/medwatch.",
+      "drug": {
+        "name": "Lorazepam",
+        "source": "DrugBank",
+        "id": "DB00186"
+      },
+      "section": "adverse_reactions",
+      "best_score": 0.6257367134094238,
+      "rrf": 0.016393,
+      "labels": [
+        {
+          "api": "dailymed",
+          "set_id": "00960fbd-a5da-408b-9867-62982f20906f",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00960fbd-a5da-408b-9867-62982f20906f",
+          "review_required": true
+        },
+        {
+          "api": "dailymed",
+          "set_id": "5b851f67-309d-4ef3-8b4b-ade8908256ea",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5b851f67-309d-4ef3-8b4b-ade8908256ea",
+          "review_required": true
+        },
+        {
+          "api": "dailymed",
+          "set_id": "6cc1f35d-ff33-404e-aa5e-b01eab89863e",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6cc1f35d-ff33-404e-aa5e-b01eab89863e",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q41",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.6257367134094238
+        }
+      ],
+      "graph_facts": [
+        {
+          "id": "G14",
+          "terms": [
+            "Insomnia",
+            "insomnia (disease)"
+          ]
+        },
+        {
+          "id": "G28",
+          "terms": [
+            "Agitation"
+          ]
+        }
+      ],
+      "tokens": 115
+    },
+    "T2": {
+      "kind": "label_passage",
+      "chunk_id": "2cf71765aa56d1dc5063f059512eaa9afd26bde9559ed409b1fc426ec8c04d0f",
+      "text": "and Vomiting 1. Reported in greater than or equal to 5% of patients treated with ondansetron and at a rate that exceeded placebo. Adverse Reaction Ondansetron 16 mg as a Single Dose (n = 550) Placebo (n = 531) Headache 49 (9%) 27 (5%) Hypoxia 49 (9%) 35 (7%) Pyrexia 45 (8%) 34 (6%) Dizziness 36 (7%) 34 (6%) Gynecological disorder 36 (7%) 33 (6%) Anxiety/Agitation 33 (6%) 29 (5%) Urinary retention 28 (5%) 18 (3%) Pruritus 27 (5%) 20 (4%) 6.2 Post",
+      "drug": {
+        "name": "Ondansetron",
+        "source": "DrugBank",
+        "id": "DB00904"
+      },
+      "section": "adverse_reactions",
+      "best_score": 0.8108439445495605,
+      "rrf": 0.159587,
+      "labels": [
+        {
+          "api": "openfda",
+          "set_id": "00b17a8e-9d38-a8d4-e063-6294a90a153e",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00b17a8e-9d38-a8d4-e063-6294a90a153e",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q62",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.8108439445495605
+        },
+        {
+          "query": "Q63",
+          "origin": "patient_query",
+          "rank": 4,
+          "score": 0.696727454662323
+        },
+        {
+          "query": "Q65",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.7250807285308838
+        },
+        {
+          "query": "Q66",
+          "origin": "patient_query",
+          "rank": 4,
+          "score": 0.7167981863021851
+        },
+        {
+          "query": "Q67",
+          "origin": "patient_query",
+          "rank": 2,
+          "score": 0.7620697021484375
+        },
+        {
+          "query": "Q68",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.7274298071861267
+        },
+        {
+          "query": "Q69",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.7302834391593933
+        },
+        {
+          "query": "Q70",
+          "origin": "patient_query",
+          "rank": 5,
+          "score": 0.7221680879592896
+        },
+        {
+          "query": "Q71",
+          "origin": "patient_query",
+          "rank": 5,
+          "score": 0.6581751704216003
+        },
+        {
+          "query": "Q73",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.7561558485031128
+        },
+        {
+          "query": "Q122",
+          "origin": "graph_guided",
+          "rank": 2,
+          "score": 0.8108439445495605
+        },
+        {
+          "query": "Q144",
+          "origin": "graph_guided",
+          "rank": 3,
+          "score": 0.7995678782463074
+        }
+      ],
+      "graph_facts": [
+        {
+          "id": "G29",
+          "terms": [
+            "Agitation"
+          ]
+        }
+      ],
+      "tokens": 164
+    },
+    "T14": {
+      "kind": "label_passage",
+      "chunk_id": "441a8f92fae2acd52f24f5840935540aa6ba5d2aa33a68b07f99712dbcd35b8a",
+      "text": "(n = 550) Placebo (n = 531) Headache 49 (9%) 27 (5%) Hypoxia 49 (9%) 35 (7%) Pyrexia 45 (8%) 34 (6%) Dizziness 36 (7%) 34 (6%) Gynecological disorder 36 (7%) 33 (6%) Anxiety/Agitation 33 (6%) 29 (5%) Urinary retention 28 (5%) 18 (3%) Pruritus 27 (5%) 20 (4%) a Reported in greater than or equal to 5% of patients treated with ondansetron and at a rate that exceeded placebo.",
+      "drug": {
+        "name": "Ondansetron",
+        "source": "DrugBank",
+        "id": "DB00904"
+      },
+      "section": "adverse_reactions",
+      "best_score": 0.7855152487754822,
+      "rrf": 0.09527,
+      "labels": [
+        {
+          "api": "openfda",
+          "set_id": "00327696-c496-4c83-a63e-9e29fd6246d4",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00327696-c496-4c83-a63e-9e29fd6246d4",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q62",
+          "origin": "patient_query",
+          "rank": 3,
+          "score": 0.7855152487754822
+        },
+        {
+          "query": "Q65",
+          "origin": "patient_query",
+          "rank": 3,
+          "score": 0.721668541431427
+        },
+        {
+          "query": "Q66",
+          "origin": "patient_query",
+          "rank": 5,
+          "score": 0.7088671922683716
+        },
+        {
+          "query": "Q67",
+          "origin": "patient_query",
+          "rank": 1,
+          "score": 0.7624385952949524
+        },
+        {
+          "query": "Q68",
+          "origin": "patient_query",
+          "rank": 3,
+          "score": 0.7152326107025146
+        },
+        {
+          "query": "Q69",
+          "origin": "patient_query",
+          "rank": 3,
+          "score": 0.7258508205413818
+        },
+        {
+          "query": "Q122",
+          "origin": "graph_guided",
+          "rank": 3,
+          "score": 0.7855152487754822
+        }
+      ],
+      "graph_facts": [
+        {
+          "id": "G29",
+          "terms": [
+            "Agitation"
+          ]
+        }
+      ],
+      "tokens": 145
+    },
+    "T65": {
+      "kind": "label_passage",
+      "chunk_id": "75f7a471d0483a0c35190cf464ae2c8f6bc995ebdfb0d63e4395a69951b1ba7c",
+      "text": "substantial evidence from placebo-controlled maintenance trials in adults with depression that the use of antidepressants can delay the recurrence of depression. All patients being treated with antidepressants for any indication should be monitored appropriately and observed closely for clinical worsening, suicidality, and unusual changes in behavior, especially during the initial few months of a course of drug therapy, or at times of dose changes, either increases or decreases. The following symptoms, anxiety, agitation, panic attacks, insomnia, irritability, hostility, aggressiveness, impulsivity, akathisia (psychomotor restlessness), hypomania, and mania, have been reported in adult and pediatric patients being treated with antidepressants for major depressive disorder as well as for other indications, both psychiatric and non",
+      "drug": {
+        "name": "Sertraline",
+        "source": "DrugBank",
+        "id": "DB01104"
+      },
+      "section": "warnings",
+      "best_score": 0.8223018050193787,
+      "rrf": 0.031258,
+      "labels": [
+        {
+          "api": "openfda",
+          "set_id": "00179766-980b-44b0-99d3-1fee2bb27e37",
+          "label_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00179766-980b-44b0-99d3-1fee2bb27e37",
+          "review_required": true
+        }
+      ],
+      "found_by": [
+        {
+          "query": "Q2",
+          "origin": "patient_query",
+          "rank": 5,
+          "score": 0.7711519002914429
+        },
+        {
+          "query": "Q6",
+          "origin": "patient_query",
+          "rank": 3,
+          "score": 0.8223018050193787
+        }
+      ],
+      "graph_facts": [
+        {
+          "id": "G30",
+          "terms": [
+            "Agitation"
+          ]
+        }
+      ],
+      "tokens": 166
+    }
+  },
+  "coverage": {
+    "graph": {
+      "medications": [
+        {
+          "name": "Sertraline",
+          "mapping_status": "mapped",
+          "primekg": {
+            "source": "DrugBank",
+            "id": "DB01104",
+            "name": "Sertraline"
+          },
+          "in_graph": true,
+          "graph_targets_by_relation": {
+            "CONTRAINDICATION": 10,
+            "DRUG_DRUG": 14,
+            "DRUG_EFFECT": 188,
+            "DRUG_PROTEIN": 16,
+            "HAS_LABEL": 6,
+            "INDICATION": 7,
+            "OFF_LABEL_USE": 3
+          }
+        },
+        {
+          "name": "Simvastatin",
+          "mapping_status": "mapped",
+          "primekg": {
+            "source": "DrugBank",
+            "id": "DB00641",
+            "name": "Simvastatin"
+          },
+          "in_graph": true,
+          "graph_targets_by_relation": {
+            "CONTRAINDICATION": 25,
+            "DRUG_DRUG": 16,
+            "DRUG_EFFECT": 64,
+            "DRUG_PROTEIN": 20,
+            "HAS_LABEL": 6,
+            "INDICATION": 12
+          }
+        },
+        {
+          "name": "Lorazepam",
+          "mapping_status": "mapped",
+          "primekg": {
+            "source": "DrugBank",
+            "id": "DB00186",
+            "name": "Lorazepam"
+          },
+          "in_graph": true,
+          "graph_targets_by_relation": {
+            "CONTRAINDICATION": 23,
+            "DRUG_DRUG": 16,
+            "DRUG_EFFECT": 64,
+            "DRUG_PROTEIN": 18,
+            "HAS_LABEL": 6,
+            "INDICATION": 8,
+            "OFF_LABEL_USE": 7
+          }
+        },
+        {
+          "name": "Tramadol",
+          "mapping_status": "mapped",
+          "primekg": {
+            "source": "DrugBank",
+            "id": "DB00193",
+            "name": "Tramadol"
+          },
+          "in_graph": true,
+          "graph_targets_by_relation": {
+            "CONTRAINDICATION": 25,
+            "DRUG_DRUG": 18,
+            "DRUG_EFFECT": 203,
+            "DRUG_PROTEIN": 26,
+            "HAS_LABEL": 6,
+            "INDICATION": 3,
+            "OFF_LABEL_USE": 3
+          }
+        },
+        {
+          "name": "Ondansetron",
+          "mapping_status": "mapped",
+          "primekg": {
+            "source": "DrugBank",
+            "id": "DB00904",
+            "name": "Ondansetron"
+          },
+          "in_graph": true,
+          "graph_targets_by_relation": {
+            "CONTRAINDICATION": 8,
+            "DRUG_DRUG": 14,
+            "DRUG_EFFECT": 54,
+            "DRUG_PROTEIN": 12,
+            "HAS_LABEL": 6,
+            "OFF_LABEL_USE": 1
+          }
+        },
+        {
+          "name": "Clarithromycin",
+          "mapping_status": "mapped",
+          "primekg": {
+            "source": "DrugBank",
+            "id": "DB01211",
+            "name": "Clarithromycin"
+          },
+          "in_graph": true,
+          "graph_targets_by_relation": {
+            "CONTRAINDICATION": 26,
+            "DRUG_DRUG": 12,
+            "DRUG_EFFECT": 88,
+            "DRUG_PROTEIN": 8,
+            "HAS_LABEL": 6,
+            "INDICATION": 9,
+            "OFF_LABEL_USE": 7
+          }
+        }
+      ],
+      "symptoms": [
+        {
+          "name": "Nausea",
+          "mapping_status": "mapped",
+          "primekg": {
+            "source": "HPO",
+            "id": "2018",
+            "name": "Nausea"
+          },
+          "in_graph": true
+        },
+        {
+          "name": "Agitation",
+          "mapping_status": "mapped",
+          "primekg": {
+            "source": "HPO",
+            "id": "713",
+            "name": "Agitation"
+          },
+          "in_graph": true
+        },
+        {
+          "name": "Tremor",
+          "mapping_status": "mapped",
+          "primekg": {
+            "source": "HPO",
+            "id": "1337",
+            "name": "Tremor"
+          },
+          "in_graph": true
+        },
+        {
+          "name": "Hyperhidrosis",
+          "mapping_status": "mapped",
+          "primekg": {
+            "source": "HPO",
+            "id": "975",
+            "name": "Hyperhidrosis"
+          },
+          "in_graph": true
+        },
+        {
+          "name": "Myalgia",
+          "mapping_status": "mapped",
+          "primekg": {
+            "source": "HPO",
+            "id": "3326",
+            "name": "Myalgia"
+          },
+          "in_graph": true
+        }
+      ],
+      "conditions": [
+        {
+          "name": "Major depressive disorder",
+          "mapping_status": "mapped",
+          "primekg": {
+            "source": "MONDO_grouped",
+            "id": "2009_12050_12100",
+            "name": "major depressive disorder"
+          },
+          "in_graph": true
+        },
+        {
+          "name": "Hyperlipidemia",
+          "mapping_status": "mapped",
+          "primekg": {
+            "source": "MONDO_grouped",
+            "id": "21187_11237_11470",
+            "name": "hyperlipidemia"
+          },
+          "in_graph": true
+        },
+        {
+          "name": "Insomnia",
+          "mapping_status": "mapped",
+          "primekg": {
+            "source": "MONDO",
+            "id": "13600",
+            "name": "insomnia (disease)"
+          },
+          "in_graph": true
+        },
+        {
+          "name": "Low back pain",
+          "mapping_status": "unmapped",
+          "in_graph": null
+        },
+        {
+          "name": "Pneumonia",
+          "mapping_status": "mapped",
+          "primekg": {
+            "source": "MONDO",
+            "id": "5249",
+            "name": "pneumonia"
+          },
+          "in_graph": true
+        }
+      ]
+    },
+    "text": [
+      {
+        "drug_name": "Sertraline",
+        "drug_source": "DrugBank",
+        "drug_id": "DB01104",
+        "status": "indexed"
+      },
+      {
+        "drug_name": "Simvastatin",
+        "drug_source": "DrugBank",
+        "drug_id": "DB00641",
+        "status": "indexed"
+      },
+      {
+        "drug_name": "Lorazepam",
+        "drug_source": "DrugBank",
+        "drug_id": "DB00186",
+        "status": "indexed"
+      },
+      {
+        "drug_name": "Tramadol",
+        "drug_source": "DrugBank",
+        "drug_id": "DB00193",
+        "status": "indexed"
+      },
+      {
+        "drug_name": "Ondansetron",
+        "drug_source": "DrugBank",
+        "drug_id": "DB00904",
+        "status": "indexed"
+      },
+      {
+        "drug_name": "Clarithromycin",
+        "drug_source": "DrugBank",
+        "drug_id": "DB01211",
+        "status": "indexed"
+      }
+    ]
+  }
+}

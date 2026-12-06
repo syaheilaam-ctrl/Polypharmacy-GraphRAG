@@ -1,0 +1,302 @@
+================================================================================================
+MEDICATION CONFLICT REPORT
+Research prototype output about a fictional patient, for review by a clinician. It is not
+medical advice. Retrieved evidence is a set of candidates, not a verdict, and the model can be
+wrong.
+================================================================================================
+Patient     DP003, 81 years, female
+Generated   2026-12-04T20:04:25+00:00
+Model       gpt-6.2-sol (OpenAI API, via LangChain)
+Evidence    text_only arm: 29 items, 2958 of 3000 tokens, Neo4j dataset 'dummy'
+
+SUMMARY
+Melena, a hemoglobin drop from 12.9 to 9.8 g/dL, and INR 4.6 indicate suspected clinically
+significant gastrointestinal bleeding requiring immediate evaluation. Ibuprofen added to
+warfarin and clopidogrel increases bleeding risk, while amiodarone started about seven weeks
+earlier is a plausible driver of the supratherapeutic INR.
+
+MEDICATIONS
+- Warfarin 5 mg oral once daily, since 2019-04-02, for stroke prevention in atrial fibrillation
+- Clopidogrel 75 mg oral once daily, since 2025-06-12, for a coronary stent placed in June 2025
+- Amiodarone 200 mg oral once daily, since 2026-09-15, for rhythm control of atrial fibrillation
+- Ibuprofen 400 mg oral three times daily, since 2026-10-20, for knee osteoarthritis pain
+- Omeprazole 20 mg oral once daily, since 2020-03-01, for gastroesophageal reflux disease
+
+POTENTIAL CONFLICTS (4)
+
+[C1] Ibuprofen, warfarin, and clopidogrel: suspected gastrointestinal bleeding
+     HIGH severity, drug drug interaction
+     Drugs: ibuprofen, warfarin, clopidogrel
+     Findings: Age 81 years; Ibuprofen 400 mg three times daily started 2026-10-20; ecchymoses
+     began 2026-10-30, fatigue 2026-11-01, and melena 2026-11-04; Hemoglobin 9.8 g/dL on
+     2026-11-05, down from 12.9 g/dL on 2026-07-14 (usual adult female range approximately 12–16
+     g/dL); INR 4.6 on 2026-11-05 (usual adult range without anticoagulation approximately
+     0.8–1.2; usual warfarin target for atrial fibrillation 2.0–3.0); Platelets 214 × 10^9/L on
+     2026-11-05 (usual adult range approximately 150–450 × 10^9/L)
+     Pathway: New ibuprofen can injure GI mucosa and reversibly impair platelet function;
+     clopidogrel adds platelet inhibition and warfarin impairs coagulation, amplified by INR
+     4.6. The timing and hemoglobin decline support suspected GI blood loss; blood loss
+     plausibly explains fatigue, and impaired hemostasis also explains bruising.
+     Why this severity: Melena with a 3.1 g/dL hemoglobin decline and excessive anticoagulation
+     warrants immediate evaluation for ongoing hemorrhage. A normal platelet count does not
+     exclude drug-induced platelet dysfunction.
+     Evidence (supported): T23 explicitly describes synergistic serious GI bleeding with
+     warfarin and NSAIDs; T16 and T19 describe ibuprofen-related GI injury or bleeding and
+     reversible platelet inhibition. T2 identifies bleeding with clopidogrel; its additive
+     contribution to this three-drug regimen is a pharmacologic inference rather than a finding
+     directly tested in the retrieved passages.
+       T23  Ibuprofen label, drug interactions: "rin-type anticoagulants, the physician should
+       be cautious when administering Ibuprofen tablets to patients on anticoagulants. The
+       effects of warfarin and NSAIDs on GI bleeding are synergistic, such that the users of..."
+       T16  Ibuprofen label, precautions: "the importance of this follow-up (see WARNINGS ,
+       Gastrointestinal Effects- Risk of Ulceration, Bleeding and Perforation ). Serious Skin
+       Reactions, including DRESS Advise patients to stop taking ibuprofen tablets..."
+       T19  Ibuprofen label, precautions: "signs or symptoms of anemia. In two postmarketing
+       clinical studies the incidence of a decreased hemoglobin level was greater than
+       previously reported. Decrease in hemoglobin of 1 gram or more was observed in 17.1%
+       of..."
+       T2  Clopidogrel label, adverse reactions: "The following serious adverse reactions are
+       discussed below and elsewhere in the labeling: • Bleeding [see Warnings and Precautions (
+       5.2 )] • Thrombotic thrombocytopenic purpura [see Warnings and Precautions ( 5.4 )]"
+
+[C2] Amiodarone and warfarin: excessive anticoagulation
+     HIGH severity, drug drug interaction
+     Drugs: amiodarone, warfarin, omeprazole
+     Findings: Amiodarone 200 mg daily started 2026-09-15, about seven weeks before the INR
+     measurement; Warfarin 5 mg daily listed since 2019; omeprazole 20 mg daily listed since
+     2020; INR 4.6 on 2026-11-05 (usual adult range without anticoagulation approximately
+     0.8–1.2; usual warfarin target for atrial fibrillation 2.0–3.0); Melena, ecchymoses, and
+     hemoglobin 9.8 g/dL versus baseline 12.9 g/dL
+     Pathway: Amiodarone inhibits warfarin metabolism; the interaction can build over several
+     weeks, raising INR and worsening the bleeding risk in C1. Long-standing omeprazole may also
+     contribute to INR elevation but is a weaker temporal explanation for the current episode.
+     Why this severity: INR 4.6 in the setting of suspected active bleeding is immediately
+     consequential. Amiodarone's interaction can persist because of its long half-life.
+     Evidence (partially supported): T8 describes amiodarone's long half-life and persistence of
+     interactions but does not identify warfarin or the metabolic mechanism; that specific
+     interaction and its delayed buildup come from general pharmacology. T7 links concomitant
+     omeprazole and warfarin to INR elevation and bleeding; it does not establish omeprazole's
+     contribution in this patient.
+       T8  Amiodarone label, warnings and cautions: "Amiodarone should be administered only by
+       physicians who are experienced in the treatment of life-threatening arrhythmias, who are
+       thoroughly familiar with the risks and benefits of amiodarone therapy, and who have..."
+       T7  Omeprazole label, drug interactions: "ole, and warfarin concomitantly. Increases in
+       INR and prothrombin time may lead to abnormal bleeding and even death. Intervention:
+       Monitor INR and prothrombin time and adjust the dose of warfarin, if needed, to..."
+
+[C3] Omeprazole may reduce clopidogrel activation
+     MODERATE severity, drug drug interaction
+     Drugs: omeprazole, clopidogrel
+     Findings: Omeprazole 20 mg daily and clopidogrel 75 mg daily; Coronary artery disease;
+     coronary stent placed June 2025, about 17 months before review; No ischemic symptoms or
+     events documented
+     Pathway: Omeprazole inhibits CYP2C19, potentially reducing formation of clopidogrel's
+     active metabolite and weakening platelet inhibition. This is a potential loss of
+     antiplatelet efficacy, not an explanation for the current bleeding.
+     Why this severity: Potentially important if clopidogrel remains indicated. After the acute
+     bleeding issue is addressed, both the ongoing post-stent antiplatelet indication and the
+     choice of acid suppression merit review.
+     Evidence (partially supported): T24 reports reduced clopidogrel active metabolite and
+     platelet inhibition with omeprazole 80 mg. CYP2C19 inhibition and concern at this patient's
+     20 mg dose draw on general pharmacology; the retrieved passage does not quantify the effect
+     at 20 mg or establish a clinical ischemic outcome.
+       T24  Omeprazole label, drug interactions: "drug interaction studies of high-dose
+       methotrexate with PPIs have been conducted [see Warnings and Precautions (5.12) ].
+       Intervention: A temporary withdrawal of omeprazole may be considered in some patients
+       receiving..."
+
+[C4] Ibuprofen: cardiovascular and renal risk in an older adult with coronary disease
+     MODERATE severity, drug condition
+     Drugs: ibuprofen
+     Findings: Age 81 years, female, weight 58 kg; Coronary artery disease with prior coronary
+     stent; Ibuprofen 400 mg three times daily since 2026-10-20; Serum creatinine 1.0 mg/dL on
+     2026-11-05; Cockcroft–Gault estimated creatinine clearance approximately 40 mL/min
+     Pathway: Systemic NSAID exposure increases cardiovascular risk in a patient with
+     established coronary disease. Ibuprofen can also reduce renal perfusion; estimated
+     clearance suggests limited renal reserve despite a creatinine of 1.0 mg/dL, with additional
+     vulnerability if bleeding has caused volume depletion.
+     Why this severity: These are clinically relevant risks apart from the acute bleed, but no
+     acute kidney injury or cardiovascular event is established in this record.
+     Evidence (partially supported): T28 warns of myocardial infarction, stroke, and heart
+     failure with NSAIDs and flags heart disease for caution; T17 lists renal adverse reactions.
+     The clearance estimate, renal perfusion mechanism, and possible effect of volume depletion
+     are based on general clinical pharmacology.
+       T28  Ibuprofen label, warnings: "age 60 or older take other drugs containing prescription
+       or nonprescription NSAIDs [aspirin, ibuprofen, naproxen, or others] Heart attack and
+       stroke warning: NSAIDs, except aspirin, increase the risk of heart attack,..."
+       T17  Ibuprofen label, adverse reactions: "; anaphylaxis; bronchospasm (see
+       CONTRAINDICATIONS ) Serum sickness, lupus erythematosus syndrome. Henoch-Schonlein
+       vasculitis, angioedema RENAL Acute renal failure (see PRECAUTIONS ), decreased creatinine
+       clearance,..."
+
+RECOMMENDATIONS
+
+[C1] DISCONTINUE, urgent
+     Stop ibuprofen 400 mg three times daily and arrange emergency evaluation today: at age 81,
+     three days of melena and a hemoglobin fall from 12.9 to 9.8 g/dL (usual adult female range
+     about 12–16 g/dL) suggest significant GI bleeding. Coordinate any interruption of
+     clopidogrel 75 mg daily with the acute-care and cardiology teams: interruption can increase
+     stent thrombosis or myocardial infarction risk, but if cardiology confirms stable coronary
+     disease and no high-risk stent features at 17 months, resumed oral anticoagulation alone
+     may be appropriate without a replacement antiplatelet.
+     Alternatives:
+       - Physical therapy–guided knee exercise or a cane, once medically stable: Can improve
+       knee function without adding bleeding, renal, cardiovascular, or drug-interaction risk.
+       Caution: Defer exertional therapy until bleeding and anemia are stabilized; assess gait
+       and fit any walking aid.
+     Monitoring: Assess hemodynamics immediately; repeat CBC and INR on arrival and follow
+     serially according to bleeding and clinical status.; Arrange urgent GI assessment for
+     source control; monitor for ongoing melena, further hemoglobin decline, or instability.;
+     During admission, confirm the stent indication and procedural history and document whether
+     and when clopidogrel should resume.
+     Basis: both (T23, T16, T19, T2)
+
+[C2] REDUCE DOSE, urgent
+     Hold warfarin 5 mg daily during emergency assessment for active bleeding with INR 4.6
+     (usual adult INR off anticoagulation about 0.8–1.2; AF treatment target 2.0–3.0), and
+     consider four-factor prothrombin complex concentrate plus IV vitamin K if bleeding is life-
+     threatening or remains uncontrolled. Interruption removes AF stroke protection, so plan to
+     resume anticoagulation once hemostasis is secure; if warfarin is resumed while amiodarone
+     200 mg daily continues, use a lower INR-guided maintenance dose rather than returning
+     automatically to 5 mg daily.
+     Monitoring: Repeat INR immediately and follow serially during active bleeding and after any
+     reversal.; Recheck INR within 2–3 days after restarting or changing warfarin, then
+     frequently until stable; continue closer follow-up for several weeks after any amiodarone
+     change because its interaction can persist.
+     Basis: both (T8, T7, T13)
+
+[C3] SUBSTITUTE, soon
+     Do not interrupt clinically indicated acid suppression during the bleed; once the acute GI
+     regimen is set, replace omeprazole 20 mg daily with pantoprazole if clopidogrel 75 mg daily
+     remains necessary. If cardiology retires clopidogrel, this interaction is resolved and does
+     not itself require a PPI switch.
+     Alternatives:
+       - Pantoprazole 40 mg orally once daily before breakfast when once-daily oral therapy is
+       appropriate: Maintains acid suppression for GERD or indicated gastroprotection, has less
+       potential to inhibit clopidogrel activation, and requires no renal dose adjustment at an
+       estimated creatinine clearance of about 40 mL/min. Caution: This is a maintenance option,
+       not an acute bleeding regimen; tailor dose and duration to GI findings and monitor INR
+       when warfarin is resumed or the PPI is changed.
+     Monitoring: Confirm the antiplatelet and PPI plan before discharge; review reflux symptoms
+     and ongoing gastroprotection needs at follow-up.; If warfarin is being taken when the PPI
+     changes, recheck INR within several days through the anticoagulation service.
+     Basis: both (T24, T7)
+
+[C4] MONITOR, urgent
+     The ibuprofen discontinuation in C1 also addresses C4; avoid restarting systemic NSAIDs
+     given established coronary disease and estimated Cockcroft–Gault creatinine clearance of
+     about 40 mL/min at age 81 and 58 kg. Assess for renal injury during the bleeding
+     evaluation, since volume loss could further reduce renal perfusion.
+     Monitoring: Check creatinine, electrolytes, volume status, and urine output during acute
+     evaluation; trend renal function over the next 24–48 hours if bleeding, hypovolemia, or
+     renal abnormalities persist.; Compare with prior creatinine if available and reassess
+     kidney function after recovery if it has not returned to baseline.
+     Basis: both (T28, T17)
+
+OVERALL PLAN
+Today, prioritize emergency evaluation and control of suspected GI bleeding, stop ibuprofen once
+to address C1 and C4, and hold warfarin while the acute team assesses the need for reversal.
+Before discharge, document when to restore AF stroke protection, how warfarin will be retitrated
+if used, and whether clopidogrel still provides enough post-stent benefit to justify its
+bleeding risk. If clopidogrel remains indicated, favor pantoprazole for ongoing acid suppression
+once the acute GI regimen is set. The delayed amiodarone–warfarin interaction, reversal and
+restart decisions, post-stent treatment strategy, and pantoprazole selection rely on general
+clinical knowledge; the retrieved labels support specific risks but do not establish those
+decisions.
+
+QUESTIONS FOR THE CLINICIAN
+- Is bleeding ongoing or hemodynamically significant, what source is identified, and when is
+hemostasis secure enough to resume anticoagulation?
+- What warfarin doses was she actually taking, what were her INR values before and after
+amiodarone initiation, and were there other recent medication, supplement, diet, or illness
+changes?
+- Was the June 2025 stent placed for an acute coronary syndrome or stable disease, and are there
+complex PCI features, prior stent thrombosis, or recurrent ischemia that warrant continuing
+clopidogrel with anticoagulation?
+- Is amiodarone 200 mg daily still needed for rhythm control, and who will manage INR checks if
+it is continued, reduced, or stopped?
+- What is her baseline renal function, what acid suppression will the GI findings warrant, and
+what non-NSAID knee measures are feasible after stabilization?
+
+CHECKED AND NOT CONSIDERED CONFLICTS
+- Warfarin for atrial fibrillation stroke prevention and clopidogrel for the prior coronary
+stent serve distinct purposes and are not duplicate therapy. Their additive bleeding risk is
+included in C1; the stent history alone does not establish a need for continued combination
+therapy.
+- Amiodarone is being used for atrial fibrillation rhythm control. T18 lists ventricular
+arrhythmia indications; off-label use for atrial fibrillation is not by itself a conflict.
+- The OTC omeprazole warning about black stools (T10) flags the need to evaluate possible
+bleeding; it does not establish that omeprazole caused the melena or that supervised acid
+suppression is contraindicated.
+- No prescribing cascade is apparent: ibuprofen was started for established knee osteoarthritis
+and omeprazole for established reflux, before the current symptoms.
+
+EVIDENCE GAPS AND COVERAGE
+- All five medications had indexed label text, but this run retrieved only label passages; no
+graph facts were retrieved. No patient terms were unmapped. The budget included 29 passages and
+omitted 132 lower-ranked items.
+- The retrieved passages do not directly describe the amiodarone–warfarin interaction, quantify
+the omeprazole–clopidogrel interaction at 20 mg, or establish the appropriate duration of post-
+stent clopidogrel for this patient.
+- No pre-amiodarone or serial INR values, recent warfarin dose history beyond the listed
+regimen, vital signs, or GI source evaluation are provided. The relative drug contributions,
+bleeding source, and hemodynamic status cannot be determined.
+- No baseline creatinine or measured or reported eGFR is available. The creatinine clearance is
+an estimate from a single value and does not establish chronic kidney disease or acute kidney
+injury.
+- The indication for stenting, procedural details, and ischemic history are insufficient to
+determine the current benefit of continuing clopidogrel with anticoagulation.
+Medications:
+- Warfarin: label text indexed; graph: contraindication 55, drug drug 19, drug effect 46, drug
+protein 10, indication 3, off label use 1
+- Clopidogrel: label text indexed; graph: contraindication 7, drug drug 14, drug effect 103,
+drug protein 12, indication 3
+- Amiodarone: label text indexed; graph: contraindication 27, drug drug 21, drug effect 112,
+drug protein 31, indication 1, off label use 1
+- Ibuprofen: label text indexed; graph: contraindication 81, drug drug 19, drug effect 144, drug
+protein 27, indication 9
+- Omeprazole: label text indexed; graph: contraindication 8, drug drug 15, drug effect 123, drug
+protein 14, indication 9
+Patient terms not mapped to PrimeKG (no graph lookup; label text was still searched by their
+wording): none
+Evidence budget: 29 items (2958 tokens) fit; 132 lower-ranked items were left out.
+
+CITATION CHECK
+20 of 20 citations point to evidence the model was given.
+
+EVIDENCE GIVEN TO THE MODEL
+  T1  Amiodarone label, adverse reactions
+  T2  Clopidogrel label, adverse reactions
+  T3  Amiodarone label, adverse reactions
+  T4  Warfarin label, contraindications
+  T5  Omeprazole label, stop use
+  T6  Clopidogrel label, adverse reactions
+  T7  Omeprazole label, drug interactions
+  T8  Amiodarone label, warnings and cautions
+  T9  Warfarin label, contraindications
+  T10  Omeprazole label, do not use
+  T11  Omeprazole label, do not use
+  T12  Omeprazole label, contraindications
+  T13  Warfarin label, dosage and administration
+  T14  Clopidogrel label, adverse reactions
+  T15  Omeprazole label, indications and usage
+  T16  Ibuprofen label, precautions
+  T17  Ibuprofen label, adverse reactions
+  T18  Amiodarone label, indications and usage
+  T19  Ibuprofen label, precautions
+  T20  Amiodarone label, adverse reactions
+  T21  Warfarin label, adverse reactions
+  T22  Omeprazole label, ask doctor
+  T23  Ibuprofen label, drug interactions
+  T24  Omeprazole label, drug interactions
+  T25  Amiodarone label, adverse reactions
+  T26  Amiodarone label, adverse reactions
+  T27  Warfarin label, dosage and administration
+  T28  Ibuprofen label, warnings
+  T29  Amiodarone label, use in specific populations
+
+================================================================================================
+Research prototype output about a fictional patient, for review by a clinician. It is not
+medical advice. Retrieved evidence is a set of candidates, not a verdict, and the model can be
+wrong.
+================================================================================================

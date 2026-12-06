@@ -1,0 +1,359 @@
+================================================================================================
+MEDICATION CONFLICT REPORT
+Research prototype output about a fictional patient, for review by a clinician. It is not
+medical advice. Retrieved evidence is a set of candidates, not a verdict, and the model can be
+wrong.
+================================================================================================
+Patient     DP002, 77 years, male
+Generated   2026-12-04T20:01:54+00:00
+Model       gpt-6.2-sol (OpenAI API, via LangChain)
+Evidence    text_only arm: 24 items, 2911 of 3000 tokens, Neo4j dataset 'dummy'
+
+SUMMARY
+Potassium 6.3 mmol/L with new weakness and palpitations warrants immediate clinician assessment
+for arrhythmia; potassium chloride, lisinopril, and spironolactone likely contributed, with
+recently added naproxen and worsening renal function amplifying the risk. The renal decline also
+makes metformin 2000 mg/day unsafe at the reported eGFR of 28 mL/min/1.73 m²; bicarbonate 19
+mmol/L raises concern for acidosis but does not establish metformin-associated lactic acidosis.
+
+MEDICATIONS
+- Lisinopril 20 mg oral once daily, since 2015-02-01, for hypertension and heart failure
+- Spironolactone 25 mg oral once daily, since 2019-08-14, for heart failure
+- Potassium chloride 20 mEq oral once daily, since 2018-03-01, for low potassium while on a
+former thiazide diuretic
+- Metformin 1000 mg oral twice daily, since 2012-06-01, for type 2 diabetes mellitus
+- Naproxen 500 mg oral twice daily, since 2026-10-25, for gout flare
+- Atorvastatin 40 mg oral once daily, since 2016-01-15, for high cholesterol
+
+POTENTIAL CONFLICTS (6)
+
+[C1] Potassium chloride, lisinopril, spironolactone, and naproxen: severe hyperkalemia
+     HIGH severity, drug drug interaction
+     Drugs: potassium chloride, lisinopril, spironolactone, naproxen
+     Findings: Potassium 6.3 mmol/L on 2026-11-10 (usual adult range 3.5–5.0 mmol/L); Leg
+     weakness since 2026-11-08 and intermittent palpitations at rest since 2026-11-09; Stage 3
+     chronic kidney disease; eGFR 28 mL/min/1.73 m² on 2026-11-10; Potassium chloride 20 mEq/day
+     was started for hypokalemia on a former thiazide; naproxen 500 mg twice daily was added on
+     2026-10-25
+     Pathway: Potassium chloride adds potassium while lisinopril and spironolactone reduce renal
+     potassium excretion. CKD limits potassium clearance, and newly added naproxen may have
+     reduced it further through worsening renal function. The resulting hyperkalemia can explain
+     the weakness and raises concern that the palpitations reflect an arrhythmia.
+     Why this severity: The recorded potassium and symptoms warrant immediate ECG, repeat
+     potassium measurement, and review of potassium-raising medications. Assessment should not
+     wait for confirmation of the drug cause.
+     Evidence (supported): T22 directly warns of hyperkalemia with potassium chloride in renal
+     impairment, particularly with an ACE inhibitor or NSAID; T1 and T2 identify hyperkalemia
+     with spironolactone and oral potassium salts. T17 specifies potassium ≤5.0 mEq/L and eGFR
+     >50 mL/min/1.73 m² for starting spironolactone at 25 mg daily in heart failure, not a
+     maintenance rule. The additive mechanism and symptom attribution are clinical inferences
+     from general pharmacology.
+       T1  Spironolactone label, adverse reactions: "The following clinically significant
+       adverse reactions are described elsewhere in the labeling: • Hyperkalemia [see Warnings
+       and Precautions (5.1) ] • Hypotension and Worsening Renal Function [see Warnings and..."
+       T2  Potassium chloride label, adverse reactions: "The following adverse reactions have
+       been identified with use of oral potassium salts. Because these reactions are reported
+       voluntarily from a population of uncertain size, it is not always possible to
+       reliably..."
+       T17  Spironolactone label, dosage and administration: "to 400 mg in preparation for
+       surgery. In patients unsuitable for surgery use the lowest effective dosage determined
+       for the individual patient ( 2.5 ). 2.1 General Considerations Spironolactone can be
+       taken with or..."
+       T22  Potassium chloride label, use in specific populations: "8.7 Renal Impairment
+       Patients with renal impairment have reduced urinary excretion of potassium and are at
+       substantially increased risk of hyperkalemia. Patients with impaired renal function,
+       particularly if the..."
+
+[C2] Naproxen with lisinopril and spironolactone: worsening renal function
+     HIGH severity, drug drug interaction
+     Drugs: naproxen, lisinopril, spironolactone
+     Findings: Age 77 with CKD and heart failure; Creatinine 2.2 mg/dL on 2026-11-10 versus
+     baseline 1.5 mg/dL on 2026-08-02 (usual adult male range approximately 0.7–1.3 mg/dL); eGFR
+     28 mL/min/1.73 m² on 2026-11-10; Naproxen 500 mg twice daily started 2026-10-25
+     Pathway: Naproxen reduces prostaglandin-mediated afferent arteriolar dilation while
+     lisinopril reduces efferent arteriolar tone. In an older patient with CKD and heart failure
+     on spironolactone, filtration may fall after naproxen is added. Creatinine rose by 0.7
+     mg/dL, but the sparse measurements do not establish when the decline occurred.
+     Why this severity: The renal decline is clinically important and accompanies severe
+     hyperkalemia. It warrants urgent reassessment of renal function, volume status, and ongoing
+     naproxen exposure.
+     Evidence (partially supported): T18 describes prostaglandin-related NSAID renal toxicity in
+     older adults; T1 lists worsening renal function with spironolactone. The combined renal
+     hemodynamic mechanism and attribution to recent naproxen exposure are based on general
+     pharmacology and timing, not a direct statement in the retrieved passages.
+       T18  Naproxen label, use in specific populations: "should be taken in dose selection, and
+       it may be useful to monitor renal function [ see Clinical Pharmacology ( 12.3 ) ].
+       Geriatric patients may be at a greater risk for the development of a form of renal
+       toxicity..."
+       T1  Spironolactone label, adverse reactions: "The following clinically significant
+       adverse reactions are described elsewhere in the labeling: • Hyperkalemia [see Warnings
+       and Precautions (5.1) ] • Hypotension and Worsening Renal Function [see Warnings and..."
+
+[C3] Metformin at eGFR 28: accumulation and lactic acidosis risk
+     HIGH severity, dose or lab concern
+     Drugs: metformin
+     Findings: Metformin 1000 mg twice daily; eGFR 28 mL/min/1.73 m² and creatinine 2.2 mg/dL on
+     2026-11-10; Bicarbonate 19 mmol/L (usual adult range approximately 22–29 mmol/L); Nausea
+     since 2026-11-06 and leg weakness since 2026-11-08
+     Pathway: Worsening renal function reduces metformin clearance, increasing the risk of
+     accumulation and lactic acidosis. Low bicarbonate and nonspecific symptoms raise concern,
+     but neither the presence nor the cause of acidemia is established.
+     Why this severity: The reported eGFR is below the usual contraindication threshold of 30
+     mL/min/1.73 m². The clinician should withhold metformin during urgent evaluation and assess
+     acid–base status, anion gap, and lactate.
+     Evidence (partially supported): T6 flags lactic acidosis, and T13 describes the syndrome,
+     including lactate >5 mmol/L and anion-gap acidosis. Renal clearance and the eGFR cutoff
+     come from general clinical pharmacology, not the retrieved excerpts.
+       T6  Metformin label, adverse reactions: "The following adverse reactions are also
+       discussed elsewhere in the labeling: Lactic Acidosis [ see Boxed Warning and Warnings and
+       Precautions (5.1) ] Vitamin B 12 Deficiency [ see Warnings and Precautions (5.2) ]..."
+       T13  Metformin label, boxed warning: "accompanied only by nonspecific symptoms such as
+       malaise, myalgias, respiratory distress, somnolence, and abdominal pain. Metformin-
+       associated lactic acidosis was characterized by elevated blood lactate levels (>5..."
+
+[C4] Naproxen in established heart failure
+     MODERATE severity, drug condition
+     Drugs: naproxen
+     Findings: Heart failure since 2019; Naproxen 500 mg twice daily started 2026-10-25; No new
+     dyspnea, edema, or weight gain documented
+     Pathway: Naproxen can promote sodium and water retention, increasing the risk of congestion
+     in a patient with heart failure.
+     Why this severity: The risk is clinically meaningful, but the record does not establish
+     current heart failure decompensation.
+     Evidence (partially supported): T8 lists reported congestive heart failure and pulmonary
+     edema with naproxen. The sodium-retention mechanism and its relevance to pre-existing heart
+     failure come from general pharmacology.
+       T8  Naproxen label, adverse reactions: "reported voluntarily from a population of
+       uncertain size, it is not always possible to reliably estimate their frequency or
+       establish a causal relationship to drug exposure. The following are additional
+       adverse..."
+
+[C5] Naproxen and oral potassium chloride: gastrointestinal irritation
+     MODERATE severity, side effect explains symptom
+     Drugs: naproxen, potassium chloride
+     Findings: Mild nausea since 2026-11-06, 12 days after naproxen initiation; Potassium
+     chloride 20 mEq/day since 2018; formulation unspecified; Age 77; no gastrointestinal
+     bleeding or severe abdominal symptoms reported
+     Pathway: Naproxen can injure the gastrointestinal mucosa, and oral potassium chloride can
+     cause nausea and irritation. The timing favors newly added naproxen over unchanged
+     potassium chloride as a contributor, but nausea may also accompany the current renal or
+     metabolic disturbance.
+     Why this severity: Nausea is mild and does not establish bleeding or ulceration.
+     Nevertheless, the gastrointestinal risk of naproxen at this dose in an older adult is
+     clinically meaningful.
+     Evidence (partially supported): T2 lists nausea with oral potassium salts, T8 describes
+     serious gastrointestinal injury with naproxen, and T9 describes mucosal injury with solid
+     potassium chloride formulations. The passages do not establish a specific interaction
+     between the drugs or identify the cause of this patient's nausea.
+       T2  Potassium chloride label, adverse reactions: "The following adverse reactions have
+       been identified with use of oral potassium salts. Because these reactions are reported
+       voluntarily from a population of uncertain size, it is not always possible to
+       reliably..."
+       T8  Naproxen label, adverse reactions: "reported voluntarily from a population of
+       uncertain size, it is not always possible to reliably estimate their frequency or
+       establish a causal relationship to drug exposure. The following are additional
+       adverse..."
+       T9  Potassium chloride label, warnings and cautions: "5 WARNINGS AND PRECAUTIONS
+       Gastrointestinal Irritation: Take with meals (5.1) 5.1 Gastrointestinal Adverse Reactions
+       Solid oral dosage forms of potassium chloride can produce ulcerative and/or stenotic
+       lesions of the..."
+
+[C6] Atorvastatin-associated myopathy as an alternative cause of weakness
+     UNCERTAIN severity, side effect explains symptom
+     Drugs: atorvastatin
+     Findings: Atorvastatin 40 mg daily since 2016 without a documented dose change; New leg
+     weakness since 2026-11-08; Creatinine 2.2 mg/dL and potassium 6.3 mmol/L on 2026-11-10; No
+     creatine kinase result available
+     Pathway: Atorvastatin-associated muscle injury can cause weakness and, if severe, can
+     contribute to renal dysfunction and hyperkalemia. Longstanding stable dosing and concurrent
+     severe hyperkalemia make statin myopathy a less compelling explanation for the new
+     weakness.
+     Why this severity: The record does not establish muscle injury. Creatine kinase would help
+     assess this alternative, particularly if weakness persists after potassium correction.
+     Evidence (supported): T10 identifies myopathy and rhabdomyolysis as important atorvastatin
+     adverse reactions. The possible renal and potassium consequences and the relative
+     likelihood in this patient are based on general clinical knowledge.
+       T10  Atorvastatin label, adverse reactions: "The following important adverse reactions
+       are described below and elsewhere in the labeling: Myopathy and Rhabdomyolysis [see
+       Warnings and Precautions (5.1) ] Immune-Mediated Necrotizing Myopathy [see Warnings
+       and..."
+
+RECOMMENDATIONS
+
+[C1] DISCONTINUE, urgent
+     Arrange emergency assessment now for potassium 6.3 mmol/L (usual adult range 3.5–5.0) with
+     new palpitations and weakness in this 77-year-old with eGFR 28. Discontinue potassium
+     chloride 20 mEq daily without replacement unless a new indication emerges, temporarily hold
+     lisinopril 20 mg daily and spironolactone 25 mg daily during stabilization, and remove
+     naproxen as in C2.
+     Monitoring: Obtain an ECG, continuous cardiac monitoring, and a repeat nonhemolyzed
+     potassium immediately. Do not delay indicated emergency treatment while awaiting
+     confirmation; a normal ECG does not exclude dangerous hyperkalemia.; Follow potassium and
+     renal function serially during treatment, watching for potassium rebound.; If he has heart
+     failure with reduced ejection fraction, prolonged interruption of lisinopril and
+     spironolactone may forfeit heart-failure protection. Reassess each drug after potassium,
+     renal function, and blood pressure stabilize; if appropriate, reintroduce one at a time and
+     check potassium and creatinine within 3–7 days of each restart or dose change. If either
+     cannot be resumed, review other disease-modifying therapy with the heart-failure team.
+     Basis: both (T1, T22)
+
+[C2] DISCONTINUE, urgent
+     Stop naproxen 500 mg twice daily today given the creatinine rise from 1.5 to 2.2 mg/dL and
+     eGFR 28 in this 77-year-old with CKD and heart failure. If the gout flare has resolved, no
+     replacement is needed; this single change also reduces the risks in C1, C4, and C5.
+     Alternatives:
+       - Intra-articular triamcinolone if a single accessible joint remains inflamed: Treats a
+       persistent localized gout flare without the renal hemodynamic and fluid-retention risks
+       of an oral NSAID. Caution: Exclude joint infection before injection and check glucose
+       over the next few days because it can rise transiently.
+     Monitoring: Assess volume status, blood pressure, urine output, and repeat creatinine and
+     electrolytes during today's emergency evaluation; trend them until stable.; Review other
+     causes of renal decline rather than assuming naproxen is the sole cause; reconcile
+     nonprescription NSAID use.
+     Basis: both (T18, T1)
+
+[C3] DISCONTINUE, urgent
+     Hold metformin 1,000 mg twice daily today: the reported eGFR of 28 is below the usual
+     contraindication threshold of 30, a threshold based on general clinical knowledge rather
+     than the retrieved excerpts. Keep it off while renal function or acid–base status is
+     unstable, and do not restart at the prior dose if eGFR stabilizes at 30–44.
+     Alternatives:
+       - Linagliptin 5 mg once daily after stabilization, if glucose trends and individualized
+       goals warrant replacement: Requires no renal dose adjustment, has low intrinsic
+       hypoglycemia risk, and has no expected clinically important interaction with the listed
+       drugs. Caution: Its glucose-lowering effect is modest; it is not a substitute for acute
+       inpatient management of marked hyperglycemia.
+     Monitoring: Check blood gas pH, anion gap, lactate, glucose, and repeat renal function
+     today. Bicarbonate 19 mmol/L (usual adult range 22–29) does not by itself establish
+     metformin-associated lactic acidosis.; Follow bedside glucose while metformin is withheld
+     and reassess the outpatient regimen once renal function and glucose trends are clear.
+     Basis: both (T6, T13)
+
+[C4] NO CHANGE, soon
+     No additional medication change beyond stopping naproxen under C2. In this 77-year-old with
+     heart failure and eGFR 28, assess for congestion before changing diuretic therapy; the
+     record does not document decompensation.
+     Monitoring: Assess dyspnea, orthopnea, edema, weight change, and volume status during
+     today's evaluation; reassess at early follow-up if congestion is present.
+     Basis: both (T8)
+
+[C5] MONITOR, soon
+     Reassess nausea after removing potassium chloride 20 mEq daily under C1 and naproxen 500 mg
+     twice daily under C2. Do not add routine acid suppression solely for mild nausea; renal and
+     acid–base disturbances are also plausible contributors.
+     Monitoring: Ask about melena, hematemesis, and significant abdominal pain today; if
+     present, evaluate promptly for gastrointestinal injury or bleeding.; Reassess nausea within
+     a few days after medication withdrawal and correction of the electrolyte disturbance.
+     Basis: both (T2, T8, T9)
+
+[C6] MONITOR, urgent
+     Check creatine kinase during today's evaluation rather than attributing the weakness to
+     atorvastatin 40 mg daily, which has been stable since 2016. Temporarily hold atorvastatin
+     if creatine kinase is markedly elevated or the examination suggests myopathy or
+     rhabdomyolysis.
+     Monitoring: Check creatine kinase and ask about muscle pain and dark urine today; if muscle
+     injury is suspected, trend creatine kinase, creatinine, and potassium.; Reassess leg
+     strength after potassium correction; investigate persistent weakness even if the initial
+     creatine kinase is not elevated.
+     Basis: both (T10)
+
+OVERALL PLAN
+Unless the November 10 potassium result has already been addressed and resolution documented,
+arrange emergency assessment now; medication changes alone are not treatment for symptomatic
+hyperkalemia. Stop potassium chloride and naproxen once to address their overlapping risks,
+temporarily hold lisinopril and spironolactone, and withhold metformin while evaluating renal
+function and acid–base status. After stabilization, prioritize restoring indicated heart-failure
+therapy as safely as possible and replace gout or diabetes treatment only if still needed. Acute
+management, restart decisions, and alternatives draw on general clinical knowledge; the
+retrieved excerpts do not provide the metformin eGFR cutoff, full lisinopril interaction
+warnings, or complete spironolactone dosing guidance at reduced eGFR, and no graph evidence was
+retrieved.
+
+QUESTIONS FOR THE CLINICIAN
+- Has the November 10 potassium of 6.3 mmol/L already been repeated or treated? Was the sample
+hemolyzed, and are an ECG or subsequent potassium results available?
+- Is he still taking potassium chloride after stopping the thiazide? Is there another
+indication, and what formulation is he taking? Does he use potassium-containing salt substitutes
+or other supplements?
+- What is his current urine output, blood pressure, and volume status? Were there intervening
+creatinine measurements, poor intake, acute illness, or additional NSAID exposures?
+- What is his left ventricular ejection fraction and the current indication for each heart-
+failure drug? What lab follow-up can be arranged before and after any restart?
+- Is the gout flare still active, and is a single joint suitable for injection after infection
+has been excluded?
+- What are the recent glucose trends, HbA1c, and individualized glycemic goal? Will he need
+another agent while metformin is withheld?
+- Is atorvastatin used for primary or secondary prevention, and does weakness persist after
+potassium correction?
+
+CHECKED AND NOT CONSIDERED CONFLICTS
+- Lisinopril and spironolactone are not duplicate heart failure therapy; their potassium and
+renal risks are captured in C1 and C2.
+- Metformin use for type 2 diabetes and naproxen use for a gout flare are not conflicts by
+indication alone; the concerns are the current renal, electrolyte, and heart failure context.
+- No new prescribing cascade is established. Potassium chloride was originally prescribed for
+thiazide-associated hypokalemia; its continued use after the thiazide was stopped is captured in
+C1. The record does not link the new gout diagnosis to a medication.
+
+EVIDENCE GAPS AND COVERAGE
+- All six drugs had indexed label text, but only 24 label passages were retrieved; 185 lower-
+ranked items were omitted. No knowledge-graph facts were retrieved in this label-only run.
+- Retrieved passages do not provide the metformin renal contraindication threshold, the full
+lisinopril interaction warnings, or complete spironolactone dosing guidance for reduced eGFR.
+The potassium chloride formulation is unspecified.
+- No repeat potassium, sample hemolysis status, or ECG is available. No intervening creatinine
+measurements, urine output, or volume assessment are provided to establish the timing or cause
+of renal decline.
+- No pH, lactate, anion gap, or creatine kinase is available to evaluate suspected acidosis or
+muscle injury.
+Medications:
+- Lisinopril: label text indexed; graph: contraindication 43, drug drug 13, drug effect 125,
+drug protein 4, indication 6, off label use 10
+- Spironolactone: label text indexed; graph: contraindication 19, drug drug 17, drug effect 26,
+drug protein 46, indication 7, off label use 1
+- Potassium chloride: label text indexed; graph: contraindication 100, drug drug 12, drug effect
+22, drug protein 6, indication 2
+- Metformin: label text indexed; graph: contraindication 78, drug drug 17, drug effect 58, drug
+protein 9, indication 2, off label use 2
+- Naproxen: label text indexed; graph: contraindication 54, drug drug 20, drug effect 170, drug
+protein 18, indication 20
+- Atorvastatin: label text indexed; graph: contraindication 17, drug drug 13, drug effect 112,
+drug protein 26, indication 12
+Patient terms not mapped to PrimeKG (no graph lookup; label text was still searched by their
+wording): none
+Evidence budget: 24 items (2911 tokens) fit; 185 lower-ranked items were left out.
+
+CITATION CHECK
+24 of 24 citations point to evidence the model was given.
+
+EVIDENCE GIVEN TO THE MODEL
+  T1  Spironolactone label, adverse reactions
+  T2  Potassium chloride label, adverse reactions
+  T3  Spironolactone label, adverse reactions
+  T4  Metformin label, adverse reactions
+  T5  Metformin label, adverse reactions
+  T6  Metformin label, adverse reactions
+  T7  Spironolactone label, adverse reactions
+  T8  Naproxen label, adverse reactions
+  T9  Potassium chloride label, warnings and cautions
+  T10  Atorvastatin label, adverse reactions
+  T11  Lisinopril label, adverse reactions
+  T12  Lisinopril label, adverse reactions
+  T13  Metformin label, boxed warning
+  T14  Atorvastatin label, adverse reactions
+  T15  Potassium chloride label, adverse reactions
+  T16  Atorvastatin label, adverse reactions
+  T17  Spironolactone label, dosage and administration
+  T18  Naproxen label, use in specific populations
+  T19  Potassium chloride label, adverse reactions
+  T20  Atorvastatin label, adverse reactions
+  T21  Spironolactone label, dosage and administration
+  T22  Potassium chloride label, use in specific populations
+  T23  Potassium chloride label, adverse reactions
+  T24  Atorvastatin label, adverse reactions
+
+================================================================================================
+Research prototype output about a fictional patient, for review by a clinician. It is not
+medical advice. Retrieved evidence is a set of candidates, not a verdict, and the model can be
+wrong.
+================================================================================================

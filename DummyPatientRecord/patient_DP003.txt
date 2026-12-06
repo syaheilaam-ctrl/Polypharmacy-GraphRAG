@@ -1,0 +1,38 @@
+SYNTHETIC PATIENT RECORD
+Fictional patient created for research testing. Not a real person.
+
+Patient ID: DP003
+Name: Eleanor Whitfield
+Age: 81
+Sex: F
+Weight (kg): 58
+Record date: 2026-11-06
+
+CONDITIONS
+- Atrial fibrillation | since 2019
+- Coronary artery disease | since 2025-06
+- Gastroesophageal reflux disease | since 2020
+- Osteoarthritis | since 2015
+
+MEDICATIONS
+- Warfarin | 5 mg | oral | once daily | started 2019-04-02 | for stroke prevention in atrial fibrillation | DrugBank DB00682
+- Clopidogrel | 75 mg | oral | once daily | started 2025-06-12 | for a coronary stent placed in June 2025 | DrugBank DB00758
+- Amiodarone | 200 mg | oral | once daily | started 2026-09-15 | for rhythm control of atrial fibrillation | DrugBank DB01118
+- Ibuprofen | 400 mg | oral | three times daily | started 2026-10-20 | for knee osteoarthritis pain | DrugBank DB01050
+- Omeprazole | 20 mg | oral | once daily | started 2020-03-01 | for gastroesophageal reflux disease | DrugBank DB00338
+
+SYMPTOMS
+- Melena | onset 2026-11-04 | moderate | black, tarry stools for three days
+- Ecchymosis | onset 2026-10-30 | mild | bruises on both forearms
+- Fatigue | onset 2026-11-01 | moderate
+
+LABS
+- INR | 4.6 | ratio | 2026-11-05
+- Hemoglobin | 9.8 | g/dL | 2026-11-05
+- Hemoglobin (baseline) | 12.9 | g/dL | 2026-07-14
+- Platelet count | 214 | x10^9/L | 2026-11-05
+- Serum creatinine | 1.0 | mg/dL | 2026-11-05
+
+NOTES
+INR had been stable between 2.0 and 3.0 for years before amiodarone was added in September 2026.
+Ibuprofen was started by a different prescriber for knee pain.

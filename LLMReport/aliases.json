@@ -1,0 +1,6 @@
+{
+  "conditions": {
+    "Gastroparesis": {"target": "gastroparesis (disease)", "kind": "synonym"},
+    "Insomnia": {"target": "insomnia (disease)", "kind": "synonym"}
+  }
+}

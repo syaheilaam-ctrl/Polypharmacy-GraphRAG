@@ -1,0 +1,38 @@
+SYNTHETIC PATIENT RECORD
+Fictional patient created for research testing. Not a real person.
+
+Patient ID: DP001
+Name: Ruth Delgado
+Age: 82
+Sex: F
+Weight (kg): 61
+Record date: 2026-11-18
+
+CONDITIONS
+- Hypertensive disorder | since 2008
+- Hypothyroidism | since 2010
+- Gastroparesis | since 2025-08
+- Parkinson disease | since 2026-02
+
+MEDICATIONS
+- Amlodipine | 10 mg | oral | once daily | started 2025-03-10 | for hypertension | DrugBank DB00381
+- Furosemide | 20 mg | oral | once daily | started 2025-07-02 | for ankle swelling | DrugBank DB00695
+- Metoclopramide | 10 mg | oral | three times daily before meals | started 2025-09-15 | for gastroparesis | DrugBank DB01233
+- Levodopa | 100 mg (as carbidopa/levodopa 25/100 mg) | oral | three times daily | started 2026-02-20 | for Parkinson disease | DrugBank DB01235
+- Levothyroxine | 75 mcg | oral | once daily before breakfast | started 2010-05-01 | for hypothyroidism | DrugBank DB00451
+
+SYMPTOMS
+- Tremor | onset 2025-12-05 | moderate | resting tremor of the right hand
+- Bradykinesia | onset 2026-01-10 | mild | slower walking and rising from a chair
+- Ankle swelling | onset 2025-05-20 | mild | both ankles, worse in the evening, still present
+
+LABS
+- Potassium | 3.3 | mmol/L | 2026-11-10
+- Serum creatinine | 1.1 | mg/dL | 2026-11-10
+- TSH | 2.4 | mIU/L | 2026-11-10
+- Systolic BP (seated) | 124 | mmHg | 2026-11-10
+
+NOTES
+Amlodipine was increased from 5 mg to 10 mg in April 2025.
+The tremor began about ten weeks after metoclopramide was started.
+Neurology diagnosed Parkinson disease in February 2026; the response to carbidopa/levodopa has been limited.

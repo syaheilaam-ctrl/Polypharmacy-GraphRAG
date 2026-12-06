@@ -1,0 +1,46 @@
+Task: find the potential medication conflicts for this patient.
+
+A conflict is one of these categories:
+- drug_drug_interaction: two or more of the patient's drugs interact in a way that
+  matters for this patient.
+- drug_condition: a drug is unsafe, or needs caution, given one of the patient's
+  conditions, their kidney function or their age.
+- side_effect_explains_symptom: a drug is a plausible cause of a current symptom or an
+  abnormal lab value.
+- prescribing_cascade: a side effect of one drug was treated with another drug, or was
+  diagnosed as a new condition that is now being treated.
+- duplicate_or_opposing_therapy: two drugs do the same job, or work against each other.
+- dose_or_lab_concern: a dose, or a lab value, makes a drug risky as currently used.
+- other: a clinically important problem that fits none of the above.
+
+For each conflict:
+- name the drugs involved and the patient findings involved: symptoms, conditions, and
+  lab values with their numbers;
+- write the pathway as a short chain from cause to effect, for example "clarithromycin
+  inhibits CYP3A4, simvastatin levels rise, muscle injury, myalgia and CK 2400 U/L". Use
+  the timeline where it matters;
+- give a severity: high (could cause serious harm soon; act now), moderate (needs a
+  change or close monitoring), low (worth noting), or uncertain (the record and the
+  evidence cannot tell);
+- cite the supporting evidence handles, and rate the support: supported (the retrieved
+  evidence states the key link), partially_supported (it states part of the link; the
+  rest is general knowledge), or not_in_retrieved_evidence (general knowledge only);
+- explain in a sentence or two what the cited evidence says and what comes from general
+  knowledge.
+
+Number the conflicts C1, C2, and so on, most severe first. When one problem fits several
+categories, report it once under the category that best explains it and mention the
+others in the pathway. Then list the findings you checked and decided are not conflicts
+(for example a drug treating its own indication, or a theoretical interaction with no
+sign in this patient), and the evidence gaps that limited the review.
+
+Evidence arm for this run: {arm_description}
+
+PATIENT RECORD
+{patient_record}
+
+COVERAGE
+{coverage}
+
+RETRIEVED EVIDENCE
+{evidence}

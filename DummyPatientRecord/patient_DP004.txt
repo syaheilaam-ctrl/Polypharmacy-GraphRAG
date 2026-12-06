@@ -1,0 +1,41 @@
+SYNTHETIC PATIENT RECORD
+Fictional patient created for research testing. Not a real person.
+
+Patient ID: DP004
+Name: Walter Okafor
+Age: 72
+Sex: M
+Weight (kg): 79
+Record date: 2026-11-17
+
+CONDITIONS
+- Major depressive disorder | since 2018
+- Hyperlipidemia | since 2014
+- Insomnia | since 2022
+- Low back pain | since 2026-09
+- Pneumonia | since 2026-11-12
+
+MEDICATIONS
+- Sertraline | 100 mg | oral | once daily | started 2018-05-01 | for depression | DrugBank DB01104
+- Simvastatin | 40 mg | oral | once nightly | started 2014-03-01 | for hyperlipidemia | DrugBank DB00641
+- Lorazepam | 1 mg | oral | at bedtime | started 2022-07-01 | for insomnia | DrugBank DB00186
+- Tramadol | 50 mg | oral | every 6 hours as needed | started 2026-10-05 | for low back pain | DrugBank DB00193
+- Ondansetron | 8 mg | oral | every 8 hours as needed | started 2026-10-12 | for nausea | DrugBank DB00904
+- Clarithromycin | 500 mg | oral | twice daily | started 2026-11-12 | for pneumonia, 7-day course | DrugBank DB01211
+
+SYMPTOMS
+- Nausea | onset 2026-10-08 | mild | mostly in the morning
+- Agitation | onset 2026-11-15 | moderate | restless and irritable
+- Tremor | onset 2026-11-15 | mild | both hands
+- Hyperhidrosis | onset 2026-11-15 | moderate | sweating at rest
+- Myalgia | onset 2026-11-16 | moderate | aching thighs and shoulders
+
+LABS
+- Creatine kinase | 2400 | U/L | 2026-11-17
+- QTc interval | 502 | ms | 2026-11-17
+- Potassium | 3.4 | mmol/L | 2026-11-17
+- Serum creatinine | 1.2 | mg/dL | 2026-11-17
+
+NOTES
+The pneumonia was treated at urgent care with clarithromycin.
+He takes tramadol three to four times a day.
