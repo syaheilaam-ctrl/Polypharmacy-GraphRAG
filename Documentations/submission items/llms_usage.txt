@@ -1,7 +1,8 @@
 We mainly used LLMs to help us learn how RAG and GraphRAG work, 
 especially since most of us were new to these concepts. We also used 
 them to help with some Python code, such as simplifying existing code and 
-troubleshooting errors, as well as formatting our research paper. 
+troubleshooting errors, as well as formatting our research paper, 
+review the paper's accuracy and check outside citations. 
 LLMs also help us generate fictional patient prescriptions with built-in 
 drug conflicts, and to help write the prompts used in our GraphRAG system. 
 We reviewed and tested the code with sample inputs to make sure it worked as 

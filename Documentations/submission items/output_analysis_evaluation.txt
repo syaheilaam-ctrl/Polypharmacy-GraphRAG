@@ -16,7 +16,7 @@ graph_only        14     13     93%        19        68%      6      1          
 combined          14     13     93%        19        68%      6      1            2         97/97
 recall = planted conflicts found / 14; precision = matching conflicts / conflicts reported;
 extra = reported conflicts not in the key; traps = extras the key says are NOT a conflict;
-unsupported = reported conflicts the citation check found no evidence for.
+unsupported = reported conflicts the model rated not_in_retrieved_evidence (general knowledge only).
 F1: text_only 0.79, graph_only 0.79, combined 0.79
 
 2. PLANTED CONFLICTS FOUND, PER PATIENT

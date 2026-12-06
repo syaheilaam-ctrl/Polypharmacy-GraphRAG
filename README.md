@@ -48,6 +48,7 @@ More detail, including the diagram, models and formulas, is in [Documentations/d
 | `GraphRetrieval/` | Loads chunks into Neo4j, queries the graph with fixed templates, builds the three evidence packages. |
 | `LLMReport/` | Orchestrates everything (`prepare`, `report`), calls the LLM, checks citations, writes reports. Prompts live in `prompts/`. |
 | `LLMReport/reports/` | The saved results: 12 reports (4 patients × 3 arms) plus the evidence each one used. |
+| `DataMapping/review/` | A manual check of the development patients' drug labels (26 candidates, 3 rejected). Not part of the main pipeline; see its README. |
 | `Patients/`, `DataMapping/output/` | Three earlier example patients and their mapping, kept for the original pipeline and its tests.  |
 | `Documentations/` | Design, proposal, literature review, OpenAI setup guide, regression notebook, submission items. |
 
