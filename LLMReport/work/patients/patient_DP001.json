@@ -1,0 +1,120 @@
+{
+  "conditions": [
+    {
+      "name": "Hypertensive disorder",
+      "since": "2008"
+    },
+    {
+      "name": "Hypothyroidism",
+      "since": "2010"
+    },
+    {
+      "name": "Gastroparesis",
+      "since": "2025-08"
+    },
+    {
+      "name": "Parkinson disease",
+      "since": "2026-02"
+    }
+  ],
+  "medications": [
+    {
+      "drug_name": "Amlodipine",
+      "start_date": "2025-03-10",
+      "indication": "hypertension",
+      "drugbank_id": "DB00381",
+      "dose": "10 mg",
+      "route": "oral",
+      "frequency": "once daily"
+    },
+    {
+      "drug_name": "Furosemide",
+      "start_date": "2025-07-02",
+      "indication": "ankle swelling",
+      "drugbank_id": "DB00695",
+      "dose": "20 mg",
+      "route": "oral",
+      "frequency": "once daily"
+    },
+    {
+      "drug_name": "Metoclopramide",
+      "start_date": "2025-09-15",
+      "indication": "gastroparesis",
+      "drugbank_id": "DB01233",
+      "dose": "10 mg",
+      "route": "oral",
+      "frequency": "three times daily before meals"
+    },
+    {
+      "drug_name": "Levodopa",
+      "start_date": "2026-02-20",
+      "indication": "Parkinson disease",
+      "drugbank_id": "DB01235",
+      "dose": "100 mg (as carbidopa/levodopa 25/100 mg)",
+      "route": "oral",
+      "frequency": "three times daily"
+    },
+    {
+      "drug_name": "Levothyroxine",
+      "start_date": "2010-05-01",
+      "indication": "hypothyroidism",
+      "drugbank_id": "DB00451",
+      "dose": "75 mcg",
+      "route": "oral",
+      "frequency": "once daily before breakfast"
+    }
+  ],
+  "symptoms": [
+    {
+      "name": "Tremor",
+      "onset": "2025-12-05",
+      "severity": "moderate",
+      "note": "resting tremor of the right hand"
+    },
+    {
+      "name": "Bradykinesia",
+      "onset": "2026-01-10",
+      "severity": "mild",
+      "note": "slower walking and rising from a chair"
+    },
+    {
+      "name": "Ankle swelling",
+      "onset": "2025-05-20",
+      "severity": "mild",
+      "note": "both ankles, worse in the evening, still present"
+    }
+  ],
+  "labs": [
+    {
+      "test": "Potassium",
+      "value": 3.3,
+      "unit": "mmol/L",
+      "date": "2026-11-10"
+    },
+    {
+      "test": "Serum creatinine",
+      "value": 1.1,
+      "unit": "mg/dL",
+      "date": "2026-11-10"
+    },
+    {
+      "test": "TSH",
+      "value": 2.4,
+      "unit": "mIU/L",
+      "date": "2026-11-10"
+    },
+    {
+      "test": "Systolic BP (seated)",
+      "value": 124,
+      "unit": "mmHg",
+      "date": "2026-11-10"
+    }
+  ],
+  "patient_id": "DP001",
+  "name": "Ruth Delgado",
+  "age": 82,
+  "sex": "F",
+  "weight_kg": 61,
+  "record_date": "2026-11-18",
+  "notes": "Amlodipine was increased from 5 mg to 10 mg in April 2025. The tremor began about ten weeks after metoclopramide was started. Neurology diagnosed Parkinson disease in February 2026; the response to carbidopa/levodopa has been limited."
+}

@@ -1,0 +1,393 @@
+{
+  "conditions": [
+    {
+      "name": "Atrial fibrillation",
+      "since": "2019",
+      "primekg_id": "4981",
+      "primekg_source": "MONDO",
+      "primekg_type": "disease",
+      "primekg_mapping": {
+        "query": "Atrial fibrillation",
+        "status": "mapped",
+        "method": "synonym",
+        "candidates": [
+          {
+            "node_index": "33618",
+            "node_id": "4981",
+            "node_type": "disease",
+            "node_name": "atrial fibrillation (disease)",
+            "node_source": "MONDO"
+          }
+        ],
+        "primekg_id": "4981",
+        "primekg_source": "MONDO",
+        "primekg_type": "disease",
+        "alias": {
+          "target": "atrial fibrillation (disease)",
+          "kind": "synonym"
+        },
+        "primekg_name": "atrial fibrillation (disease)",
+        "primekg_index": "33618"
+      }
+    },
+    {
+      "name": "Coronary artery disease",
+      "since": "2025-06",
+      "primekg_id": "5010",
+      "primekg_source": "MONDO",
+      "primekg_type": "disease",
+      "primekg_mapping": {
+        "query": "Coronary artery disease",
+        "status": "mapped",
+        "method": "exact_name",
+        "candidates": [
+          {
+            "node_index": "36187",
+            "node_id": "5010",
+            "node_type": "disease",
+            "node_name": "coronary artery disease",
+            "node_source": "MONDO"
+          }
+        ],
+        "primekg_id": "5010",
+        "primekg_source": "MONDO",
+        "primekg_type": "disease",
+        "primekg_name": "coronary artery disease",
+        "primekg_index": "36187"
+      }
+    },
+    {
+      "name": "Gastroesophageal reflux disease",
+      "since": "2020",
+      "primekg_id": "7186",
+      "primekg_source": "MONDO",
+      "primekg_type": "disease",
+      "primekg_mapping": {
+        "query": "Gastroesophageal reflux disease",
+        "status": "mapped",
+        "method": "exact_name",
+        "candidates": [
+          {
+            "node_index": "28374",
+            "node_id": "7186",
+            "node_type": "disease",
+            "node_name": "gastroesophageal reflux disease",
+            "node_source": "MONDO"
+          }
+        ],
+        "primekg_id": "7186",
+        "primekg_source": "MONDO",
+        "primekg_type": "disease",
+        "primekg_name": "gastroesophageal reflux disease",
+        "primekg_index": "28374"
+      }
+    },
+    {
+      "name": "Osteoarthritis",
+      "since": "2015",
+      "primekg_id": "5178_6629_5416_6630_6631_6632",
+      "primekg_source": "MONDO_grouped",
+      "primekg_type": "disease",
+      "primekg_mapping": {
+        "query": "Osteoarthritis",
+        "status": "mapped",
+        "method": "exact_name",
+        "candidates": [
+          {
+            "node_index": "33609",
+            "node_id": "5178_6629_5416_6630_6631_6632",
+            "node_type": "disease",
+            "node_name": "osteoarthritis",
+            "node_source": "MONDO_grouped"
+          }
+        ],
+        "primekg_id": "5178_6629_5416_6630_6631_6632",
+        "primekg_source": "MONDO_grouped",
+        "primekg_type": "disease",
+        "primekg_name": "osteoarthritis",
+        "primekg_index": "33609"
+      }
+    }
+  ],
+  "medications": [
+    {
+      "drug_name": "Warfarin",
+      "start_date": "2019-04-02",
+      "indication": "stroke prevention in atrial fibrillation",
+      "drugbank_id": "DB00682",
+      "dose": "5 mg",
+      "route": "oral",
+      "frequency": "once daily",
+      "primekg_id": "DB00682",
+      "primekg_source": "DrugBank",
+      "primekg_type": "drug",
+      "primekg_mapping": {
+        "query": "Warfarin",
+        "status": "mapped",
+        "method": "validated_input_id",
+        "candidates": [
+          {
+            "node_index": "14216",
+            "node_id": "DB00682",
+            "node_type": "drug",
+            "node_name": "Warfarin",
+            "node_source": "DrugBank"
+          }
+        ],
+        "primekg_id": "DB00682",
+        "primekg_source": "DrugBank",
+        "primekg_type": "drug",
+        "primekg_name": "Warfarin",
+        "primekg_index": "14216"
+      }
+    },
+    {
+      "drug_name": "Clopidogrel",
+      "start_date": "2025-06-12",
+      "indication": "a coronary stent placed in June 2025",
+      "drugbank_id": "DB00758",
+      "dose": "75 mg",
+      "route": "oral",
+      "frequency": "once daily",
+      "primekg_id": "DB00758",
+      "primekg_source": "DrugBank",
+      "primekg_type": "drug",
+      "primekg_mapping": {
+        "query": "Clopidogrel",
+        "status": "mapped",
+        "method": "validated_input_id",
+        "candidates": [
+          {
+            "node_index": "14969",
+            "node_id": "DB00758",
+            "node_type": "drug",
+            "node_name": "Clopidogrel",
+            "node_source": "DrugBank"
+          }
+        ],
+        "primekg_id": "DB00758",
+        "primekg_source": "DrugBank",
+        "primekg_type": "drug",
+        "primekg_name": "Clopidogrel",
+        "primekg_index": "14969"
+      }
+    },
+    {
+      "drug_name": "Amiodarone",
+      "start_date": "2026-09-15",
+      "indication": "rhythm control of atrial fibrillation",
+      "drugbank_id": "DB01118",
+      "dose": "200 mg",
+      "route": "oral",
+      "frequency": "once daily",
+      "primekg_id": "DB01118",
+      "primekg_source": "DrugBank",
+      "primekg_type": "drug",
+      "primekg_mapping": {
+        "query": "Amiodarone",
+        "status": "mapped",
+        "method": "validated_input_id",
+        "candidates": [
+          {
+            "node_index": "14302",
+            "node_id": "DB01118",
+            "node_type": "drug",
+            "node_name": "Amiodarone",
+            "node_source": "DrugBank"
+          }
+        ],
+        "primekg_id": "DB01118",
+        "primekg_source": "DrugBank",
+        "primekg_type": "drug",
+        "primekg_name": "Amiodarone",
+        "primekg_index": "14302"
+      }
+    },
+    {
+      "drug_name": "Ibuprofen",
+      "start_date": "2026-10-20",
+      "indication": "knee osteoarthritis pain",
+      "drugbank_id": "DB01050",
+      "dose": "400 mg",
+      "route": "oral",
+      "frequency": "three times daily",
+      "primekg_id": "DB01050",
+      "primekg_source": "DrugBank",
+      "primekg_type": "drug",
+      "primekg_mapping": {
+        "query": "Ibuprofen",
+        "status": "mapped",
+        "method": "validated_input_id",
+        "candidates": [
+          {
+            "node_index": "14287",
+            "node_id": "DB01050",
+            "node_type": "drug",
+            "node_name": "Ibuprofen",
+            "node_source": "DrugBank"
+          }
+        ],
+        "primekg_id": "DB01050",
+        "primekg_source": "DrugBank",
+        "primekg_type": "drug",
+        "primekg_name": "Ibuprofen",
+        "primekg_index": "14287"
+      }
+    },
+    {
+      "drug_name": "Omeprazole",
+      "start_date": "2020-03-01",
+      "indication": "gastroesophageal reflux disease",
+      "drugbank_id": "DB00338",
+      "dose": "20 mg",
+      "route": "oral",
+      "frequency": "once daily",
+      "primekg_id": "DB00338",
+      "primekg_source": "DrugBank",
+      "primekg_type": "drug",
+      "primekg_mapping": {
+        "query": "Omeprazole",
+        "status": "mapped",
+        "method": "validated_input_id",
+        "candidates": [
+          {
+            "node_index": "14785",
+            "node_id": "DB00338",
+            "node_type": "drug",
+            "node_name": "Omeprazole",
+            "node_source": "DrugBank"
+          }
+        ],
+        "primekg_id": "DB00338",
+        "primekg_source": "DrugBank",
+        "primekg_type": "drug",
+        "primekg_name": "Omeprazole",
+        "primekg_index": "14785"
+      }
+    }
+  ],
+  "symptoms": [
+    {
+      "name": "Melena",
+      "onset": "2026-11-04",
+      "severity": "moderate",
+      "note": "black, tarry stools for three days",
+      "primekg_id": "2249",
+      "primekg_source": "HPO",
+      "primekg_type": "effect/phenotype",
+      "primekg_mapping": {
+        "query": "Melena",
+        "status": "mapped",
+        "method": "exact_name",
+        "candidates": [
+          {
+            "node_index": "85105",
+            "node_id": "2249",
+            "node_type": "effect/phenotype",
+            "node_name": "Melena",
+            "node_source": "HPO"
+          }
+        ],
+        "primekg_id": "2249",
+        "primekg_source": "HPO",
+        "primekg_type": "effect/phenotype",
+        "primekg_name": "Melena",
+        "primekg_index": "85105"
+      }
+    },
+    {
+      "name": "Ecchymosis",
+      "onset": "2026-10-30",
+      "severity": "mild",
+      "note": "bruises on both forearms",
+      "primekg_id": "31364",
+      "primekg_source": "HPO",
+      "primekg_type": "effect/phenotype",
+      "primekg_mapping": {
+        "query": "Ecchymosis",
+        "status": "mapped",
+        "method": "exact_name",
+        "candidates": [
+          {
+            "node_index": "91082",
+            "node_id": "31364",
+            "node_type": "effect/phenotype",
+            "node_name": "Ecchymosis",
+            "node_source": "HPO"
+          }
+        ],
+        "primekg_id": "31364",
+        "primekg_source": "HPO",
+        "primekg_type": "effect/phenotype",
+        "primekg_name": "Ecchymosis",
+        "primekg_index": "91082"
+      }
+    },
+    {
+      "name": "Fatigue",
+      "onset": "2026-11-01",
+      "severity": "moderate",
+      "primekg_id": "12378",
+      "primekg_source": "HPO",
+      "primekg_type": "effect/phenotype",
+      "primekg_mapping": {
+        "query": "Fatigue",
+        "status": "mapped",
+        "method": "exact_name",
+        "candidates": [
+          {
+            "node_index": "25620",
+            "node_id": "12378",
+            "node_type": "effect/phenotype",
+            "node_name": "Fatigue",
+            "node_source": "HPO"
+          }
+        ],
+        "primekg_id": "12378",
+        "primekg_source": "HPO",
+        "primekg_type": "effect/phenotype",
+        "primekg_name": "Fatigue",
+        "primekg_index": "25620"
+      }
+    }
+  ],
+  "labs": [
+    {
+      "test": "INR",
+      "value": 4.6,
+      "unit": "ratio",
+      "date": "2026-11-05"
+    },
+    {
+      "test": "Hemoglobin",
+      "value": 9.8,
+      "unit": "g/dL",
+      "date": "2026-11-05"
+    },
+    {
+      "test": "Hemoglobin (baseline)",
+      "value": 12.9,
+      "unit": "g/dL",
+      "date": "2026-07-14"
+    },
+    {
+      "test": "Platelet count",
+      "value": 214,
+      "unit": "x10^9/L",
+      "date": "2026-11-05"
+    },
+    {
+      "test": "Serum creatinine",
+      "value": 1.0,
+      "unit": "mg/dL",
+      "date": "2026-11-05"
+    }
+  ],
+  "patient_id": "DP003",
+  "name": "Eleanor Whitfield",
+  "age": 81,
+  "sex": "F",
+  "weight_kg": 58,
+  "record_date": "2026-11-06",
+  "notes": "INR had been stable between 2.0 and 3.0 for years before amiodarone was added in September 2026. Ibuprofen was started by a different prescriber for knee pain."
+}

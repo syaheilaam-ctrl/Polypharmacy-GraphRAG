@@ -1,0 +1,491 @@
+{
+  "conditions": [
+    {
+      "name": "Major depressive disorder",
+      "since": "2018",
+      "primekg_id": "2009_12050_12100",
+      "primekg_source": "MONDO_grouped",
+      "primekg_type": "disease",
+      "primekg_mapping": {
+        "query": "Major depressive disorder",
+        "status": "mapped",
+        "method": "exact_name",
+        "candidates": [
+          {
+            "node_index": "38957",
+            "node_id": "2009_12050_12100",
+            "node_type": "disease",
+            "node_name": "major depressive disorder",
+            "node_source": "MONDO_grouped"
+          }
+        ],
+        "primekg_id": "2009_12050_12100",
+        "primekg_source": "MONDO_grouped",
+        "primekg_type": "disease",
+        "primekg_name": "major depressive disorder",
+        "primekg_index": "38957"
+      }
+    },
+    {
+      "name": "Hyperlipidemia",
+      "since": "2014",
+      "primekg_id": "21187_11237_11470",
+      "primekg_source": "MONDO_grouped",
+      "primekg_type": "disease",
+      "primekg_mapping": {
+        "query": "Hyperlipidemia",
+        "status": "mapped",
+        "method": "exact_name",
+        "candidates": [
+          {
+            "node_index": "33658",
+            "node_id": "21187_11237_11470",
+            "node_type": "disease",
+            "node_name": "hyperlipidemia",
+            "node_source": "MONDO_grouped"
+          }
+        ],
+        "primekg_id": "21187_11237_11470",
+        "primekg_source": "MONDO_grouped",
+        "primekg_type": "disease",
+        "primekg_name": "hyperlipidemia",
+        "primekg_index": "33658"
+      }
+    },
+    {
+      "name": "Insomnia",
+      "since": "2022",
+      "primekg_id": "13600",
+      "primekg_source": "MONDO",
+      "primekg_type": "disease",
+      "primekg_mapping": {
+        "query": "Insomnia",
+        "status": "mapped",
+        "method": "synonym",
+        "candidates": [
+          {
+            "node_index": "32033",
+            "node_id": "13600",
+            "node_type": "disease",
+            "node_name": "insomnia (disease)",
+            "node_source": "MONDO"
+          }
+        ],
+        "primekg_id": "13600",
+        "primekg_source": "MONDO",
+        "primekg_type": "disease",
+        "alias": {
+          "target": "insomnia (disease)",
+          "kind": "synonym"
+        },
+        "primekg_name": "insomnia (disease)",
+        "primekg_index": "32033"
+      }
+    },
+    {
+      "name": "Low back pain",
+      "since": "2026-09",
+      "primekg_id": null,
+      "primekg_source": null,
+      "primekg_type": null,
+      "primekg_mapping": {
+        "query": "Low back pain",
+        "status": "unmapped",
+        "method": "",
+        "candidates": [],
+        "primekg_id": null,
+        "primekg_source": null,
+        "primekg_type": null
+      }
+    },
+    {
+      "name": "Pneumonia",
+      "since": "2026-11-12",
+      "primekg_id": "5249",
+      "primekg_source": "MONDO",
+      "primekg_type": "disease",
+      "primekg_mapping": {
+        "query": "Pneumonia",
+        "status": "mapped",
+        "method": "exact_name",
+        "candidates": [
+          {
+            "node_index": "35552",
+            "node_id": "5249",
+            "node_type": "disease",
+            "node_name": "pneumonia",
+            "node_source": "MONDO"
+          }
+        ],
+        "primekg_id": "5249",
+        "primekg_source": "MONDO",
+        "primekg_type": "disease",
+        "primekg_name": "pneumonia",
+        "primekg_index": "35552"
+      }
+    }
+  ],
+  "medications": [
+    {
+      "drug_name": "Sertraline",
+      "start_date": "2018-05-01",
+      "indication": "depression",
+      "drugbank_id": "DB01104",
+      "dose": "100 mg",
+      "route": "oral",
+      "frequency": "once daily",
+      "primekg_id": "DB01104",
+      "primekg_source": "DrugBank",
+      "primekg_type": "drug",
+      "primekg_mapping": {
+        "query": "Sertraline",
+        "status": "mapped",
+        "method": "validated_input_id",
+        "candidates": [
+          {
+            "node_index": "14299",
+            "node_id": "DB01104",
+            "node_type": "drug",
+            "node_name": "Sertraline",
+            "node_source": "DrugBank"
+          }
+        ],
+        "primekg_id": "DB01104",
+        "primekg_source": "DrugBank",
+        "primekg_type": "drug",
+        "primekg_name": "Sertraline",
+        "primekg_index": "14299"
+      }
+    },
+    {
+      "drug_name": "Simvastatin",
+      "start_date": "2014-03-01",
+      "indication": "hyperlipidemia",
+      "drugbank_id": "DB00641",
+      "dose": "40 mg",
+      "route": "oral",
+      "frequency": "once nightly",
+      "primekg_id": "DB00641",
+      "primekg_source": "DrugBank",
+      "primekg_type": "drug",
+      "primekg_mapping": {
+        "query": "Simvastatin",
+        "status": "mapped",
+        "method": "validated_input_id",
+        "candidates": [
+          {
+            "node_index": "14961",
+            "node_id": "DB00641",
+            "node_type": "drug",
+            "node_name": "Simvastatin",
+            "node_source": "DrugBank"
+          }
+        ],
+        "primekg_id": "DB00641",
+        "primekg_source": "DrugBank",
+        "primekg_type": "drug",
+        "primekg_name": "Simvastatin",
+        "primekg_index": "14961"
+      }
+    },
+    {
+      "drug_name": "Lorazepam",
+      "start_date": "2022-07-01",
+      "indication": "insomnia",
+      "drugbank_id": "DB00186",
+      "dose": "1 mg",
+      "route": "oral",
+      "frequency": "at bedtime",
+      "primekg_id": "DB00186",
+      "primekg_source": "DrugBank",
+      "primekg_type": "drug",
+      "primekg_mapping": {
+        "query": "Lorazepam",
+        "status": "mapped",
+        "method": "validated_input_id",
+        "candidates": [
+          {
+            "node_index": "15416",
+            "node_id": "DB00186",
+            "node_type": "drug",
+            "node_name": "Lorazepam",
+            "node_source": "DrugBank"
+          }
+        ],
+        "primekg_id": "DB00186",
+        "primekg_source": "DrugBank",
+        "primekg_type": "drug",
+        "primekg_name": "Lorazepam",
+        "primekg_index": "15416"
+      }
+    },
+    {
+      "drug_name": "Tramadol",
+      "start_date": "2026-10-05",
+      "indication": "low back pain",
+      "drugbank_id": "DB00193",
+      "dose": "50 mg",
+      "route": "oral",
+      "frequency": "every 6 hours as needed",
+      "primekg_id": "DB00193",
+      "primekg_source": "DrugBank",
+      "primekg_type": "drug",
+      "primekg_mapping": {
+        "query": "Tramadol",
+        "status": "mapped",
+        "method": "validated_input_id",
+        "candidates": [
+          {
+            "node_index": "15078",
+            "node_id": "DB00193",
+            "node_type": "drug",
+            "node_name": "Tramadol",
+            "node_source": "DrugBank"
+          }
+        ],
+        "primekg_id": "DB00193",
+        "primekg_source": "DrugBank",
+        "primekg_type": "drug",
+        "primekg_name": "Tramadol",
+        "primekg_index": "15078"
+      }
+    },
+    {
+      "drug_name": "Ondansetron",
+      "start_date": "2026-10-12",
+      "indication": "nausea",
+      "drugbank_id": "DB00904",
+      "dose": "8 mg",
+      "route": "oral",
+      "frequency": "every 8 hours as needed",
+      "primekg_id": "DB00904",
+      "primekg_source": "DrugBank",
+      "primekg_type": "drug",
+      "primekg_mapping": {
+        "query": "Ondansetron",
+        "status": "mapped",
+        "method": "validated_input_id",
+        "candidates": [
+          {
+            "node_index": "14977",
+            "node_id": "DB00904",
+            "node_type": "drug",
+            "node_name": "Ondansetron",
+            "node_source": "DrugBank"
+          }
+        ],
+        "primekg_id": "DB00904",
+        "primekg_source": "DrugBank",
+        "primekg_type": "drug",
+        "primekg_name": "Ondansetron",
+        "primekg_index": "14977"
+      }
+    },
+    {
+      "drug_name": "Clarithromycin",
+      "start_date": "2026-11-12",
+      "indication": "pneumonia, 7-day course",
+      "drugbank_id": "DB01211",
+      "dose": "500 mg",
+      "route": "oral",
+      "frequency": "twice daily",
+      "primekg_id": "DB01211",
+      "primekg_source": "DrugBank",
+      "primekg_type": "drug",
+      "primekg_mapping": {
+        "query": "Clarithromycin",
+        "status": "mapped",
+        "method": "validated_input_id",
+        "candidates": [
+          {
+            "node_index": "14995",
+            "node_id": "DB01211",
+            "node_type": "drug",
+            "node_name": "Clarithromycin",
+            "node_source": "DrugBank"
+          }
+        ],
+        "primekg_id": "DB01211",
+        "primekg_source": "DrugBank",
+        "primekg_type": "drug",
+        "primekg_name": "Clarithromycin",
+        "primekg_index": "14995"
+      }
+    }
+  ],
+  "symptoms": [
+    {
+      "name": "Nausea",
+      "onset": "2026-10-08",
+      "severity": "mild",
+      "note": "mostly in the morning",
+      "primekg_id": "2018",
+      "primekg_source": "HPO",
+      "primekg_type": "effect/phenotype",
+      "primekg_mapping": {
+        "query": "Nausea",
+        "status": "mapped",
+        "method": "exact_name",
+        "candidates": [
+          {
+            "node_index": "84409",
+            "node_id": "2018",
+            "node_type": "effect/phenotype",
+            "node_name": "Nausea",
+            "node_source": "HPO"
+          }
+        ],
+        "primekg_id": "2018",
+        "primekg_source": "HPO",
+        "primekg_type": "effect/phenotype",
+        "primekg_name": "Nausea",
+        "primekg_index": "84409"
+      }
+    },
+    {
+      "name": "Agitation",
+      "onset": "2026-11-15",
+      "severity": "moderate",
+      "note": "restless and irritable",
+      "primekg_id": "713",
+      "primekg_source": "HPO",
+      "primekg_type": "effect/phenotype",
+      "primekg_mapping": {
+        "query": "Agitation",
+        "status": "mapped",
+        "method": "exact_name",
+        "candidates": [
+          {
+            "node_index": "84694",
+            "node_id": "713",
+            "node_type": "effect/phenotype",
+            "node_name": "Agitation",
+            "node_source": "HPO"
+          }
+        ],
+        "primekg_id": "713",
+        "primekg_source": "HPO",
+        "primekg_type": "effect/phenotype",
+        "primekg_name": "Agitation",
+        "primekg_index": "84694"
+      }
+    },
+    {
+      "name": "Tremor",
+      "onset": "2026-11-15",
+      "severity": "mild",
+      "note": "both hands",
+      "primekg_id": "1337",
+      "primekg_source": "HPO",
+      "primekg_type": "effect/phenotype",
+      "primekg_mapping": {
+        "query": "Tremor",
+        "status": "mapped",
+        "method": "exact_name",
+        "candidates": [
+          {
+            "node_index": "23101",
+            "node_id": "1337",
+            "node_type": "effect/phenotype",
+            "node_name": "Tremor",
+            "node_source": "HPO"
+          }
+        ],
+        "primekg_id": "1337",
+        "primekg_source": "HPO",
+        "primekg_type": "effect/phenotype",
+        "primekg_name": "Tremor",
+        "primekg_index": "23101"
+      }
+    },
+    {
+      "name": "Hyperhidrosis",
+      "onset": "2026-11-15",
+      "severity": "moderate",
+      "note": "sweating at rest",
+      "primekg_id": "975",
+      "primekg_source": "HPO",
+      "primekg_type": "effect/phenotype",
+      "primekg_mapping": {
+        "query": "Hyperhidrosis",
+        "status": "mapped",
+        "method": "exact_name",
+        "candidates": [
+          {
+            "node_index": "22594",
+            "node_id": "975",
+            "node_type": "effect/phenotype",
+            "node_name": "Hyperhidrosis",
+            "node_source": "HPO"
+          }
+        ],
+        "primekg_id": "975",
+        "primekg_source": "HPO",
+        "primekg_type": "effect/phenotype",
+        "primekg_name": "Hyperhidrosis",
+        "primekg_index": "22594"
+      }
+    },
+    {
+      "name": "Myalgia",
+      "onset": "2026-11-16",
+      "severity": "moderate",
+      "note": "aching thighs and shoulders",
+      "primekg_id": "3326",
+      "primekg_source": "HPO",
+      "primekg_type": "effect/phenotype",
+      "primekg_mapping": {
+        "query": "Myalgia",
+        "status": "mapped",
+        "method": "exact_name",
+        "candidates": [
+          {
+            "node_index": "23544",
+            "node_id": "3326",
+            "node_type": "effect/phenotype",
+            "node_name": "Myalgia",
+            "node_source": "HPO"
+          }
+        ],
+        "primekg_id": "3326",
+        "primekg_source": "HPO",
+        "primekg_type": "effect/phenotype",
+        "primekg_name": "Myalgia",
+        "primekg_index": "23544"
+      }
+    }
+  ],
+  "labs": [
+    {
+      "test": "Creatine kinase",
+      "value": 2400,
+      "unit": "U/L",
+      "date": "2026-11-17"
+    },
+    {
+      "test": "QTc interval",
+      "value": 502,
+      "unit": "ms",
+      "date": "2026-11-17"
+    },
+    {
+      "test": "Potassium",
+      "value": 3.4,
+      "unit": "mmol/L",
+      "date": "2026-11-17"
+    },
+    {
+      "test": "Serum creatinine",
+      "value": 1.2,
+      "unit": "mg/dL",
+      "date": "2026-11-17"
+    }
+  ],
+  "patient_id": "DP004",
+  "name": "Walter Okafor",
+  "age": 72,
+  "sex": "M",
+  "weight_kg": 79,
+  "record_date": "2026-11-17",
+  "notes": "The pneumonia was treated at urgent care with clarithromycin. He takes tramadol three to four times a day."
+}

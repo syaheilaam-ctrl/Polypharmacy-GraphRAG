@@ -1,0 +1,125 @@
+{
+  "conditions": [
+    {
+      "name": "Atrial fibrillation",
+      "since": "2019"
+    },
+    {
+      "name": "Coronary artery disease",
+      "since": "2025-06"
+    },
+    {
+      "name": "Gastroesophageal reflux disease",
+      "since": "2020"
+    },
+    {
+      "name": "Osteoarthritis",
+      "since": "2015"
+    }
+  ],
+  "medications": [
+    {
+      "drug_name": "Warfarin",
+      "start_date": "2019-04-02",
+      "indication": "stroke prevention in atrial fibrillation",
+      "drugbank_id": "DB00682",
+      "dose": "5 mg",
+      "route": "oral",
+      "frequency": "once daily"
+    },
+    {
+      "drug_name": "Clopidogrel",
+      "start_date": "2025-06-12",
+      "indication": "a coronary stent placed in June 2025",
+      "drugbank_id": "DB00758",
+      "dose": "75 mg",
+      "route": "oral",
+      "frequency": "once daily"
+    },
+    {
+      "drug_name": "Amiodarone",
+      "start_date": "2026-09-15",
+      "indication": "rhythm control of atrial fibrillation",
+      "drugbank_id": "DB01118",
+      "dose": "200 mg",
+      "route": "oral",
+      "frequency": "once daily"
+    },
+    {
+      "drug_name": "Ibuprofen",
+      "start_date": "2026-10-20",
+      "indication": "knee osteoarthritis pain",
+      "drugbank_id": "DB01050",
+      "dose": "400 mg",
+      "route": "oral",
+      "frequency": "three times daily"
+    },
+    {
+      "drug_name": "Omeprazole",
+      "start_date": "2020-03-01",
+      "indication": "gastroesophageal reflux disease",
+      "drugbank_id": "DB00338",
+      "dose": "20 mg",
+      "route": "oral",
+      "frequency": "once daily"
+    }
+  ],
+  "symptoms": [
+    {
+      "name": "Melena",
+      "onset": "2026-11-04",
+      "severity": "moderate",
+      "note": "black, tarry stools for three days"
+    },
+    {
+      "name": "Ecchymosis",
+      "onset": "2026-10-30",
+      "severity": "mild",
+      "note": "bruises on both forearms"
+    },
+    {
+      "name": "Fatigue",
+      "onset": "2026-11-01",
+      "severity": "moderate"
+    }
+  ],
+  "labs": [
+    {
+      "test": "INR",
+      "value": 4.6,
+      "unit": "ratio",
+      "date": "2026-11-05"
+    },
+    {
+      "test": "Hemoglobin",
+      "value": 9.8,
+      "unit": "g/dL",
+      "date": "2026-11-05"
+    },
+    {
+      "test": "Hemoglobin (baseline)",
+      "value": 12.9,
+      "unit": "g/dL",
+      "date": "2026-07-14"
+    },
+    {
+      "test": "Platelet count",
+      "value": 214,
+      "unit": "x10^9/L",
+      "date": "2026-11-05"
+    },
+    {
+      "test": "Serum creatinine",
+      "value": 1.0,
+      "unit": "mg/dL",
+      "date": "2026-11-05"
+    }
+  ],
+  "patient_id": "DP003",
+  "name": "Eleanor Whitfield",
+  "age": 81,
+  "sex": "F",
+  "weight_kg": 58,
+  "record_date": "2026-11-06",
+  "notes": "INR had been stable between 2.0 and 3.0 for years before amiodarone was added in September 2026. Ibuprofen was started by a different prescriber for knee pain."
+}

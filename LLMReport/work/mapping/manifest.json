@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "generated_utc": "2026-12-04T19:28:11.466720+00:00",
+  "status": "complete",
+  "counts": {
+    "drugs": 26,
+    "relationships": 3,
+    "label_candidates": 146,
+    "label_sections": 1057,
+    "patients": 4,
+    "patient_entities": 54,
+    "mapped_entities": 53,
+    "entities_needing_review": 1,
+    "api_failures": 0,
+    "network_requests": 0
+  },
+  "inputs": {
+    "relationships": {
+      "path": "C:\\Northeastern\\NLP\\analysis\\Polypharmacy-GraphRAG\\DataMapping\\sample_primekg.csv",
+      "sha256": "f7d3f432b90d246c558bc7e43597178a1946b0dc4f8e20bf03f8875150ad2951",
+      "bytes": 439
+    },
+    "node_catalog": {
+      "path": "C:\\Northeastern\\NLP\\analysis\\Polypharmacy-GraphRAG\\DataMapping\\output\\nodes.csv",
+      "sha256": "342d0ce6b5ced28ca7f794878e4cba70ef98025113d794af873f05a17dc79ec3",
+      "bytes": 2526133
+    },
+    "patients": [
+      {
+        "path": "C:\\Northeastern\\NLP\\analysis\\Polypharmacy-GraphRAG\\LLMReport\\work\\patients\\patient_DP001.json",
+        "sha256": "d38afb2c8a70c3ba8a8d22fec5c6139a75118540c267916dbd2db57e5505391d",
+        "bytes": 3004
+      },
+      {
+        "path": "C:\\Northeastern\\NLP\\analysis\\Polypharmacy-GraphRAG\\LLMReport\\work\\patients\\patient_DP002.json",
+        "sha256": "f8531315bdd03a0248acf29e11303ac96d00347fd0c34c9bae6c6f1aa067ab0e",
+        "bytes": 3320
+      },
+      {
+        "path": "C:\\Northeastern\\NLP\\analysis\\Polypharmacy-GraphRAG\\LLMReport\\work\\patients\\patient_DP003.json",
+        "sha256": "fd4d8d94f3b3fe07529c1c9981aeafe17450e96489edf83b6fcf8af07955a8ca",
+        "bytes": 3012
+      },
+      {
+        "path": "C:\\Northeastern\\NLP\\analysis\\Polypharmacy-GraphRAG\\LLMReport\\work\\patients\\patient_DP004.json",
+        "sha256": "2e4ed767a72cec26cf8643b53f8eace902c8812e4384da78afaeac9d2c0d0803",
+        "bytes": 3329
+      }
+    ],
+    "aliases": {
+      "path": "C:\\Northeastern\\NLP\\analysis\\Polypharmacy-GraphRAG\\LLMReport\\work\\aliases.json",
+      "sha256": "19c006e1315209cbef4c9891fb9b7a75489c7402812f699b7bc1108e388cccca",
+      "bytes": 2037
+    }
+  },
+  "settings": {
+    "input": "C:\\Northeastern\\NLP\\analysis\\Polypharmacy-GraphRAG\\DataMapping\\sample_primekg.csv",
+    "output": "C:\\Northeastern\\NLP\\analysis\\Polypharmacy-GraphRAG\\LLMReport\\work\\mapping",
+    "report_only": false,
+    "rows": null,
+    "all_rows": true,
+    "start": 0,
+    "end": null,
+    "select": "first",
+    "relations": null,
+    "nodes": "C:\\Northeastern\\NLP\\analysis\\Polypharmacy-GraphRAG\\DataMapping\\output\\nodes.csv",
+    "patients": "C:\\Northeastern\\NLP\\analysis\\Polypharmacy-GraphRAG\\LLMReport\\work\\patients",
+    "aliases": "C:\\Northeastern\\NLP\\analysis\\Polypharmacy-GraphRAG\\LLMReport\\work\\aliases.json",
+    "overrides": null,
+    "max_candidates": 3,
+    "excerpt_chars": 1500,
+    "delay": 1.0,
+    "cache_hours": 168,
+    "cache_dir": null,
+    "refresh": false,
+    "offline": false,
+    "saved_labels": null,
+    "skip_labels": false,
+    "verbose": false
+  },
+  "mapped_patient_files": [
+    "patient_001.json",
+    "patient_002.json",
+    "patient_003.json",
+    "patient_004.json"
+  ],
+  "notes": [
+    "Label candidates require product review; ranked labels are suggestions.",
+    "Unmapped, ambiguous and broader matches are not accepted entity IDs.",
+    "Node mapping scans the node catalog independently of edge-row selection."
+  ]
+}

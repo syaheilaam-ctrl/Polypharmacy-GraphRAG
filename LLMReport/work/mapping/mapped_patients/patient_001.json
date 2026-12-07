@@ -1,0 +1,388 @@
+{
+  "conditions": [
+    {
+      "name": "Hypertensive disorder",
+      "since": "2008",
+      "primekg_id": "5044",
+      "primekg_source": "MONDO",
+      "primekg_type": "disease",
+      "primekg_mapping": {
+        "query": "Hypertensive disorder",
+        "status": "mapped",
+        "method": "exact_name",
+        "candidates": [
+          {
+            "node_index": "33577",
+            "node_id": "5044",
+            "node_type": "disease",
+            "node_name": "hypertensive disorder",
+            "node_source": "MONDO"
+          }
+        ],
+        "primekg_id": "5044",
+        "primekg_source": "MONDO",
+        "primekg_type": "disease",
+        "primekg_name": "hypertensive disorder",
+        "primekg_index": "33577"
+      }
+    },
+    {
+      "name": "Hypothyroidism",
+      "since": "2010",
+      "primekg_id": "5420_16412_15777",
+      "primekg_source": "MONDO_grouped",
+      "primekg_type": "disease",
+      "primekg_mapping": {
+        "query": "Hypothyroidism",
+        "status": "mapped",
+        "method": "exact_name",
+        "candidates": [
+          {
+            "node_index": "36469",
+            "node_id": "5420_16412_15777",
+            "node_type": "disease",
+            "node_name": "hypothyroidism",
+            "node_source": "MONDO_grouped"
+          }
+        ],
+        "primekg_id": "5420_16412_15777",
+        "primekg_source": "MONDO_grouped",
+        "primekg_type": "disease",
+        "primekg_name": "hypothyroidism",
+        "primekg_index": "36469"
+      }
+    },
+    {
+      "name": "Gastroparesis",
+      "since": "2025-08",
+      "primekg_id": "6769",
+      "primekg_source": "MONDO",
+      "primekg_type": "disease",
+      "primekg_mapping": {
+        "query": "Gastroparesis",
+        "status": "mapped",
+        "method": "synonym",
+        "candidates": [
+          {
+            "node_index": "83984",
+            "node_id": "6769",
+            "node_type": "disease",
+            "node_name": "gastroparesis (disease)",
+            "node_source": "MONDO"
+          }
+        ],
+        "primekg_id": "6769",
+        "primekg_source": "MONDO",
+        "primekg_type": "disease",
+        "alias": {
+          "target": "gastroparesis (disease)",
+          "kind": "synonym"
+        },
+        "primekg_name": "gastroparesis (disease)",
+        "primekg_index": "83984"
+      }
+    },
+    {
+      "name": "Parkinson disease",
+      "since": "2026-02",
+      "primekg_id": "11764_11658_13625_8199_14604_11613_14233_11562_8200_14796_17279_5180_6966_828_10796_10360_11737_13167",
+      "primekg_source": "MONDO_grouped",
+      "primekg_type": "disease",
+      "primekg_mapping": {
+        "query": "Parkinson disease",
+        "status": "mapped",
+        "method": "exact_name",
+        "candidates": [
+          {
+            "node_index": "28547",
+            "node_id": "11764_11658_13625_8199_14604_11613_14233_11562_8200_14796_17279_5180_6966_828_10796_10360_11737_13167",
+            "node_type": "disease",
+            "node_name": "Parkinson disease",
+            "node_source": "MONDO_grouped"
+          }
+        ],
+        "primekg_id": "11764_11658_13625_8199_14604_11613_14233_11562_8200_14796_17279_5180_6966_828_10796_10360_11737_13167",
+        "primekg_source": "MONDO_grouped",
+        "primekg_type": "disease",
+        "primekg_name": "Parkinson disease",
+        "primekg_index": "28547"
+      }
+    }
+  ],
+  "medications": [
+    {
+      "drug_name": "Amlodipine",
+      "start_date": "2025-03-10",
+      "indication": "hypertension",
+      "drugbank_id": "DB00381",
+      "dose": "10 mg",
+      "route": "oral",
+      "frequency": "once daily",
+      "primekg_id": "DB00381",
+      "primekg_source": "DrugBank",
+      "primekg_type": "drug",
+      "primekg_mapping": {
+        "query": "Amlodipine",
+        "status": "mapped",
+        "method": "validated_input_id",
+        "candidates": [
+          {
+            "node_index": "14944",
+            "node_id": "DB00381",
+            "node_type": "drug",
+            "node_name": "Amlodipine",
+            "node_source": "DrugBank"
+          }
+        ],
+        "primekg_id": "DB00381",
+        "primekg_source": "DrugBank",
+        "primekg_type": "drug",
+        "primekg_name": "Amlodipine",
+        "primekg_index": "14944"
+      }
+    },
+    {
+      "drug_name": "Furosemide",
+      "start_date": "2025-07-02",
+      "indication": "ankle swelling",
+      "drugbank_id": "DB00695",
+      "dose": "20 mg",
+      "route": "oral",
+      "frequency": "once daily",
+      "primekg_id": "DB00695",
+      "primekg_source": "DrugBank",
+      "primekg_type": "drug",
+      "primekg_mapping": {
+        "query": "Furosemide",
+        "status": "mapped",
+        "method": "validated_input_id",
+        "candidates": [
+          {
+            "node_index": "14217",
+            "node_id": "DB00695",
+            "node_type": "drug",
+            "node_name": "Furosemide",
+            "node_source": "DrugBank"
+          }
+        ],
+        "primekg_id": "DB00695",
+        "primekg_source": "DrugBank",
+        "primekg_type": "drug",
+        "primekg_name": "Furosemide",
+        "primekg_index": "14217"
+      }
+    },
+    {
+      "drug_name": "Metoclopramide",
+      "start_date": "2025-09-15",
+      "indication": "gastroparesis",
+      "drugbank_id": "DB01233",
+      "dose": "10 mg",
+      "route": "oral",
+      "frequency": "three times daily before meals",
+      "primekg_id": "DB01233",
+      "primekg_source": "DrugBank",
+      "primekg_type": "drug",
+      "primekg_mapping": {
+        "query": "Metoclopramide",
+        "status": "mapped",
+        "method": "validated_input_id",
+        "candidates": [
+          {
+            "node_index": "14546",
+            "node_id": "DB01233",
+            "node_type": "drug",
+            "node_name": "Metoclopramide",
+            "node_source": "DrugBank"
+          }
+        ],
+        "primekg_id": "DB01233",
+        "primekg_source": "DrugBank",
+        "primekg_type": "drug",
+        "primekg_name": "Metoclopramide",
+        "primekg_index": "14546"
+      }
+    },
+    {
+      "drug_name": "Levodopa",
+      "start_date": "2026-02-20",
+      "indication": "Parkinson disease",
+      "drugbank_id": "DB01235",
+      "dose": "100 mg (as carbidopa/levodopa 25/100 mg)",
+      "route": "oral",
+      "frequency": "three times daily",
+      "primekg_id": "DB01235",
+      "primekg_source": "DrugBank",
+      "primekg_type": "drug",
+      "primekg_mapping": {
+        "query": "Levodopa",
+        "status": "mapped",
+        "method": "validated_input_id",
+        "candidates": [
+          {
+            "node_index": "14321",
+            "node_id": "DB01235",
+            "node_type": "drug",
+            "node_name": "Levodopa",
+            "node_source": "DrugBank"
+          }
+        ],
+        "primekg_id": "DB01235",
+        "primekg_source": "DrugBank",
+        "primekg_type": "drug",
+        "primekg_name": "Levodopa",
+        "primekg_index": "14321"
+      }
+    },
+    {
+      "drug_name": "Levothyroxine",
+      "start_date": "2010-05-01",
+      "indication": "hypothyroidism",
+      "drugbank_id": "DB00451",
+      "dose": "75 mcg",
+      "route": "oral",
+      "frequency": "once daily before breakfast",
+      "primekg_id": "DB00451",
+      "primekg_source": "DrugBank",
+      "primekg_type": "drug",
+      "primekg_mapping": {
+        "query": "Levothyroxine",
+        "status": "mapped",
+        "method": "validated_input_id",
+        "candidates": [
+          {
+            "node_index": "14060",
+            "node_id": "DB00451",
+            "node_type": "drug",
+            "node_name": "Levothyroxine",
+            "node_source": "DrugBank"
+          }
+        ],
+        "primekg_id": "DB00451",
+        "primekg_source": "DrugBank",
+        "primekg_type": "drug",
+        "primekg_name": "Levothyroxine",
+        "primekg_index": "14060"
+      }
+    }
+  ],
+  "symptoms": [
+    {
+      "name": "Tremor",
+      "onset": "2025-12-05",
+      "severity": "moderate",
+      "note": "resting tremor of the right hand",
+      "primekg_id": "1337",
+      "primekg_source": "HPO",
+      "primekg_type": "effect/phenotype",
+      "primekg_mapping": {
+        "query": "Tremor",
+        "status": "mapped",
+        "method": "exact_name",
+        "candidates": [
+          {
+            "node_index": "23101",
+            "node_id": "1337",
+            "node_type": "effect/phenotype",
+            "node_name": "Tremor",
+            "node_source": "HPO"
+          }
+        ],
+        "primekg_id": "1337",
+        "primekg_source": "HPO",
+        "primekg_type": "effect/phenotype",
+        "primekg_name": "Tremor",
+        "primekg_index": "23101"
+      }
+    },
+    {
+      "name": "Bradykinesia",
+      "onset": "2026-01-10",
+      "severity": "mild",
+      "note": "slower walking and rising from a chair",
+      "primekg_id": "2067",
+      "primekg_source": "HPO",
+      "primekg_type": "effect/phenotype",
+      "primekg_mapping": {
+        "query": "Bradykinesia",
+        "status": "mapped",
+        "method": "exact_name",
+        "candidates": [
+          {
+            "node_index": "84357",
+            "node_id": "2067",
+            "node_type": "effect/phenotype",
+            "node_name": "Bradykinesia",
+            "node_source": "HPO"
+          }
+        ],
+        "primekg_id": "2067",
+        "primekg_source": "HPO",
+        "primekg_type": "effect/phenotype",
+        "primekg_name": "Bradykinesia",
+        "primekg_index": "84357"
+      }
+    },
+    {
+      "name": "Ankle swelling",
+      "onset": "2025-05-20",
+      "severity": "mild",
+      "note": "both ankles, worse in the evening, still present",
+      "primekg_id": "1785",
+      "primekg_source": "HPO",
+      "primekg_type": "effect/phenotype",
+      "primekg_mapping": {
+        "query": "Ankle swelling",
+        "status": "mapped",
+        "method": "exact_name",
+        "candidates": [
+          {
+            "node_index": "84965",
+            "node_id": "1785",
+            "node_type": "effect/phenotype",
+            "node_name": "Ankle swelling",
+            "node_source": "HPO"
+          }
+        ],
+        "primekg_id": "1785",
+        "primekg_source": "HPO",
+        "primekg_type": "effect/phenotype",
+        "primekg_name": "Ankle swelling",
+        "primekg_index": "84965"
+      }
+    }
+  ],
+  "labs": [
+    {
+      "test": "Potassium",
+      "value": 3.3,
+      "unit": "mmol/L",
+      "date": "2026-11-10"
+    },
+    {
+      "test": "Serum creatinine",
+      "value": 1.1,
+      "unit": "mg/dL",
+      "date": "2026-11-10"
+    },
+    {
+      "test": "TSH",
+      "value": 2.4,
+      "unit": "mIU/L",
+      "date": "2026-11-10"
+    },
+    {
+      "test": "Systolic BP (seated)",
+      "value": 124,
+      "unit": "mmHg",
+      "date": "2026-11-10"
+    }
+  ],
+  "patient_id": "DP001",
+  "name": "Ruth Delgado",
+  "age": 82,
+  "sex": "F",
+  "weight_kg": 61,
+  "record_date": "2026-11-18",
+  "notes": "Amlodipine was increased from 5 mg to 10 mg in April 2025. The tremor began about ten weeks after metoclopramide was started. Neurology diagnosed Parkinson disease in February 2026; the response to carbidopa/levodopa has been limited."
+}

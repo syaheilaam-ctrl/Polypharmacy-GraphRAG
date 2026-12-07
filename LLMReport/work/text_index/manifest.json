@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "generated_utc": "2026-12-03T19:52:55.552024+00:00",
+  "build_signature": "50cb0fd081779fd1c599717d28f107b839307e88296c589843959339a3e82c10",
+  "settings": {
+    "max_tokens": 180,
+    "overlap": 30,
+    "batch_size": 32,
+    "mode": "demo_unreviewed",
+    "sections_sha256": "9ba5b5bd54a0111ae4face75e66355d8a39885a8ef56c60309fc712da663263f",
+    "reviews_sha256": null,
+    "model_files_sha256": "ef48a353b473d18ce459dca015db486295f5d544ea504186ac97586bfb7b6b10",
+    "chunker_version": 1
+  },
+  "model": {
+    "files_sha256": "ef48a353b473d18ce459dca015db486295f5d544ea504186ac97586bfb7b6b10",
+    "source": {
+      "model_id": "sentence-transformers/all-MiniLM-L6-v2",
+      "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+      "downloaded_utc": "2026-12-03T19:44:42.057218+00:00"
+    },
+    "path": "C:\\Northeastern\\NLP\\analysis\\Polypharmacy-GraphRAG\\TextRetrieval\\models\\all-MiniLM-L6-v2"
+  },
+  "source": "C:\\Northeastern\\NLP\\analysis\\Polypharmacy-GraphRAG\\LLMReport\\work\\mapping\\label_sections.jsonl",
+  "counts": {
+    "input_sections": 1057,
+    "excluded_sections": 0,
+    "empty_sections": 0,
+    "selected_sections": 1057,
+    "unique_sections": 908,
+    "chunks": 5761,
+    "embedding_dimensions": 384
+  },
+  "metric": "cosine_similarity",
+  "index_type": "numpy_exact_dot_product",
+  "libraries": {
+    "sentence-transformers": "6.3.0",
+    "numpy": "2.5.3"
+  },
+  "artifacts": {
+    "chunks.jsonl": "f8fcb05878613e111323bb28b028d31173d6c856465917854ebce4a9d5aeea53",
+    "embeddings.npy": "21d9a742f34bed204afec280cbc51cd5421bdaef984340fe89350d805bd6a4f1"
+  }
+}

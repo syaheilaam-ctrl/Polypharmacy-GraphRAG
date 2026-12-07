@@ -1,0 +1,138 @@
+{
+  "conditions": [
+    {
+      "name": "Hypertensive disorder",
+      "since": "2004"
+    },
+    {
+      "name": "Type 2 diabetes mellitus",
+      "since": "2012"
+    },
+    {
+      "name": "Heart failure",
+      "since": "2019"
+    },
+    {
+      "name": "Chronic kidney disease, stage 3",
+      "since": "2021"
+    },
+    {
+      "name": "Gout",
+      "since": "2026-10"
+    }
+  ],
+  "medications": [
+    {
+      "drug_name": "Lisinopril",
+      "start_date": "2015-02-01",
+      "indication": "hypertension and heart failure",
+      "drugbank_id": "DB00722",
+      "dose": "20 mg",
+      "route": "oral",
+      "frequency": "once daily"
+    },
+    {
+      "drug_name": "Spironolactone",
+      "start_date": "2019-08-14",
+      "indication": "heart failure",
+      "drugbank_id": "DB00421",
+      "dose": "25 mg",
+      "route": "oral",
+      "frequency": "once daily"
+    },
+    {
+      "drug_name": "Potassium chloride",
+      "start_date": "2018-03-01",
+      "indication": "low potassium while on a former thiazide diuretic",
+      "drugbank_id": "DB00761",
+      "dose": "20 mEq",
+      "route": "oral",
+      "frequency": "once daily"
+    },
+    {
+      "drug_name": "Metformin",
+      "start_date": "2012-06-01",
+      "indication": "type 2 diabetes mellitus",
+      "drugbank_id": "DB00331",
+      "dose": "1000 mg",
+      "route": "oral",
+      "frequency": "twice daily"
+    },
+    {
+      "drug_name": "Naproxen",
+      "start_date": "2026-10-25",
+      "indication": "gout flare",
+      "drugbank_id": "DB00788",
+      "dose": "500 mg",
+      "route": "oral",
+      "frequency": "twice daily"
+    },
+    {
+      "drug_name": "Atorvastatin",
+      "start_date": "2016-01-15",
+      "indication": "high cholesterol",
+      "drugbank_id": "DB01076",
+      "dose": "40 mg",
+      "route": "oral",
+      "frequency": "once daily"
+    }
+  ],
+  "symptoms": [
+    {
+      "name": "Muscle weakness",
+      "onset": "2026-11-08",
+      "severity": "moderate",
+      "note": "legs feel heavy"
+    },
+    {
+      "name": "Palpitations",
+      "onset": "2026-11-09",
+      "severity": "mild",
+      "note": "intermittent, at rest"
+    },
+    {
+      "name": "Nausea",
+      "onset": "2026-11-06",
+      "severity": "mild"
+    }
+  ],
+  "labs": [
+    {
+      "test": "Potassium",
+      "value": 6.3,
+      "unit": "mmol/L",
+      "date": "2026-11-10"
+    },
+    {
+      "test": "Serum creatinine",
+      "value": 2.2,
+      "unit": "mg/dL",
+      "date": "2026-11-10"
+    },
+    {
+      "test": "Serum creatinine (baseline)",
+      "value": 1.5,
+      "unit": "mg/dL",
+      "date": "2026-08-02"
+    },
+    {
+      "test": "eGFR",
+      "value": 28,
+      "unit": "mL/min/1.73m2",
+      "date": "2026-11-10"
+    },
+    {
+      "test": "Bicarbonate",
+      "value": 19,
+      "unit": "mmol/L",
+      "date": "2026-11-10"
+    }
+  ],
+  "patient_id": "DP002",
+  "name": "Harold Bennett",
+  "age": 77,
+  "sex": "M",
+  "weight_kg": 84,
+  "record_date": "2026-11-12",
+  "notes": "The thiazide diuretic was stopped in 2019 when spironolactone was started; the potassium supplement was never reviewed. Naproxen was first bought over the counter for the gout flare and was then continued."
+}

@@ -1,0 +1,1 @@
+{"url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22Lepirudin%22+OR+openfda.brand_name%3A%22Lepirudin%22+OR+openfda.substance_name%3A%22Lepirudin%22&limit=3", "retrieved_utc": "2026-12-03T19:40:49.716634+00:00", "http_status": 404, "body": "{\n  \"error\": {\n    \"code\": \"NOT_FOUND\",\n    \"message\": \"No matches found!\"\n  }\n}"}
